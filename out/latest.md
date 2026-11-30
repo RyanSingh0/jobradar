@@ -1,21 +1,49 @@
-# Sweep 2026-11-30 00:26 ET: 4637 boards, 14 new matches, 2 kept, 161 board errors, 117s
+# Sweep 2026-11-30 08:07 ET: 4637 boards, 42 new matches, 2 kept, 162 board errors, 151s
 
-Coverage audit (7 days): JobRadar had 5/23 = 21% of relevant alert postings; median lead 33223 min vs the alert email. This sweep: 1 relevant alert postings, 1 not on JobRadar boards.
-Internships this sweep: 2 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [HOT] C.H. Robinson | Business Intelligence Developer | fit~61 | https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Business-Intelligence-Developer_R50268
-- [MAYBE] Together AI | GTM Data Analytics Engineer  | fit~46 | https://job-boards.greenhouse.io/togetherai/jobs/5309022007 | no H-1B filings found for this employer
-- [LOW] Ensora Health | Senior Data Scientist- Healthcare Analytics | fit~75 | https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth/job/Remote---Pennsylvania/Senior-Data-Scientist--Healthcare-Analytics_R539 | senior title below the bar
-- [SKIP] SpaceX | Deal Desk Analyst - Americas  | fit~- | https://boards.greenhouse.io/spacex/jobs/8946053002?gh_jid=8946053002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] SpaceX | Forward Deployed Engineer | fit~- | https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] SpaceX | Forward Deployed Engineer - Public Sector | fit~- | https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] SpaceX | Forward Deployed Strategist | fit~- | https://boards.greenhouse.io/spacex/jobs/8952322002?gh_jid=8952322002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] Kroll | Analyst, Portfolio Valuation | fit~- | https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014303 | eligibility: "Graduation date between December 2022 through May 2024 GPA of 3.2 An understanding and preferred professional experience in constructing and reviewing valuation models and other financial models including DCF, marker app"
-- [SKIP] Kroll | Analyst - Portfolio Valuation | fit~- | https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014520 | eligibility: "Graduation date between December 2022 and December 2025 GPA of 3.2 An understanding and preferred professional experience in constructing and reviewing valuation models and other financial models including DCF, marker ap"
-- [SKIP] Centene | Marketing Analytics Undergraduate Summer Intern | fit~- | https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808 | eligibility: "without the need for employment-based visa sponsorship now or in the future."
-- [SKIP] Elanco | Analyst - Commercial Operations | fit~- | https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Analyst---Commercial-Operations_R0028013-1 | eligibility: "Elanco does not anticipate providing sponsorship for employment visa status, including H-1B or TN status, for this employment position."
-- [SKIP] Howard County Public School System | Board Certified Behavior Analyst - School-Based Candidate Pool | fit~- | https://hcpss.wd1.myworkdayjobs.com/hcpss/job/General/Board-Certified-Behavior-Analyst---School-Based-Candidate-Pool_R0004867 | eligibility: "HCPSS participates in E-Verify and does not offer employee sponsorship."
-- [SKIP] Micron Technology | Intern - Product Development AI | fit~- | https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 | needs current enrollment: "...ations Currently pursuing a Bachelor’s (rising Senior) or Master’s degree in an engineering o..."
-- [SKIP] Wawa | Senior Market and Location Intelligence Analyst | fit~- | https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Senior-Market-and-Location-Intelligence-Analyst_JR122894 | asks 5+ years
+Alert inbox: no new relevant alert postings
+Internships this sweep: 4 new, 3 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [HOT] Hitachi | Research Scientist, AI Infrastructure and Compute Systems | fit~61 | https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522
+- [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics | fit~55 | https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603 | title says Senior/II: asks 3 years
+- [SKIP] SpaceX | Forward Deployed Engineer | fit~- | https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] SpaceX | Forward Deployed Strategist | fit~- | https://boards.greenhouse.io/spacex/jobs/8946152002?gh_jid=8946152002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] Mayo Clinic | Senior Revenue Analyst - Government Payer Strategy | fit~- | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396564 | eligibility: "**This vacancy is not eligible for sponsorship / we will not sponsor or transfer visas for this position."
+- [SKIP] Smiths Detection Group | Senior Business Analyst (Finance) | fit~- | https://jobs.smartrecruiters.com/SmithsGroup2/744000164277659 | asks 5+ years
+- [SKIP] ABB | Master Data Specialist | fit~- | https://abb.wd3.myworkdayjobs.com/external_career_page/job/Paco-de-Arcos-Grande-Lisboa-Portugal/Master-Data-Specialist_JR00046522 | asks 5+ years
+- [SKIP] Airbus | #Discover I 2027-2028  Data Analytics for SA Internship | fit~- | https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492 | outside US (Spain)
+- [SKIP] Airbus | Business Controlling & Reporting (Space Business Unit) | fit~- | https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Business-Controlling---Reporting--Space-Business-Unit-_JR10458022-1 | outside US (Spain)
+- [SKIP] Amentum | Program Control Analyst - Senior | fit~- | https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MD-Fort-Meade/Program-Control-Analyst---Senior_R0175367-1 | eligibility: "Security Clearance Required: Must have active Top Secret clearance with SCI eligibility Minimum Education: Bachelor's degree in business, finance, accounting, engineering, project management, or a related field."
+- [SKIP] APM Terminals | Support Analyst | fit~- | https://maersk.wd3.myworkdayjobs.com/APMT_Careers/job/ESALR11---Algeciras---Centro-de-Negocios-Nexus/Support-Analyst_R204145 | outside US (Spain)
+- [SKIP] Barclays | Senior Data Visualisation & BI Reporting Engineer | fit~- | https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/Data-Visualisation---BI-Reporting-Manager_JR-0000116982 | outside US (United Kingdom)
+- [SKIP] Bristol Myers Squibb | Senior Statistical Programmer | fit~- | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Uxbridge---GB/Manager--Statistical-Programming_R1604799 | outside US (United Kingdom)
+- [SKIP] Bristol Myers Squibb | Senior SDTM Statistical Programmer | fit~- | https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Uxbridge---GB/Senior-SDTM-Statistical-Programmer_R1605210 | asks 4+ years
+- [SKIP] Capital One | Strategy Analyst Graduate | fit~- | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Strategy-Analyst-Graduate_R999265 | outside US (United Kingdom)
+- [SKIP] Capital One | Strategy Analyst Summer Internship | fit~- | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Strategy-Analyst-Summer-Internship_R999268 | student-only internship: "...title names a future term: Summer Intern..."
+- [SKIP] Citi | Generative AI Validation, Analyst | fit~- | https://citi.wd5.myworkdayjobs.com/2/job/Bangaluru-Karnataka-India/Generative-AI-Validation--Analyst_261009557 | outside US (India)
+- [SKIP] Elanco | Senior Research Scientist – DMPK (m/f/d) | fit~- | https://elanco.wd5.myworkdayjobs.com/External_Career/job/DE---Monheim/Senior-Research-Scientist---DMPK--m-f-d-_R0028111-1 | asks 4+ years
+- [SKIP] Financial Conduct Authority | AI Security Testing and Red Team Specialist | fit~- | https://fca.wd3.myworkdayjobs.com/FCA_Careers/job/London/AI-Security-Testing-and-Red-Team-Specialist_JR0022891 | eligibility: "Useful information and timelines Timeline: Job advert closes: 11:59pm, 7th December 2026 CV Review/Shortlist: 9th December 2026 Interviews: w/c 14th December 2026 Your Recruiter will discuss the process in detail with yo"
+- [SKIP] Hong Kong Exchanges | Associate – Trading Operations – Business Reporting & Controls | fit~- | https://hkex.wd3.myworkdayjobs.com/HKEXCareerPage/job/HK-ONE-ES-45F/Associate---Trading-Operations---Business-Reporting---Controls_R004444 | outside US (Hong Kong)
+- [SKIP] Invesco | Senior Business and Data Analyst | fit~- | https://invesco.wd1.myworkdayjobs.com/IVZ/job/Henley-on-Thames-Oxfordshire/Senior-Business-and-Data-Analyst_R-15130 | outside US (United Kingdom)
+- [SKIP] IQVIA | Project Management Analyst | fit~- | https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Sofia-Bulgaria/Project-Management-Analyst_R1544062 | outside US (Bulgaria)
+- [SKIP] Live Nation Entertainment | Strategy and Analytics Intern | fit~- | https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525 | student-only internship: "...xciting internship experience? Our paid Internship Program provides real-world experience for students who are interested in the live entertainment industry. Afte..."
+- [SKIP] Lloyds Bank | AI Security Specialist | fit~- | https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Edinburgh/AI-Security-Specialist_165778-1 | outside US (United Kingdom)
+- [SKIP] M&G | Business Analyst | fit~- | https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Business-Analyst_R20954 | outside US (United Kingdom)
+- [SKIP] M&G | Business Analyst - 12mth FTC | fit~- | https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Business-Analyst---12mth-FTC_R20955 | outside US (United Kingdom)
+- [SKIP] Medline | Business Analyst IT Functional Consultant | fit~- | https://medline.wd5.myworkdayjobs.com/Medline/job/Chateaubriant/Business-Analyst-IT-Functional-Consultant_R2622078 | outside US (France)
+- [SKIP] Monolithic Power Systems | Digital Design Engineer (New Grad) | fit~- | https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/Taipei---Taiwan/Digital-Design-Engineer--New-Grad-_R-2149 | outside US (Taiwan)
+- [SKIP] Prysmian Cables & Systems | Senior Marketing Analyst | fit~- | https://prysmiangroup.wd3.myworkdayjobs.com/careers/job/Sorocaba/Senior-Marketing-Analyst_R-38956-1 | outside US (Brazil)
+- [SKIP] S&P Global | Analyst, Order Management | fit~- | https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Noida-Uttarpradesh/Analyst--Order-Management_332058-1 | outside US (India)
+- [SKIP] S&P Global | WSO Private Debt Analyst, DATA SERVICES | fit~- | https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/WSO-Private-Debt-Analyst--DATA-SERVICES_332214 | outside US (India)
+- [SKIP] S&P Global | Senior Analyst - Insurance Ratings | fit~- | https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Senior-Analyst_331929-1 | outside US (United Kingdom)
+- [SKIP] State Street | Technology Early Career Entry Program | fit~- | https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Technology-Early-Career-Entry-Program_R-801562 | outside US (India)
+- [SKIP] Thomson Reuters | Senior Accounting Analyst | fit~- | https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Poland-Gdansk/Senior-Accounting-Analyst_JREQ205394 | outside US (Poland)
+- [SKIP] Thomson Reuters | Desk Editor, AI News Production | fit~- | https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Desk-Editor--AI-News-Production_JREQ205417 | outside US (India)
+- [SKIP] Thomson Reuters | Analyst - Global Trade Content | fit~- | https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Analyst---Global-Trade-Content_JREQ204220-1 | outside US (India)
+- [SKIP] Toyota | Senior Analyst - Vehicle Marketing Series | fit~- | https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Senior-Analyst---Vehicle-Marketing-Series_10334026 | eligibility: "Job Description Toyota does not offer support or sponsorship of job applicants for employment-based visas or any other work authorization for this role now or in the future."
+- [SKIP] Transamerica | Sr Financial Analyst | fit~- | https://transamerica.wd5.myworkdayjobs.com/US/job/Cedar-Rapids-Iowa/Sr-Financial-Analyst_R20063225 | asks 5+ years
+- [SKIP] Varian | Sr Financial Analyst VARIAN CEECA | fit~- | https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/BUD-C/Sr-Financial-Analyst-VARIAN-CEECA_R-32280-1 | asks 5+ years
+- [SKIP] Vishay Intertechnology | Process Engineer – Automation & Manufacturing Processes | fit~- | https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Selb-DE/Process-Engineer---Automation---Manufacturing-Processes_JR-22101-1 | outside US (Germany)
+- [SKIP] Zeiss | Internship Data Science (f/m/x) | fit~- | https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-Data-Science--f-m-x-_JR_1055629-2 | needs current enrollment: "...project results Your Experience you are currently enrolled in software engineering, data science, ..."
+- [SKIP] Google | Senior Business Data Scientist, Google Cloud Finance | fit~- | https://www.google.com/about/careers/applications/jobs/results/136315357064241862 | asks 4+ years
 
 ## Board errors
 - 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
@@ -91,6 +119,7 @@ Internships this sweep: 2 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
 - Inspiration Commerce Group (ashby:inspiration-commerce-group:): HTTPError HTTP Error 404: Not Found
 - Instabase (greenhouse:instabase:): HTTPError HTTP Error 404: Not Found
 - Interactive Brokers Group (greenhouse:ibkr:): HTTPError HTTP Error 404: Not Found
+- Iron Mountain (workday:ironmountain.wd5:iron-mountain-jobs): IncompleteRead IncompleteRead(0 bytes read)
 - Klarity (ashby:klarity-ai:): HTTPError HTTP Error 404: Not Found
 - LVT (greenhouse:liveviewtechnologiesinc:): HTTPError HTTP Error 404: Not Found
 - Latitude.io (ashby:latitude:): HTTPError HTTP Error 404: Not Found
