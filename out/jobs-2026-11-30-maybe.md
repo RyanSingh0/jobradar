@@ -14,44 +14,49 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 8 | KLA Corporation | Forward Deployed Engineer - AI Products & Communications | 62 | 10 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 | 9 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
 | 10 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 11 | ALTEN Technology | Data Analyst, Fleet Operations | 55 | none found (check myvisajobs) | Nov 30 14:03 ET |
-| 12 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
-| 13 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 14 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
-| 15 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
-| 16 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
-| 17 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 18 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 19 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 20 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 21 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 22 | Visa | Data Engineer | 48 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 23 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
-| 24 | Airgas | Business/Data Analyst | 45 | 1 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 25 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 26 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 27 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
-| 28 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 29 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 30 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 31 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 32 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 33 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 34 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 35 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 36 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 37 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
-| 38 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 39 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 40 | American Express | Sr Data Engineer II | 58 | 82 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 41 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 42 | Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II | 57 | 3 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 43 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 44 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 45 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 46 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 47 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
-| 48 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 11 | Universal Music Group | Analyst, Data & Analytics  | 59 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 12 | ALTEN Technology | Data Analyst, Fleet Operations | 55 | none found (check myvisajobs) | Nov 30 14:03 ET |
+| 13 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
+| 14 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 15 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
+| 16 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
+| 17 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
+| 18 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 19 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 20 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 21 | KeyBank | Investor Reporting Analyst | 50 | 21 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 22 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 23 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 24 | Visa | Data Engineer | 48 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 25 | Braze | People Data Analyst | 48 | 5 in data/analytics/finance occupations | Nov 30 16:35 ET |
+| 26 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
+| 27 | Airgas | Business/Data Analyst | 45 | 1 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 28 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 29 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 30 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
+| 31 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 32 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 33 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 34 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 35 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 36 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 37 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 38 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 39 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 40 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
+| 41 | Whoop | Business Analyst II, Commercial Analytics (Wholesale) | 62 | 2 in data/analytics/finance occupations | Nov 30 16:51 ET |
+| 42 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 43 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 44 | American Express | Sr Data Engineer II | 58 | 82 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 45 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 46 | Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II | 57 | 3 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 47 | Spotify | Senior Machine Learning Engineer, Personalization | 57 | 25 in data/analytics/finance occupations | Nov 30 15:51 ET |
+| 48 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 49 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 50 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 51 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 52 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
+| 53 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 
 ---
 
@@ -205,7 +210,22 @@ S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Su
 
 ---
 
-## 11. [MAYBE] ALTEN Technology | Data Analyst, Fleet Operations
+## 11. [MAYBE] Universal Music Group | Analyst, Data & Analytics 
+- Link: https://umusic.wd5.myworkdayjobs.com/UMGUS/job/Santa-Monica-California/Analyst--Data---Analytics-_UMG-28220
+- Location: Santa Monica, California ; Santa Monica, California (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~59 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: bigquery, dashboard, excel, python, sql, statistic, tableau, git, pipeline, reporting | Lacks: alteryx, looker  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Please note, UMG is not enrolled in E-Verify in California and New York, and cannot support employment of candidates whose employer must enroll in E-Verify, for example candidates on STEM-OPT.
+
+### Job description
+
+We are UMG, the Universal Music Group. We are the world’s leading music company. In everything we do, we are committed to artistry, innovation and entrepreneurship. We own and operate a broad array of businesses engaged in recorded music, music publishing, merchandising, and audiovisual content in more than 60 countries. We identify and develop recording artists and songwriters, and we produce, distribute and promote the most critically acclaimed and commercially successful music to delight and entertain fans around the world. How We LEAD UMG is seeking an Analyst, Data & Analytics to help teams understand how fans discover and engage with music. You’ll analyze streaming, social media, audience engagement, marketing, and revenue data to identify trends, measure release performance, and uncover opportunities for artist growth. You’ll partner with marketing, digital, and commercial teams to translate complex data into clear recommendations that inform artist, release, and business strategy. How You’ll CREATE Analyze large datasets from platforms such as Spotify, Apple Music, YouTube, and TikTok to identify trends across artists, tracks, releases, partners, and markets. Monitor key performance indicators for music consumption, fan engagement, marketing, and revenue. Use those insights to evaluate performance and recommend actions. Write SQL queries in BigQuery or similar platforms to extract, transform, and validate data for recurring reporting and ad hoc analyses. Build and maintain dashboards, dynamic Excel models, and automated reports that help teams track performance and answer business questions. Develop customized analyses that inform artist development, release planning, marketing, and commercial strategy. Help maintain and validate data pipelines and refine reporting methods to improve data accuracy, consistency, and accessibility. Present findings and recommendations to cross-functional stakeholders and senior leadership through concise summaries and clear visualizations. Bring Your VIBE 2+ years of experience in data analytics, management consulting, entertainment analytics, or a related analytical role. Experience using SQL to query large, complex datasets. Familiarity with BigQuery, Python, or APIs for importing data is a plus. Advanced Excel skills, including the ability to build dynamic models, and experience with visualization tools such as Tableau, Looker, or DOMO. Experience with Alteryx Designer is a plus. Familiarity with statistical concepts and the ability to apply them to business questions. Strong communication skills and the ability to turn complex analyses into concise, actionable recommendations. Attention to detail, initiative, and the ability to manage multiple priorities and deadlines. Passion for music and curiosity about how fans discover and engage with artists. Experience in music, media, or entertainment, or familiarity with streaming and social audience data, is a plus. Bachelor’s degree in business, computer science, data science, mathematics, economics, or a related analytical field. Perks Playlist: Join an entrepreneurial, global organization where authenticity, boldness, creativity, connection, drive, and insight aren’t just values—they’re how we work every day. Here are some of the ways we support you along the way (and just a few of the benefits we offer): Comprehensive medical, dental, and vision coverage Including 100% coverage for out-patient in-network mental health services Fertility coverage for eligible medical plan participants Wellbeing reimbursements for fitness classes, spa treatments, meal services, travel, and so much more (up to $720/year) Student Loan Repayment Assistance and Tuition Reimbursement 401(k) with 100% immediate vesting on the first 5% of your contributions, plus an additional UMG contribution A variety of ways to prioritize much-needed time away from work including: Flexible Paid Time Off (PTO) for exempt employees 3-weeks PTO for non-exempt employees 2-weeks paid Winter Break 10 Company Holidays (including Juneteenth and Wellbeing Day) Summer Fridays (between Memorial Day and Labor Day) Generous paid parental leave for every type of parent Check out our full overview of benefits on the Perks Playlist page of the career site. Disclaimer: This job description only provides an overview of job responsibilities that are subject to change. Universal Music Group
+
+---
+
+## 12. [MAYBE] ALTEN Technology | Data Analyst, Fleet Operations
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5311946007
 - Location: Foster City, California, United States
 - Posted: Nov 30 14:03 ET
@@ -220,7 +240,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 12. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
+## 13. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
 - Link: https://www.google.com/about/careers/applications/jobs/results/123875894824444614
 - Location: Kirkland, WA, USA ; Seattle, WA, USA
 - Posted: Nov 30 12:09 ET
@@ -235,7 +255,7 @@ Google's software engineers develop the next-generation technologies that change
 
 ---
 
-## 13. [MAYBE] Liberty Mutual | Analyst I, Data Science
+## 14. [MAYBE] Liberty Mutual | Analyst I, Data Science
 - Link: https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
 - Location: Plano, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -250,7 +270,7 @@ Description Duties: Apply sophisticated data science and analytics techniques to
 
 ---
 
-## 14. [MAYBE] University of Miami | Research Associate I
+## 15. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -265,7 +285,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 15. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
+## 16. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
 - Link: https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7
 - Location: Boston, MA Boston, MA US
 - Posted: Nov 30 09:55 ET
@@ -325,7 +345,7 @@ If an Offer Letter is extended, a Background check is conducted
 
 ---
 
-## 16. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
+## 17. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
 - Link: https://jobs.smartrecruiters.com/IFS1/744000164344460
 - Location: Itasca Illinois us remote
 - Posted: Nov 30 11:14 ET
@@ -340,7 +360,7 @@ About IFS Copperleaf IFS Copperleaf helps the world’s largest asset-intensive 
 
 ---
 
-## 17. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
+## 18. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
 - Link: https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/San-Antonio-Texas/Client-Group-Operations---Reporting-Analyst_R0020273-2
 - Location: San Antonio, Texas ; San Antonio, Texas (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -355,7 +375,7 @@ We are seeking a San Antonio based Analyst to join our Institutional Client Grou
 
 ---
 
-## 18. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
+## 19. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1--SOM-Part-Time-Bascom-Palmer-Eye-Institute-Miami--FL_R100102908
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -370,7 +390,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 19. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
+## 20. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
 - Link: https://mcw.wd503.myworkdayjobs.com/ExternalCareers/job/Milwaukee-WI/Biostatistician-I---CIBMTR_JR104361
 - Location: Milwaukee, WI ; Milwaukee, WI (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -385,7 +405,22 @@ Summary The Center for International Blood and Marrow Transplant Research (CIBMT
 
 ---
 
-## 20. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
+## 21. [MAYBE] KeyBank | Investor Reporting Analyst
+- Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Overland-Park-KS/Investor-Reporting-Analyst_R-40905
+- Location: Overland Park, KS ; Overland Park, KS (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 21 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, portfolio, reporting, risk, validation | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Location: 11501 Outlook Street, Overland Park Kansas Job Summary Under the supervision of the department manager, the Investor Accounting Analyst III is responsible for accurate and timely reporting and remitting as dictated by the related servicing agreements for assigned contracts. In addition to standard Investor Analyst responsibilities, this role handles more complex and potentially labor-intensive manual calculations for deals such as Participation, Third-Party, and CMBS contracts. Essential Functions Perform all functions of an Investor Analyst II Interpret Pooling and Servicing Agreements (PSA), Sub-Servicing Agreements (SSA), Interim Servicing Agreements (ISA), Participation Agreements, and other complex third-party agreements to determine portfolio reporting and remittance requirements and respond to investor inquiries Review, communicate, and set up new contracts in core systems including Strategy Investor Setup, Collection Account Setup, RECWEB Investor Summary/Calendar Setup, and Trustee File Setup Resolve servicing fee and other validation exceptions Monitor calculation and reporting of Realized Losses, Appraisal Reduction Amounts (ARA), and Appraisal Subordinate Entitlement Reductions (ASERS) Provide advice, oversight, and assistance to management in identifying, managing, and escalating risk issues Communicate with Rating Agencies, Trustees, and Investors, ensuring confidentiality documents are current and on file Exceed performance goals and consistently push self and others for results Assist in the development and training of new employees Support peers with reconcilement issues and questions Participate in special projects, including testing phases of system upgrades and enhancements Contribute to team development and team building initiatives Performs other duties as assigned; duties, responsibilities and/or activities may change or new ones may be assigned at any time with or without notice Complies with all KeyBank policies and procedures, including without limitation, acting professionally at all times, conducting business ethically, avoiding conflicts of interest, and acting in the best interests of Key’s clients and Key. Education Bachelor's Degree in Finance or Accounting (preferred) OR equivalent experience (required) Work Experience 1+ years of investor reporting or related experience within the industry, with emphasis in loan servicing or commercial real estate reporting (preferred) Skills Preparation and validation of complex investor reports and remittances per servicing agreements Analysis of PSAs, SSAs, ISAs, and third-party contracts to determine reporting requirements Configuration of investor and trustee data in systems like Strategy and RECWEB Execution of labor-intensive calculations for specialized contracts such as CMBS and Participation deals Resolution of exceptions and discrepancies in servicing fee calculations Monitoring and reporting of Realized Losses, ARAs, and ASERS for investor portfolios Identification and escalation of risk issues to ensure compliance and operational integrity Professional interaction with rating agencies, trustees, investors, and internal teams Use of advanced Excel functions for ad-hoc reporting and financial analysis Mentoring peers and assisting with reconcilement and procedural questions Onboarding and development of new employees through knowledge sharing Participation in testing phases of system upgrades and enhancements Recommendation and implementation of changes to investor reporting procedures Ability to manage multiple tasks and deadlines with precision and efficiency Commitment to delivering high-quality service and maintaining confidentiality Core Competencies All KeyBank employees are expected to demonstrate Key’s Values and abide by Key’s Code of Conduct. Physical Demands General Office - Prolonged sitting, ability to communicate face to face in person or on the phone with teammates and clients, frequent use of PC/laptop, occasional lifting/pushing/pulling of backpacks, computer bags up to 10 lbs. Travel Occasional travel to include overnight stay. Work Location Category Hybrid (2+ days) COMPENSATION AND BENEFITS This position is eligible to earn a base salary in the range of $63,000.00 - $96,000.00 annually. Placement within the pay range may differ based upon various factors, including but not limited to skills, experience and geographic location. Compensation for this role also includes eligibility for incentive compensation which may include production, commission, and/or discretionary incentives. Please click here for a list of benefits for which this position is eligible. Key has implemented an approach to employee workspaces which prioritizes in-office presence, while providing flexible options in circumstances where roles can be performed effectively in a mobile environment. Job Posting Expiration Date: 12/31/2026&#xa;&#xa;KeyCorp
+
+---
+
+## 22. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
 - Link: https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job
 - Location: UNAVAILABLE, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -400,7 +435,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 21. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
+## 23. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
 - Link: https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Actuarial-Analyst---Personal-Insurance-Pricing-Analytics_R2627918
 - Location: Hartford, CT ; Hartford, CT (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -415,7 +450,7 @@ Actuarial Analyst - AS08CE We’re determined to make a difference and are proud
 
 ---
 
-## 22. [MAYBE] Visa | Data Engineer
+## 24. [MAYBE] Visa | Data Engineer
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Data-Engineer_REF090714W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -430,7 +465,22 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 23. [MAYBE] Together AI | GTM Data Analytics Engineer 
+## 25. [MAYBE] Braze | People Data Analyst
+- Link: https://job-boards.greenhouse.io/braze/jobs/8400152
+- Location: New York City
+- Posted: Nov 30 16:35 ET
+- Scanner fit: ~48 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, python, sql, statistic, tableau, ai agent, git, pipeline, reporting | Lacks: looker, scala, snowflake
+- Eligibility: CHECK | Depending on where you are located, you may have certain rights available to you in relation to Braze’s use of AI: To opt out of AI-assisted review of your application, please click the “Learn More” at the end of the app / Please note, if you apply to multiple roles at Braze, you will need to opt out in relation to each application.
+
+### Job description
+
+At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony as we collectively navigate rapid growth on a global scale while striving for greater equity and opportunity – inside and outside our organization. To flourish here, you must be prepared to set a high bar for yourself and those around you. There is always a way to contribute: Acting with autonomy, having accountability and being open to new perspectives are essential to our continued success. Our deep curiosity to learn and our eagerness to share diverse passions with others gives us balance and injects a one-of-a-kind vibrancy into our culture. If you are driven to solve exhilarating challenges and have a bias toward action in the face of change, you will be empowered to make a real impact here, with a sharp and passionate team at your back. If Braze sounds like a place where you can thrive, we can’t wait to meet you. WHAT YOU’LL DO As a part of the Braze People team, the People Analytics team plays a pivotal role in supporting Braze in making data driven people decisions. The People Data Analyst&nbsp; will work collaboratively to help teams garner insights on programs, policies, and procedures by building reports, dashboards, and doing ad-hoc analysis . &nbsp; This role will report to the Manager, People Analytics &amp; Solutions, and sits within the People Operations function, but will also have the opportunity to work closely with all People team functions and our Growth (BI &amp; Data Engineering) and IT departments. As the People Data Analyst, you will: Serve as an integral member of the People Data &amp; Analytics team, collaborating on reporting and analytics needs Maintain current Workday and Looker dashboards, proactively building improvements that drive scalability &amp; sustainability Continuously audit our data pipeline to ensure accuracy between our systems (Workday, Greenhouse, &amp; Snowflake) Design and implement reports, dashboards, and analysis of the people data, transforming it into actionable insights for key stakeholders Collaborate with team members and stakeholders to design data solutions to meet their strategic needs Respond to reporting requests through our ticking system in a timely manner Extract and transform data in preparation for advanced modeling &amp; statistical analysis Maintain a thorough understanding of our data governance and abide by our security and sharing standards WHO YOU ARE You’re a motivated, detail-oriented, and highly organized person who is excited to join a fast-paced and scaling company! Specifically, you have most of the following: 2+&nbsp; years of prior experience in an HR Analytics role or masters degree in applicable field +1 year experience Proficient in SQL and experience transforming data in a database (Snowflake experience a plus) Proficient in at least one language for data analysis (preferably Python) Experience building dashboards using a visualization tool such as Looker (preference), Tableau, PowerBI, etc. Experience in transforming data into actionable insights and consulting with key stakeholders for support business needs Extremely strong and consistent attention to detail and accuracy, completeness, and thoroughness of work Experience building reports within an HR system such as Workday, Greenhouse, etc. Professional maturity and discretion when dealing with sensitive data Strong verbal and written communication skills Ability to work collaboratively with cross-functional teams to understand and deliver on data needs Self-sufficient with the ability to manage own workload and priorities For candidates based in the United States, the pay range for this position at the start of employment is expected to be between $69,000 and $109,000/year with an expected On Target Earnings ( OTE ) between $77,000 and $121,000/year (including bonus or commission). Your exact offer may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. In addition to cash compensation, this role qualifies for a comprehensive Total Rewards package that includes equity grants of restricted stock (RSUs) so that you will own a piece of our company. WHAT WE OFFER Braze benefits vary by location, and we encourage you to review our specific benefits offerings for each country at here . More details on benefits plans will be provided if you receive an offer of employment. From offering comprehensive benefits to fostering hybrid ways of working, we've got you covered so you can prioritize work-life harmony. Braze offers benefits such as: Competitive compensation that may include equity Retirement and Employee Stock Purchase Plans Flexible paid time off Comprehensive benefit plans covering medical, dental, vision, life, and disability Family services that include fertility benefits and equal paid parental leave Professional development supported by formal career pathing, learning platforms, and a yearly learning stipend A curated in-office employee experience, designed to foster community, team connections, and innovation Opportunities to give back to your community, including an annual company-wide Volunteer Week and donation matching Employee Resource Groups that provide supportive communities within Braze Collaborative, transparent, and fun culture recognized as a Great Place to Work® ABOUT BRAZE Braze is the leading customer engagement platform that empowers brands to Be Absolutely Engaging™ Braze helps brands deliver great customer experiences that drive value both for consumers and for their businesses. Built on a foundation of composable intelligence, BrazeAI™ allows marketers to combine and activate AI agents, models, and features at every touchpoint throughout the Braze Customer Engagement Platform for smarter, faster, and more meaningful customer engagement. From cross-channel messaging and journey orchestration to Al-powered decisioning and optimization, Braze enables companies to turn action into interaction through autonomous, 1:1 personalized experiences. The company has repeatedly been recognized as a Leader in marketing technology by industry analysts, and was voted a G2 “Best of Marketing and Digital Advertising Software Product” in 2025. Braze was also named a 2025 Best Companies To Work For by U.S. News and World Report, a 2025 America’s Greatest Companies by Newsweek, and a 2025 Fortune Best Workplace in Technology™ by Great Place To Work®, among other accolades. Braze is also proudly certified as a Great Place to Work® in the U.S., the UK, Australia, and Singapore. The company is headquartered in New York with offices in Austin, Berlin, Bucharest, Chicago, Dubai, Jakarta, London, Paris, San Francisco, São Paulo, Singapore, Seoul, Sydney and Tokyo. BRAZE
+
+---
+
+## 26. [MAYBE] Together AI | GTM Data Analytics Engineer 
 - Link: https://job-boards.greenhouse.io/togetherai/jobs/5309022007
 - Location: San Francisco
 - Posted: Nov 29 19:49 ET
@@ -445,7 +495,7 @@ About The Role We are seeking a highly analytical and detail-oriented Data Analy
 
 ---
 
-## 24. [MAYBE] Airgas | Business/Data Analyst
+## 27. [MAYBE] Airgas | Business/Data Analyst
 - Link: https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Lawrenceville-GA---Sever-Rd/Business-Data-Analyst_R10105554
 - Location: Lawrenceville, GA - Sever Rd ; Lawrenceville, GA - Sever Rd (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -460,7 +510,7 @@ R10105554 Business/Data Analyst (Open) Location: Lawrenceville, GA - Sever Rd - 
 
 ---
 
-## 25. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
+## 28. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
 - Link: https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Business-Intelligence---Reporting-Analyst_R-0045104
 - Location: Schnucks Store Support Center (Corporate Office) ; Schnucks Store Support Center (Corporate Office) (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -475,7 +525,7 @@ Job Description JOB SUMMARY The Business Intelligence & Reporting Analyst will s
 
 ---
 
-## 26. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
+## 29. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
 - Link: https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
 - Location: Detroit, MI, United States US
 - Posted: Nov 30 (board gives the date only)
@@ -490,7 +540,7 @@ Department Preferences 3–5 years of healthcare experience 1–2 years of exper
 
 ---
 
-## 27. [MAYBE] Jane Street | LLM Researcher
+## 30. [MAYBE] Jane Street | LLM Researcher
 - Link: https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002
 - Location: New York, New York, United States
 - Posted: Nov 30 10:11 ET
@@ -505,7 +555,7 @@ About the position We're looking for researchers to work on the science of train
 
 ---
 
-## 28. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
+## 31. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
 - Link: https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Boston-US/Data-Analyst---Data-Center-Intelligence_JR3572
 - Location: 2 Locations ; Boston, US ; Calgary, CA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -520,7 +570,7 @@ Wood Mackenzie is the global leader in analytics, insights and proprietary data 
 
 ---
 
-## 29. [MAYBE] University of Miami | Research Associate I
+## 32. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103375
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -535,7 +585,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 30. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
+## 33. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
 - Link: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Quantitative-Financial-Analyst-II_R7273-1
 - Location: Office - Boise ; Office - Boise (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -550,7 +600,7 @@ Job Summary: The Quantitative Analyst / Developer designs, builds, and maintains
 
 ---
 
-## 31. [MAYBE] UnitedHealth Group | Data Scientist 2
+## 34. [MAYBE] UnitedHealth Group | Data Scientist 2
 - Link: https://careers.unitedhealthgroup.com/job/plymouth/data-scientist-2/34088/102460682272
 - Location: Plymouth, Minnesota ; Plymouth, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -565,7 +615,7 @@ Optum Insight is improving the flow of health data and information to create a m
 
 ---
 
-## 32. [MAYBE] KeyBank | Business Analytics - Sr Associate
+## 35. [MAYBE] KeyBank | Business Analytics - Sr Associate
 - Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Business-Analytics---Sr-Associate_R-42740
 - Location: Brooklyn, OH ; Brooklyn, OH (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -580,7 +630,7 @@ Location: 4910 Tiedeman Road, Brooklyn Ohio Team Consumer Bank Performance Marke
 
 ---
 
-## 33. [MAYBE] Premier | Senior Data Scientist
+## 36. [MAYBE] Premier | Senior Data Scientist
 - Link: https://premierinc.wd1.myworkdayjobs.com/external_professional/job/Remote/Senior-Data-Scientist_R0008616
 - Location: Remote ; Remote (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -595,7 +645,7 @@ Senior Data Scientist What you will be doing: The Senior Data Scientist independ
 
 ---
 
-## 34. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
+## 37. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Applied-Data-Scientist---Personalization--applied-ML--PyTorch--RecSys-_R0000440807-1
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -610,7 +660,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 35. [MAYBE] Cleveland Clinic | Senior Data Scientist
+## 38. [MAYBE] Cleveland Clinic | Senior Data Scientist
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363599
 - Location: Cleveland Clinic Administrative Campus ; Cleveland Clinic Administrative Campus (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -625,7 +675,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 36. [MAYBE] Ally Bank | Risk Data Analyst II
+## 39. [MAYBE] Ally Bank | Risk Data Analyst II
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Risk-Data-Analyst-II_R2601311
 - Location: 2 Locations ; Detroit, MI ; Charlotte, NC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -640,7 +690,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 37. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
+## 40. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
 - Link: https://careers.withwaymo.com/jobs?gh_jid=8407414
 - Location: Mountain View, CA, US; San Francisco, CA, US; Kirkland, WA, US
 - Posted: Nov 30 12:37 ET
@@ -655,7 +705,70 @@ Waymo is an autonomous driving technology company with the mission to be the wor
 
 ---
 
-## 38. [MAYBE] The Home Depot | Software Engineer II | ML & AI
+## 41. [MAYBE] Whoop | Business Analyst II, Commercial Analytics (Wholesale)
+- Link: https://jobs.ashbyhq.com/whoop/66384960-0795-4311-a805-c5cc17c1280c
+- Location: Boston, MA United States
+- Posted: Nov 30 16:51 ET
+- Scanner fit: ~62 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, sql, statistic, git, quantitative, reporting, risk | Lacks: -  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At WHOOP, we're on a mission to unlock and inspire performance for life. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives.
+
+WHOOP is hiring an Analyst II to join the Commercial Analytics team, with a primary focus on supporting our growing omni-channel business. In this role, you will own reporting and analysis that help explain performance across retail partners, products, and markets, partnering directly with commercial stakeholders to identify opportunities for growth and inform decision-making. You will also contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, connecting channel-level insights to the broader commercial picture.
+
+This role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.
+
+
+
+
+RESPONSIBILITIES:
+
+ - Own recurring reporting and analysis of wholesale performance across partners, products, and regions, including the metric definitions that support consistent and trusted decision-making.
+
+ - Analyze retailer and partner performance, including sell-through trends, inventory position, pricing, and promotions, proactively surfacing trends, risks, and growth opportunities to commercial stakeholders.
+
+ - Develop and maintain the datasets and data models that power wholesale reporting, validating data against source systems and resolving discrepancies to ensure accuracy and reliability.
+
+ - Lead analyses end to end, from framing business questions with stakeholders and identifying the right analytical approach to translating findings into clear recommendations.
+
+ - Contribute to cross-functional analyses spanning Wholesale, Digital Commerce, and Marketing, bringing the wholesale perspective and connecting channel performance to broader commercial trends.
+
+ - Build and improve dashboards and automated reporting that reduce manual analysis, increase visibility into business performance, and enable stakeholders to access recurring insights independently.
+
+
+QUALIFICATIONS:
+
+ - Bachelor's degree in Statistics, Economics, Business, Data Science, Mathematics, or a related quantitative field, or equivalent relevant experience.
+
+ - 2+ years of experience in business analytics or a similar analytical role; experience with retail, wholesale, e-commerce, consumer products, or related commercial data is a plus.
+
+ - Strong SQL skills, including experience working with large transactional datasets and translating business questions into rigorous analyses and actionable insights.
+
+ - Experience building and maintaining dashboards and reporting using business intelligence tools such as Sigma or similar platforms.
+
+ - Demonstrated ability to distill complex data into clear, actionable insights and communicate findings effectively to both technical and non-technical stakeholders.
+
+ - Self-starting and collaborative approach, with the ability to independently drive analytical work in a fast-moving environment.
+
+ - High attention to detail and a commitment to producing accurate, reliable, and trusted analysis.
+
+ - Strong commitment to embracing and leveraging AI tools in day-to-day tasks, ensuring AI-assisted work aligns with the same high-quality standards as personal contributions.
+   
+   This role is based in the WHOOP office located in Boston, MA. The successful candidate must be prepared to relocate if necessary to work out of the Boston, MA office.
+   
+    
+   
+   Interested in the role, but don’t meet every qualification? We encourage you to still apply! At WHOOP, we believe there is much more to a candidate than what is written on paper, and we value character as much as experience. As we continue to build a diverse and inclusive environment, we encourage anyone who is interested in this role to apply.
+   
+   WHOOP
+
+---
+
+## 42. [MAYBE] The Home Depot | Software Engineer II | ML & AI
 - Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971
 - Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -670,7 +783,7 @@ With a career at The Home Depot, you can be yourself and also be part of somethi
 
 ---
 
-## 39. [MAYBE] Global Payments | Senior Associate AI Engineer
+## 43. [MAYBE] Global Payments | Senior Associate AI Engineer
 - Link: https://tsys.wd1.myworkdayjobs.com/tsys/job/ALPHARETTA-GEORGIA/Senior-Associate-AI-Engineer_R0077896
 - Location: ALPHARETTA, GEORGIA ; ALPHARETTA, GEORGIA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -685,7 +798,7 @@ Job Description AI Engineer Enterprise AI/ML Organization Reports to Leader of A
 
 ---
 
-## 40. [MAYBE] American Express | Sr Data Engineer II
+## 44. [MAYBE] American Express | Sr Data Engineer II
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013159
 - Location: Phoenix, AZ, United States US Palo Alto, CA, United States
 - Posted: Nov 30 (board gives the date only)
@@ -700,7 +813,7 @@ Joining Amex Tech means discovering and shaping your contribution to something b
 
 ---
 
-## 41. [MAYBE] Snap | Senior Research Scientist, Research
+## 45. [MAYBE] Snap | Senior Research Scientist, Research
 - Link: https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Senior-Research-Scientist--Research_R0047616-1
 - Location: 3 Locations ; Bellevue, Washington ; Los Angeles, California ; Sunnyvale, California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -715,7 +828,7 @@ Snap Inc is a technology company. We believe the camera presents the greatest op
 
 ---
 
-## 42. [MAYBE] Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II
+## 46. [MAYBE] Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II
 - Link: https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Quantitative-Modeling-and-Research-Analyst-II_R644
 - Location: Indianapolis ; Indianapolis (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -730,7 +843,27 @@ Is it a Bank? A cooperative? A leader in affordable housing? We are all those th
 
 ---
 
-## 43. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
+## 47. [MAYBE] Spotify | Senior Machine Learning Engineer, Personalization
+- Link: https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b
+- Location: New York, NY New York, NY Boston, MA US
+- Posted: Nov 30 15:51 ET
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 25 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pytorch, tensorflow, deep learning, research | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization. Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalization.
+You will have the opportunity to tackle complex technical challenges, explore emerging AI technologies, and translate state-of-the-art research into scalable, production-ready solutions that deliver more relevant, engaging, and personalized experiences for our users.
+ Design, develop, and deploy scalable machine learning models that power personalization and recommendation systems. Work on cutting-edge LLM initiatives, exploring novel approaches to personalization and user experiences. Translate emerging AI and machine learning research into impactful, production-ready solutions. Own the end-to-end machine learning lifecycle, from research and experimentation to production deployment and monitoring. Build and improve reliable, scalable, and performant machine learning systems. Collaborate with engineers, researchers, data scientists, and product partners to drive innovation. Leverage experimentation and data-driven insights to continuously improve model performance. Drive technical direction, architectural decisions, and engineering best practices. Mentor and support other engineers, fostering a culture of collaboration, experimentation, and continuous learning. You have significant experience building, deploying, and maintaining machine learning models in production environments. You have strong programming skills in Python and experience with machine learning frameworks such as PyTorch or TensorFlow. You have experience with large language models, transformer architectures, or advanced deep learning techniques. You have experience with personalization, recommendation systems, ranking, or related machine learning applications. You have a strong foundation in software engineering, distributed systems, and large-scale data processing. You are familiar with embeddings, retrieval architectures, and model evaluation techniques. You are curious about emerging AI technologies and passionate about translating research into real-world applications. You thrive in ambiguous problem spaces and enjoy solving complex technical challenges. You are a collaborative partner who communicates effectively and enjoys sharing knowledge and mentoring others. This role is based in Eastern Standard Time We offer you the flexibility to work where you work best! There will be some in person meetings, but still allows for flexibility to work from home. The United States base range for this position is 184,049–262,928 USD, plus equity. The benefits available for this position include health insurance, six-month paid parental leave, 401(k) retirement plan, monthly meal allowance, 23 paid days off, paid flexible holidays, and paid sick leave. These ranges may be modified in the future.
+
+
+Spotify
+
+---
+
+## 48. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
 - Link: https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603
 - Location: Orange County - North ; Orange County - North (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -745,7 +878,7 @@ City Irvine State California Job Location Irvine Regional Office (Derian) Positi
 
 ---
 
-## 44. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
+## 49. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
 - Link: https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job
 - Location: Boston, MA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -760,7 +893,7 @@ Description We are seeking a proactive and analytically minded Senior Front-Offi
 
 ---
 
-## 45. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
+## 50. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
 - Link: https://careers.unitedhealthgroup.com/job/eden-prairie/senior-data-scientist-remote/34088/102826150848
 - Location: Eden Prairie, Minnesota ; Eden Prairie, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -775,7 +908,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 46. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
+## 51. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Analyst---Adv-Business-Analytics_R2601458-1
 - Location: 2 Locations ; Detroit, MI ; Lewisville, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -790,7 +923,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 47. [MAYBE] Carvana | Senior Data Engineer
+## 52. [MAYBE] Carvana | Senior Data Engineer
 - Link: https://www.carvana.com/careers/apply?gh_jid=8430225
 - Location: Tempe, AZ
 - Posted: Nov 30 13:07 ET
@@ -805,7 +938,7 @@ About Carvana “We believe CVNA is in the early stages of becoming the next U.S
 
 ---
 
-## 48. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
+## 53. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/Senior-Specialist--Market-Research---Analytics-ONC_R421178
 - Location: 2 Locations ; USA - Pennsylvania - North Wales (Upper Gwynedd) ; USA - New Jersey - Rahway (United States of America)
 - Posted: Nov 30 (board gives the date only)
