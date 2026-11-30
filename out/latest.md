@@ -1,25 +1,21 @@
-# Sweep 2026-11-29 18:43 ET: 4637 boards, 19 new matches, 2 kept, 161 board errors, 133s
+# Sweep 2026-11-30 00:26 ET: 4637 boards, 14 new matches, 2 kept, 161 board errors, 117s
 
-Coverage audit (7 days): JobRadar had 5/22 = 22% of relevant alert postings; median lead 33223 min vs the alert email. This sweep: 3 relevant alert postings, 1 not on JobRadar boards.
-- [MAYBE] Clera | Founding Applied AI Engineer | fit~45 | https://jobs.ashbyhq.com/Clera/9e3c713d-a99b-4134-ae42-4397bfbdaa83 | no H-1B filings found for this employer
-- [MAYBE] Goldman Sachs | Asset & Wealth Management-Data Engineer-Associate-Richardson | fit~40 | https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189476
-- [LOW] University of Mississippi Medical Center | Intelligence Analyst-Senior_ Division of Information Systems_ Full time | fit~56 | https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Intelligence-Analyst-Senior--Division-of-Information-Systems--Full-time_R00055171-2 | senior title below the bar
-- [LOW] Clera | Applied AI Researcher | fit~55 | https://jobs.ashbyhq.com/Clera/96a707aa-b4b9-4597-aa11-60af25111f51
-- [LOW] Clera | Forward Deployed Engineer | fit~54 | https://jobs.ashbyhq.com/Clera/9cd9a5bd-32f3-47f3-8b17-fa3ca43040a7
-- [LOW] Analog Devices | Analyst, Manufacturing IT (Camas) | fit~45 | https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Analyst--Manufacturing-IT--Camas-_R265303
-- [LOW] UnitedHealth Group | Training and Quality Assurance Analyst - CBO- Kelsey Seybold | fit~45 | https://careers.unitedhealthgroup.com/job/pearland/training-and-quality-assurance-analyst-cbo-kelsey-seybold/34088/103964867328
-- [LOW] Salesforce | Machine Learning Engineer - MTS | fit~38 | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439
-- [SKIP] Clera | Senior Data Engineer | fit~- | https://jobs.ashbyhq.com/Clera/c1d03a5f-5195-41c1-a2f7-5399125969a2 | eligibility: "Visa sponsorship is not available."
-- [SKIP] BrightSpring Health Services | Business Intelligence Developer (Tempe, AZ Hybrid) | fit~- | https://careers-brightspring.icims.com/jobs/200148/business-intelligence-developer-%28tempe%2c-az-hybrid%29/job | asks 5+ years
-- [SKIP] REI Systems | Market Analyst- Federal Business Development | fit~- | https://careers-reisystems.icims.com/jobs/3665/market-analyst--federal-business-development/job | eligibility: "Clearance: Candidate must be able to obtain and maintain a security clearance."
-- [SKIP] Airbus | IPC Light Twin Civil Range Technical Data Engineer | fit~- | https://ag.wd3.myworkdayjobs.com/Airbus/job/Albacete/IPC-Light-Twin-Civil-Range-Technical-Data-Engineer_JR10460471 | outside US (Spain)
-- [SKIP] Assurant | Technical Support Analyst | fit~- | https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Hyderabad/Technical-Support-Analyst_R-116274-1 | outside US (India)
-- [SKIP] CareBridge | Senior Healthcare Data Analytics Consultant | fit~- | https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Senior-Healthcare-Data-Analytics-Consultant_JR211314 | eligibility: "PLEASE NOTE: This position is not eligible for current or future VISA sponsorship."
-- [SKIP] ICF International | Project Finance Analyst | fit~- | https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Madrid-Spain-ES01/Project-Finance-Analyst_R2603005 | outside US (Spain)
-- [SKIP] Johnson & Johnson | Experience Analyst Digital Quality | fit~- | https://jj.wd5.myworkdayjobs.com/JJ/job/Mumbai-India/Experience-Analyst-Digital-Quality_R-113165 | outside US (India)
-- [SKIP] Moderna | Senior Research Associate, Analytical Technical Operations | fit~- | https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Senior-Research-Associate--Analytical-Technical-Operations_R20261-1 | eligibility: "For this role, we are currently unable to offer immigration sponsorship."
-- [SKIP] MUFG | Analyst, Credit (12 month fixed term contract) | fit~- | https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Sydney-Branch/Analyst--Credit--12-month-fixed-term-contract-_10080491-WD | outside US (Australia)
-- [SKIP] Wellington Management | Senior Compliance Analyst, APAC | fit~- | https://wellington.wd5.myworkdayjobs.com/External/job/Central-Hong-Kong-Hong-Kong/Senior-Compliance-Analyst--APAC_R95105-1 | outside US (Hong Kong)
+Coverage audit (7 days): JobRadar had 5/23 = 21% of relevant alert postings; median lead 33223 min vs the alert email. This sweep: 1 relevant alert postings, 1 not on JobRadar boards.
+Internships this sweep: 2 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [HOT] C.H. Robinson | Business Intelligence Developer | fit~61 | https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Business-Intelligence-Developer_R50268
+- [MAYBE] Together AI | GTM Data Analytics Engineer  | fit~46 | https://job-boards.greenhouse.io/togetherai/jobs/5309022007 | no H-1B filings found for this employer
+- [LOW] Ensora Health | Senior Data Scientist- Healthcare Analytics | fit~75 | https://therapybrands.wd1.myworkdayjobs.com/EnsoraHealth/job/Remote---Pennsylvania/Senior-Data-Scientist--Healthcare-Analytics_R539 | senior title below the bar
+- [SKIP] SpaceX | Deal Desk Analyst - Americas  | fit~- | https://boards.greenhouse.io/spacex/jobs/8946053002?gh_jid=8946053002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] SpaceX | Forward Deployed Engineer | fit~- | https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] SpaceX | Forward Deployed Engineer - Public Sector | fit~- | https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] SpaceX | Forward Deployed Strategist | fit~- | https://boards.greenhouse.io/spacex/jobs/8952322002?gh_jid=8952322002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] Kroll | Analyst, Portfolio Valuation | fit~- | https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014303 | eligibility: "Graduation date between December 2022 through May 2024 GPA of 3.2 An understanding and preferred professional experience in constructing and reviewing valuation models and other financial models including DCF, marker app"
+- [SKIP] Kroll | Analyst - Portfolio Valuation | fit~- | https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014520 | eligibility: "Graduation date between December 2022 and December 2025 GPA of 3.2 An understanding and preferred professional experience in constructing and reviewing valuation models and other financial models including DCF, marker ap"
+- [SKIP] Centene | Marketing Analytics Undergraduate Summer Intern | fit~- | https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808 | eligibility: "without the need for employment-based visa sponsorship now or in the future."
+- [SKIP] Elanco | Analyst - Commercial Operations | fit~- | https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Analyst---Commercial-Operations_R0028013-1 | eligibility: "Elanco does not anticipate providing sponsorship for employment visa status, including H-1B or TN status, for this employment position."
+- [SKIP] Howard County Public School System | Board Certified Behavior Analyst - School-Based Candidate Pool | fit~- | https://hcpss.wd1.myworkdayjobs.com/hcpss/job/General/Board-Certified-Behavior-Analyst---School-Based-Candidate-Pool_R0004867 | eligibility: "HCPSS participates in E-Verify and does not offer employee sponsorship."
+- [SKIP] Micron Technology | Intern - Product Development AI | fit~- | https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871 | needs current enrollment: "...ations Currently pursuing a Bachelor’s (rising Senior) or Master’s degree in an engineering o..."
+- [SKIP] Wawa | Senior Market and Location Intelligence Analyst | fit~- | https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Senior-Market-and-Location-Intelligence-Analyst_JR122894 | asks 5+ years
 
 ## Board errors
 - 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
