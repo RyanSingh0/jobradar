@@ -7,26 +7,31 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | DaVita | Corporate Compliance Analyst | 75 | 9 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
 | 2 | O'Reilly Auto Parts | Customer Market Research Analyst | 68 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
 | 3 | EXL | Data Quality & AI Assurance | 68 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 4 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 5 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 6 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 7 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
-| 8 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
-| 9 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
-| 10 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 11 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
-| 12 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 13 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
-| 14 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 15 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 16 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 17 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 18 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 19 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 20 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 21 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 22 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 23 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 4 | Zeiss | Software Engineer, Artificial Intelligence & Machine Learning | 64 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 5 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 6 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 7 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
+| 8 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 9 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
+| 10 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
+| 11 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
+| 12 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 13 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 14 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
+| 15 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 16 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
+| 17 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 18 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 19 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 20 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 21 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 22 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 23 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 24 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 25 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 26 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 27 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 28 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 
 ---
 
@@ -75,7 +80,22 @@ Work Location: Newark, NJ Work Mode : Hybrid Pay Range :$160K-$190K /Yr Base + A
 
 ---
 
-## 4. [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking
+## 4. [MAYBE] Zeiss | Software Engineer, Artificial Intelligence & Machine Learning
+- Link: https://zeissgroup.wd3.myworkdayjobs.com/External/job/Dublin-CA/Software-Engineer--Artificial-Intelligence---Machine-Learning_JR_1055348
+- Location: Dublin, CA ; Dublin, CA (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~64 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: machine learning, python, pytorch, regression, scikit, tensorflow, calibration, data quality, model validation, pipeline, portfolio, reporting, research, segmentation | Lacks: c++, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Us: How many companies can say they’ve been in business for over 179 years?! Here at ZEISS, we certainly can! As the pioneers of science, ZEISS handles the everchanging environments in a fast-paced world, meeting it with cutting edge of technologies and continuous advancements. ZEISS believes that innovation and technology are the key to a sustainable future and solutions for global change. We have a diverse range of portfolios throughout the ZEISS family in segments like, Industrial Quality & Research, Medical Technology, Consumer Markets and Semiconductor Manufacturing Technology. We are a global company with over 42,000 employees and have over 4,000 in the US and Canada alone! Make a difference, come join the team! What’s the role? The Software Engineer, Artificial Intelligence & Machine Learning supports the development of artificial intelligence and machine-learning capabilities for ZEISS X-ray microscopy products. The position will initially focus on a next-generation product development program, helping develop models, datasets, training workflows, inference capabilities, and supporting software for metrology and measurement applications. Beyond the initial product development program, this role contributes to reusable AI and machine-learning capabilities for existing and future XRM products. The engineer works with software developers, system engineers, application specialists, and domain experts to curate data, train and evaluate models, integrate inference into product software, and improve model performance through systematic experimentation and feedback. Sound Interesting? Here’s what you’ll do: AI & Machine-Learning Model Development Design, implement, train, evaluate, and maintain machine-learning and AI models for metrology, measurement, imaging, and related product applications. Develop model-training and experimentation software using Python and appropriate machine-learning frameworks. Develop supporting product and integration software using Python, C#, and C++ as appropriate for the application and deployment environment. Translate product requirements, measurement objectives, imaging workflows, and domain knowledge into model inputs, outputs, training targets, and evaluation criteria. Explore suitable model architectures, loss functions, optimization strategies, and training approaches under guidance from senior engineers and domain experts. Investigate model failures and performance limitations, and distinguish data, training, integration, and product-system causes. Data Curation & Management Collect, organize, clean, label, transform, and curate datasets used for model development and validation. Help establish reusable data pipelines and dataset-management practices for new, existing, and future product programs. Develop tools for data ingestion, preprocessing, augmentation, annotation, sampling, versioning, and quality checks. Maintain dataset traceability, provenance, metadata, train-validation-test separation, and reproducible preparation workflows. Identify data gaps, bias, leakage, outliers, and quality problems that could affect model performance or measurement validity. Work with domain experts to define meaningful labels, ground truth, acceptance criteria, and representative operating conditions. Document dataset definitions, assumptions, limitations, and permitted uses so data can be responsibly reused. Model Training, Evaluation & Steering Build repeatable training and fine-tuning workflows for models specifically designed for metrology and measurement tasks. Define and implement evaluation methods that measure accuracy, precision, repeatability, robustness, uncertainty, and performance across relevant operating conditions. Steer model behavior through dataset selection, labeling strategies, augmentation, loss design, prompt or configuration changes, and iterative training experiments. Track experiments, parameters, model versions, datasets, metrics, and results to support reproducibility and technical decision-making. Compare candidate models against baselines and product requirements, and communicate findings clearly to engineering teams. Inference & Product Integration Implement and optimize model inference for development, validation, and product environments. Integrate trained models with software components and workflows implemented in Python, C#, and C++. Develop interfaces and utilities for model loading, input validation, preprocessing, inference execution, post-processing, and result reporting. Evaluate inference performance, including latency, throughput, memory use, numerical behavior, and hardware constraints. Support deployment of versioned models and associated configuration, calibration, and preprocessing artifacts. Develop safeguards and diagnostics that detect invalid inputs, low-confidence results, model drift, or unexpected operating conditions. New Product Software Development & Validation Support new product software teams by developing AI capabilities alongside new software and system functionality. Collaborate with developers and system engineers to make product software and data flows suitable for model development, inference, testing, and diagnostics. Develop validation software and automated tests for model behavior, integration interfaces, error handling, and regression performance. Support evaluation of model performance during system initialization, operation, calibration, measurement, failure, and recovery scenarios. Participate in defect investigation by reproducing issues, collecting relevant data, and developing repeatable regression evaluations for resolved problems. Cross-Product AI Development Evaluate existing XRM product workflows and identify high-value opportunities where AI or machine learning can improve measurement, metrology, automation, image analysis, or engineering productivity. Adapt AI capabilities developed for new product programs for use with existing and future XRM products where appropriate. Develop reusable software components and model interfaces while recognizing that products may have different architectures, datasets, hardware, and performance requirements. Help evolve the XRM AI engineering environment toward a maintainable, scalable, secure, and standardized approach. Do you qualify? Bachelor's degree in Computer Science, Software Engineering, Computer Engineering, Data Science, Applied Mathematics, Physics, or a related technical discipline, or equivalent practical experience. Programming experience in Python and at least one additional general-purpose language such as C++ or C#. Understanding of software-development fundamentals, including object-oriented programming, algorithms, debugging, data structures, source control, and software testing. Foundational understanding of machine learning, including supervised learning, model training, optimization, overfitting, validation, and performance evaluation. Experience developing software or machine-learning solutions thr [...]
+
+---
+
+## 5. [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking
 - Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801
 - Location: Main Office ; Main Office (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -90,7 +110,7 @@ S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Su
 
 ---
 
-## 5. [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking
+## 6. [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking
 - Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802
 - Location: Main Office ; Main Office (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -105,7 +125,22 @@ S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Su
 
 ---
 
-## 6. [MAYBE] Liberty Mutual | Analyst I, Data Science
+## 7. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
+- Link: https://www.google.com/about/careers/applications/jobs/results/123875894824444614
+- Location: Kirkland, WA, USA ; Seattle, WA, USA
+- Posted: Nov 30 12:09 ET
+- Scanner fit: ~53 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1053 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, pytorch, tensorflow, deep learning, pipeline | Lacks: scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward. As a Machine Learning Software Engineer on the JAX Training Experience team, you will help make distributed Large Language Model (LLM) training on Google Cloud fast, scalable, and easy to use. Our team owns MaxText, Google’s open-source library providing high-performance JAX implementations of state-of-the-art models. You will work across the stack at the intersection of applied machine learning, distributed systems, and performance optimization on TPUs, GPUs, and CPUs. In addition to implementing modern model architectures and scaling techniques, you will profile and tune workload performance, build simulation and optimization tooling, run benchmarks, and support customer proofs of concept and escalations. Application Instructions: In most instances, this position requires in-person interviews as part of the hiring process. Individual pay is determined by factors including job-related skills, experience, and relevant education or training. US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits Learn more about benefits at Google . Design scalable machine learning infrastructure to support large-scale model training and inference. Develop high-performance systems software to optimize distributed training pipelines for cloud environments. Optimize the execution performance of machine learning workloads on specialized hardware accelerators like GPUs and TPUs. Create efficient data ingestion pipelines to process massive datasets for machine learning applications. Build reliable APIs and microservices to expose machine learning models to external client applications. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 2 years of experience in building and architecting ML systems and infrastructure (e.g., for model training, evaluation, deployment, serving). Experience designing and operating distributed computing systems for AI/ML workloads and experience with compilers or machine learning compilers. Experience in software optimizations on hardware, accelerators, or mobile machine learning software development. Experience with GPU programming (e.g., CUDA, OpenCL) or optimization techniques. Experience developing or optimizing operating system kernels to support AI/ML workloads. Preferred qualifications: Experience in Machine Learning infrastructure (e.g., model deployment, model evaluation, data processing, debugging). Experience with machine learning principles and model architectures. Experience in software engineering, software infrastructure engineering, security, Big Data and analytics, or cloud networking. Experience with deep learning frameworks (e.g., PyTorch, TensorFlow, Jax, Ray). Bachelor’s degree or equivalent practical experience. 2 years of experience in building and architecting ML systems and infrastructure (e.g., for model training, evaluation, deployment, serving). Experience designing and operating distributed computing systems for AI/ML workloads and experience with compilers or machine learning compilers. Experience in software optimizations on hardware, accelerators, or mobile machine learning software development. Experience with GPU programming (e.g., CUDA, OpenCL) or optimization techniques. Experience developing or optimizing operating system kernels to support AI/ML workloads.
+
+---
+
+## 8. [MAYBE] Liberty Mutual | Analyst I, Data Science
 - Link: https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
 - Location: Plano, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -120,7 +155,7 @@ Description Duties: Apply sophisticated data science and analytics techniques to
 
 ---
 
-## 7. [MAYBE] University of Miami | Research Associate I
+## 9. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -135,7 +170,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 8. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
+## 10. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
 - Link: https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7
 - Location: Boston, MA Boston, MA US
 - Posted: Nov 30 09:55 ET
@@ -195,7 +230,7 @@ If an Offer Letter is extended, a Background check is conducted
 
 ---
 
-## 9. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
+## 11. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
 - Link: https://jobs.smartrecruiters.com/IFS1/744000164344460
 - Location: Itasca Illinois us remote
 - Posted: Nov 30 11:14 ET
@@ -210,7 +245,22 @@ About IFS Copperleaf IFS Copperleaf helps the world’s largest asset-intensive 
 
 ---
 
-## 10. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
+## 12. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
+- Link: https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/San-Antonio-Texas/Client-Group-Operations---Reporting-Analyst_R0020273-2
+- Location: San Antonio, Texas ; San Antonio, Texas (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 24 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, portfolio, reporting, research, validation | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We are seeking a San Antonio based Analyst to join our Institutional Client Group Operations & Reporting team in Global Technology & Operations. Who You'll Work With: This position will be responsible for supporting the servicing efforts of our Institutional Investment Management Teams. The Analyst is responsible for delivering excellent customer service through coordination with various departments to address client inquiries, provide client data and reports, and execute quickly and accurately to route client guidelines and process of cashflow trades. They will report on-site to a San Antonio, TX based Manager and work directly with teams across global locations to support their reporting and client servicing needs. Ensuring exceptional servicing to our external Institutional Clients by supporting the data, reporting, account trade orders (cash flow), guideline and restriction routings and customer inquiry needs of our internal partners and third-party firms (i.e. recordkeepers, investment managers, custodians, trustees and consultants) with whom we partner to support in our business. Team members execute on a number of tasks ensuring accurate processing of orders, monitoring and maintaining scheduled reporting requirements. We utilize various internal and vendor systems and collaborate with multiple departments to obtain information needed to fulfill client reporting requests by the designated deadline. The team performs validation of accuracy for each of the respective tasks through quality control review. What You'll Do: The key job responsibilities include, but are not limited to : Own the take-on and execution of custom client reporting, including compliance certifications and due diligence reporting Route and monitor client guideline and restriction requests Support the implementation of regulatory requirements for client accounts Partner with Senior Analyst Team on New Client Onboarding reporting needs, reporting changes resulting from account closings and complex client requests Assist with data and reporting utilized in client review and marketing presentations Troubleshoot and respond to client inquiries about various topics including: account balances, holdings, and activity fund transfers statement, reconciliation online account access, navigation and other trouble shooting Keep the Client Managers and Client Service Advisors informed of client account activities, and escalate issues when necessary Liaise with various departments (including Sales, Portfolio Management, Legal, and Operations) to maintain client relationships and fulfill client requests; interact with senior professionals throughout the firm Help maintain client management database and provide general support to third party firms, advisors and internal teams Initiate client directed cash flow requests Assist with departmental projects and initiatives as needed What We're Looking For: An ideal candidate has experience in managing relationships through sales or supporting sales teams. Bachelor's degree, preferably in Finance, Economics, or Marketing, with an excellent academic record 1-3 years of experience in a professional capacity; industry experience is preferred but not required Experience with Institutional business is a plus but not required Industry licenses are a plus but not required Professional, personable, and responsible in manner. Positive, can-do attitude. Demonstrate initiative and good judgment coupled with the ability to work well under pressure, multitask and shift priorities as needed. Other Skills: Organized, thorough, and conscientious. Establishes priorities and follows through on tasks to completion• Strong verbal and written communication skills Strong problem solving and analytical skills. Number and detail-oriented Intellectually curious, ability to learn via different mediums Ability to work independently and cooperatively in a team setting. Build strong, trusting relationships with internal partners ensuring effective collaboration to advance time sensitive cash flows, guideline updates, and reporting Proficient in the use of typical office desktop packages, such as Outlook, Word, Excel PowerPoint, Visio and Access About AB We are a leading global investment management firm offering high-quality research and diversified investment services to institutional clients, retail investors, and private-wealth clients in major markets around the globe. With over 4,000 employees across 57 locations operating in 26 countries and jurisdictions, our ambition is simple: to be the most trusted investment firm in the world. We realize that it's our people who give us a competitive advantage and drive success in the market, and our goal is to create an inclusive culture that rewards hard work. Our culture of intellectual curiosity and collaboration creates an environment where you can thrive and do your best work. Whether you're producing thought-provoking research, identifying compelling investment opportunities, infusing new technologies into our business or providing thoughtful advice to our clients, we are fully invested in you. If you're ready to challenge your limits and empower your career, join us! All are encouraged to apply. AB does not discriminate against any employee or applicant for employment on the basis of race, color, religion, creed, ancestry, national origin, sex, age, disability, marital status, citizenship status, sexual orientation, gender identity, military or veteran status or any other basis that is prohibited by applicable law. AB’s policies and practices seek to ensure that employment opportunities are available to all employees and applicants based solely on job-related criteria. #LI-SS1 San Antonio, Texas
+
+---
+
+## 13. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
 - Link: https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job
 - Location: UNAVAILABLE, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -225,7 +275,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 11. [MAYBE] Together AI | GTM Data Analytics Engineer 
+## 14. [MAYBE] Together AI | GTM Data Analytics Engineer 
 - Link: https://job-boards.greenhouse.io/togetherai/jobs/5309022007
 - Location: San Francisco
 - Posted: Nov 29 19:49 ET
@@ -240,7 +290,7 @@ About The Role We are seeking a highly analytical and detail-oriented Data Analy
 
 ---
 
-## 12. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
+## 15. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
 - Link: https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
 - Location: Detroit, MI, United States US
 - Posted: Nov 30 (board gives the date only)
@@ -255,7 +305,7 @@ Department Preferences 3–5 years of healthcare experience 1–2 years of exper
 
 ---
 
-## 13. [MAYBE] Jane Street | LLM Researcher
+## 16. [MAYBE] Jane Street | LLM Researcher
 - Link: https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002
 - Location: New York, New York, United States
 - Posted: Nov 30 10:11 ET
@@ -270,7 +320,7 @@ About the position We're looking for researchers to work on the science of train
 
 ---
 
-## 14. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
+## 17. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
 - Link: https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Boston-US/Data-Analyst---Data-Center-Intelligence_JR3572
 - Location: 2 Locations ; Boston, US ; Calgary, CA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -285,7 +335,22 @@ Wood Mackenzie is the global leader in analytics, insights and proprietary data 
 
 ---
 
-## 15. [MAYBE] UnitedHealth Group | Data Scientist 2
+## 18. [MAYBE] University of Miami | Research Associate I
+- Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103375
+- Location: Miami, FL ; Miami, FL (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, publication, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Current Employees: If you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet . CORE JOB SUMMARY The Research Associate 1 - CIMAS contributes to the University’s research activities under the supervision of senior staff within the Cooperative Institute for Marine and Atmospheric Studies (CIMAS). The incumbent understands, interprets, and complies with research policies and protocols within the assigned program(s)/area(s). CORE JOB FUNCTIONS 1. Performs specialized and complex experiments/studies. 2. Participates in the publication of significant research results. 3. Assists with writing extramural grants/proposals to gain support when appropriate. 4. Collects, prepares, analyzes, dissects, and evaluates specimens and tissue cultures. 5. Weighs and anesthetizes laboratory animals for experiments. 6. Operates sensitive and highly complex laboratory equipment. 7. Performs calculations to complete research test results. 8. Performs photography and dark room processing. 9. Participates in training sessions and workshops. 10. Adheres to University and unit-level policies and procedures and safeguards University assets. This list of duties and responsibilities is not intended to be all-inclusive and may be expanded to include other duties or responsibilities as necessary. CORE QUALIFICATIONS Education: Bachelor’s degree in relevant field required and some relevant experience required Certification and Licensing: Refer to department description for applicable certification requirements Knowledge, Skills and Abilities: Learning Agility: Ability to learn new procedures, technologies, and protocols, and adapt to changing priorities and work demands. Teamwork: Ability to work collaboratively with others and contribute to a team environment. Technical Proficiency: Skilled in using office software, technology, and relevant computer applications. Communication: Strong and clear written and verbal communication skills for interacting with colleagues and stakeholders. This is a core job profile description and is not reflective of all duties that may be assigned to a specific position in each individual department. The above statements are intended to describe the general nature and primary responsibilities of this core job profile. Specific duties and tasks may vary based upon departmental needs. Other duties may be assigned to the above consistent with the knowledge, skills, and abilities required for the job. The University of Miami is recognized as one of the nation’s premier research institutions and academic health systems and is among the largest employers in South Florida. With more than 20,000 faculty and staff, the University is committed to excellence and guided by a mission to positively impact the lives of students, patients, and communities locally and globally. We are dedicated to fostering a culture where every individual feels valued and empowered to contribute meaningfully. United by shared values, the University community works together to build an environment defined by purpose, collaboration, and service. The University of Miami
+
+---
+
+## 19. [MAYBE] UnitedHealth Group | Data Scientist 2
 - Link: https://careers.unitedhealthgroup.com/job/plymouth/data-scientist-2/34088/102460682272
 - Location: Plymouth, Minnesota ; Plymouth, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -300,7 +365,7 @@ Optum Insight is improving the flow of health data and information to create a m
 
 ---
 
-## 16. [MAYBE] KeyBank | Business Analytics - Sr Associate
+## 20. [MAYBE] KeyBank | Business Analytics - Sr Associate
 - Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Business-Analytics---Sr-Associate_R-42740
 - Location: Brooklyn, OH ; Brooklyn, OH (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -315,7 +380,7 @@ Location: 4910 Tiedeman Road, Brooklyn Ohio Team Consumer Bank Performance Marke
 
 ---
 
-## 17. [MAYBE] Premier | Senior Data Scientist
+## 21. [MAYBE] Premier | Senior Data Scientist
 - Link: https://premierinc.wd1.myworkdayjobs.com/external_professional/job/Remote/Senior-Data-Scientist_R0008616
 - Location: Remote ; Remote (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -330,7 +395,7 @@ Senior Data Scientist What you will be doing: The Senior Data Scientist independ
 
 ---
 
-## 18. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
+## 22. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Applied-Data-Scientist---Personalization--applied-ML--PyTorch--RecSys-_R0000440807-1
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -345,7 +410,22 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 19. [MAYBE] The Home Depot | Software Engineer II | ML & AI
+## 23. [MAYBE] Cleveland Clinic | Senior Data Scientist
+- Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363599
+- Location: Cleveland Clinic Administrative Campus ; Cleveland Clinic Administrative Campus (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 8 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, nlp, python, r, spark, sql, statistic, tableau, healthcare, publication | Lacks: sas  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Cleveland Clinic Health System, we believe in a better future for healthcare. And each of us is responsible for honoring our commitment to excellence, pushing the boundaries and transforming the patient experience, every day. We all have the power to help, heal and change lives — beginning with our own. That’s the power of the Cleveland Clinic Health System team, and The Power of Every One. Job Title Senior Data Scientist Location Beachwood Facility Cleveland Clinic Administrative Campus Department Job Code T98294 Shift Days Schedule 8:00am-5:00pm Job Summary Job Details Cleveland Clinic in Beachwood, Ohio seeks multiple Senior Data Scientists to address complex business problems and analyze large data sets; design and implement data modeling and advanced analytical methods; lead problem formulation and model building; leverage ML and AI technology; work with Tableau visualization software and techniques, relational databases and distributed computing platforms and their query interfaces and directly with data to define analytics and synthesize findings; direct the launch and implementation of proof of concept projects and operationalize successful concepts; and develop best practices. The Senior Data Scientist leads relationship development and technology evaluation; advises customers and prospects on technology and tool selection; leads and drives Data Science service education activities; contributes to scientific literature and academic partnerships; keeps up with developments in the field of data science; and provides and approves peer review model assessment and feedback communication. Other duties as assigned. Telecommuting permitted. Pre-employment screening required. Salary commensurate with qualifications and experience ($148,588.83 to $165,630.00 annually). At a minimum, the position requires a Master’s Degree in Statistics, Computer Science, Economics, Finance, or related STEM field or foreign equivalent as determined by a credentials evaluation and five (5) years of progressive experience working with relational databases or distributed computing platforms and their query interfaces (Python, SQL, Teradata, MapReduce, PIG, Hive, or Spark). Of this experience, one (1) year must be in a healthcare or life science setting and include working with statistical languages and packages (SAS, R, Python, or SPSS); applying advanced statistics to solve business problems using predictive modeling, AI, ML, DL, or NLP; using Tableau; and serving in a senior or lead data scientist role providing guidance to developers, engineers, or data scientists. Required to have a track record of contributions to scientific literature as demonstrated by five (5) accepted publications in scientific journals, professional conference presentations, or poster presentations. Alternatively, employer will accept a Bachelor’s Degree in Statistics, Computer Science, Economics, Finance or related STEM field or foreign equivalent as determined by a credentials evaluation and two (2) additional years of the stated experience requirement. Resumes to greenew@ccf.org. The policy of Cleveland Clinic Health System and its system hospitals (Cleveland Clinic Health System) is to provide equal opportunity to all of our caregivers and applicants for employment in our drug free environment. All offers of employment are followed by testing for controlled substances. Cleveland Clinic Health System administers an influenza prevention program. You will be required to comply with this program, which will include obtaining an influenza vaccination on an annual basis or obtaining an approved exemption. Decisions concerning employment, transfers and promotions are made upon the basis of the best qualified candidate without regard to color, race, religion, national origin, age, sex, sexual orientation, marital status, ancestry, status as a disabled or Vietnam era veteran or any other characteristic protected by law. Information provided on this application may be shared with any Cleveland Clinic Health System facility. If applying for a Florida position, please see the following website for more information on the background screening requirements required by the Agency of Health Care Administration: https://info.flclearinghouse.com/ Please review the Equal Employment Opportunity poster . Cleveland Clinic is pleased to be an equal employment opportunity employer.
+
+---
+
+## 24. [MAYBE] The Home Depot | Software Engineer II | ML & AI
 - Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971
 - Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -360,7 +440,7 @@ With a career at The Home Depot, you can be yourself and also be part of somethi
 
 ---
 
-## 20. [MAYBE] Global Payments | Senior Associate AI Engineer
+## 25. [MAYBE] Global Payments | Senior Associate AI Engineer
 - Link: https://tsys.wd1.myworkdayjobs.com/tsys/job/ALPHARETTA-GEORGIA/Senior-Associate-AI-Engineer_R0077896
 - Location: ALPHARETTA, GEORGIA ; ALPHARETTA, GEORGIA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -375,7 +455,7 @@ Job Description AI Engineer Enterprise AI/ML Organization Reports to Leader of A
 
 ---
 
-## 21. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
+## 26. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
 - Link: https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603
 - Location: Orange County - North ; Orange County - North (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -390,7 +470,7 @@ City Irvine State California Job Location Irvine Regional Office (Derian) Positi
 
 ---
 
-## 22. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
+## 27. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
 - Link: https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job
 - Location: Boston, MA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -405,7 +485,7 @@ Description We are seeking a proactive and analytically minded Senior Front-Offi
 
 ---
 
-## 23. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
+## 28. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
 - Link: https://careers.unitedhealthgroup.com/job/eden-prairie/senior-data-scientist-remote/34088/102826150848
 - Location: Eden Prairie, Minnesota ; Eden Prairie, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
