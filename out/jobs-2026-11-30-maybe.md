@@ -5,47 +5,49 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | DaVita | Corporate Compliance Analyst | 75 | 9 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 2 | O'Reilly Auto Parts | Customer Market Research Analyst | 68 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 3 | EXL | Data Quality & AI Assurance | 68 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 4 | Prologis | Analyst, Energy Customer Engagement | 65 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 5 | Zeiss | Software Engineer, Artificial Intelligence & Machine Learning | 64 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 6 | KLA Corporation | Forward Deployed Engineer - AI Products & Communications | 62 | 10 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 7 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 8 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
-| 9 | ALTEN Technology | Data Analyst, Fleet Operations | 55 | none found (check myvisajobs) | Nov 30 14:03 ET |
-| 10 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
-| 11 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 12 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
-| 13 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
-| 14 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
-| 15 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 16 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 17 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 18 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 19 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 20 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
-| 21 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 22 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 23 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
-| 24 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 25 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 26 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 27 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 28 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 29 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 30 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 31 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 32 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 33 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
-| 34 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 35 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 36 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 37 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 38 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 39 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 40 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 41 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
-| 42 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 2 | UMB | Model Risk Analyst | 69 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 3 | O'Reilly Auto Parts | Customer Market Research Analyst | 68 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 4 | EXL | Data Quality & AI Assurance | 68 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 5 | Prologis | Analyst, Energy Customer Engagement | 65 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 6 | Zeiss | Software Engineer, Artificial Intelligence & Machine Learning | 64 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 7 | KLA Corporation | Forward Deployed Engineer - AI Products & Communications | 62 | 10 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 8 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 9 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 10 | ALTEN Technology | Data Analyst, Fleet Operations | 55 | none found (check myvisajobs) | Nov 30 14:03 ET |
+| 11 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
+| 12 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 13 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
+| 14 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
+| 15 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
+| 16 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 17 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 18 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 19 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 20 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 21 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
+| 22 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 23 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 24 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
+| 25 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 26 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 27 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 28 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 29 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 30 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 31 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 32 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 33 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 34 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
+| 35 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 36 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 37 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 38 | Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II | 57 | 3 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 39 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 40 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 41 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 42 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 43 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
+| 44 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 
 ---
 
@@ -64,7 +66,22 @@ Posting Date 11/30/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United St
 
 ---
 
-## 2. [MAYBE] O'Reilly Auto Parts | Customer Market Research Analyst
+## 2. [MAYBE] UMB | Model Risk Analyst
+- Link: https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488
+- Location: Kansas City MO ; Kansas City MO (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~69 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: forecast, machine learning, python, r, sql, statistic, credit, data quality, fraud, model risk, model validation, quantitative, risk, validation | Lacks: sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At UMB, we believe strong risk management starts with people who ask thoughtful questions, gain understanding, and bring different perspectives to solve complex problems. This team is responsible for Enterprise Model Risk Management - providing independent oversight and challenge of models the bank relies on to make significant decisions, promoting the MRM framework as the second line of defense, ultimately protecting the enterprise while enabling the business to use models confidently and responsibly. As a Model Risk Analyst, you will play an important role in protecting UMB by independently evaluating the conceptual soundness, performance, implementation, and ongoing monitoring of models used across the organization. You will work with line-of-business partners, model developers, technology teams, and risk professionals to assess model risk, help identify potential weaknesses, and provide actionable recommendations that support informed business decisions. Being a UMB associate is unlike working at any other company. You are not only valued for the work that you do, but who you are. You’ll be encouraged to bring your whole self to work, being valued for exactly who you are. You’ll also have the opportunity to serve your community alongside your team. At UMB, we do big business, but we don’t forget that the little things matter the most. How you’ll spend your time Model Validation: Perform independent model validations, including assessments of conceptual soundness, methodology, assumptions, data quality, implementation, outcomes analysis, and ongoing performance monitoring. Quantitative Analysis: Apply statistical, mathematical, and analytical techniques to evaluate model performance, identify limitations, challenge assumptions, and assess potential model weaknesses. Model Risk Assessment: Identify, document, and evaluate model risks, limitations, findings, and control weaknesses. Develop clear, risk-based recommendations for remediation and ongoing oversight. Model Monitoring throughout the model life cycle: Review ongoing model performance, monitoring metrics, back-testing, sensitivity analysis, and outcomes testing to identify changes in model performance or emerging risks. Business Partnership: Collaborate with model owners, developers, business stakeholders, and other risk management teams to understand model purpose, challenge methodologies, communicate findings, and support effective risk mitigation. Emerging Technology: Contribute to the assessment and oversight of artificial intelligence, machine learning, and other advanced analytical models, including their assumptions, explainability, data integrity, and associated risks. We are excited to speak with you if: You have a Bachelor’s degree in Statistics/Applied Mathematics, Finance, Economics, or an equivalent combination of education and experience. You have 2+ years of experience in risk management processes, model development/ validation, consulting, banking, or other financial services industrie s Bonus Points if you: You have experience using statistical tools such as Python, R, SAS, SQL, and other statistical/analytical tools, AI tools, and other software. Familiarity with some financial models and concepts, e.g., credit risk, fraud, interest rate risk, asset-liability management, liquidity, forecasting, or stress testing. Knowledge of applicable regulatory guidance, including those from Federal Reserve letters and OCC Bulletins, and their principles for model risk management. This position was posted on 11/30/2026. The application deadline for this position is 45 days from the posting date unless filled earlier.&#xa;&#xa; Compensation Range: $81,864 - $120,406 The posted compensation range on this listing represents UMB’s good faith and reasonable estimate based on its budget and what it expects to be the starting pay for this role, but the actual compensation may vary by geographic location, experience level, and other job-related factors. Please see the description of benefits included with this job posting for additional information. UMB offers competitive and varied benefits to eligible associates , such as Paid Time Off; a 401(k) matching program; annual incentive pay; paid holidays; a comprehensive company sponsored benefit plan including medical, dental, vision, and other insurance coverage; health savings, flexible spending, and dependent care accounts; adoption assistance; an employee assistance program; fitness reimbursement; tuition reimbursement; an associate wellbeing program; an associate emergency fund; and various associate banking benefits. Benefit offerings and eligibility requirements vary. Are you ready to be part of something more? You're more than a means to an end—a way to help us meet the bottom line. UMB isn't comprised of workers, but of people who care about their work, one another, and their community. Expect more than the status quo. At UMB, you can expect more heart. You'll be valued for exactly who you are and encouraged to support causes you care about. Expect more trust. We want you to do the right thing, no matter what. And, expect more opportunities. UMBers are known for having multiple careers here and having their voices heard. UMB and its affiliates are committed to inclusion and diversity and provide employment opportunities to all employees and applicants for employment without regard to race, color, religion, sex (including gender, pregnancy, sexual orientation, and gender identity), national origin, age, disability, military service, veteran status, genetic information, or any other status protected by applicable federal, state, or local law. If you need accommodation for any part of the employment process because of a disability, please send an e-mail to talentacquisition@umb.com to let us know the nature of your request. If you are a California resident, please visit our Privacy Notice for California Job Candidates to understand how we collect and use your personal information when you apply for employment with UMB. #LI-MC1
+
+---
+
+## 3. [MAYBE] O'Reilly Auto Parts | Customer Market Research Analyst
 - Link: https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Remote-Arizona/Customer-Market-Research-Analyst_R211985
 - Location: Remote Arizona ; Remote Arizona (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -79,7 +96,7 @@ The Analyst is responsible for supporting the business across multiple departmen
 
 ---
 
-## 3. [MAYBE] EXL | Data Quality & AI Assurance
+## 4. [MAYBE] EXL | Data Quality & AI Assurance
 - Link: https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23166
 - Location: New Jersey, United States US
 - Posted: Nov 30 (board gives the date only)
@@ -94,7 +111,7 @@ Work Location: Newark, NJ Work Mode : Hybrid Pay Range :$160K-$190K /Yr Base + A
 
 ---
 
-## 4. [MAYBE] Prologis | Analyst, Energy Customer Engagement
+## 5. [MAYBE] Prologis | Analyst, Energy Customer Engagement
 - Link: https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/Analyst--Energy-Customer-Engagement_R6940
 - Location: 4 Locations ; Denver, Colorado ; Milpitas, California ; Newport Beach Office ; Cerritos, California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -109,7 +126,7 @@ At Prologis, we don’t just lead the industry—we define it with a 1.3 billion
 
 ---
 
-## 5. [MAYBE] Zeiss | Software Engineer, Artificial Intelligence & Machine Learning
+## 6. [MAYBE] Zeiss | Software Engineer, Artificial Intelligence & Machine Learning
 - Link: https://zeissgroup.wd3.myworkdayjobs.com/External/job/Dublin-CA/Software-Engineer--Artificial-Intelligence---Machine-Learning_JR_1055348
 - Location: Dublin, CA ; Dublin, CA (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -124,7 +141,7 @@ About Us: How many companies can say they’ve been in business for over 179 yea
 
 ---
 
-## 6. [MAYBE] KLA Corporation | Forward Deployed Engineer - AI Products & Communications
+## 7. [MAYBE] KLA Corporation | Forward Deployed Engineer - AI Products & Communications
 - Link: https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1
 - Location: Ann Arbor, MI ; Ann Arbor, MI (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -139,7 +156,7 @@ To make electronics, you need chips, wafers, transistors, reticles, and... To ma
 
 ---
 
-## 7. [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking
+## 8. [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking
 - Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801
 - Location: Main Office ; Main Office (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -154,7 +171,7 @@ S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Su
 
 ---
 
-## 8. [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking
+## 9. [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking
 - Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802
 - Location: Main Office ; Main Office (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -169,7 +186,7 @@ S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Su
 
 ---
 
-## 9. [MAYBE] ALTEN Technology | Data Analyst, Fleet Operations
+## 10. [MAYBE] ALTEN Technology | Data Analyst, Fleet Operations
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5311946007
 - Location: Foster City, California, United States
 - Posted: Nov 30 14:03 ET
@@ -184,7 +201,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 10. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
+## 11. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
 - Link: https://www.google.com/about/careers/applications/jobs/results/123875894824444614
 - Location: Kirkland, WA, USA ; Seattle, WA, USA
 - Posted: Nov 30 12:09 ET
@@ -199,7 +216,7 @@ Google's software engineers develop the next-generation technologies that change
 
 ---
 
-## 11. [MAYBE] Liberty Mutual | Analyst I, Data Science
+## 12. [MAYBE] Liberty Mutual | Analyst I, Data Science
 - Link: https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
 - Location: Plano, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -214,7 +231,7 @@ Description Duties: Apply sophisticated data science and analytics techniques to
 
 ---
 
-## 12. [MAYBE] University of Miami | Research Associate I
+## 13. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -229,7 +246,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 13. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
+## 14. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
 - Link: https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7
 - Location: Boston, MA Boston, MA US
 - Posted: Nov 30 09:55 ET
@@ -289,7 +306,7 @@ If an Offer Letter is extended, a Background check is conducted
 
 ---
 
-## 14. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
+## 15. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
 - Link: https://jobs.smartrecruiters.com/IFS1/744000164344460
 - Location: Itasca Illinois us remote
 - Posted: Nov 30 11:14 ET
@@ -304,7 +321,7 @@ About IFS Copperleaf IFS Copperleaf helps the world’s largest asset-intensive 
 
 ---
 
-## 15. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
+## 16. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
 - Link: https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/San-Antonio-Texas/Client-Group-Operations---Reporting-Analyst_R0020273-2
 - Location: San Antonio, Texas ; San Antonio, Texas (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -319,7 +336,7 @@ We are seeking a San Antonio based Analyst to join our Institutional Client Grou
 
 ---
 
-## 16. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
+## 17. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1--SOM-Part-Time-Bascom-Palmer-Eye-Institute-Miami--FL_R100102908
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -334,7 +351,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 17. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
+## 18. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
 - Link: https://mcw.wd503.myworkdayjobs.com/ExternalCareers/job/Milwaukee-WI/Biostatistician-I---CIBMTR_JR104361
 - Location: Milwaukee, WI ; Milwaukee, WI (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -349,7 +366,7 @@ Summary The Center for International Blood and Marrow Transplant Research (CIBMT
 
 ---
 
-## 18. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
+## 19. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
 - Link: https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job
 - Location: UNAVAILABLE, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -364,7 +381,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 19. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
+## 20. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
 - Link: https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Actuarial-Analyst---Personal-Insurance-Pricing-Analytics_R2627918
 - Location: Hartford, CT ; Hartford, CT (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -379,7 +396,7 @@ Actuarial Analyst - AS08CE We’re determined to make a difference and are proud
 
 ---
 
-## 20. [MAYBE] Together AI | GTM Data Analytics Engineer 
+## 21. [MAYBE] Together AI | GTM Data Analytics Engineer 
 - Link: https://job-boards.greenhouse.io/togetherai/jobs/5309022007
 - Location: San Francisco
 - Posted: Nov 29 19:49 ET
@@ -394,7 +411,7 @@ About The Role We are seeking a highly analytical and detail-oriented Data Analy
 
 ---
 
-## 21. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
+## 22. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
 - Link: https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Business-Intelligence---Reporting-Analyst_R-0045104
 - Location: Schnucks Store Support Center (Corporate Office) ; Schnucks Store Support Center (Corporate Office) (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -409,7 +426,7 @@ Job Description JOB SUMMARY The Business Intelligence & Reporting Analyst will s
 
 ---
 
-## 22. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
+## 23. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
 - Link: https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
 - Location: Detroit, MI, United States US
 - Posted: Nov 30 (board gives the date only)
@@ -424,7 +441,7 @@ Department Preferences 3–5 years of healthcare experience 1–2 years of exper
 
 ---
 
-## 23. [MAYBE] Jane Street | LLM Researcher
+## 24. [MAYBE] Jane Street | LLM Researcher
 - Link: https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002
 - Location: New York, New York, United States
 - Posted: Nov 30 10:11 ET
@@ -439,7 +456,7 @@ About the position We're looking for researchers to work on the science of train
 
 ---
 
-## 24. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
+## 25. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
 - Link: https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Boston-US/Data-Analyst---Data-Center-Intelligence_JR3572
 - Location: 2 Locations ; Boston, US ; Calgary, CA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -454,7 +471,7 @@ Wood Mackenzie is the global leader in analytics, insights and proprietary data 
 
 ---
 
-## 25. [MAYBE] University of Miami | Research Associate I
+## 26. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103375
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -469,7 +486,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 26. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
+## 27. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
 - Link: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Quantitative-Financial-Analyst-II_R7273-1
 - Location: Office - Boise ; Office - Boise (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -484,7 +501,7 @@ Job Summary: The Quantitative Analyst / Developer designs, builds, and maintains
 
 ---
 
-## 27. [MAYBE] UnitedHealth Group | Data Scientist 2
+## 28. [MAYBE] UnitedHealth Group | Data Scientist 2
 - Link: https://careers.unitedhealthgroup.com/job/plymouth/data-scientist-2/34088/102460682272
 - Location: Plymouth, Minnesota ; Plymouth, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -499,7 +516,7 @@ Optum Insight is improving the flow of health data and information to create a m
 
 ---
 
-## 28. [MAYBE] KeyBank | Business Analytics - Sr Associate
+## 29. [MAYBE] KeyBank | Business Analytics - Sr Associate
 - Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Business-Analytics---Sr-Associate_R-42740
 - Location: Brooklyn, OH ; Brooklyn, OH (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -514,7 +531,7 @@ Location: 4910 Tiedeman Road, Brooklyn Ohio Team Consumer Bank Performance Marke
 
 ---
 
-## 29. [MAYBE] Premier | Senior Data Scientist
+## 30. [MAYBE] Premier | Senior Data Scientist
 - Link: https://premierinc.wd1.myworkdayjobs.com/external_professional/job/Remote/Senior-Data-Scientist_R0008616
 - Location: Remote ; Remote (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -529,7 +546,7 @@ Senior Data Scientist What you will be doing: The Senior Data Scientist independ
 
 ---
 
-## 30. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
+## 31. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Applied-Data-Scientist---Personalization--applied-ML--PyTorch--RecSys-_R0000440807-1
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -544,7 +561,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 31. [MAYBE] Cleveland Clinic | Senior Data Scientist
+## 32. [MAYBE] Cleveland Clinic | Senior Data Scientist
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363599
 - Location: Cleveland Clinic Administrative Campus ; Cleveland Clinic Administrative Campus (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -559,7 +576,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 32. [MAYBE] Ally Bank | Risk Data Analyst II
+## 33. [MAYBE] Ally Bank | Risk Data Analyst II
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Risk-Data-Analyst-II_R2601311
 - Location: 2 Locations ; Detroit, MI ; Charlotte, NC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -574,7 +591,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 33. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
+## 34. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
 - Link: https://careers.withwaymo.com/jobs?gh_jid=8407414
 - Location: Mountain View, CA, US; San Francisco, CA, US; Kirkland, WA, US
 - Posted: Nov 30 12:37 ET
@@ -589,7 +606,7 @@ Waymo is an autonomous driving technology company with the mission to be the wor
 
 ---
 
-## 34. [MAYBE] The Home Depot | Software Engineer II | ML & AI
+## 35. [MAYBE] The Home Depot | Software Engineer II | ML & AI
 - Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971
 - Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -604,7 +621,7 @@ With a career at The Home Depot, you can be yourself and also be part of somethi
 
 ---
 
-## 35. [MAYBE] Global Payments | Senior Associate AI Engineer
+## 36. [MAYBE] Global Payments | Senior Associate AI Engineer
 - Link: https://tsys.wd1.myworkdayjobs.com/tsys/job/ALPHARETTA-GEORGIA/Senior-Associate-AI-Engineer_R0077896
 - Location: ALPHARETTA, GEORGIA ; ALPHARETTA, GEORGIA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -619,7 +636,7 @@ Job Description AI Engineer Enterprise AI/ML Organization Reports to Leader of A
 
 ---
 
-## 36. [MAYBE] Snap | Senior Research Scientist, Research
+## 37. [MAYBE] Snap | Senior Research Scientist, Research
 - Link: https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Senior-Research-Scientist--Research_R0047616-1
 - Location: 3 Locations ; Bellevue, Washington ; Los Angeles, California ; Sunnyvale, California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -634,7 +651,22 @@ Snap Inc is a technology company. We believe the camera presents the greatest op
 
 ---
 
-## 37. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
+## 38. [MAYBE] Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II
+- Link: https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Quantitative-Modeling-and-Research-Analyst-II_R644
+- Location: Indianapolis ; Indianapolis (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: probability, python, sql, statistic, calibration, credit, model risk, model validation, quantitative, research, risk, validation | Lacks: c++, cfa  | Note: title says Senior/II: asks 1 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Is it a Bank? A cooperative? A leader in affordable housing? We are all those things and more! Our core mission at FHLBank Indianapolis is to provide reliable and readily available liquidity to our member institutions to support housing finance and community development. Simply put, we’re a bank for banks, credit unions, community development financial institutions and insurers across Indiana and Michigan. We also assist in meeting the economic and housing needs of communities and families through grants and subsidized advances that support affordable housing and economic development. But enough about us, let’s talk about you. Are you looking for a company that views their employees as their greatest asset? A company that’s dedicated to making a difference in the community? So much so they pay their employees to volunteer? Do you want to join a talented workforce that prioritizes equal opportunity within an inclusive culture, and promotes learning and development, unique skills/ideas, and employee engagement? If you’ve said yes to these questions, then we might be a match! Here is what we offer: Flexible hybrid workforce model: Onsite three days a week and two days remote. We also offer remote flex days! Fantastic, competitive pay and total rewards Industry-high 401(k) match: up to 6% PLUS…an additional 4% contribution! Tuition reimbursement assistance: To help you continue to develop personally and professionally. Student loan repayment assistance: That’s right, we will help you repay outstanding student loans! Awesome Benefits Package: Medical, dental, vision benefits and even pet (you read that right) insurance! Generous time off: Vacation, paid federal holidays, birthday month floating holiday, and volunteer day “Dress for your day” dress code: You choose the appropriate work attire based on what your day looks like. Statistics show that it is less likely for some candidates to submit their application if they don't meet all the criteria within the job description. If this is you, we encourage you to give yourself a chance and submit your application anyway, as you may be the perfect match for this role! Purpose : The Quantitative Modeling/Research Analyst II is responsible for supporting the development and maintenance of various financial models used across the organization. The role resides in the Modeling & Analytics Group (M&A) within the Enterprise Risk Management (ERM) department. Through these responsibilities, the M&A Group works closely with several lines of business, as well as with Information Technology, Model Risk Management, and Internal Audit. The following statements are intended to describe the general nature and level of work being performed by people assigned to the job. They are not intended to be an exhaustive list of all responsibilities or abilities required. The Bank reserves the right to alter or amend this description at any time. Specific Responsibilities : Support the implementation, testing, and operation of a diverse range of models for loan valuation, pledged collateral hair-cut estimation, probability of default, loss estimation, etc. Utilize modeling, statistical, and computational techniques to test, evaluate and support calibration/tuning of various credit and market risk models, as well as to set data analytics complementary to model use. Develop analytics and/or interfaces for model use enhancement. Support establishment and maintenance of model documentation for theory, settings, assumptions, change control, model performance monitoring, and model use guidelines Participate in the process of explanation of model details, theory, assumptions, and settings to Model Users and others across the organization. Support model validation and regulatory requests as well as resolution of model validation findings or recommendations. Research methodologies: analytical, and computational techniques related to model requirements. Competencies : Business Analytics Expertise Research Expertise Quantitative Implementation Expertise General Maintaining Institutional Knowledge Results-driven Time Management People Communication Interpersonal Skills Position Requirements : Graduate degree in Mathematics, Quantitative Analysis, Statistics, Operations Research, Financial Engineering, or any other quantitative field. CFA or/and FRM certifications are a plus. Preferred 1+ years of experience doing quantitative research, risk management, or any other quantitative related work. Preferred 2+ years of experience in a commonly used programming language such Python, C/C++. Experience with Asset/Liability and valuation software models, such as Polypaths, QRM, Moody’s ZM, is a plus. Experience with database management concepts and tools, such as SQL is a plus. Attention to detail, ability to multi-task, and high degree of initiative and independence. Verbal, written, and interpersonal skills to communicate effectively with all levels of Bank personnel. Must not have been convicted of any civil or criminal charge that would suggest a risk to Bank security. Ability to work full-time. Ability to uphold and model the Bank's Guiding Principles. Hiring Range: $85,000 - $100,000 Hiring ranges reflect the base salary that the Bank reasonably expects to pay for a given role and is not inclusive of annual incentive award opportunities, retirement benefits or the value of other health and welfare or other ancillary benefits. We consider many factors when determining base salaries such as individual background and experience, the competitive environment, education, particular skill set(s), and industry and institutional knowledge. FHLBank Indianapolis
+
+---
+
+## 39. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
 - Link: https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603
 - Location: Orange County - North ; Orange County - North (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -649,7 +681,7 @@ City Irvine State California Job Location Irvine Regional Office (Derian) Positi
 
 ---
 
-## 38. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
+## 40. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
 - Link: https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job
 - Location: Boston, MA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -664,7 +696,7 @@ Description We are seeking a proactive and analytically minded Senior Front-Offi
 
 ---
 
-## 39. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
+## 41. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
 - Link: https://careers.unitedhealthgroup.com/job/eden-prairie/senior-data-scientist-remote/34088/102826150848
 - Location: Eden Prairie, Minnesota ; Eden Prairie, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -679,7 +711,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 40. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
+## 42. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Analyst---Adv-Business-Analytics_R2601458-1
 - Location: 2 Locations ; Detroit, MI ; Lewisville, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -694,7 +726,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 41. [MAYBE] Carvana | Senior Data Engineer
+## 43. [MAYBE] Carvana | Senior Data Engineer
 - Link: https://www.carvana.com/careers/apply?gh_jid=8430225
 - Location: Tempe, AZ
 - Posted: Nov 30 13:07 ET
@@ -709,7 +741,7 @@ About Carvana “We believe CVNA is in the early stages of becoming the next U.S
 
 ---
 
-## 42. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
+## 44. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/Senior-Specialist--Market-Research---Analytics-ONC_R421178
 - Location: 2 Locations ; USA - Pennsylvania - North Wales (Upper Gwynedd) ; USA - New Jersey - Rahway (United States of America)
 - Posted: Nov 30 (board gives the date only)
