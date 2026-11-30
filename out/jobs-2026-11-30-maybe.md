@@ -4,15 +4,67 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 2 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
-| 3 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
-| 4 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 5 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 1 | O'Reilly Auto Parts | Customer Market Research Analyst | 68 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 2 | S&T Bank | Intern- Analytics- Commercial Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 3 | S&T Bank | Intern- Analytics- Consumer Banking | 60 | none found (check myvisajobs) | Nov 29 (board gives the date only) |
+| 4 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 5 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
+| 6 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
+| 7 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 8 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
+| 9 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 10 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 11 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 12 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 
 ---
 
-## 1. [MAYBE] Liberty Mutual | Analyst I, Data Science
+## 1. [MAYBE] O'Reilly Auto Parts | Customer Market Research Analyst
+- Link: https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Remote-Arizona/Customer-Market-Research-Analyst_R211985
+- Location: Remote Arizona ; Remote Arizona (United States of America)
+- Posted: Nov 29 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, forecast, python, r, git, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Analyst is responsible for supporting the business across multiple departments to successfully plan, execute, analyze and report on “Voice of the Customer” projects that help uncover insights and drive action. Primary responsibilities will include project setup, creating ad hoc reports, and maintaining reoccurring reports for various teams. ESSENTIAL JOB FUNCTIONS Analyze results from past business operations to identify trends and forecasts in order to recommend improvements to the business processes. Curate and organize historical primary research, secondary research, and industry trend content that is easily available upon request. Compile, organize, and reconcile Voice of Customer data for a variety of teams and areas of focus. Translate raw data into easy-to-understand findings including preparation of executive summaries and recommendations. Collaborate and partner with teams from multiple departments for reporting and metrics to create a multi-source view of brand health (Marketing, Omnichannel, Professional Sales, etc.). Develop reporting dashboards and tools for digital marketing and e-commerce site performance on a weekly, monthly, quarterly, semi- and annual basis, or as needed by the business. Analyze site metrics, voice of customer feedback, and related data to identify opportunities to improve the customer experience across the site and various product categories. Plan, develop and deliver marketing, ecommerce, and omnichannel customer research initiatives across both B2C and B2B websites from concept through completion. Work closely with the Digital Site Operations/Analytics team to develop strategic insights for website activity, enhanced reporting, and A/B/Multi-Variant testing. Operate independently and manage ambiguous and subjective situations while maintaining high quality standards for the customer. Create Ad-hoc reporting and support new report development as needed. Assist with special department projects at the direction of leadership. All other duties as assigned. SKILLS/EDUCATION/EXPERIENCE Required: Bachelor’s degree in Human Computer Interaction, Psychology, or Marketing (1-2 years of equivalent work experience in online marketing, e-commerce, omnichannel, or project management considered in lieu of degree) Advanced knowledge and experience with Microsoft Office, Word, Excel and PowerPoint Passionate about the customer with a strong interest in understanding and driving user behavior Analytical, process-oriented, and comfortable working with large data sets and making data-driven decisions Excellent written and verbal communication skills Comfortable in a team-oriented work environment Desired: 2-4 years of experience in marketing research, customer research, or digital/ecommerce strategy Python, R, JMP, SPSS or other analysis tools/languages Recent experience in Customer Research, Digital Strategy, Advertising/Marketing, B2C Ecommerce, B2B Ecommerce, or Retail Experience with web analytics Automotive knowledge O’Reilly Auto Parts has a proven track record of growth and stability. O’Reilly is full of successful career stories and believes in a strong promote-from-within philosophy, encouraging you to grow your career along with the organization. Total Compensation Package: Competitive Wages & Paid Time Off Stock Purchase Plan & 401k with Employer Contributions Starting Day One Medical, Dental, & Vision Insurance with Optional Flexible Spending Account (FSA) Team Member Health/Wellbeing Programs Tuition Educational Assistance Programs Opportunities for Career Growth O’Reilly Auto Parts
+
+---
+
+## 2. [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking
+- Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801
+- Location: Main Office ; Main Office (United States of America)
+- Posted: Nov 29 (board gives the date only)
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship (29 h/week stated)
+- Title scope: core | Has: data visualization, excel, statistic, tableau, research | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Summer Internship Program is a compensated professional learning experience that offers meaningful, practical, real-life experience. Summer internship participants will: Explore careers in the Banking industry, Participate in volunteer opportunities, Join Q&A sessions with Bank leaders and executives, Connect through team building activities and much more! Hours may be determined based on the needs of the department but will not exceed 29 hours per week. Internship Program Starting Rate: $15.00/hour Function : Works under the direction of department management, in a capacity of departmental backup and support, performing assigned duties. Duties and Responsibilities: Assist with developing and analyzing reports that support the lines of business. Assist with processes that support the householding of customers. Possess a proficient knowledge of Microsoft Word, Excel and PowerPoint. Operates PC equipment as needed to process information, prepare reports and perform research. Proficient in working with databases and data visualization tools, including Tableau, to analyze and present insights effectively. Enter data into spreadsheets and databases to process and prepare reports. Occasionally travels to various locations; valid driver’s license required. Performs research and/or analysis on special projects, as assigned. Maintains a good working relationship with bank employees. Demonstrates strong interpersonal skills with the ability to work independently, as well as motivated to work as a team player to contribute to the success of the department and in turn, the organization. Performs additional duties as required. Education: Requires a high school diploma or equivalent education. In pursuit of a four-year degree in data science, computer science, applied mathematics, statistics, finance, accounting, economics, business, or related. Experience: Up to one-year general experience preferred. Physical Demands: Use of manual dexterity skills for typing and data entry up to 60% of the business day. Specific vision requirements include close vision of 18”-20” for computer work. Must be able to lift and/or move up to 40 lbs.
+
+---
+
+## 3. [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking
+- Link: https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802
+- Location: Main Office ; Main Office (United States of America)
+- Posted: Nov 29 (board gives the date only)
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship (29 h/week stated)
+- Title scope: core | Has: data visualization, excel, statistic, tableau, research | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+S&T Bank Summer Internship Program: May 19, 2027 -August 6, 2027 S&T Bank’s Summer Internship Program is a compensated professional learning experience that offers meaningful, practical, real-life experience. Summer internship participants will: Explore careers in the Banking industry, Participate in volunteer opportunities, Join Q&A sessions with Bank leaders and executives, Connect through team building activities and much more! Hours may be determined based on the needs of the department but will not exceed 29 hours per week. Internship Program Starting Rate: $15.00/hour Function : Works under the direction of department management, in a capacity of departmental backup and support, performing assigned duties. Duties and Responsibilities: Assist with developing and analyzing reports that support the lines of business. Assist with processes that support the householding of customers. Possess a proficient knowledge of Microsoft Word, Excel and PowerPoint. Operates PC equipment as needed to process information, prepare reports and perform research. Proficient in working with databases and data visualization tools, including Tableau, to analyze and present insights effectively. Enter data into spreadsheets and databases to process and prepare reports. Occasionally travels to various locations; valid driver’s license required. Performs research and/or analysis on special projects, as assigned. Maintains a good working relationship with bank employees. Demonstrates strong interpersonal skills with the ability to work independently, as well as motivated to work as a team player to contribute to the success of the department and in turn, the organization. Performs additional duties as required. Education: Requires a high school diploma or equivalent education. In pursuit of a four-year degree in data science, computer science, applied mathematics, statistics, finance, accounting, economics, business, or related. Experience: Up to one-year general experience preferred. Physical Demands: Use of manual dexterity skills for typing and data entry up to 60% of the business day. Specific vision requirements include close vision of 18”-20” for computer work. Must be able to lift and/or move up to 40 lbs.
+
+---
+
+## 4. [MAYBE] Liberty Mutual | Analyst I, Data Science
 - Link: https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
 - Location: Plano, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -27,7 +79,7 @@ Description Duties: Apply sophisticated data science and analytics techniques to
 
 ---
 
-## 2. [MAYBE] University of Miami | Research Associate I
+## 5. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -42,7 +94,82 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 3. [MAYBE] Together AI | GTM Data Analytics Engineer 
+## 6. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
+- Link: https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7
+- Location: Boston, MA Boston, MA US
+- Posted: Nov 30 09:55 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: pandas, python, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Machines learned to understand language. We’re teaching them to understand matter.
+Forty percent of global manufacturing happens through physical and chemical processes inside pipes, tanks, and reactors. Despite decades of industrial automation, much of what happens inside them remains remarkably invisible. Manufacturing is the most ubiquitous and foundational sector in global economy, yet the way factories are fundamentally run have used the same control philosophies, manual operations, and legacy software for the past 60 years.
+Laminar deploys state-of-the-art patented sensors and edge hardware directly into live production environments, generating data that didn’t previously exist to build foundation models deployed in factory floors that understand chemistry, composition, quality, and material state in real time. We use that understanding to run autonomy and rethink how things are made.
+The last generation of industrial automation taught machines to execute instructions reliably. The next will teach them to understand the processes they control and run autonomously, adaptively, and agentically: higher quality, safety, more efficiently, sustainably, and productively. 
+That future is already taking shape. Today, Laminar works with 7 of the world’s 10 largest food and beverage manufacturers and operates across hundreds of factories globally across six continents. Our systems have materially reduced waste, cut manufacturing downtime, saved water, chemicals, energy, and helped prevent safety and quality failures. Our technology has gained international recognition, from being selected as a 2026 World Economic Forum Technology Pioneer, Gold 2026 Edison Award, Unilever Startup of the Year, to Innovator Awards by both Coca-Cola and AB InBev, and more.
+We are backed by tier-one investors in physical AI to make intelligent, self-improving production the new standard for industry.
+Join us to build what makes matter intelligible, and the intelligible controllable.
+
+
+At Laminar, we partner with some of the world’s largest factories to transform how they use water, energy, and time. As a Data Scientist on our Technical Customer Success team, you’ll own the health of our deployed optimization models after go-live: keeping legacy models running on the edge, migrating them to our next-generation ML stack, and building the monitoring that proves they keep delivering. 
+ 
+You’ll work directly with customer process teams and our data science and engineering groups to diagnose issues, ship model updates, support validations, and quantify savings. Your work will directly drive customer outcomes, renewals, and expansion, making you a key player in scaling our impact worldwide. 
+ 
+What You’ll Do 
+Learn each customer’s process through handovers from our deployment and applications engineering teams and direct conversations with plant engineers. 
+Own the business case for every site: know what each model is worth to the customer and make sure it keeps delivering against their goals. 
+Keep our legacy edge models healthy, and lead their migration to our new ML stack by understanding the old and new models well enough to translate between them. 
+Prove that sites perform as well or better after every model upgrade, and build the tracking for model drift, sensor drift, and Laminar savings. 
+Be the customer’s go-to partner on model updates, issues, and re-validations. 
+Travel on-site to customer facilities (10–20%). 
+About You 
+Background in chemical, process, or mechanical engineering (or equivalent experience), with hands-on data science experience. 
+At least 3-5 years of experience
+Comfortable in Python (Pandas, NumPy) and with sensor and time-series data; able to read existing model code and reason about how it works. 
+Quick to understand an industrial process and connect model behavior to what’s happening on the plant floor. 
+Clear communicator who can walk plant operators and executives alike through the results. 
+Startup mindset: hands-on, adaptable, and focused on impact. 
+Bonus: experience in food & beverage, brewing, dairy, chemicals, or pharma; familiarity with ML libraries or industrial data systems (historians, PLCs). 
+  There are many easier places to work on AI. Laminar is for people who want the hardest version of their discipline. Models here must survive contact with physics. Hardware must survive years of continuous industrial operation. Software must integrate with machinery built decades ago. Everything we build ultimately has to work on a factory floor.
+ 
+We believe exceptional people should be given exceptional amounts of ownership. At Laminar, you will have the context to form your own view, the permission to challenge ours, and the resources to pursue the right answers, whatever technical or organizational boundaries stand in the way. There are few layers between identifying something important and changing it.
+ 
+We’re fortunate to work with a small polymathic team of hardware and software engineers, chemists, AI researchers, factory operators, and go-to-market wizards who are unusually capable, curious, rigorous, ambitious, and low-ego. If that sounds like you, we’d love to meet you.
+ 
+
+Our Interview Process
+1. Phone screen with Laminar HR/Recruiter (15-20 minutes)
+2. Intro call with Hiring Manager (30 minutes)
+3. On-site interview, overview of tech, and interview/presentation with the Hiring Manager and a few team members. Depending on the role, a skills exercise that should take no longer than an hour to prep, would be sent ahead of time. We record your skills exercise to share with any team members who could not join the interview and/or with Founder's ahead of their Founder's Interview. If you are not local, we can conduct this virtually. 
+4. Finalists for Full-Time positions will have a Founder’s Interview in-person
+ 
+Final steps:
+Two professional references are requested, ideally one from your current organization and one who served as your Manager
+If an Offer Letter is extended, a Background check is conducted
+ 
+* Please ensure you add the runlaminar.com domain to your safe senders list to ensure you receive our communications.
+
+---
+
+## 7. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
+- Link: https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job
+- Location: UNAVAILABLE, UNAVAILABLE, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~48 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, python, sql, fraud | Lacks: databricks, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | US citizenship; / ability to obtain and maintain a Public Trust clearance.
+
+### Job description
+
+Peraton Overview Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. Peraton operates at the critical nexus between traditional and nontraditional threats across all domains: land, sea, space, air, and cyberspace. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. armed forces. Each day, our employees do the can’t be done by solving the most daunting challenges facing our customers. Visit peraton.com to learn how we’re keeping people around the world safe and secure. Responsibilities We are seeking an Artificial Intelligence (AI) Solutions Architect as a senior technical authority on the CMS Fraud Prevention Services (FPS) team, owning the integration architecture that allows three external agentic AI vendors be onboarded into vendor-isolated enclaves inside the FPS ATO boundary. This role will develop AI solutions using Peraton tools to detect fraud, waste, and abuse. Responsibilitie includes the following: Design the integration architecture for onboarding third-party agentic AI tools into vendor-isolated DISM enclaves inside the FPS ATO boundary. Author a common data package specification (schema, sampling strategy, PHI/PII handling, refresh cadence, packaging) that every evaluated vendor consumes. Define the per-vendor integration pattern for data access, identity federation, audit-log routing, and tenant isolation. Provide deep, hands-on LLM and agentic-AI expertise (RAG, fine-tuning, tool-use/MCP, multi-agent orchestration, LLMOps) to internal Peraton teams and CMS technical stakeholders. Ensure every architectural design embeds security, quality, PHI/PII, and governance controls appropriate to the FPS environment. Qualifications Minimum of 8 years with BS/BA; Minimum of 6 years with MS/MA; Minimum of 3 years with PhD Deep hands-on expertise with LLM architectures and agentic AI systems: fine-tuning (LoRA/PEFT), RAG, prompt engineering, tool-use/MCP, multi-agent orchestration Ability to be highly independent and adaptive in a fast-changing environment. Has an “AI first” mentality and uses AI to accelerate productivity and software development. Demonstrated use of AI-driven coding and knowledge of best practices. Demonstrated experience designing integration architectures for third-party AI tools inside a customer's secure enclave (tenant isolation, identity federation, audit routing) Working experience with Snowflake and/or Databricks (Unity Catalog, MLflow, Delta Lake) plus strong SQL and Python. Experience deploying AI/ML workloads on AWS (VPC, IAM, KMS, S3, ECS/EKS, RDS, Bedrock or equivalent) Solid LLMOps/MLOps practice: versioning, evaluation harnesses, deployment automation, monitoring, governance. Familiarity with PHI/PII handling and access-controlled data storage. Strong written and verbal communication; able to present architectures to CMS technical and non-technical stakeholders. US citizenship; ability to obtain and maintain a Public Trust clearance. Preferred Qualifications: Databricks E2 experience: Unity Catalog, Feature Store, MLflow registry, REST API integration. Experience with agentic frameworks such as Strands Agents, LangGraph, LlamaIndex, or CrewAI. Prior CMS or federal health environment experience (FPS, IDR, One PI). Knowledge of Medicare/Medicaid claims, NCD policy, and FWA/program-integrity use cases. Experience with Terraform/IaC, Argo CD, Helm for deploying platform components into AWS/EKS. Experience with vector databases, hybrid retrieval, graph retrieval, or long-context optimization. Confluence/JIRA in a SAFe Agile environment. Target Salary Range $146,000 - $234,000. This represents the typical salary range for this position. Salary is determined by various factors, including but not limited to, the scope and responsibilities of the position, the individual’s experience, education, knowledge, skills, and competencies, as well as geographic location and business and contract considerations. Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Benefits Statement Peraton offers eligible employees a variety of benefits including medical, dental, vision, life, health savings account, short/long term disability, EAP, parental leave, 401(k), paid time off (PTO) for vacation, and company paid holidays. A full listing of available benefits can be viewed at https://www.careers.peraton.com/benefits. Application Statements The application period for the job is estimated to be 30 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. By applying to this job, you are expressing interest in the role and the Company. During the review of your application, you may be required to participate in an on-camera interview, as well as participate in a process to verify your identity. Use of artificial intelligence (AI) tools of any kind during Peraton interviews is strictly prohibited unless the candidate has obtained prior written authorization. All interview responses must be the candidate’s own.
+
+---
+
+## 8. [MAYBE] Together AI | GTM Data Analytics Engineer 
 - Link: https://job-boards.greenhouse.io/togetherai/jobs/5309022007
 - Location: San Francisco
 - Posted: Nov 29 19:49 ET
@@ -57,7 +184,37 @@ About The Role We are seeking a highly analytical and detail-oriented Data Analy
 
 ---
 
-## 4. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
+## 9. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
+- Link: https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
+- Location: Detroit, MI, United States US
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 14 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, healthcare, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Department Preferences 3–5 years of healthcare experience 1–2 years of experience creating and distributing reports Demonstrated ability to interpret data and recommend an appropriate course of action 1–2 years of experience with Risk Adjustment programs Responsible for identifying, collecting, analyzing, and maintaining data to evaluate issues that affect profitability, growth, and productivity of corporate initiatives. Coordinate projects for senior management. Develop, design, and administer methods and procedures to assess operational effectiveness of organization. Identify, analyze, and monitor issues/trends that affect profitability, growth and productivity to assist in developing long term goals and strategic objectives. Maintain knowledge of field's concepts, practices, and procedures. Coordinate, direct and monitor assigned projects and ensure an efficient and qualitative operation through effective planning, controlling and organizing. Communicate findings to management via reports and presentation materials. Recommend and implement financial and non-financial strategic solutions to ensure corporate goals are achieved. Provide expertise and guidance to other employees as required. Knowledge and experience in data collection, designing, analysis and report development. Prepare reports and presentation materials for Performance Office and senior management meetings. Prepare, coordinate, and facilitate meetings with key stakeholders throughout the planning cycle. QUALIFICATIONS Bachelor’s Degree required. Four (4) or more years of experience in a related field required. Two (2) years of BCBSM work experience to ensure full knowledge of business systems required. Project Management experience preferred. Knowledge of competitors, techniques and methodologies required in related field. Knowledge and use of existing software packages (PowerPoint, Excel, Microsoft Word). Strong analytical, communication, organizational and creative problem-solving skills. Ability to work independently within a team environment. Ability to effectively interface and communicate with employees at all levels. Understand and apply basic financial analysis and modeling. Ability to gather and analyze data and create visualizations. Knowledge of key business metrics (i.e. financial results, membership, HMO market, etc.) Ability to create engaging presentations - Ability to communicate and maintain effective relationships across the enterprise. Ability to adapt quickly to changes in business needs and priorities All qualified applicants will receive consideration for employment without regard to, among other grounds, race, color, religion, sex, national origin, sexual orientation, age, gender identity, protected veteran status or status as an individual with a disability. Candidates are hired on an "at will" basis. Nothing herein is intended to create a contract.
+
+---
+
+## 10. [MAYBE] The Home Depot | Software Engineer II | ML & AI
+- Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971
+- Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
+- Posted: Nov 29 (board gives the date only)
+- Scanner fit: ~59 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 27 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, gcp, llm, machine learning, python, pytorch, scikit, sql, tensorflow, git, pipeline | Lacks: azure, java, scala  | Note: title says Senior/II: asks 1 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+With a career at The Home Depot, you can be yourself and also be part of something bigger. Position Purpose: The Software Engineer II is responsible for independently developing and assisting in the design of a product that our customers and associates love. As a Software Engineer II, you will be part of a dynamic team with engineers of all experience levels who help each other build and grow technical and leadership skills while creating, deploying, and supporting production applications. In addition, Software Engineer IIs may be involved in configuration, security, resilience, performance tuning and production monitoring. Key Responsibilities: 60% Delivery and Execution - Collaborates and pairs with other product team members (UX, engineering, and product management) to create secure, reliable, scalable software solutions; Documents, reviews and ensures that all quality and change control standards are met; Works with Product Team to ensure user stories that are developer-ready, easy to understand, and testable; Writes custom code or scripts to automate infrastructure, monitoring services, and test cases; Writes custom code or scripts to do destructive testing to ensure adequate resiliency in production; Program configuration/modification and setup activities on large projects using HD approved methodology; Configures commercial off the shelf solutions to align with evolving business needs Creates meaningful dashboards, logging, alerting, and responses to ensure that issues are captured and addressed proactively 20% Learning - Actively seeks ways to grow and be challenged using both formal and informal development channels; Learns through successful and failed experiment when tackling new problems 20% Plans and Aligns - Collaborates with other team members in agile processes; Assists in creating new and better ways for the team to be successful; Relates openly and comfortably with diverse groups of people; Builds partnerships and works collaboratively with others to meet shared objectives Direct Manager/Direct Reports: This position typically repots to Software Engineer Manager or Sr. Manager This position has 0 Direct Reports Travel Requirements: No travel required. Physical Requirements: Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions there may be a need to move or lift light articles. Working Conditions: Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable. Minimum Qualifications: Must be eighteen years of age or older. Must be legally permitted to work in the United States. Preferred Qualifications: 1–3 years of relevant software development or engineering experience. Experience programming in Python and at least one object-oriented programming language (Java preferred). Experience developing, integrating, or supporting AI/ML solutions , including machine learning models, generative AI applications, LLMs, or AI-powered services. Experience using AI development frameworks and tools such as PyTorch, TensorFlow, Scikit-learn, LangChain, OpenAI/Azure AI services , or similar technologies. Experience writing and optimizing SQL queries against relational databases. Experience with relational and NoSQL database technologies . Experience with source code management and version control systems (Git preferred). Experience with front-end technologies such as HTML, CSS, JavaScript, and TypeScript frameworks . Experience with cloud computing platforms and cloud-native application development (Azure, AWS, or GCP). Experience with CI/CD pipelines , DevOps practices, and automated deployment tools. Experience building and supporting microservice-based architectures and APIs. Experience with modern debugging, monitoring, and root cause analysis techniques. Exposure to AI model evaluation, prompt engineering, model tuning, or MLOps practices . Exposure to security frameworks for user and service authentication and authorization. Experience creating and executing unit, functional, integration, performance, and automated tests . Understanding of software engineering best practices, including code reviews, testing, documentation, and agile development methodologies. Minimum Education: The knowledge, skills and abilities typically acquired through the completion of a bachelor's degree program or equivalent degree in a field of study related to the job. Preferred Education: No additional education Minimum Years of Work Experience: 2 Preferred Years of Work Experience: No additional years of experience Minimum Leadership Experience: None Preferred Leadership Experience: None Certifications: None Competencies: Global Perspective Manages Ambiguity Nimble Learning Self-Development Collaborates Cultivates Innovation Situational Adaptability Communicates Effectively Drives Results Interpersonal Savvy For California, Colorado, Connecticut, Rhode Island, Nevada, New York City, Ithaca (NY), Westchester County (NY), and Washington residents: The pay range for this position is between $90,000.00 - $170,000.00
+
+---
+
+## 11. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
 - Link: https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603
 - Location: Orange County - North ; Orange County - North (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -72,7 +229,7 @@ City Irvine State California Job Location Irvine Regional Office (Derian) Positi
 
 ---
 
-## 5. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
+## 12. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
 - Link: https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job
 - Location: Boston, MA, US
 - Posted: new since the previous sweep (board shows no date)

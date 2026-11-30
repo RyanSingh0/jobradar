@@ -1,36 +1,51 @@
-# Sweep 2026-11-30 09:07 ET: 4637 boards, 30 new matches, 3 kept, 160 board errors, 174s
+# Sweep 2026-11-30 10:07 ET: 4637 boards, 44 new matches, 7 kept, 162 board errors, 251s
 
 Alert inbox: no new relevant alert postings
-- [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | fit~55 | https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job | title says Senior/II: asks 3 years
-- [MAYBE] Liberty Mutual | Analyst I, Data Science | fit~50 | https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
-- [MAYBE] University of Miami | Research Associate I | fit~50 | https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
-- [LOW] Globus Medical | Financial Analyst | fit~65 | https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Pennsylvania---Collegeville/Financial-Analyst_JR108367
-- [LOW] Lambda | Senior Cost Analyst | fit~55 | https://jobs.ashbyhq.com/Lambda/d7ddaaf7-ec33-4fb0-ad7f-a165f7a9496d | senior title below the bar
-- [LOW] University of Miami | Financial Analyst 2 | fit~55 | https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Financial-Analyst-2_R100103603 | senior title below the bar
-- [LOW] Acadia Healthcare | BCBA (Board Certified Behavior Analyst) Part-Time/PRN | fit~40 | https://facilityjobs-acadiahealthcare.icims.com/jobs/117987/bcba-%28board-certified-behavior-analyst%29-part-time-prn/job
-- [LOW] O'Reilly Auto Parts | Replenishment Analyst | fit~25 | https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Headquarters/Replenishment-Analyst_R211461
-- [LOW] M&T Bank | Full Stack Senior Software Engineer - .Net/Azure/ AI | fit~20 | https://mtb.wd5.myworkdayjobs.com/MTB/job/Wilmington-DE/Full-Stack-Senior-Software-Engineer---Net-Azure--AI_R92121 | senior title below the bar
-- [LOW] Clorox | Production Associate - (12 Hour rotational shift) | fit~0 | https://clorox.wd1.myworkdayjobs.com/Clorox/job/Belle-MO---USA/Production-Associate----12-Hour-rotational-shift-_JR24117
-- [SKIP] AVIAN | Senior Program/Financial Analyst | fit~- | https://careers-avian.icims.com/jobs/2808/senior-program-financial-analyst/job | eligibility: "Must be able to obtain and maintain a Department of Defense security clearance."
-- [SKIP] Cayuse Holdings | Religious Freedom Analyst, Senior | fit~- | https://careers-cayuseholdings.icims.com/jobs/5114/religious-freedom-analyst%2c-senior/job | eligibility: "Must have an active Secret clearance."
-- [SKIP] Cayuse Holdings | Religious Freedom Analyst, Junior | fit~- | https://careers-cayuseholdings.icims.com/jobs/5115/religious-freedom-analyst%2c-junior/job | eligibility: "Must have an active Secret clearance."
-- [SKIP] General Dynamics | Supplier Quality Control Analyst (Salem, OH) | fit~- | https://careers-gdeb.icims.com/jobs/21392/supplier-quality-control-analyst-%28salem%2c-oh%29/job | asks 5+ years
-- [SKIP] Peraton | All-Source Intelligence Analyst | fit~- | https://careers-peraton.icims.com/jobs/170099/all-source-intelligence-analyst/job | eligibility: "...ssionIntel Qualifications Required Qualifications Current TS/SCI clearance with polygraph; Bachelor’s de..."
-- [SKIP] Southern Star Central Gas Pipeline | Analyst, Systems (GIS) | fit~- | https://careers-sscgp.icims.com/jobs/3114/analyst%2c-systems-%28gis%29/job | asks 6+ years
-- [SKIP] Mayo Clinic | IT Support Analyst | fit~- | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396483 | eligibility: "This vacancy is not eligible for sponsorship/ we will not sponsor or transfer visas for this position."
-- [SKIP] Navy Federal | Senior Data Engineer | fit~- | https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34266 | eligibility: "Navy Federal Credit Union currently does not provide sponsorship for this role."
-- [SKIP] WTW | Senior Analyst - Health and Benefits Consulting | fit~- | https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202604189 | eligibility: "Note that visa employment-based non-immigrant visa sponsorship and/or assistance is not offered for this specific job opportunity."
-- [SKIP] Smiths Detection Group | Senior Business Analyst (Finance) | fit~- | https://jobs.smartrecruiters.com/SmithsGroup2/744000164309001 | asks 5+ years
-- [SKIP] AAA Club Alliance | AI/ML Engineer - Remote | fit~- | https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/Arizona---Home-Teleworkers/AI-ML-Engineer---Remote_R8078 | eligibility: "CSAA does not provide visa sponsorship for this role."
-- [SKIP] Azenta | Cash Applications Analyst | fit~- | https://azenta.wd1.myworkdayjobs.com/AzentaJobs/job/US---South-Plainfield-NJ/Cash-Applications-Analyst_R20260815 | eligibility: "· Visa sponsorship will not be provided for this position."
-- [SKIP] Huntington Bancshares | Technology Delivery Analyst (Elevate) | fit~- | https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077456 | eligibility: "Huntington will not sponsor applicants for this position for immigration benefits, including but not limited to assisting with obtaining work permission for F-1 students, H-1B professionals, O-1 workers, TN workers, E-3 "
-- [SKIP] Jabil | Traffic Analyst I/ Консультант з транспортно-експедиційних питань | fit~- | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Uzhhorod/Traffic-Analyst-I------_J2473935-1 | outside US (Ukraine)
-- [SKIP] MUFG | Global Markets Risk and Controls Associate, AI & Automation | fit~- | https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/New-York-NY/Global-Markets-Risk-and-Controls-Associate--AI---Automation_10080284-WD-1 | asks 5+ years
-- [SKIP] PricewaterhouseCoopers (PwC) | Associate - Cloud & Digital Transformation | fit~- | https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Moka/Associate---Business-Solutions_774246WD | outside US (Mauritius)
-- [SKIP] Radiance Technologies | C4ISR Analyst | fit~- | https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/C4ISR-Analyst_HR102601-1 | eligibility: "...gs Experience writing analytic reports Active Top-Secret Clearance with SCI eligibility Desired ..."
-- [SKIP] State Street | Financial Crimes Risk Management (FCRM) Transaction Monitoring Analyst - Officer | fit~- | https://statestreet.wd1.myworkdayjobs.com/Global/job/Gdansk-Poland/Financial-Crimes-Risk-Management--FCRM--Transaction-Monitoring-Analyst---Officer_R-801700 | asks 5+ years
-- [SKIP] The Hartford | Sr. Analyst Model Risk & AI, Model Governance | fit~- | https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Sr-Analyst-Model-Risk---AI--Data-Science-and-Actuarial-Model-Validation_R2627883-1 | asks 5+ years
-- [SKIP] University of Rochester | Sr Financial Analyst | fit~- | https://rochester.wd5.myworkdayjobs.com/UR_Staff/job/175-Corporate-Woods/Sr-Financial-Analyst_R276636 | asks 5+ years
+Internships this sweep: 2 new, 0 student-only (SKIP), 2 kept as HOT or MAYBE.
+- [MAYBE] O'Reilly Auto Parts | Customer Market Research Analyst | fit~68 | https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Remote-Arizona/Customer-Market-Research-Analyst_R211985 | no H-1B filings found for this employer
+- [MAYBE] S&T Bank | Intern- Analytics- Commercial Banking | fit~60 | https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801 | no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- [MAYBE] S&T Bank | Intern- Analytics- Consumer Banking | fit~60 | https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802 | no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- [MAYBE] The Home Depot | Software Engineer II | ML & AI | fit~59 | https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971 | title says Senior/II: asks 1 years
+- [MAYBE] Laminar | Data Scientist - Technical Customer Success Team | fit~50 | https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7 | no H-1B filings found for this employer
+- [MAYBE] Peraton | Artificial Intelligence & Machine Learning | fit~48 | https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job | no H-1B filings found for this employer
+- [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst | fit~40 | https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
+- [LOW] Ally Bank | Analytical Tool Validation Analyst II | fit~76 | https://ally.wd1.myworkdayjobs.com/ALLY/job/Charlotte-NC/Analytical-Tool-Validation-Analyst-II_R2601082 | senior title below the bar
+- [LOW] CareSource | Integrated Care Strategic Partnerships Analyst-(Will Cover OH, MI, AR, NV) | fit~62 | https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/Integrated-Care-Strategic-Partnerships-Analyst--Will-Cover-OH--MI--AR--NV-_R14666
+- [LOW] Protiviti | Americas Delivery Center Finance and Accounting Experienced Analyst | fit~62 | https://roberthalf.wd1.myworkdayjobs.com/ProtivitiNA/job/CINCINNATI/Americas-Delivery-Center-Finance-and-Accounting-Analyst_JR-260752
+- [LOW] Mars | FP&A Analyst | fit~61 | https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/FP-A-Analyst_R173426-2
+- [LOW] Hancock Whitney | Senior Credit Analyst | fit~60 | https://hancockwhitney.wd5.myworkdayjobs.com/Careers/job/Franklin---Franklin-TN/Senior-Credit-Analyst_R018079 | senior title below the bar
+- [LOW] CVS Health | SIU Medical & Behavioral Health Coding Analyst | fit~57 | https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Work-from-hom/SIU-Medical---Behavioral-Health-Coding-Analyst_R1111489
+- [LOW] AXQ Capital | Senior Quantitative Developer | fit~50 | https://job-boards.greenhouse.io/axq/jobs/6264100004 | senior title below the bar
+- [LOW] BlackRock | Associate, Private Credit Fund Controller/ Financial Reporting, PFS | fit~50 | https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Private-Credit-PEP-Quality-Control-Financial-Reporting--PFS_R265412
+- [LOW] FanDuel | Senior Data Engineer | fit~49 | https://www.fanduel.careers/open-positions?gh_jid=8346939 | senior title below the bar
+- [LOW] AmTrust Financial | Strategic Consultant, AI & Operations Transformation | fit~47 | https://careers-amtrustgroup.icims.com/jobs/20601/strategic-consultant%2c-ai-%26-operations-transformation/job
+- [LOW] Advantage Solutions | Sr Category Analyst, Own Brands | fit~45 | https://uscareers2-asm.icims.com/jobs/445493/sr-category-analyst%2c-own-brands/job | senior title below the bar
+- [LOW] CVS Health | Analyst, Case Management | fit~45 | https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Field-Illinois/Analyst--Case-Management_R1077157
+- [LOW] Nationwide Children's Hospital | Sr. Research Associate-RI Gene Therapy Rashnonejad | fit~45 | https://nationwidechildrens.wd5.myworkdayjobs.com/NCHCareers/job/Main-Campus-Columbus-OH/Sr-Research-Associate-RI-Gene-Therapy-Rashnonejad_R-29111-1 | senior title below the bar
+- [LOW] Republic Airways | Financial Analyst, Senior | fit~45 | https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Indianapolis-IN/Financial-Analyst--Senior_JR-008044 | senior title below the bar
+- [LOW] M&T Bank | Financial Institutions Senior Analyst | fit~40 | https://mtb.wd5.myworkdayjobs.com/MTB/job/Boston-MA/Financial-Institutions-Senior-Analyst_R92366 | senior title below the bar
+- [LOW] Abbott | Spécialiste Transformation des Parcours de Soins Urgences- APOC- Rungis H/F | fit~33 | https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France--Rungis--Miami-Building/Spcialiste-Transformation-des-Parcours-de-Soins-Urgences--APOC--Rungis-H-F_31168650
+- [LOW] Waystar | Technical Support Analyst | fit~31 | https://waystar.wd1.myworkdayjobs.com/Waystar/job/Duluth-GA/Technical-Support-Analyst_R3442
+- [LOW] Edwards Lifesciences | Analyst, Commercial Contracting and Pricing | fit~20 | https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California---Irvine---Hybrid/Analyst--Commercial-Contracting-and-Pricing_Req-52442
+- [SKIP] Mirage | Software Engineer, AI Developer Platform  | fit~- | https://jobs.ashbyhq.com/mirage/a540a037-4306-45de-b2be-968df8ca6b8d | asks 5+ years
+- [SKIP] Liberty Mutual | Consultant, Advanced Analytics | fit~- | https://careers-libertymutual.icims.com/jobs/265554/consultant%2c-advanced-analytics/job | asks 4+ years
+- [SKIP] Mackenzie Investments | Analyst, Finance (6 Month Contract) | fit~- | https://careersen-mackenzieinvestments.icims.com/jobs/6447/analyst%2c-finance--%286-month-contract%29/job | eligibility: "We encourage applications from all qualified candidates that represent the diversity present across Canada – including racialized persons, women, Indigenous persons, persons with disabilities, 2SLGBTQIA+ community, gende"
+- [SKIP] Odyssey Systems | Senior Acquisition Support Analyst | fit~- | https://careers-odysseyconsult.icims.com/jobs/9812/senior-acquisition-support-analyst/job | eligibility: "Qualifications Minimum Required Qualifications Citizenship: Must be a US citizen Clearance: Secret Education and experience: Masters degree in related field and 12 years of related experience, 5 years of which must be in"
+- [SKIP] Peraton | Medical Review Analyst – Medicaid | fit~- | https://careers-peraton.icims.com/jobs/177772/medical-review-analyst-%e2%80%93-medicaid/job | eligibility: "citizenship required Desirable Qualifications: Experience in reviewing claims for technical requirements, performing medical review, and/or developing fraud cases Have a CPC (Certified Professional Coder) certificate."
+- [SKIP] The Tatitlek Corporation | Geospatial Analyst | fit~- | https://careers-tatitlek.icims.com/jobs/2963/geospatial-analyst/job | eligibility: "Citizenship is required."
+- [SKIP] Abbott | Instrumentation/Automation Service Engineer I | fit~- | https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Phoenix--445-North-5th-St/Instrumentation-Automation-Service-Engineer-I_31168482-1 | eligibility: "Authorization to work in the United States without sponsorship."
+- [SKIP] Amentum | Liquid Propulsion Systems Analyst - SLS/HLS | fit~- | https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Liquid-Propulsion-Systems-Analyst---SLS-HLS_R0176410 | eligibility: "Citizenship is required."
+- [SKIP] CACI | AI/ML SME | fit~- | https://caci.wd1.myworkdayjobs.com/external/job/Aberdeen-Proving-Ground-MD-US/AI-ML-Software-Development_333880-1 | eligibility: "Job Title: AI/ML SME Job Category: Information Technology Time Type: Full time Minimum Clearance Required to Start: Secret Employee Type: Regular Percentage of Travel Required: Up to 10% Type of Travel: Local * * * CACI "
+- [SKIP] Cigna Group | AI Product Builder | fit~- | https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Minnesota-Work-at-Home/AI-Product-Builder_26014485-1 | asks 8+ years
+- [SKIP] ConocoPhillips | F&PA Analyst | fit~- | https://conocophillips.wd1.myworkdayjobs.com/External/job/Doha-Qatar/F-PA-Analyst_REQ-006797 | outside US (Qatar)
+- [SKIP] Dentsu | Data & Analytics Strategy Consultant | fit~- | https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Rotterdam/Data---Technology-Consultant_R1132419 | outside US (Netherlands)
+- [SKIP] Fifth Third Bank | Senior Process Optimization Analyst | fit~- | https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Senior-Process-Optimization-Analyst_R75568 | asks 5+ years
+- [SKIP] Guidehouse | Cleared Financial Data Analyst | fit~- | https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Cleared-Financial-Data-Analyst_46678 | eligibility: "Job Family : Data Science Consulting Travel Required : Up to 10% Clearance Required : Active Secret What You Will Do : Our consultants on the Defense & Security AI & Data team help clients maximize the value of their dat"
+- [SKIP] Huntington Bancshares | Technology Delivery Analyst (Elevate) | fit~- | https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077462 | eligibility: "Huntington will not sponsor applicants for this position for immigration benefits, including but not limited to assisting with obtaining work permission for F-1 students, H-1B professionals, O-1 workers, TN workers, E-3 "
+- [SKIP] M&T Bank | Commercial Credit Analyst, CRE | fit~- | https://mtb.wd5.myworkdayjobs.com/MTB/job/Paramus-NJ/Commercial-Credit-Analyst--CRE_R92334 | asks 5+ years
+- [SKIP] Texas Capital Bank | Consumer Banking Analyst | fit~- | https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Dallas-TX/Consumer-Banking-Analyst_JR106443 | asks 5+ years
+- [SKIP] Thales | LLM ENGINEER — CONFIRMÉ | fit~- | https://thales.wd3.myworkdayjobs.com/Careers/job/Vlizy-Villacoublay/LLM-ENGINEER---CONFIRM_R0349152-1 | outside US (France)
+- [SKIP] Wells Fargo | Senior Mortgage Loan Trading Analytics Consultant | fit~- | https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/SAINT-LOUIS-MO/Senior-Mortgage-Loan-Trading-Analytics-Consultant_R-586305 | eligibility: "Experience using Power BI, Tableau, or similar data visualization and reporting tools Ability to exercise independent judgment, investigate complex business problems, and develop data-driven solutions Demonstrated abilit"
 
 ## Board errors
 - 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
@@ -64,6 +79,7 @@ Alert inbox: no new relevant alert postings
 - C Spire (workday:cspire-telapex.wd12:external-careers): HTTPError HTTP Error 422: Unprocessable Entity
 - CALSTART (lever:calstart:): HTTPError HTTP Error 404: Not Found
 - CFA Institute (workday:osv-cfainstitute.wd5:Careers): HTTPError HTTP Error 422: Unprocessable Entity
+- CSAA Insurance Group (workday:aaaie.wd1:CSAACareers2): HTTPError HTTP Error 500: Internal Server Error
 - CTI (greenhouse:cti:): HTTPError HTTP Error 404: Not Found
 - Capital Rx (greenhouse:capitalrx:): HTTPError HTTP Error 404: Not Found
 - Castleton Commodities International (workday:osv-cci.wd1:CCICareers): HTTPError HTTP Error 422: Unprocessable Entity
@@ -81,6 +97,7 @@ Alert inbox: no new relevant alert postings
 - Egra (ashby:egra:): HTTPError HTTP Error 404: Not Found
 - Elevation Capital (rippling:elevationcapital:): HTTPError HTTP Error 404: Not Found
 - Energy Vault (lever:energyvault:): HTTPError HTTP Error 404: Not Found
+- Entegris (workday:entegris.wd1:entegriscareers): HTTPError HTTP Error 500: Internal Server Error
 - Enterprise Bank & Trust (workday:osv-enterprise.wd1:EnterpriseBankTrust_Jobs): HTTPError HTTP Error 422: Unprocessable Entity
 - Environmental Defense Fund (workday:osv-edf.wd5:Confidential): HTTPError HTTP Error 422: Unprocessable Entity
 - EvenUp (ashby:evenup:): HTTPError HTTP Error 404: Not Found
