@@ -12,40 +12,44 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 6 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
 | 7 | MEMIC | Business Intelligence Analyst | 67 | none found (check myvisajobs) | Dec 01 14:12 ET |
 | 8 | Agiliti | Data Scientist | 67 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 9 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 10 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 11 | Blue Sky Innovators | Enterprise Data Scientist  | 61 | none found (check myvisajobs) | Dec 01 13:58 ET |
-| 12 | Live Oak Bank | Fraud Analyst | 57 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 13 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 14 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 15 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 16 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 17 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 18 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 19 | DoorDash | Operations Research Scientist | 50 | 200 in data/analytics/finance occupations | Dec 01 14:42 ET |
-| 20 | Ancestry | Data Engineer | 47 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 21 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 22 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 23 | Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern | 45 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 24 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 25 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
-| 26 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 27 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 28 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 29 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 30 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 31 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 32 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 33 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 34 | Yale University | Research Assistant 2 HSS | 57 | cap-exempt employer | Dec 01 (board gives the date only) |
-| 35 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 36 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 37 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 38 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 39 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 40 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 41 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 42 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 9 | AbbVie | Workforce Management Analyst | 67 | 96 in data/analytics/finance occupations | Dec 01 15:37 ET |
+| 10 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
+| 11 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 12 | Blue Sky Innovators | Enterprise Data Scientist  | 61 | none found (check myvisajobs) | Dec 01 13:58 ET |
+| 13 | Denver Health | Trauma Data Analyst (Must Live in Colorado) | 60 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 14 | Live Oak Bank | Fraud Analyst | 57 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 15 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 16 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 17 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 18 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 19 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 20 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 21 | DoorDash | Operations Research Scientist | 50 | 200 in data/analytics/finance occupations | Dec 01 14:42 ET |
+| 22 | Ancestry | Data Engineer | 47 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 23 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 24 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 25 | Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern | 45 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 26 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 27 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 28 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 29 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 30 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 31 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 32 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 33 | The Trade Desk | Senior Applied Scientist, Measurement | 69 | 18 in data/analytics/finance occupations | Dec 01 15:22 ET |
+| 34 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 35 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 36 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 37 | Yale University | Research Assistant 2 HSS | 57 | cap-exempt employer | Dec 01 (board gives the date only) |
+| 38 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 39 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 40 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 41 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 42 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 43 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 44 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 45 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 46 | Match Group | Data Scientist II, Marketing Analytics | 55 | 2 in data/analytics/finance occupations | Nov 30 20:19 ET |
 
 ---
 
@@ -169,7 +173,22 @@ POSITION SUMMARY The Data Scientist at Agiliti Health contributes to the integra
 
 ---
 
-## 9. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
+## 9. [MAYBE] AbbVie | Workforce Management Analyst
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017168106
+- Location: Austin TX us
+- Posted: Dec 01 15:37 ET
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, excel, forecast, sql, statistic, kpi, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Workforce Management Analyst role is integral to our success. You’ll use your deep experience to manage multiple markets and call-type groups that will help advise an ever-changing operational model. As a member of the team, you will partner closely with leadership to establish our process for short-term forecasting and drive scheduling for our world-class customer experience team. Learn the latest in emerging WFM tools and software, as AbbVie continues to build its Workforce Management capabilities at scale. Own long, mid, and short-term planning cycles - from forecasting, scheduling to real-time management. Provide enhancements to the existing locked forecast process Ensure data integrity within telephony, IVR, WFM, and CRM tools by reporting data, routing issues, and other technical issues. Track and normalize volume Assist with the daily WFM responsibilities to include daily staff requirements, vacation/holiday schedules, and PTO bidding for the Customer Service department Utilize data analytics to track and analyze performance of individuals, teams, and overall workforce. Monitor key metrics such as productivity, schedule adherence, and customer abandonment rate. Partner closely with multiple cross-functional teams including BPO strategic sourcing to understand capacity, headcount, location strategy, ops performance, volumes, arrival patterns, handling times, budget allocation vs. spend Ad-hoc reporting request, KPI build-out, attendance capturing, and dashboard creation to convert raw data into actionable insights. Statistical data modeling and testing to build out accurate forecast volumes and productivity assumptions across all channels and lines of businesses using historical data, trends, seasonality, and events. Quickly identify and explain fluctuations in volume, AHT, and other assumptions to adjust resources accordingly Maintain forecasts and capacity plans at various levels, including volume, AHT, workload, shrinkage, and other staffing KPIs Ensure optimization of forecast accuracy at all levels through reporting and analysis of deviations Work with our internal and external partners, ensuring our support center operates in the most efficient manner possible Partner with operational leadership to shepherd and drive new innovative, successful metrics 2+ years of experience in workforce planning/management MS Excel skills and experience in working with the following Microsoft Suite and Reporting Platforms: VBA, MS Excel, MS Access, SQL, and/or MS Access skills required Experience with forecasting volume and schedule generation Experience gathering unstructured data to produce insights and reporting using Excel Problem-solving and analytical experience Experience communicating to various levels within an organization Excellent time management track record PREFERRED QUALIFICATIONS BA or BS degree in business or a related field is preferred Experience with Nice inContact Capacity Planning/forecasting experience is strongly desired Contact Center workforce management experience in a scaling environment preferred Basic/Working knowledge of Six Sigma tools and Lean techniques preferred Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our short-term incentive programs. ​ Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law. AbbVie
+
+---
+
+## 10. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
 - Link: https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e
 - Location: SF Bay Area United States
 - Posted: Dec 01 03:00 ET
@@ -210,7 +229,7 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 10. [MAYBE] Bertelsmann | Data Analyst
+## 11. [MAYBE] Bertelsmann | Data Analyst
 - Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
 - Location: Pleasant-Prairie Wisconsin (WI) us
 - Posted: Dec 01 09:25 ET
@@ -225,7 +244,7 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 11. [MAYBE] Blue Sky Innovators | Enterprise Data Scientist 
+## 12. [MAYBE] Blue Sky Innovators | Enterprise Data Scientist 
 - Link: https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497991008
 - Location: Chantilly, VA
 - Posted: Dec 01 13:58 ET
@@ -240,7 +259,22 @@ Blue Sky Innovators is seeking an Enterprise Data Scientist to join our team in 
 
 ---
 
-## 12. [MAYBE] Live Oak Bank | Fraud Analyst
+## 13. [MAYBE] Denver Health | Trauma Data Analyst (Must Live in Colorado)
+- Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Davis-Pavilion-North---Pavilion-D/Trauma-Data-Analyst--Must-Live-in-Colorado-_R19789-1
+- Location: Davis Pavilion North - Pavilion D ; Davis Pavilion North - Pavilion D (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, statistic, data quality, healthcare, reporting, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We are recruiting for a mission-driven Trauma Data Analyst (Must Live in Colorado) to join our team! We're with you for life’s journey. At Denver Health, purpose isn’t just something we believe in—it’s something we live every day, for life’s journey. Our Values Respect | Belonging | Accountability | Transparency Department Trauma Service Job Summary The Trauma Data Specialist serves as an advanced technical resource for the Trauma Program, supporting the accuracy, completeness, integrity, and regulatory compliance of the trauma registry database. This position performs complex trauma registry abstraction, coding, validation, analysis, and reporting while providing technical guidance and education to trauma registry personnel. The Trauma Data Specialist supports the development and implementation of standardized registry workflows, data quality initiatives, and technical process improvements to promote consistent, accurate, and timely trauma data management. The position collaborates with Trauma Program leadership, Trauma Registrars, Performance Improvement personnel, research staff, and information technology partners to support regulatory reporting, trauma verification and designation requirements, performance improvement, research, and operational decision-making. The Trauma Data Specialist functions as a technical lead and subject-matter expert without formal supervisory responsibility. What You Will Do 1. Trauma Registry Data Management • Performs complex medical record abstraction, injury coding, data entry, and validation in accordance with established trauma registry standards. • Serves as a technical resource for registry personnel regarding data definitions, abstraction practices, coding guidelines, and complex registry questions. • Supports the accuracy, completeness, and timely maintenance of trauma registry records. 2. Data Quality and Regulatory Compliance • Coordinates registry quality assurance activities, including data audits, inter-rater reliability assessments, and identification of recurring data discrepancies. • Prepares, validates, and supports submission of trauma registry data to applicable state and national databases. • Supports compliance with American College of Surgeons (ACS) verification, state trauma designation, and Trauma Quality Improvement Program (TQIP) reporting requirements. 3. Data Analysis and Reporting • Compiles, analyzes, and generates trauma registry reports to support performance improvement, research, regulatory compliance, and operational needs. • Identifies data trends, develops statistical reports, and supports TQIP benchmarking and quality improvement initiatives. • Collaborates with Trauma Program leadership and other departments to address data requests and reporting needs. 4. Technical Education and Process Improvement • Provides technical guidance, orientation, and education to registry personnel regarding abstraction, coding, validation, and reporting practices. • Identifies opportunities to improve registry workflows, data accuracy, and operational efficiency. • Collaborates with information technology personnel, registry vendors, and other stakeholders to support system improvements, troubleshooting, and data integration. Essential Functions : (35%) Confidently navigates an electronic health record for required data. Submits data to the appropriate State and National databases. (35%) Abstracts, analyzes, and codes detailed medical records for information as well as enters data into the trauma registry. Maintains accurate and concurrent trauma registry for the trauma program, including data validation. Communicates with research staff for requests and reporting requirements. (30%) Responsible for compiling statistics, preparing reports, generating reports on trauma populations, and performing data searches for trauma related research projects, finance, and trauma services. Education : Bachelor's degree in relevant field such as health information management, healthcare administration, nursing, health sciences, data analytics , or a related discipline required Work Experience : Three years of experience in trauma registry abstraction, data management, or closely related clinical registry work required - And - Three years of experience with the trauma registry or other equivalent type of registry required Licenses : Knowledge, Skills and Abilities : Demonstrates strong analytical skills Excellent interpersonal skills. Strong organizational skills and ability to manage multiple projects effectively and independently. Ability to demonstrate excellent work with minimal supervision. Ability to understand research needs, and prioritize tasks, requests, and assignments. Knowledge of medical terminology and an understanding of human anatomy and physiology. Experience with computer data entry, databases, and spreadsheets as well as other Microsoft Office products. Shift Days (United States of America) Work Type Regular Salary $76,200.00 - $114,300.00 / yr Benefits At Denver Health, we take care of the people who take care of our community. Our benefits are built to support your life, your family, and your future — with generous paid time off, fully paid parental leave, exceptional retirement contributions, comprehensive health coverage, and nationally recognized well-being programs. We invest in your growth through tuition assistance, career advancement pathways, and professional development — while also offering meaningful financial advantages through loan forgiveness eligibility and employer contributions. When you join Denver Health, you’re joining a mission-driven organization that invests in you. Here is a small list of our benefit programs: Paid time off starting at 28 days per year, inclusive of vacation, personal/sick, and 7 Holidays 100% paid parental leave up to 6 weeks Immediate eligibility for retirement plans with employer contribution up to 9.5% Generous medical, dental, vision plans in addition to employer paid disability and life insurance. Comprehensive well-being programs including on-site employee fitness center located on Denver Health main campus and nationally recognized RESTORE Center Free RTD EcoPass (public transportation) Childcare discount programs & exclusive perks on large brands, travel, and more Tuition reimbursement & assistance Education, coaching, and professional development opportunities through the Workforce Development Center (WFDC) that support internal career growth and advancement pathways Professional clinical advancement program & shared governance Public Service Loan Forgiveness (PSLF) eligible employer+ free student loan coaching and assistance navigating the PSLF program National Health Service Corps (NHCS) and Colorado Health Service Corps (CHSC) eligible employer About Denver Health Denver Health is an integrated, high-quality academic healthcare system considered a model for the nation that includes a Level I Trauma Center, a 555-bed acute care medical center, Denver’s 911 e [...]
+
+---
+
+## 14. [MAYBE] Live Oak Bank | Fraud Analyst
 - Link: https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak/job/Wilmington-NC/Fraud-Analyst_R-002728
 - Location: Wilmington, NC ; Wilmington, NC (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -255,7 +289,7 @@ About Us Live Oak Bank is a digital bank that serves small business owners acros
 
 ---
 
-## 13. [MAYBE] Dollar Tree | Finance Data Analyst
+## 15. [MAYBE] Dollar Tree | Finance Data Analyst
 - Link: https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Finance-Data-Analyst_R-354317-1
 - Location: VA-Chesapeake ; VA-Chesapeake (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -270,7 +304,7 @@ Finance Data Analyst ABOUT US Based in Chesapeake, VA, Dollar Tree, Inc. operate
 
 ---
 
-## 14. [MAYBE] CVS Health | Data Engineer
+## 16. [MAYBE] CVS Health | Data Engineer
 - Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1110584
 - Location: CT - Hartford ; CT - Hartford (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -285,7 +319,7 @@ We’re building a world of health around every individual — shaping a more co
 
 ---
 
-## 15. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 17. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -300,7 +334,7 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 16. [MAYBE] Visa | Product Analyst, Generative AI Platform
+## 18. [MAYBE] Visa | Product Analyst, Generative AI Platform
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -315,7 +349,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 17. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 19. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -330,7 +364,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 18. [MAYBE] Clemson University | Research Associate
+## 20. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -345,7 +379,7 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 19. [MAYBE] DoorDash | Operations Research Scientist
+## 21. [MAYBE] DoorDash | Operations Research Scientist
 - Link: https://job-boards.greenhouse.io/doordashusa/jobs/8430275
 - Location: Sunnyvale, CA
 - Posted: Dec 01 14:42 ET
@@ -360,7 +394,7 @@ About the Role Come help us build the world's most reliable on-demand logistics 
 
 ---
 
-## 20. [MAYBE] Ancestry | Data Engineer
+## 22. [MAYBE] Ancestry | Data Engineer
 - Link: https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Engineer_R003501
 - Location: Remote ; Remote (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -375,7 +409,7 @@ About Ancestry: When you join Ancestry, you join a human-centered company where 
 
 ---
 
-## 21. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 23. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -390,7 +424,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 22. [MAYBE] Waste Management | Data Science Intern
+## 24. [MAYBE] Waste Management | Data Science Intern
 - Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
 - Location: Franklin, TN, United States US
 - Posted: Dec 01 (board gives the date only)
@@ -405,7 +439,7 @@ I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree prog
 
 ---
 
-## 23. [MAYBE] Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern
+## 25. [MAYBE] Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern
 - Link: https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/SDS-Process-Improvement-Analytics---Documentation-Intern_REQ_84852-1
 - Location: Support Center - Akron, OH ; Support Center - Akron, OH (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -420,7 +454,7 @@ We have many opportunities available on our other career site pages. Click here 
 
 ---
 
-## 24. [MAYBE] TELUS | DB Data Analyst
+## 26. [MAYBE] TELUS | DB Data Analyst
 - Link: https://lifeworks.wd3.myworkdayjobs.com/External/job/Westwood-Massachusetts-USA/DB-Data-Analyst_R-23164
 - Location: Westwood, Massachusetts, USA ; Westwood, Massachusetts, USA (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -435,7 +469,7 @@ TELUS Health is empowering every person to live their healthiest life. Guided by
 
 ---
 
-## 25. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+## 27. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
 - Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - Location: Cambridge, MA Cambridge, MA US
 - Posted: Dec 01 10:13 ET
@@ -487,7 +521,7 @@ It is unlawful in Massachusetts to require or administer a lie detector test as 
 
 ---
 
-## 26. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 28. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -502,7 +536,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 27. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 29. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -517,7 +551,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 28. [MAYBE] Mars | Customer Marketing Analyst
+## 30. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -532,7 +566,7 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 29. [MAYBE] Moffitt Cancer Center | Research Associate I
+## 31. [MAYBE] Moffitt Cancer Center | Research Associate I
 - Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
 - Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -547,7 +581,7 @@ Working at Moffitt is both a career and a mission: to contribute to the preventi
 
 ---
 
-## 30. [MAYBE] Health Research | Assistant Research Scientist
+## 32. [MAYBE] Health Research | Assistant Research Scientist
 - Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002410
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -562,7 +596,22 @@ Applications to be submitted by December 08, 2026 Compensation Grade: P14 Compen
 
 ---
 
-## 31. [MAYBE] Brown University Health | Sr Research Assistant
+## 33. [MAYBE] The Trade Desk | Senior Applied Scientist, Measurement
+- Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5313499007
+- Location: New York
+- Posted: Dec 01 15:22 ET
+- Scanner fit: ~69 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 18 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: a/b test, aws, etl, machine learning, python, spark, statistic, deep learning, git, healthcare, pipeline, publication, research | Lacks: databricks  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile apps, news, and more.&nbsp; Advertising powers the content people love. By making it more transparent, effective, and responsible, we help support trusted journalism, quality entertainment, and creators worldwide. The world’s brands and agencies rely on us to reach their customers and grow their businesses responsibly. The scale of our platform brings unique technical challenges — from processing massive datasets in real time to building systems that operate reliably on a global scale. When you work here, your impact is worldwide. We welcome diverse perspectives, encourage curiosity, and build teams that learn from one another. If you’re driven to solve meaningful challenges, we’d love to meet you. Applied Scientists at TTD work closely with engineering throughout the lifecycle of the product, from ideation to production and monitoring. Our data scientists are end-to-end owners. You will participate actively in all aspects of designing, researching, building, and delivering data-focused products for our clients and traders.&nbsp; &nbsp; This particular role is responsible for research and application of state-of-art modeling techniques to solve measurement problems centered around Advertising Technology. This role will collect and explore data, research into methodologies, design experiments to validate model results, and implement research work in production. This role will be able to work across all methods of measurement in AdTech, but will have a particular focus on helping to move both internal and external clients towards more sophisticated measurement solutions that prove the causal impact of ads served by the TTD platform. The work of this role will help to build out and make causal lift more accessible and attainable on our platform.&nbsp; &nbsp; The main job directions include:&nbsp; Explore, evaluate and deploy models to solve the problem of “Are TTD ads driving incremental lift”&nbsp; Help to define and build methods to optimize towards causal effects Explore data from various sources within TTD and prototype ETL pipelines to collect them for model training.&nbsp; Design and analyze experiments (e.g. A/B test) to validate model results.&nbsp; Work with cross-functional stakeholders to come up with the best implementation and testing plan.&nbsp; Communicate learnings from data and insights from models in compelling ways to influence product decisions.&nbsp; &nbsp; WHO WE ARE LOOKING FOR&nbsp;&nbsp; Proficient in open-source languages, you have a strong passion for enhancing and expanding your technical skills. Your expertise includes hands-on development of statistical and machine learning models and solutions utilizing open-source tools and cloud computing platforms. Has a deep understanding of the foundations of statistics and machine learning models.&nbsp; Hands-on experience building models at scale. A track record of owning a project end-to-end (from research to production), and partnership with a cross-functional team of data scientists, engineers and product managers to deliver advanced analytics or models. Possessing a keen sense of data intuition and the ability to innovate in the field of causal inference and/or machine learning, as evidenced by achievements like first-author publications or project successes. &nbsp; WHAT YOU BRING TO THE TABLE&nbsp; We do not expect you to know every technology we use when you start at TTD. What we care most about is that you can learn quickly and solve complex problems using the best tools for the job. However, we find that the most successful candidates typically come in with something like the following experience:&nbsp; BS/MS with 4+ years or a PhD with 2+ years of experience working in a DS or ML role that involves bringing products from ideation to production. Experience in Causal Inference and Lift Measurement Experience of designing experiments in a production environment. Proficient in Python.&nbsp; Data Bricks&nbsp; Experience in programmatic advertising is a plus Experience running heavy workloads on a distributed computing cluster (especially EMR or Databricks), leveraging technologies like Spark to work with large datasets preferred. The ability to communicate with diverse stakeholders, making architecture recommendations, ensuring effective execution, and measuring quality of outcomes. Deep Learning &nbsp; &nbsp; &nbsp; &nbsp; In accordance with various US state laws, the range provided is the Trade Desk's reasonable estimate of the base compensation for this role. The actual amount may differ based on non-discriminatory factors such as experience, knowledge, skills, and location.&nbsp; &nbsp;All employees may be eligible to become The Trade Desk shareholders through eligibility for stock-based compensation grants, which are awarded to employees based on company and individual performance. The Trade Desk also offers other compensation depending on the role such as variable compensation-based incentives and commissions. Plus, expected benefits for this role include comprehensive healthcare (medical, dental, and vision) with premiums paid in full for employees and dependents, retirement benefits such as a 401k plan and company match, short and long-term disability coverage, basic life insurance, well-being benefits, reimbursement for certain tuition expenses, parental leave, sick time of 1 hour per 30 hours worked, vacation time for full-time employees up to 120 hours thru the first year and 160 hours thereafter, and around 13 paid holidays per year. &nbsp;Employees can also purchase The Trade Desk stock at a discount through The Trade Desk’s Employee Stock Purchase Plan.&nbsp; The Trade Desk also offers a competitive benefits package. Click here to learn more. Note: Interns are not eligible for variable incentive awards such as stock-based compensation, retirement plan, vacation, tuition reimbursement or parental leave At the Trade Desk, Base Salary is one part of our competitive total compensation and benefits package and is determined using a salary range. The base salary range for this role is $124,900 &mdash; $228,900 USD &nbsp; As an
+
+---
+
+## 34. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -577,7 +626,7 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 32. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
+## 35. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
 - Link: https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472
 - Location: Richardson, Texas ; Richardson, Texas, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -592,7 +641,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 33. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 36. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -607,7 +656,7 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 34. [MAYBE] Yale University | Research Assistant 2 HSS
+## 37. [MAYBE] Yale University | Research Assistant 2 HSS
 - Link: https://yale.wd1.myworkdayjobs.com/terminated_layoff_external_career_site/job/Lab-For-Sur-Obst-Gyn/Research-Assistant-2-HSS_139749WD-2
 - Location: Lab For Sur, Obst, Gyn ; Lab For Sur, Obst, Gyn (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -622,7 +671,7 @@ Working at Yale means contributing to a better tomorrow. Whether you are a curre
 
 ---
 
-## 35. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 38. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -637,7 +686,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 36. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 39. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -652,7 +701,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 37. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 40. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -667,7 +716,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 38. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 41. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -682,7 +731,7 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 
 ---
 
-## 39. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+## 42. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
 - Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
 - Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -697,7 +746,7 @@ Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What
 
 ---
 
-## 40. [MAYBE] Bio-Rad Laboratories | Data Scientist II
+## 43. [MAYBE] Bio-Rad Laboratories | Data Scientist II
 - Link: https://careers-biorad.icims.com/jobs/38981/data-scientist-ii/job
 - Location: Irvine, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -712,7 +761,7 @@ Overview We are looking for a Data Scientist II to support analytics, machine le
 
 ---
 
-## 41. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
+## 44. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-AI-Engineer---Advanced-AI--applied-ML--Gen-AI--ML-ops-_R0000478792
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -727,7 +776,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 42. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
+## 45. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Specialist---Data-Science--F-I-and-ADI_R2601367
 - Location: 2 Locations ; Detroit, MI ; Schaumburg, IL (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -739,4 +788,41 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 ### Job description
 
 Ally and Your Career Ally Financial only succeeds when its people do - and that’s more than some cliché people put on job postings. We love this stuff! We see our people as, well, people - with interests, families, friends, dreams, and causes that are all important to them. Our focus is on the health and safety of our teammates as well as work-life balance and diversity and inclusion. From generous benefits to a variety of employee resource groups, we strive to build paths that encourage employees to stretch themselves professionally. We want to help you grow, develop, and learn new things. You’re constantly evolving, so shouldn’t your opportunities be, too? Work Schedule : Ally designates roles as (1) fully on-site, (2) hybrid, or (3) fully remote. Hybrid roles are generally expected to be in the office a certain number of days per week as indicated by your manager. Your hiring manager will discuss this role's specific work requirements with you during the hiring process. All work requirements are subject to change at any time based on leader discretion and/or business need. &#xa; The Opportunity The Senior Specialist - Data Science is responsible for applying advanced data science, machine learning, and Generative AI techniques to solve complex business problems and enable AI-powered capabilities across the enterprise. This role will transform complex data into meaningful insights and develop, evaluate, and deploy analytical and AI solutions that support Ally F&I and Dealership, and Inventory Insurance products. The ideal candidate combines strong expertise in data analysis, statistical methods, machine learning, and programming with experience applying Generative AI and large language models (LLMs) to real-world business problems. This individual will partner closely with business and technology stakeholders to identify opportunities, translate business needs into analytical solutions, and ensure models and AI applications are accurate, scalable, responsible, and effective.&#xa;&#xa; The Work Itself Data Science & Advanced Analytics: Analyze large and complex datasets using statistical, machine learning, and advanced analytical techniques to identify patterns, generate insights, and solve business problems. Machine Learning Model Development: Design, develop, evaluate, and optimize machine learning models using appropriate statistical and ML methodologies, including feature engineering, model validation, performance testing, and ongoing monitoring. Generative AI & LLM Solutions: Develop and evaluate Generative AI solutions using foundation models, including prompt engineering, retrieval-augmented generation (RAG), embeddings, semantic search, and agentic AI techniques where appropriate. Model Evaluation & Experimentation: Develop rigorous evaluation frameworks and experimentation approaches to measure model quality, accuracy, relevance, safety, and business impact. Evaluate alternative approaches and communicate technical trade-offs and recommendations. Data Preparation & Feature Engineering: Acquire, cleanse, transform, and integrate structured and unstructured data from multiple sources to support analytical modeling and AI solutions. Productionization & MLOps: Partner with engineering teams to deploy data science and AI solutions into production environments and support model lifecycle management, monitoring, reproducibility, performance optimization, and scalability. Business Partnership: Collaborate with business and technology partners to define problems, identify appropriate data science approaches, translate analytical findings into actionable recommendations, and communicate complex concepts to technical and non-technical audiences. Responsible AI & Governance: Apply appropriate controls and governance practices related to model risk, explainability, data privacy, security, bias, and responsible use of AI. Technical Leadership: Mentor less-experienced data scientists, contribute to technical design and methodology decisions, and help establish reusable data science, machine learning, and AI best practices. The Qualifications We’re Looking For : Minimum Qualifications 3+ years of relevant experience. Bachelor's degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, or equivalent. Preferred Qualifications Master's degree in relevant quantitative discipline. Experience with SQL and large, complex datasets, including preparing, transforming, and analyzing structured and unstructured data. Experience applying statistical analysis, predictive modeling, machine learning, feature engineering, experimentation, and model evaluation to solve complex business problems. Hands-on experience developing or evaluating Generative AI and LLM-based solutions, including RAG, embeddings, semantic search, prompt engineering, and/or agentic AI. Experience with data science and machine learning frameworks such as scikit-learn, PyTorch, or TensorFlow, as well as integrating internally hosted or third-party foundation models. Experience working within AWS, Azure, or GCP, with familiarity deploying analytical, machine learning, or AI solutions and applying MLOps/LLMOps practices such as monitoring, versioning, reproducibility, and observability. Knowledge of Responsible AI, model governance, data privacy, security, and appropriate handling of sensitive data and PII. Strong analytical, problem-solving, and communication skills, with the ability to translate complex analytical findings into meaningful business insights and provide technical guidance to other data scientists or analysts. &#xa;&#xa; How We'll Have Your Back Ally's compensation program offers market-competitive base pay and pay-for-performance incentives (bonuses) based on achieving personal and company goals. Our Total Rewards program includes industry-leading compensation and benefits plus additional incentives that are designed to meet your needs and those of your family so you can get the most out of your career and your life, including: Time Away: Program starts at 20 paid time off days in addition to 11 paid holidays and 8 hours of volunteer time off yearly (time off days are prorated based on start date and program varies based on full or part-time status and management level). Planning for the Future: plan for the near and long term with an industry-leading 401K retirement savings plan with matching and company contributions, student loan pay downs and 529 educational save up assistance programs, tuition reimbursement, employee stock purchase plan, and financial learning center and financial coach access. Supporting your Health & Well-being: flexible health and insurance options including medical, dental and vision, employee, spouse and child life insurance, short- and long-term disability, pre-tax Health Savings Account with employer contributions, Healthcare FSA, critical illness, accident & hospital indemnity insurance, and a total well-being program that helps you and your family stay  [...]
+
+---
+
+## 46. [MAYBE] Match Group | Data Scientist II, Marketing Analytics
+- Link: https://jobs.lever.co/matchgroup/532a9890-d9c5-4898-bf21-35dbfce85bba
+- Location: Los Angeles, California Los Angeles, California US
+- Posted: Nov 30 20:19 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, regression, spark, sql, statistic, kpi, portfolio, quantitative, reporting | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Know where you belong!
+
+Match Group is a leading provider of dating products across the globe. Our portfolio includes Tinder, Hinge, Match, Meetic, PlentyOfFish, OkCupid, The League, HER, and others, each designed to spark meaningful connections for singles worldwide. Creating a sense of belonging doesn’t stop at our products - it’s the foundation of every team we hire.
+When it comes to dating, the connection starts online, but the real magic happens once you meet in real life (IRL).  We think the same is true for creating the best platforms, so we work together IRL 3 days/week.
+
+
+The Team
+The Marketing Analytics team is Match Group's central analytics hub for our Emerging & Established (E&E) brands, connecting marketing, product, finance, and experimentation insights into a clear, coherent view of business performance.
+Our mission is to turn distributed data signals into cohesive, actionable narratives that help brand and portfolio leadership understand what is happening across the business, and why. We do for ~17 E&E brands — across 28 markets and 46 brand/market combinations — what the team also does for Tinder: own trends and monitoring, experimentation, roadmap and strategy translation, and the executive narratives that drive decisions.
+The team operates across three core functions:
+Insights & Performance (Analysts): Own brand and pod-level performance insights and stakeholder partnerships.
+Measurement & Experimentation (Data Scientists): Provide advanced analytics, causal measurement, and experimentation guidance and interpretation.
+Strategy & Operations: Maintain reporting infrastructure, metric governance, and scalable analytics processes.
+Where you’ll work: This is a hybrid role and requires in-office collaboration three days per week. This position is located in Los Angeles, CA
+ Master and be responsible for analyzing marketing and business performance. Find the “story” in the data and communicate insights and opportunities with executives and other internal teams. Perform ongoing ad-hoc analyses to evaluate the efficiency of our marketing spend, build reporting infrastructure, and assist in making budgeting recommendations to optimize growth. Integrate captured event data with other customer data sources, such as surveys, ad publishers, and app store data. Support reporting and business intelligence needs of the entire Marketing team. Understand and apply existing marketing measurement models to assess the impact of our investments and inform marketing strategy, developing new models as needed. 3+ years of relevant experience in analytics or data science Experience building bayesian regressions and/or other marketing measurement techniques Experience designing, executing, and measuring geo experiments and causal inference techniques Ability to think objectively and interpret meaningful themes from quantitative and qualitative data Ability to build constructive and effective relationships with a broad and diverse group of business partners Ability to execute complex analytics projects where you have to determine salient questions in a complex ecosystem and present action-oriented conclusions Proficiency with SQL required Scripting skills, preferably in Python. Knowledge of statistics, specifically experimental design and analysis Proficiency in Microsoft Excel and Microsoft PowerPoint (or equivalents) Familiarity with common marketing KPIs, metrics, and growth experiments Curiosity about how things work, from both a business and technical perspective, leading to the identification and exploration of new strategic opportunities, potential improvements to our data infrastructure, and deepening our understanding of member behavior. Proactive collaborator skilled in engaging with cross-functional teams (Marketing, Product, Engineering, Machine Learning) to influence decision-making, confidently voicing concerns and alternative perspectives Ability to prioritize time across multiple projects and communicate timelines Our Values
+Take the Lead: We don't ghost our work or each other. Just as users don't leave their matches hanging, we don't let each other down.
+Move Fast: We have a bias for action and urgency. Something that could be done tomorrow would be better if done today.
+Better Together: We keep connection at the heart of dating and at the heart of how we work. Just as our users are better when they connect with others, so are we when we collaborate.
+Real Talk: We say the hard thing the human way. Just as we ask our users to behave with kindness and candor in our community, we expect all of us to do the same.
+Safety First: We act with integrity, transparency, and consistency so people feel safe—whether they're swiping, matching, or working alongside us.
+Spark Fun: We have fun to unlock creativity, fuel innovation, and help us build better experiences for daters.
+ 
+If you require a
 
