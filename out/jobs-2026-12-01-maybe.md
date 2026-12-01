@@ -7,14 +7,18 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 | 2 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
 | 3 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 4 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 5 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 6 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 7 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 8 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 9 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 10 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 11 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 4 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 5 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 6 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 7 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 8 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 9 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 10 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 11 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 12 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 13 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 14 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 15 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 
 ---
 
@@ -89,7 +93,37 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 4. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 4. [MAYBE] Bertelsmann | Data Analyst
+- Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
+- Location: Pleasant-Prairie Wisconsin (WI) us
+- Posted: Dec 01 09:25 ET
+- Scanner fit: ~61 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, forecast, power bi, python, sql, data quality, quantitative, reporting, research, validation | Lacks: databricks, sap  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We are looking for an individual who has a passion for data! Enhancing our team member experience through a set of world-class technology platforms and the ability to drive business strategies from data-driven analysis and insights can provide a strategic advantage to an award-winning organization. We are thrilled to invest in a driven, quality-focused, detail-oriented Data & Reporting Analyst to join our rapidly growing team. In this role, you will be responsible for providing valuable data insights by analyzing data for reporting to positively impact our success, as well as developing automated, robust data products, dashboards, and analytical solutions that enable leaders and decision-makers to access critical information to inform and drive their business. YOUR TASKS Create and maintain data models and analytical processes, conduct analysis, and report results across all operations and clients. Create ad hoc reports in a timely manner to assist the leadership team in discovering operational data necessary to spot trends. Create reports/dashboards related to forecasting, budgeting, productivity, and SLAs. Collect and analyze data from multiple data sources and compile the data into meaningful insights that drive actions within the company. Explain technical concepts and analysis implications to a wide audience and translate business objectives into actionable analysis. Display complex quantitative data in a simple, intuitive format and present findings in a clear and concise manner. Research, develop, plan, and execute continuous improvement projects in all key areas. Leverage approved AI and automation tools to improve analytical workflows, accelerate development and documentation, reduce repetitive work, and identify opportunities to improve individual and team productivity. Validate data quality and promote consistent business definitions, documented logic, and appropriate data governance across reporting solutions. Utilize presentation skills and experience with large datasets to create reports and other documentation with data and visual analytics. Track and report on metrics (key performance indicators), which are utilized to drive performance improvements and achieve desired outcomes in a timely manner. Bachelor’s degree in Data Analytics, Supply Chain, Computer Science, Business Analytics, or a related field. 3–5 years of experience in analytics, reporting, data analysis, or enterprise systems. Candidates with a Master’s degree may qualify with 2+ years of relevant experience. Proficiency in data visualization and reporting tools such as Microsoft Power BI or similar. Strong knowledge of SQL, DAX, data modeling, and relational database principles. Experience working with database technologies such as Databricks, Exasol, SQL Server, or similar. Experience with modern data and analytics platforms such as Microsoft Fabric, including Data Factory, Lakehouse, Data Warehouse, or similar capabilities, is a plus. Experience developing data-driven applications using Microsoft Fabric, Databricks Apps, Streamlit, or similar technologies is a plus. Experience with Python, notebooks, APIs, or scripting for data analysis and automation is a plus. Familiarity with ERP systems; SAP experience is a plus. Experience with Microsoft Power Platform tools such as Power Apps and Power Automate, as well as Microsoft 365 applications, is a plus. Confidence in using approved AI and generative AI tools to improve productivity, analysis, development, and problem-solving, with an understanding of responsible use, data security, and validation of AI-generated outputs. Strong analytical, organizational, and problem-solving skills with attention to detail. Excellent verbal and written communication skills, with the ability to work independently and adapt to changing priorities in a fast-paced environment. Previous supply chain & warehouse experience preferred. Medical, Dental, Vision, Life Insurance, and Disability Pay. 401(k) with company matching up to 6%. Paid Time Off, including paid holidays. Flexible Spending Accounts. Voluntary benefits such as legal and financial assistance, pet insurance, and more. Employee Assistance Program. Ongoing employee development opportunities including tuition reimbursement, scholarships, and training. Commuter benefits. Employee engagement activities. Disclosure requirements pertaining to the collection of your personal data: Responsible for processing the information provided in your application is the company specified in the job advertisement, with its registered office as indicated. The company processes your data for the purpose of establishing an employment relationship on the basis of Art. 6 (1) b GDPR / Section 26 (1) sentence 1 BDSG. The retention period for your data is determined by the statutory time limits applicable in the respective country, beginning upon completion of the recruitment process. You can find these here . You can contact the company’s Data Protection Officer at the above-mentioned postal address. Further information on data protection and your rights can be found here . We strive to be an equitable and inclusive workplace for our employees and value their diverse perspectives, which contribute to the diversity of our company. Therefore, we welcome applications from people who enrich our company with their identity, background and personal experience. We want to keep the application process as simple as possible for you: focus on a meaningful resume; we do not require an elaborate cover letter. Please know that we can only accept your application through our online application portal. Learn more about our commitment to Equal Opportunity and Accommodation Information here . Recruiting-Platform powered by SmartRecruiters .
+
+---
+
+## 5. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+- Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
+- Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, publication, quantitative, research, risk, trading | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description What is the Opportunity? Research Associate responsible for fundamental analysis of companies in the Internet Sector. What will you do? Assist in the development and detailed modeling of company specific financial models Coordinate, generate and maintain research reports, presentations and databases Provide research support to analyst as required Develop an expertise in the Internet Sector Support and answer client queries as they relate to the sector Conduct proprietary channel check work Proactively identify operational risks/ control deficiencies in the business Review and comply with Firm Policies applicable to your business activities Escalate operational risk loss events, control deficiencies and risks that you identify to your line manager and the relevant risk and control functions promptly What do you need to succeed? Must have: Undergraduate degree or similar qualification with a focus on Business, Mathematics or other quantitative fields FINRA Licensing Requirements – Series 7, 63, 86, 87, SIE Other Required Qualifications: Undergraduate degree or similar qualification with a focus on Business, Mathematics or other quantitative fields Previous exposure to equity research/capital markets or 1-2+ years of experience within the Internet, Telecommunications/Datacenter, or other TIMT sectors Excellent writing and communications skills Strong PC skills specifically in Microsoft Office applications and sourcing data from the internet and various technology publications Superior customer service focus and attitude for internal and external clients Ability to perform under pressure and meet time sensitive deadlines, sometimes for extended periods of time Commitment to task and an attention to detail Ability to prioritize work and multi-task responsibilities Self-starter - must be organized and able to work independently and often with abstract/complex concepts Good interpersonal skills and the ability to work and coordinate effectively within a team environment AUTHORITIES, IMPACT, RISK Regular interaction with clients Supporting Senior Analyst KEY RELATIONSHIPS Internal Clients including sales and trading External clients as required WORKING CONDITIONS The work environment is based on an office/trading floor, thus little physical effort is required The office environment can be a high stress environment that requires quick turnaround and decision making What’s in it for you? We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. A comprehensive Total Rewards Program include competitive compensation and flexible benefits, such as 401(k) program with company-matching contributions, health, dental, vision, life, disability insurance, and paid-time off. Leaders who support your development through coaching and managing opportunities. Ability to make a difference and lasting impact. Work in a dynamic, collaborative, progressive, and high-performing team. Opportunities to do challenging work. Opportunities to build close relationships with clients. The expected salary range for this particular position is $100,000 - $160,000, depending on your experience, skills, and registration status, market conditions and business needs. You have the potential to earn more through RBC’s discretionary variable compensation program which gives you an opportunity to increase your total compensation, provided the business meets its performance targets and you meet your individual goals. RBC’s compensation philosophy and principles recognize the importance of a highly qualified global workforce and plays a critical role in attracting, engaging and retaining talent that: Drives RBC’s high-performance culture Enables collective achievement of our strategic goals Generates sustainable shareholder returns and above market shareholder value Job Skills Adaptability, Critical Thinking, Customer Service, Detail-Oriented, Financial Engineering, Financial Statement Analysis, Investments Analysis, Personal Development, Personal Initiative, Teamwork Additional Job Details Address: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK City: New York Country: United States of America Work hours/week: 40 Employment Type: Full time Platform: CAPITAL MARKETS Job Type: Regular Pay Type: Salaried Posted Date: 2026-08-11 Application Deadline: 2026-12-18 Note : Applications will be accepted until 11:59 PM on the day prior to the application deadline date above Our Employment Opportunities At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all. Join our Talent Community Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you. Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com . RBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail.
+
+---
+
+## 6. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -104,7 +138,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 5. [MAYBE] Clemson University | Research Associate
+## 7. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -119,7 +153,7 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 6. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 8. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -134,7 +168,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 7. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 9. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -149,7 +183,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 8. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 10. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -164,7 +198,22 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 9. [MAYBE] Brown University Health | Sr Research Assistant
+## 11. [MAYBE] Mars | Customer Marketing Analyst
+- Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
+- Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, power bi, tableau | Lacks: sap  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description: This role is responsible for the execution of customer investment strategy through the evaluation of trade promotion tactics and building optimization recommendations. This role will leverage existing shopper/consumer insights on price & promotions assigned per customer/channel to deliver selling stories for optimization activities. The purpose for this position is to support our stakeholders on gaining better understanding on how they invest today and where they need to shift investments tomorrow in order to deliver better revenue for customers, consumers, and the business. What are we looking for? Professional Degree in Business, Economics, Administration or equivalent. 1+Years professional experience working with leading multi- functional teams for Fast Moving Consumer Good Industries Familiarity with customer base and working knowledge of retail merchandising and in store execution tactics is a nice to have. Strong knowledge of syndicated data (e.g. IRI, Nielsen) and its nuances Must be skilled with turning insights into opportunities & translating them into actionable. Technical knowledge skills (e.g., Excel, PowerPoint, Tableau, Power BI, SAP knowledge would be a nice to have). Availability to travel 20% of time is needed. What will be your key responsibilities? Identify and evaluate promotion optimization opportunities Partner with Trade Promotion Managers and Team Lead, to drive profitable sales and share growth across the U.S. for assigned channel Execute complex and comprehensive analyses to support the development of channel-level and customer-level promotional strategies that achieve sales, share, and profitability objectives facilitate strategic conversations with internal Sales Directors and retailers (including customer reviews and top to top meetings) to evaluate tradeoffs and commercialize opportunities What can you expect from Mars? Work with diverse and talented Associates, all guided by the Five Principles. Join a purpose driven company, where we’re striving to build the world we want tomorrow, today. A strong focus on learning and development support from day one, including access to our in-house Mars University. An industry competitive salary and benefits package, including company bonus. The base pay range for this position at commencement of employment is between the range listed below, however, base pay offered may vary depending on multiple individualized factors, including but not limited to job-related knowledge, skills, and experience. The total compensation package for this position will include variable pay, medical and dental benefits, participation in 401k plan, and paid time off benefits. Details of participation in these benefit plans will be provided if an applicant receives an offer of employment. The pay range listed is applicable to IL:USD 0.00 - USD 0.00
+
+---
+
+## 12. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -179,7 +228,22 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 10. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 13. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+- Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
+- Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~59 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, etl, machine learning, python, spark, sql, athena, git, lambda, pipeline, reporting | Lacks: azure, scala  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Huron is redefining what a global consulting organization can be. Advancing new ideas every day to build even stronger clients, individuals and communities. We’re helping our clients find new ways to drive growth, enhance business performance and sustain leadership in the markets they serve. And, we’re developing strategies and implementing solutions that enable the transformative change they need to own their future. As a member of the Huron corporate team, you’ll help to evolve our business model to stay ahead of market forces, industry trends and client needs. Our accounting, finance, human resources, IT, legal, marketing and facilities management professionals work collaboratively to support Huron’s collective strategies and enable real transformation to produce sustainable business results. Join our team and create your future. The Data Forge team is seeking an Analytics Platform Engineer to help design, build, and operate Huron's enterprise cloud data platform. This role will focus on developing scalable data and analytics solutions within AWS, automating platform capabilities, and improving the reliability, performance, and usability of the platform. The ideal candidate is passionate about engineering, automation, and problem solving. They enjoy building services, developing Python applications, working with cloud-native technologies, and improving the developer experience for teams consuming the platform. What You'll Do Platform Engineering Design, develop, and maintain platform services supporting data ingestion, transformation, analytics, and reporting. Build reusable Python-based frameworks, utilities, and automation tools used across multiple product teams. Develop platform capabilities that enable rapid onboarding of datasets and analytics workloads. Improve platform reliability, scalability, and operational efficiency. Data Engineering & Analytics Develop and maintain data pipelines supporting ingestion and processing of enterprise data. Build and optimize ETL/ELT solutions using Python, Spark, and AWS services. Support data lake architecture and modernization initiatives. Work with structured and semi-structured data including Parquet, Iceberg, JSON, and relational datasets. Cloud & Infrastructure Automation Develop Infrastructure-as-Code and platform automation solutions. Build and maintain CI/CD pipelines and deployment frameworks. Implement monitoring, observability, and operational tooling. Automate platform provisioning, configuration, and service onboarding. Developer Experience & Platform Operations Create tooling, templates, and frameworks that simplify platform adoption. Troubleshoot complex platform and data issues. Help establish engineering best practices around testing, deployment, security, and maintainability. Contribute to platform standards and architecture decisions. Emerging Technology & AI Explore and implement AI-enabled solutions that improve platform capabilities and developer productivity. Identify opportunities to leverage automation and machine learning within platform workflows. Evaluate new cloud services and analytics technologies. Required Qualifications Bachelor's degree in Computer Science, Information Systems, Engineering, Analytics, or related field. 2-5 years of software engineering, data engineering, or platform engineering experience. Strong Python development skills with experience building production-grade applications and automation. Hands-on experience developing solutions in AWS. Experience working with AWS services such as S3, Lambda, Glue, Athena, ECS, Step Functions, CloudWatch, and IAM. Experience building and supporting data pipelines and cloud-native applications. Strong SQL skills and experience working with large datasets. Experience with Git-based source control and CI/CD pipelines. Strong troubleshooting, analytical, and problem-solving skills. Experience working within Agile development teams. Preferred Qualifications Experience with Apache Spark and distributed data processing. Experience with Apache Iceberg, Delta Lake, or modern data lake architectures. Experience building Infrastructure-as-Code solutions using Terraform or CloudFormation. Experience developing APIs, platform services, or internal developer tooling. Experience implementing monitoring, observability, and operational automation. AWS certifications such as Solutions Architect, Developer, or Data Engineer. Experience supporting analytics, reporting, machine learning, or AI workloads. Familiarity with Azure DevOps and GitHub Enterprise. Technologies You'll Work With Python AWS (S3, Glue, Athena, Lambda, ECS, Step Functions, CloudWatch) Apache Spark SQL Apache Iceberg GitHub & CI/CD Pipelines Terraform / Infrastructure-as-Code Data Lake & Analytics Platforms What Success Looks Like Building reusable platform services that accelerate onboarding and delivery. Automating manual operational processes. Improving platform reliability, observability, and scalability. Delivering engineering solutions used by multiple analytics and product teams. Helping evolve Data Forge into a modern, self-service cloud analytics platform. The estimated base salary for this job is 120,000 - $165,000. The actual salary paid to an individual will vary based on multiple factors, including but not limited to specific skills or certifications, years of experience, market changes, and required travel. This job is also eligible to participate in Huron’s annual incentive compensation program, which reflects Huron’s pay for performance philosophy. Inclusive of annual incentive compensation opportunity, the total estimated compensation range for this job is $138,000 - $189,750. The job is also eligible to participate in Huron’s benefit plans which include medical, dental and vision coverage and other wellness programs. Position Level Senior Associate Country United States of America
+
+---
+
+## 14. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -194,7 +258,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 11. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 15. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
