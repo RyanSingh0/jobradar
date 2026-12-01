@@ -5,35 +5,40 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 2 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 3 | Asurion | Financial Analyst | 70 | 16 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 4 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 5 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 6 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 7 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 8 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 9 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 10 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 11 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 12 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 13 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 14 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 15 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 16 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
-| 17 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 18 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 19 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 20 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 21 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 22 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 23 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 24 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 25 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 26 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 27 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 28 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 29 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 30 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 2 | DriveTime | Total Rewards Analyst | 74 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 3 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 4 | Asurion | Financial Analyst | 70 | 16 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 5 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 6 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
+| 7 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 8 | Blue Sky Innovators | Enterprise Data Scientist  | 61 | none found (check myvisajobs) | Dec 01 13:58 ET |
+| 9 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 10 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 11 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 12 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 13 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 14 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 15 | Ancestry | Data Engineer | 47 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 16 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 17 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 18 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 19 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 20 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 21 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 22 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 23 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 24 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 25 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 26 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 27 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 28 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 29 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 30 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 31 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 32 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 33 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 34 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 35 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
 
 ---
 
@@ -52,7 +57,22 @@ Job Summary: The AI Developer plays a key role in designing, developing, and dep
 
 ---
 
-## 2. [MAYBE] Cincinnati Children’s Hospital and Medical Center | Research Associate
+## 2. [MAYBE] DriveTime | Total Rewards Analyst
+- Link: https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Specialist--Total-Rewards_R16758
+- Location: 1720 W Rio Salado Pkwy Tempe, AZ 85281 ; 1720 W Rio Salado Pkwy Tempe, AZ 85281 (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~74 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 4 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, data visualization, excel, forecast, llm, power bi, tableau, healthcare, reporting, risk | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+What’s Under the Hood DriveTime Family of Brands is the largest privately owned used car sales finance & servicing company in the nation. Headquartered in Tempe, Arizona and Dallas, Texas, we create opportunities and improve the lives of our customers and our employees by placing a focus on putting the right customer, in the right vehicle, on the right terms and on their path to ownership. The DriveTime Family of Brands spans across DriveTime, Bridgecrest and SilverRock. You can find us at the intersection of technology and innovation as we use our proprietary tools and over two decades of industry knowledge to redefine the process of purchasing, financing, and protecting your vehicle. That’s Nice, But What’s the Job? In short, as the Total Rewards Analyst, you will use data to drive smarter, more cost‑effective benefits decisions by analyzing claims, monitoring vendor performance, and uncovering trends that improve the health, experience, and financial sustainability of our benefits programs. This role is insight‑driven and highly analytical, focused on turning complex benefits and claims data into clear recommendations that influence strategy and outcomes. In long, as the Total Rewards Analyst, you will be responsible for: Analyzing medical, pharmacy, and ancillary claims data to identify cost drivers, utilization trends, risks, and savings opportunities Building and maintaining recurring dashboards and reports to monitor plan performance, enrollment trends, and key financial metrics Translating complex data into clear, actionable insights and recommendations for HR partners and senior leadership Partnering with Finance on benefits budgeting, forecasting, and variance analysis Conducting regular audits of benefits vendors, billing, eligibility files, and claims administration Identifying discrepancies, overpayments, and process gaps, and partnering with vendors to resolve issues Monitoring vendor performance against SLAs and recommending improvements Supporting RFPs, vendor evaluations, renewals, and benchmarking initiatives Identifying unusual trends, outliers, and anomalies in claims and billing data and investigating root causes Recommending corrective actions and cost‑containment or plan design strategies based on data findings Supporting wellness, population health, and engagement initiatives through data‑driven insights Ensuring reporting and audit readiness to support compliance with federal and state regulations Continuously improving data processes, reporting tools, and analytics capabilities Partnering cross‑functionally with HR, Payroll, Finance, and external vendors So What Kind of Folks Are We Looking For? A strong analytical mindset with a passion for solving complex problems High attention to detail with a commitment to data accuracy and integrity Ability to turn numbers into meaningful stories and actionable recommendations Curiosity and a continuous improvement mindset Strong communication skills with the ability to collaborate across teams and influence stakeholders Comfort managing multiple priorities and deadlines in a fast‑paced environment The Specifics 2–5+ years of experience in benefits, total rewards, HR analytics, finance, or healthcare data analysis Bachelor’s degree in Business, Finance, Human Resources, Analytics, or a related field preferred Advanced proficiency in Excel required, including working with large and complex data sets Nice to Have Experience working with medical, pharmacy, or ancillary claims data Experience with HRIS or benefits administration platforms Familiarity with BI or data visualization tools such as Power BI or Tableau Experience supporting vendor audits, RFPs, or benchmarking initiatives So What About the Perks? Perks matter We take a hybrid work approach, finding balance between the benefits of in-person and work-from-home environments. This position has an on-site expectation of a minimum of three days a week. Medical, dental, and vision, oh my! DriveTime Family of Brands covers a sizable amount of insurance premiums to ensure our employees receive top-tier healthcare coverage. But Wait, There’s More. 401(K), Company paid life insurance policy, short and long-term disability coverage to name a few. Growth Opportunities. You grow, I grow, we all grow! But seriously, DriveTime Family of Brands is committed to providing its employees with every opportunity to grow professionally with roughly over 1,000 employees promoted year over year. Tuition Reimbursement. We’re as passionate about your professional development as you are. With that, we’ll put our money where our mouth is. Wellness Program. Health is wealth! This program includes self-guided coaching and journeys, cash incentives and discounts on your medical premiums through engaging in fun activities! Gratitude is Green. We offer competitive pay across the organization, because, well… money matters! In-House Gym. We want our employees to be the best versions of themselves. So come early, take a break in your day or finish strong with a workout! Give Us a Reason (or not), and We’ll Celebrate. Regardless of whether there is a holiday or not, we are finding ways to kick back and enjoy each other’s company outside of day-to-day work. Smart-Casual Dress. Come dressed in jeans (you’ll fit right in with the rest of us). Paid Time Off. Not just lip service: we work hard, to play hard ! Paid time off includes (for all full-time roles) wellness days, holidays, and good ole' fashioned YOU time! For our Part-timers, don't fear you get some time too...vacation time is available - the more you work, the more you earn! Anything Else? Absolutely. DriveTime Family of Brands is Great Place to Work Certified! And get this: 90% of our rockstar employees say they feel right at home here. We could spend a lot of time having you read about ALL our awards, but we’ll save time (and practice some humility) just naming a few others; Comparably Awards: Best Company for Diversity, Best Company Culture and Best Company Leadership, oh and don’t forget Phoenix Business Journal Healthiest Employers (okay, we’ll stop there)! Hiring is contingent upon candidates being at least 18 years of age and successfully completing our background and drug screening process. DriveTime is a drug-free, tobacco-free workplace and an
+
+---
+
+## 3. [MAYBE] Cincinnati Children’s Hospital and Medical Center | Research Associate
 - Link: https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Exploration-Avenue/Research-Associate_JR227762
 - Location: Exploration Avenue ; Exploration Avenue (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -67,7 +87,7 @@ Primary Location Exploration Avenue Department Biomedical Informatics Shift Day 
 
 ---
 
-## 3. [MAYBE] Asurion | Financial Analyst
+## 4. [MAYBE] Asurion | Financial Analyst
 - Link: https://asurion.wd5.myworkdayjobs.com/asurioncareers_us/job/US-Nashville/Financial-Analyst_ASU0022063
 - Location: US-Nashville ; US-Nashville (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -82,7 +102,7 @@ JOB CODE FNN0006 Financial Analyst MANAGEMENT LEVEL 8 Professional / Supervisory
 
 ---
 
-## 4. [MAYBE] TJX | Data Analyst – Property Maintenance
+## 5. [MAYBE] TJX | Data Analyst – Property Maintenance
 - Link: https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/Data-Analyst---Property-Maintenance_REQ175508-1
 - Location: Marlborough, MA 01752 ; Marlborough, MA 01752 (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -97,7 +117,7 @@ TJX Companies At TJX Companies, every day brings new opportunities for growth, e
 
 ---
 
-## 5. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
+## 6. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
 - Link: https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e
 - Location: SF Bay Area United States
 - Posted: Dec 01 03:00 ET
@@ -138,7 +158,7 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 6. [MAYBE] Bertelsmann | Data Analyst
+## 7. [MAYBE] Bertelsmann | Data Analyst
 - Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
 - Location: Pleasant-Prairie Wisconsin (WI) us
 - Posted: Dec 01 09:25 ET
@@ -153,7 +173,22 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 7. [MAYBE] Dollar Tree | Finance Data Analyst
+## 8. [MAYBE] Blue Sky Innovators | Enterprise Data Scientist 
+- Link: https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497991008
+- Location: Chantilly, VA
+- Posted: Dec 01 13:58 ET
+- Scanner fit: ~61 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, machine learning, python, sql, statistic, classification, data quality, risk, validation | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Blue Sky Innovators is seeking an Enterprise Data Scientist to join our team in Chantilly, VA! This role will provide Systems Engineering and Technical Assistance (SETA) support for enterprise data architecture, management, and integration within the Ground Enterprise Directorate.&nbsp; In this role, you will provide technical analysis and engineering advisory support to help the Government organize, integrate, and effectively leverage complex mission data across enterprise systems. You will evaluate data models, schemas, metadata, ontologies, and data catalogs to ensure technical approaches support interoperability, accessibility, consistency, and mission requirements.&nbsp; The ideal candidate has a strong technical foundation in data science and data architecture, with the ability to assess proposed solutions, identify integration challenges, and recommend practical improvements. Working alongside experienced systems engineers, architects, developers, and Government stakeholders, you will help ensure enterprise data capabilities are technically sound, scalable, and aligned with mission objectives.&nbsp; Responsibilities &nbsp; Data Architecture &amp; Modeling: Assess data models, schemas, structures, and relationships for consistency, interoperability, and alignment with enterprise requirements.&nbsp; Metadata &amp; Data Catalogs: Evaluate metadata management approaches, data catalogs, dictionaries, and common data definitions to improve enterprise data discovery and accessibility.&nbsp; Ontologies &amp; Semantic Data: Assess ontologies, taxonomies, semantic relationships, and data standards to support consistent interpretation and integration of mission data.&nbsp; Data Integration &amp; Interoperability: Analyze data flows, interfaces, mappings, and transformation approaches to identify dependencies, integration gaps, and technical risks.&nbsp; Data Quality &amp; Governance: Evaluate data quality, provenance, lineage, classification, and governance approaches to support reliable and traceable enterprise data.&nbsp; Analytics &amp; Emerging Capabilities: Assess data readiness and technical approaches supporting advanced analytics, automation, artificial intelligence, and machine learning.&nbsp; Technical Requirements &amp; Coordination: Collaborate with engineers, architects, developers, and mission stakeholders to define data requirements, evaluate proposed solutions, and resolve technical issues.&nbsp; Engineering Assessment &amp; Validation: Support technical reviews, testing assessments, and validation activities to evaluate data capabilities against requirements and mission objectives.&nbsp; Government Decision Support: Develop technical assessments, documentation, recommendations, and briefings to inform Government decisions on enterprise data capabilities.&nbsp; Required Qualifications &nbsp; Must possess and be able to maintain a TS/SCI with Polygraph.&nbsp; Bachelor's degree&nbsp;with 5-7 years of&nbsp;relevant experience; OR a Master's degree with 3-5 years of experience; OR PhD with 0-2 years of experience.&nbsp; Working knowledge of data models, schemas, relational databases, data structures, and integration principles.&nbsp; Understanding of metadata, data quality, data classification, and enterprise data organization concepts.&nbsp; Familiarity with SQL, Python, or comparable data analysis and processing technologies, sufficient to assess technical approaches and data workflows.&nbsp; Ability to evaluate technical solutions, identify dependencies and risks, and contribute to engineering assessments and recommendations.&nbsp; Strong analytical, documentation, and communication skills with the ability to work across multidisciplinary technical teams.&nbsp; Preferred Qualifications &nbsp; Metadata &amp; Semantic Technologies: Familiarity with data catalogs, ontologies, taxonomies, knowledge graphs, semantic models, or metadata management platforms.&nbsp; Data Standards &amp; Technologies: Understanding of RDF, OWL, SPARQL, JSON, XML, APIs, or related data representation and integration technologies.&nbsp; Enterprise Data Platforms: Exposure to data lakes, warehouses, cloud-based data platforms, or distributed data architectures.&nbsp; Data Governance: Familiarity with data lineage, provenance, master data management, data stewardship, or enterprise data standards.&nbsp; Analytics &amp; AI/ML: Understanding of statistical analysis, machine learning, AI-enabled applications, or data visualization techniques.&nbsp; Mission Environment: Experience supporting Intelligence Community (IC) or DoD systems, enterprise integration, or Agile/DevSecOps environments.&nbsp; Why Blue Sky Innovators? At Blue Sky, you’ll operate at the highest levels, helping shape policy that protects the nation’s most critical technologies—while working alongside a team of experienced professionals committed to mission impact. Salary range for the position is $80,000 - $120,000 per year. Specific compensation will be determined by several factors including experience, education, skills, and knowledge. We also offer medical/dental/vision benefits and 401k contribution. &nbsp; Blue Sky Innovators, Inc.
+
+---
+
+## 9. [MAYBE] Dollar Tree | Finance Data Analyst
 - Link: https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Finance-Data-Analyst_R-354317-1
 - Location: VA-Chesapeake ; VA-Chesapeake (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -168,7 +203,7 @@ Finance Data Analyst ABOUT US Based in Chesapeake, VA, Dollar Tree, Inc. operate
 
 ---
 
-## 8. [MAYBE] CVS Health | Data Engineer
+## 10. [MAYBE] CVS Health | Data Engineer
 - Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1110584
 - Location: CT - Hartford ; CT - Hartford (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -183,7 +218,7 @@ We’re building a world of health around every individual — shaping a more co
 
 ---
 
-## 9. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 11. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -198,7 +233,7 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 10. [MAYBE] Visa | Product Analyst, Generative AI Platform
+## 12. [MAYBE] Visa | Product Analyst, Generative AI Platform
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -213,7 +248,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 13. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -228,7 +263,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 12. [MAYBE] Clemson University | Research Associate
+## 14. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -243,7 +278,22 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 13. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 15. [MAYBE] Ancestry | Data Engineer
+- Link: https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Engineer_R003501
+- Location: Remote ; Remote (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~47 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 23 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, python, sql, data observability, pipeline | Lacks: java
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Ancestry: When you join Ancestry, you join a human-centered company where every person’s story is important. Ancestry®, the global leader in family history, connects everyone with their past so they can discover, preserve, and share their unique family stories. With our unparalleled collection of more than 65 billion records, over 3.5 million subscribers, and over 27 million people in our growing DNA network, customers can discover their family story and gain a new level of understanding about their lives. Over the past 40 years, we’ve built trusted relationships with millions of people who have chosen us as the platform for discovering, preserving, and sharing the most important information about themselves and their families. We are committed to our location flexible work approach, allowing you to choose to work in the nearest office, from your home, or a hybrid of both (subject to location restrictions and roles that are required to be in the office- see the full list of eligible US locations HERE ). We will continue to hire and promote beyond the boundaries of our office locations, to enable broadened possibilities for employee diversity. Together, we work every day to foster a work environment that's inclusive as well as diverse, and where our people can be themselves. Every idea and perspective is valued so that our products and services reflect the global and diverse clients we serve. Ancestry encourages applications from minorities, women, the disabled, protected veterans and all other qualified applicants. Passionate about dedicating your work to enriching people’s lives? Join the curious. Ancestry is seeking a Data Engineer to join our Enterprise Data Management (EDM) / Data Platform team. In this role, you will contribute to scaling Ancestry’s big data architecture and building real-time data observability applications that monitor health and track thousands of data pipelines across our global data footprint. Working alongside senior engineers, you will help implement Infrastructure as Code (IaC) and automation workflows, maintain reliable deployment pipelines, and collaborate with Business Intelligence, Data Infrastructure, Data Services, SRE, InfoSec, and Data Governance teams. What You Will Do: Data Platform & Observability Build & Maintain Observability: Develop, deploy, and maintain real-time data observability applications to track, validate, and monitor data pipelines across Ancestry's data platform. Support Data Infrastructure: Contribute to scaling and optimizing core data platform systems to support Ancestry’s growing multi-billion record data ecosystem. Data Lifecycle Management: Assist in building and maintaining data lifecycle management tools utilizing open-source software. Infrastructure & Automation Infrastructure as Code (IaC): Write and maintain Infrastructure as Code to provision and support production pipeline infrastructure using Terraform or CloudFormation. CI/CD Deployment Pipelines: Build and maintain automated CI/CD deployment pipelines to support application releases and cloud infrastructure provisioning. Operational Automation: Develop scripts and automation for repetitive data platform operations to improve system reliability, operational efficiency, and incident response times. Engineering & Cross-Functional Collaboration Backend Web Services: Develop and test RESTful web services and backend components using Java and Python. Governance & Security Collaboration: Partner with engineering and governance teams (BI, Data Infrastructure, SRE, InfoSec, Data Governance) to implement established data policies, availability standards, and security controls. Documentation & Runbooks: Create and update technical documentation, system diagrams, and operational runbooks. Who You Are: Education & Experience: Bachelor's degree in Computer Science or a related technical field, plus 2–4 years of hands-on software or data engineering experience. Core Languages: Strong working proficiency in Java (Java 17 with Spring Boot), Python, and SQL. AI Development Tools: Familiarity with or experience using modern AI development tools (e.g., Kiro or AWS AI tools) to improve coding efficiency and quality. Infrastructure as Code (IaC): Practical experience working with Terraform, CloudFormation, or equivalent IaC tools. Cloud Platforms: Hands-on experience with AWS cloud infrastructure and automated deployment pipelines. Web Services & Databases: Experience building RESTful web services and working with relational and cloud data stores (MySQL/Aurora, Redshift, S3). As a signatory of the ParityPledge in Support of Women and the ParityPledge in Support of People of Color, Ancestry values pay transparency and pay equity. We are pleased to share the base salary range for this position: $94,610 - $118,260 with eligibility for bonus, equity and comprehensive benefits including health, dental and vision. The actual salary will vary by geographic region and job experience. We will share detailed compensation data for a specific location during the recruiting process. Read more about our benefits HERE . Additional Information: Ancestry
+
+---
+
+## 16. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -258,7 +308,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 14. [MAYBE] Waste Management | Data Science Intern
+## 17. [MAYBE] Waste Management | Data Science Intern
 - Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
 - Location: Franklin, TN, United States US
 - Posted: Dec 01 (board gives the date only)
@@ -273,7 +323,7 @@ I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree prog
 
 ---
 
-## 15. [MAYBE] TELUS | DB Data Analyst
+## 18. [MAYBE] TELUS | DB Data Analyst
 - Link: https://lifeworks.wd3.myworkdayjobs.com/External/job/Westwood-Massachusetts-USA/DB-Data-Analyst_R-23164
 - Location: Westwood, Massachusetts, USA ; Westwood, Massachusetts, USA (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -288,7 +338,7 @@ TELUS Health is empowering every person to live their healthiest life. Guided by
 
 ---
 
-## 16. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+## 19. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
 - Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - Location: Cambridge, MA Cambridge, MA US
 - Posted: Dec 01 10:13 ET
@@ -340,7 +390,7 @@ It is unlawful in Massachusetts to require or administer a lie detector test as 
 
 ---
 
-## 17. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 20. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -355,7 +405,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 18. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 21. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -370,7 +420,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 19. [MAYBE] Mars | Customer Marketing Analyst
+## 22. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -385,7 +435,7 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 20. [MAYBE] Moffitt Cancer Center | Research Associate I
+## 23. [MAYBE] Moffitt Cancer Center | Research Associate I
 - Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
 - Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -400,7 +450,7 @@ Working at Moffitt is both a career and a mission: to contribute to the preventi
 
 ---
 
-## 21. [MAYBE] Health Research | Assistant Research Scientist
+## 24. [MAYBE] Health Research | Assistant Research Scientist
 - Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002410
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -415,7 +465,7 @@ Applications to be submitted by December 08, 2026 Compensation Grade: P14 Compen
 
 ---
 
-## 22. [MAYBE] Brown University Health | Sr Research Assistant
+## 25. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -430,7 +480,7 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 23. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
+## 26. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
 - Link: https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472
 - Location: Richardson, Texas ; Richardson, Texas, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -445,7 +495,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 24. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 27. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -460,7 +510,7 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 25. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 28. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -475,7 +525,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 26. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 29. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -490,7 +540,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 27. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 30. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -505,7 +555,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 28. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 31. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -520,7 +570,7 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 
 ---
 
-## 29. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+## 32. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
 - Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
 - Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -535,7 +585,7 @@ Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What
 
 ---
 
-## 30. [MAYBE] Bio-Rad Laboratories | Data Scientist II
+## 33. [MAYBE] Bio-Rad Laboratories | Data Scientist II
 - Link: https://careers-biorad.icims.com/jobs/38981/data-scientist-ii/job
 - Location: Irvine, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -547,4 +597,34 @@ Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What
 ### Job description
 
 Overview We are looking for a Data Scientist II to support analytics, machine learning, and AI development work within the Global Supply Chain organization. This role focuses on building and supporting data science models that are used in operational settings. You will work with other data scientists and domain experts to analyze data, develop models, and support their deployment into production. This postion is essential onsite. How You’ll Make An Impact: Build and support machine learning models used in existing business workflows. Work effectively with cross functional teams. Help ensure models are reliable and suitable for production use. Maintain good engineering and coding practices. Contribute to cloud based data science solutions. What You Bring: Education: Bachelor’s, Master’s, or PhD in Computer Science, Data Science, Mathematics, Engineering or a related field. Work Experience: 3+ years of experience with a Master’s or PhD, or 5+ years of experience with a Bachelor’s degree. Strong experience using Python for data analysis and machine learning. Strong communication skills and experience working across product, engineering, and business teams. Solid understanding of statistical methods and machine learning models. Experience with databases and querying. Experience with data visualization tools and dashboarding (Power BI, Dash, Streamlit, Plotly, Seaborn, Matplotlib). Experience working with AWS or similar cloud platforms. Experience supporting models in production. Experience in a diagnostics or healthcare environment is preferred. Familiarity with Gen AI frameworks is a plus. Familiarity with Snowflake. Location: This position must be based in Irvine, CA and requires the employee to be located within commuting distance of the office. Total Rewards Package: At Bio-Rad, we’re empowered by our purpose and recognize that our employees are as well. That’s why we offer a competitive and comprehensive Total Rewards Program that provides value, quality, and inclusivity while satisfying the diverse needs of our evolving workforce. Bio-Rad's robust offerings serve to enrich the overall health, wealth, and wellbeing of our employees and their families through the various stages of an employee’s work and life cycle. Benefits: We’re proud to offer a variety of options, including competitive medical plans for you and your family, free HSA funds, a new fertility offering with stipend, group life and disability, paid parental leave, 401k plus profit sharing, an employee stock purchase program, a new upgraded and streamlined mental health platform, extensive learning and development opportunities, education benefits, student debt relief program, pet insurance, wellness challenges and support, paid time off, Employee Resource Groups (ERG’s), and more! Compensation: The estimated compensation range for this position is posted. Actual compensation will be provided in writing at the time of offer and is based on several factors we believe fairly and accurately impact compensation, including geographic location, experience, knowledge, skills, abilities, and other job-related factors permitted by law. This position is eligible for a variable bonus, which is dependent upon achievement of your individual objectives and Company performance. Who We Are: For 70 years, Bio-Rad has focused on advancing the discovery process and transforming the fields of science and healthcare. As one of the top five life science companies, we are a global leader in developing, manufacturing, and marketing a broad range of high-quality research and clinical diagnostic products. We help people everywhere live longer, healthier lives. Bio-Rad offers a unique employee experience with collaborative teams that span the globe. Here, you are supported by leadership to build your career and are empowered to drive change that makes an impact you can see.
+
+---
+
+## 34. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
+- Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-AI-Engineer---Advanced-AI--applied-ML--Gen-AI--ML-ops-_R0000478792
+- Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 51 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, python, pytorch, tensorflow, deep learning, pipeline, risk | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which vary based on position. These include labor markets and in some instances may include education, work experience and certifications. In addition to your pay, Target cares about and invests in you as a team member, so that you can take care of yourself and your family. Target offers eligible team members and their dependents comprehensive health benefits and programs, which may include medical, vision, dental, life insurance and more, to help you and your family take care of your whole selves. Other benefits for eligible team members include 401(k), employee discount, short term disability, long term disability, paid sick leave, paid national holidays, and paid vacation. Find competitive benefits from financial and education to well-being and beyond at https://corporate.target.com/careers/benefits . JOIN TARGET AS A SR AI ENGINEER – ADVANCED AI (applied ML, Gen AI, ML Ops) About Target : Working at Target means helping all families discover the joy of everyday life. We bring that vision to life through our values and culture. About the role : Target’s Advanced AI team builds end-to-end AI/ML systems that create meaningful business value across the enterprise. These systems may be powered by LLMs, classical machine learning, or deep learning models, and are designed as scalable, reliable, production-grade applications, including agentic architectures where they add clear value. As a Senior AI Engineer for Advanced AI, you will help build, deploy, and maintain AI/ML applications that support automation, insight, and action across core business workflows. You will work closely with Data Scientists, engineers, product partners, platform teams, security teams, and business stakeholders to turn well-defined and moderately ambiguous business problems into practical technical solutions. In this role, you will contribute hands-on to the development of production-grade AI applications. You will write maintainable, well-tested code, support model and framework integration, build APIs and services, develop data and application workflows, and contribute to deployment, monitoring, documentation, and production support. You will help ensure AI applications are secure, reliable, maintainable, and aligned to Target’s enterprise standards for infrastructure, platform architecture, data handling, and operational readiness. You will also partner with Lead and Principal Engineers to evaluate technical options, identify implementation risks, resolve engineering roadblocks, and improve reusable AI engineering patterns. This role requires curiosity and continuous learning, including staying current with developments in AI, machine learning, LLMs, agentic systems, and modern software engineering practices. A successful Senior AI Engineer will help deliver high-quality AI applications that create measurable business value while contributing to the technical strength of the team. Core responsibilities of this job are articulated within this job description. Job duties may change at any time due to business needs. About you: 4-year degree or equivalent experience. 3+ years of hands-on software engineering experience, including experience building or supporting production systems. Experience developing AI/ML applications, including LLM-powered applications, applied machine learning solutions, data-intensive applications, intelligent automation capabilities, or agentic systems. Strong proficiency with Python and experience with AI/ML or deep learning frameworks such as PyTorch, TensorFlow, LangChain, LlamaIndex, Semantic Kernel, or similar tools. Experience working with model APIs, prompt orchestration, retrieval-augmented generation, evaluation approaches, observability tools, cloud platforms, containers, or orchestration technologies. Understanding of system design, application architecture, model and framework tradeoffs, experimentation, evaluation, performance optimization, and production deployment considerations for AI systems. Experience building maintainable and well-tested services, APIs, data pipelines, applications, or platforms. Experience with version control, CI/CD, code review practices, documentation, operational monitoring, and production support. Ability to break down business and technical requirements into clear engineering tasks and deliver practical solutions in collaboration with cross-functional partners. Strong communication skills, with the ability to explain technical concepts clearly to engineers, Data Scientists, product partners, and business stakeholders. Ability to work independently on defined workstreams, collaborate effectively with senior technical partners, and contribute to strong engineering practices within the team. Self-driven and results-oriented, with strong ownership, sound judgment, and the ability to move quickly while maintaining high technical standards. Collaborative team player with a commitment to continuous learning, knowledge sharing, and building reliable AI systems that create business value. This position will operate as a Hybrid/Flex for Your Day work arrangement based on Target’s needs. A Hybrid/Flex for Your Day work arrangement means the team member’s core role will need to be performed both onsite at the Target HQ MN location the role is assigned to and virtually, depending upon what your role, team and tasks require for that day. Work duties cannot be performed outside of the country of the primary work location, unless otherwise prescribed by Target. Click here if you are curious to learn more about Minnesota. Benefits Eligibility Please paste this url into your preferred browser to learn about benefits eligibility for this role: https://tgt.biz/BenefitsForYou_D Americans with Disabilities Act (ADA) In compliance with state and federal laws, Target will make
+
+---
+
+## 35. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
+- Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Specialist---Data-Science--F-I-and-ADI_R2601367
+- Location: 2 Locations ; Detroit, MI ; Schaumburg, IL (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 54 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, gcp, llm, machine learning, pytorch, scikit, sql, statistic, tensorflow, git, healthcare, model risk, model validation, quantitative | Lacks: azure, scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Ally and Your Career Ally Financial only succeeds when its people do - and that’s more than some cliché people put on job postings. We love this stuff! We see our people as, well, people - with interests, families, friends, dreams, and causes that are all important to them. Our focus is on the health and safety of our teammates as well as work-life balance and diversity and inclusion. From generous benefits to a variety of employee resource groups, we strive to build paths that encourage employees to stretch themselves professionally. We want to help you grow, develop, and learn new things. You’re constantly evolving, so shouldn’t your opportunities be, too? Work Schedule : Ally designates roles as (1) fully on-site, (2) hybrid, or (3) fully remote. Hybrid roles are generally expected to be in the office a certain number of days per week as indicated by your manager. Your hiring manager will discuss this role's specific work requirements with you during the hiring process. All work requirements are subject to change at any time based on leader discretion and/or business need. &#xa; The Opportunity The Senior Specialist - Data Science is responsible for applying advanced data science, machine learning, and Generative AI techniques to solve complex business problems and enable AI-powered capabilities across the enterprise. This role will transform complex data into meaningful insights and develop, evaluate, and deploy analytical and AI solutions that support Ally F&I and Dealership, and Inventory Insurance products. The ideal candidate combines strong expertise in data analysis, statistical methods, machine learning, and programming with experience applying Generative AI and large language models (LLMs) to real-world business problems. This individual will partner closely with business and technology stakeholders to identify opportunities, translate business needs into analytical solutions, and ensure models and AI applications are accurate, scalable, responsible, and effective.&#xa;&#xa; The Work Itself Data Science & Advanced Analytics: Analyze large and complex datasets using statistical, machine learning, and advanced analytical techniques to identify patterns, generate insights, and solve business problems. Machine Learning Model Development: Design, develop, evaluate, and optimize machine learning models using appropriate statistical and ML methodologies, including feature engineering, model validation, performance testing, and ongoing monitoring. Generative AI & LLM Solutions: Develop and evaluate Generative AI solutions using foundation models, including prompt engineering, retrieval-augmented generation (RAG), embeddings, semantic search, and agentic AI techniques where appropriate. Model Evaluation & Experimentation: Develop rigorous evaluation frameworks and experimentation approaches to measure model quality, accuracy, relevance, safety, and business impact. Evaluate alternative approaches and communicate technical trade-offs and recommendations. Data Preparation & Feature Engineering: Acquire, cleanse, transform, and integrate structured and unstructured data from multiple sources to support analytical modeling and AI solutions. Productionization & MLOps: Partner with engineering teams to deploy data science and AI solutions into production environments and support model lifecycle management, monitoring, reproducibility, performance optimization, and scalability. Business Partnership: Collaborate with business and technology partners to define problems, identify appropriate data science approaches, translate analytical findings into actionable recommendations, and communicate complex concepts to technical and non-technical audiences. Responsible AI & Governance: Apply appropriate controls and governance practices related to model risk, explainability, data privacy, security, bias, and responsible use of AI. Technical Leadership: Mentor less-experienced data scientists, contribute to technical design and methodology decisions, and help establish reusable data science, machine learning, and AI best practices. The Qualifications We’re Looking For : Minimum Qualifications 3+ years of relevant experience. Bachelor's degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, or equivalent. Preferred Qualifications Master's degree in relevant quantitative discipline. Experience with SQL and large, complex datasets, including preparing, transforming, and analyzing structured and unstructured data. Experience applying statistical analysis, predictive modeling, machine learning, feature engineering, experimentation, and model evaluation to solve complex business problems. Hands-on experience developing or evaluating Generative AI and LLM-based solutions, including RAG, embeddings, semantic search, prompt engineering, and/or agentic AI. Experience with data science and machine learning frameworks such as scikit-learn, PyTorch, or TensorFlow, as well as integrating internally hosted or third-party foundation models. Experience working within AWS, Azure, or GCP, with familiarity deploying analytical, machine learning, or AI solutions and applying MLOps/LLMOps practices such as monitoring, versioning, reproducibility, and observability. Knowledge of Responsible AI, model governance, data privacy, security, and appropriate handling of sensitive data and PII. Strong analytical, problem-solving, and communication skills, with the ability to translate complex analytical findings into meaningful business insights and provide technical guidance to other data scientists or analysts. &#xa;&#xa; How We'll Have Your Back Ally's compensation program offers market-competitive base pay and pay-for-performance incentives (bonuses) based on achieving personal and company goals. Our Total Rewards program includes industry-leading compensation and benefits plus additional incentives that are designed to meet your needs and those of your family so you can get the most out of your career and your life, including: Time Away: Program starts at 20 paid time off days in addition to 11 paid holidays and 8 hours of volunteer time off yearly (time off days are prorated based on start date and program varies based on full or part-time status and management level). Planning for the Future: plan for the near and long term with an industry-leading 401K retirement savings plan with matching and company contributions, student loan pay downs and 529 educational save up assistance programs, tuition reimbursement, employee stock purchase plan, and financial learning center and financial coach access. Supporting your Health & Well-being: flexible health and insurance options including medical, dental and vision, employee, spouse and child life insurance, short- and long-term disability, pre-tax Health Savings Account with employer contributions, Healthcare FSA, critical illness, accident & hospital indemnity insurance, and a total well-being program that helps you and your family stay  [...]
 
