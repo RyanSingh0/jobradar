@@ -6,19 +6,26 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 | 2 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 3 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 4 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 5 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 6 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 7 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 8 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 9 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 10 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 11 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 12 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 13 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 14 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 15 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 3 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 4 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
+| 5 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 6 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 7 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 8 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 9 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 10 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 11 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 12 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 13 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 14 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 15 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 16 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 17 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 18 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 19 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 20 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 21 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 22 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 
 ---
 
@@ -52,7 +59,22 @@ Primary Location Exploration Avenue Department Biomedical Informatics Shift Day 
 
 ---
 
-## 3. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
+## 3. [MAYBE] TJX | Data Analyst – Property Maintenance
+- Link: https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/Data-Analyst---Property-Maintenance_REQ175508-1
+- Location: Marlborough, MA 01752 ; Marlborough, MA 01752 (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, power bi, tableau, credit, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+TJX Companies At TJX Companies, every day brings new opportunities for growth, exploration, and achievement. You’ll be part of our vibrant team that embraces diversity, fosters collaboration, and prioritizes your development. Whether you’re working in our four global Home Offices, Distribution Centers or Retail Stores—TJ Maxx, Marshalls, Homegoods, Homesense, Sierra, Winners, and TK Maxx, you’ll find abundant opportunities to learn, thrive, and make an impact. Come join our TJX family—a Fortune 100 company and the world’s leading off-price retailer. Job Description: Join our dynamic Facilities Management organization! In this newly created role, you’ll be responsible for gathering, analyzing, and interpreting data to identify trends, measure performance, and provide actionable insights that support business objectives. This analyst partners with all Property Maintenance teams to develop reporting solutions to drive data-informed decision making. This is a hybrid position based in our Marlborough, MA offices. What You'll Do: Collect, validate, and analyze data from multiple sources to support business operations and strategic initiatives Develop, maintain, and enhance reporting tools, dashboards, and visualizations (using platforms such as Excel, Power BI, or Service Channel) that provide actionable insights to the Property Maintenance teams Identify opportunities for operational efficiencies and cost savings Present operational insights to Facilities and Operations leadership Document reporting processes and establish reporting standards and best practices Prepare annual capital and expense budgets in partnership with the Property Maintenance teams Monitor capital and expense spend and performance against budget What You'll Bring Bachelor’s degree in Data Analytics, Computer Science, Finance, or equivalent experience 2+ years of experience in data analytics or related business/financial analysis or reporting (internship and coop experience considered) Advanced MS Excel knowledge Experience with data visualization and reporting tools such as Tableau or Power BI, Service Channel experience a plus Experience working with large data sets, data modeling/mining Strong analytical, problem-solving, presentation, and communication skills Ability to collaborate across teams and influence business decisions with data Passion for turning raw data into meaningful, actionable insights Benefits include Associate discount; 401(k) match; medical/dental/vision; HSA; health care FSA; life insurance; short/long-term disability; paid holidays/vacation /sick/bereavement/parental leave; EAP; incentive programs for management; auto/home insurance discounts; tuition reimbursement; scholarship program; adoption/surrogacy assistance; smoking cessation; child care/cell phone discounts; pet/legal insurance; credit union; referral bonuses. All benefits are subject to applicable plan or program terms (including eligibility terms) and may change from time to time. Contact your TJX representative for more information. In addition to our open door policy and supportive work environment, we also strive to provide a competitive salary and benefits package. TJX considers all applicants for employment without regard to race, color, religion, gender, sexual orientation, national origin, age, disability, gender identity and expression, marital or military status, or based on any individual's status in any group or class protected by applicable federal, state, or local law. TJX also provides
+
+---
+
+## 4. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
 - Link: https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e
 - Location: SF Bay Area United States
 - Posted: Dec 01 03:00 ET
@@ -93,7 +115,7 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 4. [MAYBE] Bertelsmann | Data Analyst
+## 5. [MAYBE] Bertelsmann | Data Analyst
 - Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
 - Location: Pleasant-Prairie Wisconsin (WI) us
 - Posted: Dec 01 09:25 ET
@@ -108,7 +130,7 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 5. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 6. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -123,7 +145,22 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 6. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 7. [MAYBE] Visa | Product Analyst, Generative AI Platform
+- Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
+- Location: US - Austin, TX ; US - Austin, TX (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~52 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, python, sql, kpi, research, risk | Lacks: databricks, scala  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Visa will accept applications for this role until at least 12-15-2026 Job Description The Generative AI Platform Product team is building a scalable, next-generation platform that enables teams across the organization to / Visa will also consider for employment qualified applicants with criminal histories in a manner consistent with the EEOC guidelines and applicable local law.
+
+### Job description
+
+About Us Visa is a world leader in payments technology, facilitating transactions between consumers, merchants, financial institutions and government entities across more than 200 countries and territories, dedicated to uplifting everyone, everywhere by being the best way to pay and be paid. At Visa, you'll have the opportunity to create impact at scale — tackling meaningful challenges, growing your skills and seeing your contributions impact lives around the world. Join Visa and do work that matters – to you, to your community, and to the world. Progress starts with you. Visa will accept applications for this role until at least 12-15-2026 Job Description The Generative AI Platform Product team is building a scalable, next-generation platform that enables teams across the organization to develop, deploy, and govern generative AI-powered products. The team partners across engineering, product, data science, and all the business functions to deliver secure, reliable, and reusable generative AI capabilities that accelerate innovation and drive business value. Visa is seeking a Product Analyst to help define, build, and scale our next-generation generative AI capabilities across the organization. This role sits at the intersection of product, data, and engineering and is ideal for someone with strong analytical skills, product instincts, and a passion for generative AI. You will focus on requirements definition, analysis, execution support, and platform adoption, while gaining hands‑on exposure to how large‑scale generative AI platforms are built, governed, and scaled across a global organization. Responsibilities: Define the product roadmap and execution for generative AI platform and AI-powered experiences. Translate customer and stakeholder problems into clear product requirements, epics, and acceptance criteria for generative AI features and workflows. Analyze user behavior, product metrics, and LLM model performance to provide actionable insights, inform prioritization, and measure feature impact. Support prioritization of the product backlog using data, customer feedback, and business impact, ensuring a balance between quick wins and strategic bets. Conduct market and competitive research on generative AI tools, LLMs, and vendors to inform build vs. buy decisions and identify new opportunities. Collaborate closely with engineering and business partners to scope experiments, define MVPs, and guide features from ideation through launch. Help baseline product performance, define OKRs/KPIs for generative AI features, and track progress over time. Contribute to documentation (requirements, release notes, FAQs, run-books) to support stakeholders and enable smooth adoption of the generative AI platform. Partner with risk, security, and legal teams to ensure responsible AI, governance, and compliance requirements are embedded into product design. Support enablement efforts by helping create demos, training materials, and best-practice guides that drive AI literacy and adoption across the organization. This is a hybrid position. Expectation of days in the office will be confirmed by your Hiring Manager. Qualifications Qualifications Basic Qualifications: 2 or more years of relevant work experience with a Bachelor’s Degree or at least 1 years of work experience with an Advanced degree (e.g. Masters, MBA, JD, MD) Preferred Qualifications: 3 or more years of work experience and a Bachelors Degree or more than 2 years of work experience with an Advanced Degree (e.g. Masters, MBA, JD, MD) 2+ years of experience in business or technical product management with strong generative AI or AI/ML, Data Science background Hands-on experience with prototyping, developing, and delivering generative AI solutions using APIs and simple code (e.g., Python), with the ability to build proofs of concept and demo technical platform capabilities. Building or modifying a workflow, creating a representative test set, inspecting outputs or traces, and explaining what failed and what changed as a result. SQL, Python, or equivalent for analyzing usage, pilot, and evaluation data. Strong technical acumen and experience in AI platforms, AI/ML, Large Language Models (LLMs), evals and agentic systems. Working knowledge of Google, OpenAI, Anthropic, and AWS, including the distinction between a model provider and a managed service used to access or govern models. Require hands-on experience with at least one. Strong experience experimenting with generative AI tools and APIs (e.g., OpenAI, Anthropic, etc.) for prototypes, analyses, or side projects. Practical understanding of identity and API access, data handling, and observability in environments such as AWS or Databricks. Experience in product management, with demonstrated ability to launch and manage new product releases being part of a matrixed organization in a highly technical Strong technical acumen on AI platforms, AI/ML, models, public cloud deployments with the ability to build Proof of concepts and demo technical platform capabilities. Understand of technical concept of data processing at scale on prem and cloud. Experience in and/or significant exposure to the payments industry specifically within new applications for Artificial Intelligence and Machine Learning. Proficiency with software development methodologies such as Agile and experience working with Scrum teams and matrixed organizations. Information for US Applicants For roles located in the US, the estimated salary range for this position is $112,100.00 to $ 173,400.00 USD per year, which may include potential sales incentive payments (if applicable). Salary may vary depending on job-related factors which may include knowledge, skills, experience, and location. In addition, this position may be eligible for bonus and equity.Visa has a comprehensive benefits package for which this position may be eligible that includes Medical, Dental, Vision, 401(k), FSA/HSA, Life Insurance, Paid Time Off, and Wellness Program. Work Hours Varies upon the needs of the department. Travel Requirements This position requires travel 5-10% of the time. Mental/Physical Requirements This position will be performed in an office setting. The position will require the incumbent to sit and stand at a desk, communicate in person and by telephone, frequently operate standard office equipment, such as telephones and computers. Visa is an
+
+---
+
+## 8. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -138,7 +175,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 7. [MAYBE] Clemson University | Research Associate
+## 9. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -153,7 +190,7 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 8. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 10. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -168,7 +205,74 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 9. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 11. [MAYBE] Waste Management | Data Science Intern
+- Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
+- Location: Franklin, TN, United States US
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: aws, credit, healthcare, risk | Lacks: -  | Note: internship open to graduates: confirm paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree program. MUST have housing and transportation. At WM, early career talent is more than the future of our business—they're a vital part of our present. WM's Summer Internship Program is a 12-week paid experience designed to bridge classroom learning with real-world application. Interns are empowered from day one to contribute meaningfully, explore new areas of the business, and grow their professional skillsets in a supportive, purpose-driven environment. The Internship Experience As a WM Intern, you won't be sitting on the sidelines, you'll be in the mix. You will work alongside experienced professionals on real projects that make an impact for WM. You'll get real-world experience in key aspects of our business, including a meaningful project you'll own and present to senior leaders at the end of the summer, while discovering what we're all about. Outside of your core work, you'll join skill-building workshops, connect with leaders through executive roundtables, and build community with fellow interns from across the country. When summer wraps- the connection doesn't stop there. You'll walk away with meaningful experience for your resume, a strong network, and a clear path to stay connected to future opportunities at WM. Come build your career with us! About the Data / Analytics Team This internship is part of the Data Management crew—a team known for its problem solving, innovative thinking, collaborative spirit, or commitment to sustainability. You'll get to explore specific tools, projects, or initiatives, learn how things work behind the scenes, and help WM drive purpose in everything we do. Whether you're diving into data, pitching ideas, or helping make things run smoother, what you do will matter—and we want to hear what you think. II. Essential Duties and Responsibilities Uses problem solving skills, determines problems, and understand fundamental parts of the problem. Conducts analysis as directed, and prepares and delivers insights and recommendations based on analysis. Synthesizes findings and draws conclusions from analyses and makes oral/written recommendations to supervisor and/or manager. Executes tasks directly related to functional projects and/or process improvements. Communicates issues and roadblocks related to areas of responsibility. Please note that you’re expected to do 10% of travel in the local area in relation to your work. III. Qualifications A. Required Qualifications Interns must have a High school diploma or GED (accredited) and be pursuing or have recently completed a Bachelor’s degree (accredited) in a field of study relevant to the internship. B. Preferred Qualifications IV. Physical Requirements Listed below are key points regarding physical demands, physical and occupational risks, and the work environment of the job.
+
+---
+
+## 12. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+- Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
+- Location: Cambridge, MA Cambridge, MA US
+- Posted: Dec 01 10:13 ET
+- Scanner fit: ~43 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, regression, git, publication, research | Lacks: sap, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.
+
+
+Robotics Mission
+Make general-purpose robots a reality.
+The Opportunity
+Our Robot Dynamics & Simulation Team is looking for a talented, self-motivated researcher interested in pursuing and solving open problems in robot simulation. Examples include, but are by no means limited to:
+Accurate contact behavior among various interacting models (e.g. rigid bodies, MPM, FEM, cloth, fluids); development of appropriate models and solvers
+Mesh-free methods for simulating generated or scanned objects with inferred physical properties
+Methods and benchmarks for quantifying simulation effectiveness in important applications and characterizing accuracy needs for model training and sim2real transfer
+Differentiable simulation techniques for parameter identification and transfer optimization
+Principled domain randomization strategies grounded in physical uncertainty modeling
+Efficient scaling: both huge single environments (e.g. entire homes) and many instances of smaller worlds
+GPU-optimized algorithms for high-performance physics simulation
+Our ideal candidate will identify, propose, and lead new research directions that advance the team’s mission.
+Our vision is that simulation, enabled by TRI research, enables physically-realistic, task-level simulation of mobile manipulators, with robust sim2real transfer suitable for applications like policy training and evaluation, robot and controller design, and regression testing. Despite significant progress, today's dextrous manipulation methods depend heavily on teleoperated data collected in the real world. Accurate, scalable simulation could alleviate this data bottleneck, scaling to unprecedented volumes of data. Our ideal candidate will help us identify, quantify, and tackle the field's most consequential open challenges.
+The Team
+Within TRI Robotics, the Dynamics and Simulation team pursues both novel research and open source software engineering. We emphasize physical accuracy and robust, performant robot simulation software and related tools.
+We view deep, ongoing collaborations with TRI’s Robotics teams as essential to achieving our objectives. We also collaborate with university research labs, publish our research results, and contribute them to the robotics community as open source software produced in collaboration with our professional software engineering team.
+
+Some past publications from our team:
+Hydroelastic Contact [Paper, Blog]
+Velocity Level Approximation of Hydroelastic Contact [Paper] [Video]
+Semi-Analytic Primal (SAP) solver [Paper] [Video]
+Rigid-FEM coupling [Paper] [Video]
+Rigid-MPM coupling [Paper] [Video]
+Irrotational Contact Fields (ICF) [Paper] [Video]
+Convex Error Controlled Numerical Integrator (CENIC) [Paper] [Video]
+SceneSmith [Paper][Website]
+Drake open source robot toolkit [Website, GitHub]
+ We’re looking for a candidate with these characteristics: PhD or equivalent years of experience in Robotics, Computer Science, Applied Mathematics, or a related field. Deep expertise in some aspect of simulation, ideally combining several disciplines. Record of publishing relevant work in high-impact conferences/journals. Proficient in scientific computation and numerical methods. A basic understanding of homogeneous transforms, forward and inverse kinematics, control theory, and motion planning algorithms towards enabling task-level simulation of mobile manipulators. A strong interest and fascination with the possibilities of simulation as a path to intelligent and physically-competent robots. The following qualifications are highly valued, but not required: A record of contributions to open source robotics or simulation platforms (e.g. Drake, MuJoCo, Newton, Chrono, Pinnochio, etc.), or open source projects in general. Experience with hybrid modeling frameworks that integrate first-principles physics with data-driven machine learning techniques GPU programming expertise (Nvidia Warp, CUDA, SYCL, etc.). Please submit a brief cover letter, a link to Google Scholar to include a full list of publications, and open source contributions when submitting your CV for this position. The pay range for this position at commencement of employment is expected to be between $180,000 and $243,000/year for Massachusetts-based roles. Base pay offered will depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI offers a generous benefits package including medical, dental, and vision insurance, 401(k) eligibility, paid time off benefits (including vacation, sick time, and parental leave), and an annual cash bonus structure. Additional details regarding these benefit plans will be provided if an employee receives an offer of employment. 
+
+
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal information.
+ 
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation, national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status protected under federal, state or local laws.
+ 
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with arrest and conviction records for employment.
+
+---
+
+## 13. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -183,7 +287,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 10. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 14. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -198,7 +302,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 11. [MAYBE] Mars | Customer Marketing Analyst
+## 15. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -213,7 +317,22 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 12. [MAYBE] Brown University Health | Sr Research Assistant
+## 16. [MAYBE] Moffitt Cancer Center | Research Associate I
+- Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
+- Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, publication, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Working at Moffitt is both a career and a mission: to contribute to the prevention and cure of cancer. As the only National Cancer Institute-designated Comprehensive Cancer Center based in Florida, Moffitt employs some of the best and brightest minds from around the world. Join a dedicated team of nearly 11,000 who are shaping the future we envision. Moffitt has been recognized as a Best and Brightest Company to Work For in the Nation and is continually named one of the Tampa Bay Times’ Top Workplaces. Summary The Research Associate I assumes the responsibility of performing basic, biological, behavioral, social science or public health research within the specified research program. The Research Associate provides technical and analytical support for various research programs across all Moffitt divisions and may have administrative and training responsibilities, as assigned. Research Associates work under the general supervision of a Principal Investigator (Pl) and may work as part of a team under the direct supervision of more senior lab personnel. Research Associates participate in the planning, development, and implementation of original experimental procedures within the overall scope of the project. Position Highlights : Responsible for data analysis using innovative procedures and protocols with supervision. Research Associates perform data analysis, participate in meetings with PI and other team members to evaluate and interpret the validity of data and evaluate laboratory procedures. Research Associates prepare progress reports, write protocols, create presentations and assist in the publication of research whether at scientific meetings or in the form of manuscripts. The Ideal Candidate: Should be able to assist in training new staff in areas of expertise, and serve as a resource to other lab members. Must have the ability to plan, organize and coordinate assignments. Should have excellent verbal and written communication. Successful candidate will be expected to exhibit individual initiative, work independently; be technically proficient and accurate; effectively communicate in both written reports and presentations; initiate and ensure compliance with applicable safety procedures; and possess attention to detail. Responsibilities: Hands-on research experience, maintain laboratory equipment in a clean working order, including performing instrument standardization documented by written report. Reorder and restock laboratory supplies as needed. Responsible for the preparation of tissues and samples for study under appropriate supervision. Keep current with lab trends and techniques. Follow infection control techniques, for preparation, handling and disposal of as samples. Research Associates collect, annotate, and permanently record raw experiment data and document findings in a timely manner accessible to others on the research team. Research Associates work in a manner compliant with applicable regulations including the protection of patient records; apply standard quality control procedures to assure accuracy of test results; operate, calibrate and perform routine maintenance on specialized equipment; maintain supply inventory; prepare reagents according to laboratory standards. Credentials and Qualifications: Bachelor's degree in science related field required with prior hands-on research training experience is required. Ability to plan, organize and coordinate work assignments. Excellent verbal and written communication skills are required Moffitt Team Members are eligible for Medical, Dental, Vision, Paid Time Off, Retirement, Parental Leave and more. Tampa is a thriving metropolitan city, which has become a hub for ground-breaking research, welcoming individuals from around the globe. This diverse city is engulfed with rich culture, year-round activities, amazing cuisine and so much more. We strive for work/life balance. If you have the vision, passion, and dedication to contribute to our mission, then we have a place for you. Salary Range $19.65 - $29.94 Salary ranges posted for this position represent the expected base pay range for the role. Actual compensation may vary based on location and a variety of job-related factors, including experience, skills, education, and internal equity among Team Members in similar positions. We are committed to maintaining fair and equitable pay practices and regularly review compensation to ensure alignment across our workforce. Moffitt Career Site If you have the vision, passion, and dedication to contribute to our mission, then we have a place for you! 1. Equal Employment Opportunity Moffitt Cancer Center
+
+---
+
+## 17. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -228,7 +347,7 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 13. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 18. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -243,7 +362,7 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 14. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 19. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -258,7 +377,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 15. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 20. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -270,4 +389,34 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 ### Job description
 
 JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reuters Labs is the R&D engine behind the AI tools that lawyers, tax pros, risk analysts, and journalists rely on every day. As a Senior Applied Scientist, you'll own projects from the first hunch to production, across legal intelligence, tax automation, and regulatory compliance. You'll turn messy business problems into technical solutions, decide what to build and when it's ready to ship, and mentor other scientists while shaping technical direction on your team. This position is built for someone who wants their ideas used by real people. KEY RESPONSIBILITIES Own projects end to end, from early experiments to scalable, production-ready AI. Turn business problems into technical solutions, and say honestly whether they're feasible. Build the cutting edge: RAG architectures, agentic frameworks, and tool-using systems for high-stakes professional work. Set the quality bar with rigorous evaluation and sound technical judgment. Invent new methods for complex domains like law, tax, and medicine. Team up with product, engineering, and domain experts to take projects from concept to customer. Lead through clarity, influencing technical direction with strong communication instead of rank. Level up others through mentorship, and grow your impact beyond any single project. REQUIRED QUALIFICATIONS PhD, or Master's in Computer Science, Machine Learning, or a related field 5+ years post Master's or 3+ years post PHD building and deploying production IR, NLP, ML, or GenAI systems Depth in RAG architectures, agentic frameworks, tool-using systems, or orchestration patterns Experience developing novel methods for complex professional domains (medical, tax, law) A track record of leading AI projects end to end in cross-functional teams Excellent technical judgment and evaluation expertise Strong communication skills and the ability to influence technical direction PREFERRED QUALIFICATIONS Curiosity about professional domains like law, tax, medicine, or risk, and a drive to understand customer problems well enough to solve them properly Publications at venues like ACL, EMNLP, NAACL, NeurIPS, ICLR, SIGIR, or KDD #LI-MW1 What’s in it For You? Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance. Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrow’s challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future. Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing. Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together. Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives. Making a Real-World Impact: We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world. In the United States, Thomson Reuters offers a comprehensive benefits package to our employees. Our benefit package includes market competitive health, dental, vision, disability, and life insurance programs, as well as a competitive 401k plan with company match. In addition, Thomson Reuters offers market leading work life benefits with competitive vacation, sick and safe paid time off, paid holidays (including two company mental health days off), parental leave, sabbatical leave. These benefits meet or exceeds the requirements of paid time off in accordance with any applicable state or municipal laws. Finally, Thomson Reuters offers the following additional benefits: optional hospital, accident and sickness insurance paid 100% by the employee; optional life and AD&D insurance paid 100% by the employee; Flexible Spending and Health Savings Accounts; fitness reimbursement; access to Employee Assistance Program; Group Legal Identity Theft Protection benefit paid 100% by employee; access to 529 Plan; commuter benefits; Adoption & Surrogacy Assistance; Tuition Reimbursement; and access to Employee Stock Purchase Plan. Thomson Reuters complies with local laws that require upfront disclosure of the expected pay range for a position. The base compensation range varies across locations.&#xa;&#xa;For any eligible US locations, unless otherwise noted, the base compensation range for this role is $137,100 USD - $254,700 USD.&#xa;&#xa;Base pay is positioned within the range based on several factors including an individual’s knowledge, skills and experience with consideration given to internal equity. Base pay is one part of a comprehensive Total Reward program which also includes flexible and supportive benefits and other wellbeing programs.&#xa;This role may also be eligible for an Annual Bonus based on a combination of enterprise and individual performance.&#xa; This job posting will close 12/04/2026. About Us Thomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news. We are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue  [...]
+
+---
+
+## 21. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
+- Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, hypothesis test, python, sql, statistic, tableau, data quality, git, kpi, risk | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Are you passionate about applying data science and AI to build new products and shape client experiences at scale? If you enjoy solving complex business problems analytically, using AI in your day-to-day workflow, and influencing strategy for a growing line of business, then this opportunity is for you. As a Data Scientist, in the Small Business Data Product Analytics team, you have the opportunity to help build a best-in-class, integrated, digital-led products within a leading financial services firm, focused on deepening relationships with more than 8 million small business clients. You will partner cross-functionally to establish product analytics foundations, develop scalable lead- and trigger-driven capabilities, and support testing and experimentation to improve measurable outcomes. You will incorporate AI-native thinking, including the practical application of AI in everyday analysis, decision support, and innovation, as well as the curiosity to identify, prototype, and scale new agentic use cases that improve product and client outcomes. You are an avid learner with a growth mindset, eager to apply data science and AI to help launch and evolve one of the most significant growth opportunities in Business Banking. Job Responsibilities Collaborate with product, design, strategy, risk, controls, and customer teams to provide analytical support for Small Business product initiatives and decision-making. Apply statistical methods, data analysis, and AI-assisted approaches to solve business problems related to product performance, client engagement, and growth outcomes. Support end-to-end analytics delivery, from problem framing and measurement design through insight generation and communication to senior stakeholders. Develop and refine analytics approaches for lead and trigger capabilities that help improve demand generation and client traffic in a scalable, sustainable manner. Partner cross-functionally to establish day-one measurements, including tracking, data quality, and key performance indicator (KPI) frameworks across financial, operational, controls, audit, and product dimensions. Operationalize experimentation frameworks to evaluate product and journey enhancements, quantify impact, and inform prioritization. Analyze client experience and journey outcomes, including AI-enabled discovery and servicing pathways, to identify opportunities for improvement and measurable value creation. Identify and develop high-value AI and agentic use cases that can improve analytical productivity, decision quality, and client outcomes. Required Qualifications, Capabilities, and Skills Masters or PhD in a related field, or Bachelors with 3- 5 years' experience in a related discipline. 3-5 years of related Analytics experience. Strong proficiency in statistical analysis, text mining, hypothesis testing, predictive modeling, and experimental design for product and customer use cases. Experience in data querying, transformation, and analysis using modern analytical tools and programming languages, including Python and SQL. Demonstrated AI fluency, including the ability to use AI tools effectively in day-to-day analytical work to accelerate insight generation and improve solution quality. Experience leveraging data visualization tools such as Tableau, Sigma, Adobe Analytics Experience translating ambiguous business questions into structured analytical approaches and actionable recommendations. Strong data storytelling capabilities, including communicating complex concepts to audiences at varying levels across business and technical functions. Demonstrated ability to work in cross-functional environments, align stakeholders, and deliver high-quality outputs in a dynamic product setting. Strong commitment to iterative development and measurable outcomes, with the ability to incorporate feedback and continuously improve analytical and AI-enabled solutions. Demonstrated learning agility and curiosity to stay current on AI advances and apply them responsibly in a regulated environment. Preferred Qualifications, Capabilities, and Skills Master’s degree in a related field. Experience supporting product analytics, product launch measurement, and experimentation in client-facing businesses. Experience presenting analytical insights and recommendations to senior leaders and cross-functional decision-makers. Familiarity with analytics approaches for customer journey optimization, lead management, and performance measurement frameworks. Experience developing, testing, or scaling AI-enabled and agentic use cases in business workflows. Experience partnering with product and technology teams to translate AI opportunities into practical, measurable outcomes.   Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 22. [MAYBE] HD Supply | Senior Data Analytics Specialist
+- Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
+- Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, etl, power bi, python, sql, statistic, tableau, pipeline, reporting | Lacks: sap, snowflake  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Minimum requirements: Master's degree or equivalent in Business Analytics, Data Science, or a closely related field and four years of experience in the offered position or a similar position. In lieu of Master's degree and four years of experience will also accept Bachelor’s degree or equivalent in Business Analytics, Data Science, or a closely related field and 6 years of work experience in the offered position or a similar position. Stated experience must include at least three years of experience with: Designing or maintaining data pipelines and ETL processes for large-scale datasets. SQL and at least one statistical programming language (Python, R) for data modeling. Visual Basic for Applications (VBA) programming, including developing, maintaining, or automating business processes and reporting solutions. SAP or other ERP systems integrated with enterprise data platforms (e.g., Snowflake) or BI tools (e.g., Tableau or Power BI) Job duties: Responsible for identifying and documenting opportunities to improve productivity, quality, and cost via data and process analysis and technology adoption. Supports the design and implementation of new supply chain systems across a regional network of distribution centers. Serves as a change agent to align internal and external partners to drive transformative initiatives. Identifies and recommends value added net new technology, quantifies value, and recommends adoption plan. Drives operational and continuous improvement while focusing on optimizing current and future DC processes. Additional duties and responsibilities include: Generate actionable insights to drive data clean up, process improvement, compliance, improved technology utilization, or new technology adoption. Formulate strategy and execution recommendations required for successful supply chain systems adoption. Identify, gather, and synthesize raw operational and supply chain data for analysis. Determine data and process anomalies, identify root cause, and recommend action plans for resolution. Support enhanced technology utilization or net new technology adoption efforts through data analysis, process observation, and soliciting user feedback. Collaborate cross-functionally and with third-party consultants to drive technology transformation initiatives. Provide training or problem-resolution support to internal or external customers to drive the successful design, implementation, or sustainability of supply chain systems solutions. Develop decision support tools and financial models to analyze the cost/benefit tradeoffs of technology solutions. Collaborate with DC associates, management, senior leaders, and consultants to drive successful design, implementation, and sustainability of supply chain systems solutions. Document business requirements, functional and system design, processes, and procedures. Perform data management through a combination of data mining, data modeling, data analysis, and/or problem analysis undefined Our Goals for Diversity, Equity, and Inclusion We are committed to creating a culture that promotes equity, respect, and advocacy for every HD Supply associate. We value the diversity of our people. Equal Employment Opportunity HD Supply is an Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, gender identity, national origin, age, protected veteran status, or disability status. Job Summary Responsible for creating and developing solutions for business problems using data mining and analytics. Leverages innovative analytical techniques to uncover patterns and trends in data. Utilizes data visualizations to implement and socialize actionable and implementable insights with business partners, including marketing, sales, and supply chain. Major Tasks, Responsibilities, and Key Accountabilities Partners with internal and external stakeholders to develop and manage data logistics, including data transfers, data structures, and business rules to enable project execution. Oversees the utilization of data modeling/analysis techniques to mine systems and applications for knowledge and information that support the enhancement of business processes. Builds, deploys, and maintains data support tools, metadata inventories and definitions for database file/table creation. Deploys analytical solutions to business problems. Reviews quality assurance/quality control data and project output for accuracy. Presents findings to key internal and external stakeholders. Communicates key findings and recommendations. Creates compelling presentations that provide actionable insights and recommendations. Manages multiple projects concurrently and prioritizes and monitors project timelines and scopes. Nature and Scope Identifies key barriers/core problems and applies problem solving skills in order to deal creatively with complex situations. Troubleshoots and resolves complex problems. Makes decisions under conditions of uncertainty, sometimes with incomplete information, that produce effective end results. Independently performs assignments with instruction limited to the expected results. Determines and develops an approach to solutions. Receives technical guidance only on unusual or complex problems or issues. May oversee the completion of projects and assignments, including planning, assigning, monitoring and reviewing progress and accuracy of work, evaluating results, etc. Contributes to employees' professional development but does not have hiring or firing authority. Work Environment Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable. Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions there may be a need to move or lift light articles. Typically requires overnight travel less than 10% of the time. Education and Experience Typically requires BS/BA in a related discipline. Generally 5-8 years of experience in a related field OR MS/MA and generally 3-5 years of experience in a related field. Certification is required in some areas. Our Goals for Diversity, Equity, and Inclusion We are committed to creating a culture that promotes equity, respect, and advocacy for every HD Supply associate. We value the diversity of our people. Equal Employment Opportunity HD Supply
 
