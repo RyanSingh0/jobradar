@@ -9,23 +9,27 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
 | 4 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
 | 5 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 6 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 7 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 8 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 9 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 10 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 11 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 12 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
-| 13 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 14 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 15 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 16 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 17 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 18 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 19 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 20 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 21 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 22 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 6 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 7 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 8 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 9 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 10 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 11 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 12 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 13 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 14 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 15 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 16 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 17 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 18 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 19 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 20 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 21 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 22 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 23 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 24 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 25 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 26 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
 
 ---
 
@@ -130,7 +134,22 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 6. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 6. [MAYBE] Dollar Tree | Finance Data Analyst
+- Link: https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Finance-Data-Analyst_R-354317-1
+- Location: VA-Chesapeake ; VA-Chesapeake (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, forecast, machine learning, power bi, python, r, sql, statistic, tableau, data cleaning, quantitative, reporting | Lacks: alteryx  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Finance Data Analyst ABOUT US Based in Chesapeake, VA, Dollar Tree, Inc. operates more than 9,000 stores across the 48 contiguous states and five Canadian provinces, supported by a coast-to-coast logistics network and more than 150,000 associates. With a history of opening hundreds of stores each year, the company has grown its store formats to serve customers in all types of geographic markets. Come help us grow! THE OPPORTUNITY In this role, you will support the Real Estate Finance division by analyzing and interpreting large financial data sets using statistical and programming skills to extract valuable insights and developing predictive models and reports that inform critical business decisions within the organization. The department is responsible for over a billion dollars in annual capital and op ex spend. You will advance not only financial, but also operational analytics for real estate, store construction, and property & facilities management. Your work will be in support of Dollar Tree’s aggressive store growth and renovation objectives and in developing and executing strategic initiatives to support them. This position will offer a modern and thoughtful approach to data analysis utilizing the latest technologies with the goal of accelerating the company’s growth agenda, advancing Dollar Tree’s business objectives, and contributing to EBITDA and operating income improvements. Specific responsibilities include but are not limited to: Support the FP&A team responsible for the financial and operational analytics of the company’s Real Estate division by partnering with department heads to develop and build business intelligence tools and data-driven insights. Identify relevant data sources and automate data collection and reporting processes. Develop, implement, and enhance predictive models and driver-based rolling forecasts to support financial planning and scenario analysis Perform data validation, cleansing, and error analysis to improve model accuracy and ensure data integrity Apply quantitative analysis and analytical experimentation to aid in the development of business strategies Develop best practices for data standards and coding practices to ensure consistency in data models Assist leadership and other team members with ad-hoc analysis, modeling and data gathering projects as needed. Minimum Requirements/Qualifications: Bachelor’s degree in Finance, Accounting, Statistics, Economics, or related quantitative field Min 3 years’ experience with data exploration, data cleaning, data analysis, data visualization, or data mining Experience with statistical and general-purpose programming languages for data analysis Experience developing predictive data models, quantitative analyses and visualization of targeted data sources Excellent written/oral communication and data presentation skills Advanced skills with Microsoft Excel and PowerPoint Experience with dashboarding tools such as Tableau or Power BI Detail-oriented with excellent problem-solving skills Preferred Qualifications: MBA or Master’s degree in related field Retail experience Experienced with Alteryx and IBM Planning Analytics Experience with Big Data Experience with statistical analyses and data modeling that leverages both AI and Machine Learning Knowledge of programming languages, such as SQL, Python, and R Advanced experience in pattern recognition and predictive modeling Start Rate = $ 84,500 - $93,000 based on experience plus 25% bonus and equity. The company offers Health, Dental, & Vision, a flexible spending account, life and disability insurance benefits, a 401k plan, PTO, paid holidays annually, and an employee stock purchase plan. Our success is a team effort — when we reach our goals, you’ll be eligible for a yearly bonus! Your Perks and Benefits: We offer a wide variety of rewards to support your health, wealth, and mental well-being. In addition to medical, pharmacy, dental, and vision insurance, we offer: Employee Assistance Program Retirement plans with matching contribution Employee Stock Purchase Program Educational Assistance Access to PerkSpot, an employee discount platform for goods and services And much more! Who We Are: At Dollar Tree, we make a difference in the lives of our customers every day by exceeding their expectations and delivering value – it’s what our business is built on. Our associates play an important role in this commitment by embracing change and showing up for their teams and their communities. We see an exciting path forward as our company continues to grow and transform – and we know that this path starts with you. Join our team today and discover The Value of You. Dollar Tree
+
+---
+
+## 7. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -145,7 +164,7 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 7. [MAYBE] Visa | Product Analyst, Generative AI Platform
+## 8. [MAYBE] Visa | Product Analyst, Generative AI Platform
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -160,7 +179,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 8. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 9. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -175,7 +194,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 9. [MAYBE] Clemson University | Research Associate
+## 10. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -190,7 +209,7 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 10. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 11. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -205,7 +224,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 11. [MAYBE] Waste Management | Data Science Intern
+## 12. [MAYBE] Waste Management | Data Science Intern
 - Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
 - Location: Franklin, TN, United States US
 - Posted: Dec 01 (board gives the date only)
@@ -220,7 +239,22 @@ I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree prog
 
 ---
 
-## 12. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+## 13. [MAYBE] TELUS | DB Data Analyst
+- Link: https://lifeworks.wd3.myworkdayjobs.com/External/job/Westwood-Massachusetts-USA/DB-Data-Analyst_R-23164
+- Location: Westwood, Massachusetts, USA ; Westwood, Massachusetts, USA (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~44 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 4 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, git, healthcare, reporting | Lacks: actuar
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+TELUS Health is empowering every person to live their healthiest life. Guided by our vision, we are leveraging the power of our leading edge technology and focusing on the uniqueness of each individual to create the future of health. As a global-leading health and well-being provider – encompassing physical, mental and financial health – TELUS Health is improving health outcomes for consumers, patients, healthcare professionals, employers and employees. Client Service Analyst II - TH – Data Analyst (DB Pension) Join Our Team and Succeed Together TELUS Health (US) – Benefits Administration and Operations practice delivers specialized expertise, innovative solutions, and comprehensive client support for benefits administration and data management. Our purpose is to streamline complex benefits processes through sophisticated database management and technical excellence, enabling organizations to provide seamless benefits experiences while we handle the intricate technical and administrative complexities. What You’ll Do Deliver complex Defined Benefit (DB) services – perform and collect data from various sources, maintain databases and system information to ensure data accuracy for web performance and intricate transactions. Interpret plan provisions & regulatory requirements – apply detailed plan documents, industry regulations, and tax implications to ensure accurate outcomes. Analyze participant‑level data – investigate and resolve data discrepancies, identify root causes, and present feasible solutions promptly. Collaborate cross‑functionally – partner with Actuarial, Payments, Technical Support, Client Services, plan administrators, and other internal stakeholders to enhance system capabilities, improve data accuracy, and boost client satisfaction. Support audits & compliance – assist with audit requests, reporting needs, compliance activities, and continuous quality control. Identify process improvements – recommend workflow enhancements, troubleshoot problems, and drive productivity and efficiency gains. Manage special projects – take on project leadership or special assignments, including system updates, data modifications, and one‑off analytical tasks. What You Bring Bachelor’s degree preferred, or equivalent work experience. Minimum 2–3 years in retirement, group benefits administration, insurance, or HR consulting; 3 + years of client‑service experience preferred. In‑depth knowledge of Defined Benefit products and services; experience with non‑qualified plans (cash‑balance, QDROs, etc.) is a significant asset. Advanced Excel proficiency (large files, complex formulas, links, macros) and strong relational‑database query skills. Comfortable with data analytics, reporting, and building executive‑level dashboards. Strong math skills with meticulous attention to detail. Excellent written and verbal communication; proven ability to convey complex information to internal and external stakeholders. Ability to prioritize, multi‑task, and meet tight deadlines while maintaining confidentiality and professionalism. Adaptable, flexible, and driven to deliver results in a fast‑paced environment. Great‑to‑Have Experience with major plan transitions (mergers, freezes, conversions, system migrations). Advanced data‑analytics skills, including trend analysis of calculation errors or participant outcomes. Salary Range : $59,000.00 - $65,000.00 USD Annual Actual total compensation will be determined based on factors such as knowledge, skills, performance and experience. We encourage all qualified candidates to apply, even if the posted salary range doesn't match your expectations. We're open to discussing competitive compensation packages tailored to your experience level and expertise. TELUS offers rewarding benefits, which may vary per job function, such as: Comprehensive total rewards package highlighting competitive salary and bonus structures, minimum 3 weeks of vacation, and flexible benefits plan to meet the needs of you and your family Flexibility to work in-office, virtually or a combination of both Generous company matched 401K Opportunity to give back to communities in which we work, live and serve Career growth and learning & development opportunities to develop your skills And much more… Job Type: This is for a current vacancy A bit about us We’re a people-focused, customer-first, purpose-driven team who works together every day to innovate and do good. We improve lives through our technology solutions and foster a culture of innovation that empowers team members to solve complex problems and create remarkable human outcomes in a digital world. TELUS Health
+
+---
+
+## 14. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
 - Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - Location: Cambridge, MA Cambridge, MA US
 - Posted: Dec 01 10:13 ET
@@ -272,7 +306,7 @@ It is unlawful in Massachusetts to require or administer a lie detector test as 
 
 ---
 
-## 13. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 15. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -287,7 +321,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 14. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 16. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -302,7 +336,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 15. [MAYBE] Mars | Customer Marketing Analyst
+## 17. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -317,7 +351,7 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 16. [MAYBE] Moffitt Cancer Center | Research Associate I
+## 18. [MAYBE] Moffitt Cancer Center | Research Associate I
 - Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
 - Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -332,7 +366,7 @@ Working at Moffitt is both a career and a mission: to contribute to the preventi
 
 ---
 
-## 17. [MAYBE] Brown University Health | Sr Research Assistant
+## 19. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -347,7 +381,22 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 18. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 20. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
+- Link: https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472
+- Location: Richardson, Texas ; Richardson, Texas, United States ; Remote
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~62 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 28 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, gcp, hypothesis test, llm, machine learning, pandas, python, pytorch, scikit, spark, statistic, tensorflow, deep learning, docker | Lacks: azure, databricks, scala, snowflake  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start Caring. Connecting. Growing together. The Optum Health Technology team is seeking a Senior AI/ML Engineer with a strong data science background to build and scale cutting-edge AI-powered solutions that transform value-based care delivery. In this role, you will lead the design, development, statistical analysis, and enterprise deployment of machine learning models, generative AI architectures, predictive analytics, and intelligent automations that directly improve patient health outcomes and operational efficiency. You will collaborate closely with software engineers, data scientists, data architects, product managers, and clinical leaders to translate complex clinical data into actionable intelligence, streamline healthcare workflows, empower clinical decision-making, and deliver scalable value across the care continuum. You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. Primary Responsibilities: Design, develop, and deploy AI-powered solutions to address complex healthcare challenges with an emphasis on the responsible and ethical use of AI Perform exploratory data analysis (EDA), feature engineering, statistical modeling, and hypothesis testing on large-scale clinical and healthcare datasets Leverage enterprise-approved AI tools and frameworks to streamline engineering workflows, automate repetitive tasks, and drive continuous process improvement Evaluate emerging AI/ML trends, foundational models, statistical techniques, and technical tools to inform architectural solution design and strategic innovation Build, optimize, and maintain production-grade machine learning pipelines and predictive models for data preprocessing, model training, evaluation, and monitoring Architect scalable microservices and APIs to integrate machine learning models and data science capabilities seamlessly into enterprise applications and clinical workflows Collaborate with cross-functional technical, data, and clinical teams to translate high-level business objectives into robust, secure, and performant solutions Implement MLOps best practices to ensure continuous integration, automated model evaluation, governance, model tracking, and reliable deployment at enterprise scale You'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear direction on what it takes to succeed in your role as well as provide development for other roles you may be interested in. Required Qualifications: 5+ years of software engineering, machine learning engineering, or data science experience in a production enterprise environment 3+ years of hands-on experience designing, statistical modeling, training, evaluating, and deploying machine learning or deep learning models in production 3+ years of proficiency with Python and core AI/ML and data science libraries (e.g., PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, SciPy) 2+ years of experience with cloud platform infrastructure (AWS, Azure, or GCP) and cloud-native AI/ML/data services (e.g., SageMaker, Azure ML, Vertex AI) 2+ years of experience in statistical analysis, predictive modeling, hypothesis testing, and advanced data manipulation on complex datasets 2+ years of experience implementing MLOps, CI/CD pipelines, containerization (Docker, Kubernetes), and model monitoring/governance frameworks Preferred Qualifications: Master's or Bachelor's degree in Data Science, Computer Science, Statistics, Applied Mathematics, or a related quantitative field Experience working with Large Language Models (LLMs), Generative AI architectures, prompt engineering, and Retrieval-Augmented Generation (RAG) frameworks Experience with distributed data processing systems and analytics platforms such as Apache Spark, Databricks, or Snowflake Background in healthcare technology, clinical data standards (FHIR, HL7), or working within highly regulated data compliance environments (HIPAA, HITRUST) Proven track record of leveraging modern AI coding tools and automation frameworks to accelerate software and data science delivery *All employees working remotely will be required to adhere to UnitedHealth Group's Telecommuter Policy. Pay is based on several factors including but not limited to local labor markets, education, work experience, certifications, etc. In addition to your salary, we offer benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with us, you'll find a far-reaching choice of benefits and incentives. The salary for this role will range from $120,100 - $214,500 annually based on full-time employment. We comply with all minimum wage laws as applicable. Application Deadline: This will be posted for a minimum of 2 business days or until a sufficient candidate pool has been collected. Job posting may come down early due to volume of applicants. At UnitedHealth Group, our mission is to help people live healthier lives and make the health system work better for everyone. We believe everyone-of every race, gender, sexuality, age, location and income-deserves the opportunity to live their healthiest life. Today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups and those with lower incomes. We are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission. UnitedHealth Group
+
+---
+
+## 21. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -362,7 +411,7 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 19. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 22. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -377,7 +426,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 20. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 23. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -392,7 +441,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 21. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 24. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -407,7 +456,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 22. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 25. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -419,4 +468,19 @@ Are you passionate about applying data science and AI to build new products and 
 ### Job description
 
 Minimum requirements: Master's degree or equivalent in Business Analytics, Data Science, or a closely related field and four years of experience in the offered position or a similar position. In lieu of Master's degree and four years of experience will also accept Bachelor’s degree or equivalent in Business Analytics, Data Science, or a closely related field and 6 years of work experience in the offered position or a similar position. Stated experience must include at least three years of experience with: Designing or maintaining data pipelines and ETL processes for large-scale datasets. SQL and at least one statistical programming language (Python, R) for data modeling. Visual Basic for Applications (VBA) programming, including developing, maintaining, or automating business processes and reporting solutions. SAP or other ERP systems integrated with enterprise data platforms (e.g., Snowflake) or BI tools (e.g., Tableau or Power BI) Job duties: Responsible for identifying and documenting opportunities to improve productivity, quality, and cost via data and process analysis and technology adoption. Supports the design and implementation of new supply chain systems across a regional network of distribution centers. Serves as a change agent to align internal and external partners to drive transformative initiatives. Identifies and recommends value added net new technology, quantifies value, and recommends adoption plan. Drives operational and continuous improvement while focusing on optimizing current and future DC processes. Additional duties and responsibilities include: Generate actionable insights to drive data clean up, process improvement, compliance, improved technology utilization, or new technology adoption. Formulate strategy and execution recommendations required for successful supply chain systems adoption. Identify, gather, and synthesize raw operational and supply chain data for analysis. Determine data and process anomalies, identify root cause, and recommend action plans for resolution. Support enhanced technology utilization or net new technology adoption efforts through data analysis, process observation, and soliciting user feedback. Collaborate cross-functionally and with third-party consultants to drive technology transformation initiatives. Provide training or problem-resolution support to internal or external customers to drive the successful design, implementation, or sustainability of supply chain systems solutions. Develop decision support tools and financial models to analyze the cost/benefit tradeoffs of technology solutions. Collaborate with DC associates, management, senior leaders, and consultants to drive successful design, implementation, and sustainability of supply chain systems solutions. Document business requirements, functional and system design, processes, and procedures. Perform data management through a combination of data mining, data modeling, data analysis, and/or problem analysis undefined Our Goals for Diversity, Equity, and Inclusion We are committed to creating a culture that promotes equity, respect, and advocacy for every HD Supply associate. We value the diversity of our people. Equal Employment Opportunity HD Supply is an Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, gender identity, national origin, age, protected veteran status, or disability status. Job Summary Responsible for creating and developing solutions for business problems using data mining and analytics. Leverages innovative analytical techniques to uncover patterns and trends in data. Utilizes data visualizations to implement and socialize actionable and implementable insights with business partners, including marketing, sales, and supply chain. Major Tasks, Responsibilities, and Key Accountabilities Partners with internal and external stakeholders to develop and manage data logistics, including data transfers, data structures, and business rules to enable project execution. Oversees the utilization of data modeling/analysis techniques to mine systems and applications for knowledge and information that support the enhancement of business processes. Builds, deploys, and maintains data support tools, metadata inventories and definitions for database file/table creation. Deploys analytical solutions to business problems. Reviews quality assurance/quality control data and project output for accuracy. Presents findings to key internal and external stakeholders. Communicates key findings and recommendations. Creates compelling presentations that provide actionable insights and recommendations. Manages multiple projects concurrently and prioritizes and monitors project timelines and scopes. Nature and Scope Identifies key barriers/core problems and applies problem solving skills in order to deal creatively with complex situations. Troubleshoots and resolves complex problems. Makes decisions under conditions of uncertainty, sometimes with incomplete information, that produce effective end results. Independently performs assignments with instruction limited to the expected results. Determines and develops an approach to solutions. Receives technical guidance only on unusual or complex problems or issues. May oversee the completion of projects and assignments, including planning, assigning, monitoring and reviewing progress and accuracy of work, evaluating results, etc. Contributes to employees' professional development but does not have hiring or firing authority. Work Environment Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable. Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions there may be a need to move or lift light articles. Typically requires overnight travel less than 10% of the time. Education and Experience Typically requires BS/BA in a related discipline. Generally 5-8 years of experience in a related field OR MS/MA and generally 3-5 years of experience in a related field. Certification is required in some areas. Our Goals for Diversity, Equity, and Inclusion We are committed to creating a culture that promotes equity, respect, and advocacy for every HD Supply associate. We value the diversity of our people. Equal Employment Opportunity HD Supply
+
+---
+
+## 26. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+- Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
+- Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 23 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, machine learning, power bi, sql, statistic, tableau, reporting, validation | Lacks: -  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What you'll do: As a Senior Analyst - Analytics and Reporting you'll play a critical role in driving data-driven decision-making across the organization. You'll develop, maintain, improve reporting solutions, analyze large data sets, and provide actionable insights to stakeholders. One of your key responsibillities is to ensure data analysis needs by the business are met while operating within data governance requirements. You will deliver and communicate complex findings in a clear and concise manner to your assigned business line. Lead the design, build, and maintenance of advanced dashboards and reporting tools to monitor key business performance metrics while upholding data and reporting standards, ensuring consistency and compliance across all projects worked on. Identify and develop automation techniques from available technology to produce efficient and effective processes. Perform deep-dive analysis on large, complex datasets to extract meaningful insights. Identify trends, patterns, and anomalies and provide data-based recommendations to help drive operational improvements and strategy. Understand business unit reporting and analytical needs and translate business questions into analytical tasks that help drive strategic decisions. Present analytical findings and recommendations to senior management and key stakeholders. Design and implement systems to ensure data accuracy and reliability by performing thorough validation and quality checks. Collaborate with IT teams to enhance data infrastructure and improve data accessibility. What you'll need: 3+ years of related experience in Data Analytics & Data Management or similar field. Bachelor's degree in related field required. Entry level to intermediate knowledge of general banking operations, including deposit operations, loan administration, treasury management and/or other commercial banking products and services. Entry level to intermediate knowledge of applicable regulatory and legal compliance obligations, rules and regulations, industry standards and practices. Intermediate experience with data analysis tools (e.g., SQL, Excel) and data visualization platforms (e.g., Tableau, Power BI). Experience with project management and managing multiple priorities and deliverables. Intermediate experience presenting findings from large datasets in a clear, actionable way. Experience with predictive modeling, statistical analysis, or machine learning preferred. Intermediate speaking and writing communication skills. Benefits you’ll love: We offer all the important things you'd want — like competitive salaries, an ownership stake in the company, medical and dental insurance, time off, a great 401k matching program, tuition assistance program, an employee volunteer program, and a wellness program. In addition, you’ll have the opportunity to bolster your business knowledge, learning the ins and outs of how successful companies operate and manage their finances, giving you invaluable hands-on experience to help grow your career! About the company: Western Alliance Bank, Member FDIC, is a wholly owned subsidiary of Western Alliance Bancorporation. Serving clients nationwide, Western Alliance Bank includes six legacy bank brands — Alliance Association Bank, Alliance Bank of Arizona, Bank of Nevada, Bridge Bank, First Independent Bank and Torrey Pines Bank — that remain part of the company’s heritage, as well as AmeriHome Mortgage, a Western Alliance Bank Company. Western Alliance Bancorporation is committed to equal employment and will consider all qualified applicants without regard to race, sex, color, religion, age, nation origin, marital status, disability, protected veteran status, sexual orientation, gender identity or genetic information. Western Alliance Bancorporation is committed to working with and providing
 
