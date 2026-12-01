@@ -6,30 +6,34 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 | 2 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 3 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 4 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 5 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 6 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 7 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 8 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 9 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 10 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 11 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 12 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 13 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 14 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
-| 15 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 16 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 17 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 18 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 19 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 20 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 21 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 22 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 23 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 24 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 25 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 26 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 3 | Asurion | Financial Analyst | 70 | 16 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 4 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 5 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
+| 6 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 7 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 8 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 9 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 10 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 11 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 12 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 13 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 14 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 15 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 16 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 17 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 18 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 19 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 20 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 21 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 22 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 23 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 24 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 25 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 26 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 27 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 28 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 29 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 30 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 
 ---
 
@@ -63,7 +67,22 @@ Primary Location Exploration Avenue Department Biomedical Informatics Shift Day 
 
 ---
 
-## 3. [MAYBE] TJX | Data Analyst – Property Maintenance
+## 3. [MAYBE] Asurion | Financial Analyst
+- Link: https://asurion.wd5.myworkdayjobs.com/asurioncareers_us/job/US-Nashville/Financial-Analyst_ASU0022063
+- Location: US-Nashville ; US-Nashville (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 16 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, excel, forecast, power bi, sql, statistic, classification, reporting | Lacks: -  | Note: broad title
+- Eligibility: CHECK | Communicate complex analytical and technical information and make recommendations to project sponsors and senior level audiences.
+
+### Job description
+
+JOB CODE FNN0006 Financial Analyst MANAGEMENT LEVEL 8 Professional / Supervisory DISCIPLINE REPORTS TO FSLA CLASSIFICATION Salary Job Description Summary For more than 25 years, Asurion has been a leader in innovation, not only in the tech solutions industry but in creating a culture where employees feel valued. At Asurion, we don’t just provide customers with exceptional service — we create a positive experience for our employees, helping them grow their careers while they help customers enjoy and do more with their technology.The primary role of this position is to improve processes and facilitate deeper business insight and discovery within the Accounting and Finance organization through automation, reporting, and interactive dashboards. The position is responsible for contributing to the design of the Asurion’s Finance information architecture, across all data types (structured, semi-structured and unstructured), balancing the need for access against security and performance requirements.To succeed in this role, the candidate should know how to elicit and examine data requirements and implement data models, dashboards, and other reporting solutions based on those requirements. The ideal candidate will also have proven experience in data analysis, creating data insight/discovery solutions, and possess excellent analytical and problem-solving abilities. • Job Description Job Description As a Data Analyst, here's what you'll do: • Combine knowledge of Microsoft Power Stack (Power BI, Power Automate, Power Apps), SSRS, basic SQL programming, and more to produce innovative, automated, and efficient data solutions. • Collaborate with Supply Chain Finance and Accounting teams to gather project requirements, align/adjust requirements according to available resources, and deliver maintenance or enhancements within agreed service level agreements. • Proactively seek out opportunities for both process and insight improvement and make recommendations for implementation. • Communicate complex analytical and technical information and make recommendations to project sponsors and senior level audiences. • Maintain a working knowledge of Asurion's applications and system integration. • Act as a subject matter expert in the assigned area of responsibility. • Possess excellent organizational and analytical skills. What You'll Bring to the Team: • Minimum four-year college degree in related field (Data Analytics, Data Science, Computer Science, Statistics, Finance/Accounting) or relevant experience • Recommended two years of data analysis experience, preferably in the insurance or telecom industries. • Ability to understand data models quickly and comprehensively. • Strong analytic/problem-solving skills, writing skills, organization skills, prioritization skills, and communication skills. • Experience working with complex data (writing basic SQL and functions in reporting applications). • Capability to participate in multiple concurrent projects. • Experience with querying large data. • Experience with Microsoft Power BI or other equivalent applications a plus. • Basic understanding of ERP (Enterprise Resource Planning) systems a plus. • Basic understanding of general ledger accounts and forecasting. How we take care of you (benefits/perks): • Unlimited PTO and flexible schedules • 401(K) retirement savings plan with employer match • Competitive pay and generous benefits (health, dental, and vision) • Career growth opportunities • Continuing education support and tuition reimbursement Job Title: Financial Analyst SUMMARY : The Financial Analyst – Supply Chain will fill a key role within Asurion’s Finance organization. This position will have primary responsibility for financial reporting and analysis across the Supply Chain organization. The ideal candidate will have strong financial competence and business acumen, deep knowledge of financial reporting tools and techniques, critical thinking proficiency, and exceptional communication skills. The candidate must be customer centric and be able to balance the demands of a rapidly growing, complex entrepreneurial environment where ingenuity, rather than precedence, drives how things should be done. The candidate must be self-sufficient and confident in their ability to steer the company in delivering on its long-term business model. ESSENTIAL DUTIES AND RESPONSIBILITIES: Manage comprehensive monthly financial and operational reporting packages with emphasis on analytical decision support of leadership to optimize short and long-term business decisions and financial performance Financial Planning: Develop the financial and operational plans annually through an Annual Operating Planning process, monthly/quarterly through a monthly/quarterly Rolling Forecast process and intermittently throughout the year as needed. Drive Financial Performance: Drive financial performance by identifying and managing key drivers, developing financial, pricing and statistical models, and working with colleagues throughout Asurion to improve and manage the program’s performance Act as Internal, Strategic Consultants: Provide support by way of internal consulting projects, collaborating cross-functionally with the goal of maximizing profitability for the VP businesses and the Company and improving process efficiencies Manage multiple incentive programs Prepare meaningful and insightful PowerPoint presentations for operational executives Project manage reporting processes from initial data pulls through to final presentation with sharp focus on accuracy and process improvements to streamline reporting capabilities Functional subject matter expert for financial system evolution (Onestream, BI tools, automation, etc.) Prepare ad hoc analysis to support the broader Supply Chain team as requested QUALIFICATIONS: A proven track record of academic and professional excellence 2 to 4+ years of related business experience Bachelor's degree, preferably in finance, accounting, economics, and/or analytics field. MBA or CPA preferred, but not required In depth financial planning, financial analysis, data mining, and modeling expertise. Strong Excel financial skills are critical Experience with Onestream and ThinkCell is highly desirable, but not required Intermediate to advanced technical skill, including proficiency with Microsoft Office suite. Exceptional communication and presentation skills PERSONAL CHARACTERISTICS: A self-directed individual with a strong ability to manage ambiguity and who adapts readily and easily to changes in priorities and business conditions An individual who is self-confident, competent, outgoing, and independent with a straight forward personality and executive presence Deep intellectual curiosity to learn business and financial drivers Ability to excel in working within an open, flexible, results-oriented, performance based environment Professional and personal integrity beyond reproach Comfortable working with very sensitive data and able to m [...]
+
+---
+
+## 4. [MAYBE] TJX | Data Analyst – Property Maintenance
 - Link: https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/Data-Analyst---Property-Maintenance_REQ175508-1
 - Location: Marlborough, MA 01752 ; Marlborough, MA 01752 (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -78,7 +97,7 @@ TJX Companies At TJX Companies, every day brings new opportunities for growth, e
 
 ---
 
-## 4. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
+## 5. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
 - Link: https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e
 - Location: SF Bay Area United States
 - Posted: Dec 01 03:00 ET
@@ -119,7 +138,7 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 5. [MAYBE] Bertelsmann | Data Analyst
+## 6. [MAYBE] Bertelsmann | Data Analyst
 - Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
 - Location: Pleasant-Prairie Wisconsin (WI) us
 - Posted: Dec 01 09:25 ET
@@ -134,7 +153,7 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 6. [MAYBE] Dollar Tree | Finance Data Analyst
+## 7. [MAYBE] Dollar Tree | Finance Data Analyst
 - Link: https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Finance-Data-Analyst_R-354317-1
 - Location: VA-Chesapeake ; VA-Chesapeake (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -149,7 +168,22 @@ Finance Data Analyst ABOUT US Based in Chesapeake, VA, Dollar Tree, Inc. operate
 
 ---
 
-## 7. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 8. [MAYBE] CVS Health | Data Engineer
+- Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1110584
+- Location: CT - Hartford ; CT - Hartford (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, bigquery, etl, gcp, python, spark, sql, data quality, git, healthcare, pipeline, reporting | Lacks: kafka, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. Position Summary We are seeking an experienced Data Engineer – Google Cloud Platform (GCP) to support the development, modernization, and operation of the Commercial business data Platform. The role will design and maintain scalable data pipelines, integration solutions, and reporting capabilities using GCP, Python, PySpark, SQL, Kafka, MongoDB, and modern DevOps technologies . The position will focus on modernizing legacy data processes, improving data quality and automation, enabling batch and near real-time processing, and ensuring reliable, secure, and scalable production operations. Work Environment and Flexibilit y This is a hybrid/remote position. The successful candidate must be able to commute to the primary office location in Hartford, CT with an expectancy of being in the office a minimum of four (4) days per week for team meetings, planning sessions, and operational oversight. Required Qualifications 3+ years of experience in Data Engineering, Data Integration, or Enterprise Data Platform development, with strong proficiency in Python, SQL, ETL/ELT processes, and data pipeline development . Experience building and supporting solutions on Google Cloud Platform (GCP) , including BigQuery, Composer, Dataflow, Dataproc, Pub/Sub, Cloud Storage, Cloud SQL, and GKE , or equivalent cloud technologies. Hands-on experience with Spark/PySpark , distributed data processing, and designing data solutions using relational and NoSQL databases, data modeling, and data warehousing concepts. Experience with API,GKE, Git, CI/CD practices, testing, troubleshooting, and production support in a modern software development environment. Knowledge of data quality, security, governance, and compliance standards, with strong analytical, communication, and cross-functional collaboration skills. Preferred Qualifications Experience with Kafka, CDC, MongoDB, APIs, and event-driven architectures . Experience modernizing legacy ETL/reporting systems to cloud-native solutions. Healthcare, insurance, financial, or regulatory reporting experience. Exposure to AI/ML, GenAI, RAG, LangChain, or vector search . Google Cloud certification such as Professional Data Engineer . Education Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience (High School diploma + 4 years of relevant experience). Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $79,310.00 - $158,620.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. Our people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong. Great benefits for great people We take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families. This full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility. Additional details about available benefits are provided during the application process and on Benefits Moments . We anticipate the application window for this opening will close on: 12/07/2026 Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws.
+
+---
+
+## 9. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -164,7 +198,7 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 8. [MAYBE] Visa | Product Analyst, Generative AI Platform
+## 10. [MAYBE] Visa | Product Analyst, Generative AI Platform
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -179,7 +213,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 9. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -194,7 +228,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 10. [MAYBE] Clemson University | Research Associate
+## 12. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -209,7 +243,7 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 11. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 13. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -224,7 +258,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 12. [MAYBE] Waste Management | Data Science Intern
+## 14. [MAYBE] Waste Management | Data Science Intern
 - Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
 - Location: Franklin, TN, United States US
 - Posted: Dec 01 (board gives the date only)
@@ -239,7 +273,7 @@ I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree prog
 
 ---
 
-## 13. [MAYBE] TELUS | DB Data Analyst
+## 15. [MAYBE] TELUS | DB Data Analyst
 - Link: https://lifeworks.wd3.myworkdayjobs.com/External/job/Westwood-Massachusetts-USA/DB-Data-Analyst_R-23164
 - Location: Westwood, Massachusetts, USA ; Westwood, Massachusetts, USA (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -254,7 +288,7 @@ TELUS Health is empowering every person to live their healthiest life. Guided by
 
 ---
 
-## 14. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+## 16. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
 - Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - Location: Cambridge, MA Cambridge, MA US
 - Posted: Dec 01 10:13 ET
@@ -306,7 +340,7 @@ It is unlawful in Massachusetts to require or administer a lie detector test as 
 
 ---
 
-## 15. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 17. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -321,7 +355,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 16. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 18. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -336,7 +370,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 17. [MAYBE] Mars | Customer Marketing Analyst
+## 19. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -351,7 +385,7 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 18. [MAYBE] Moffitt Cancer Center | Research Associate I
+## 20. [MAYBE] Moffitt Cancer Center | Research Associate I
 - Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
 - Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -366,7 +400,22 @@ Working at Moffitt is both a career and a mission: to contribute to the preventi
 
 ---
 
-## 19. [MAYBE] Brown University Health | Sr Research Assistant
+## 21. [MAYBE] Health Research | Assistant Research Scientist
+- Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002410
+- Location: Albany, NY ; Albany, NY (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: part-time
+- Title scope: core | Has: llm, reporting, research | Lacks: -  | Note: part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: CHECK | The incumbent in this position will contribute to ensuring the safety of the US food supply and will be part of a dynamic team in the Wadsworth Center that is an essential part of the New York State Department of Health’ / Visa sponsorship may be available for this position, in accordance with applicable federal requirements.
+
+### Job description
+
+Applications to be submitted by December 08, 2026 Compensation Grade: P14 Compensation Details: Minimum: $56,025.00 - Maximum: $56,025.00 Annually Positions with a designated work location in New York City, Nassau, Rockland, Suffolk, or Westchester Counties will receive a $4,000 annual downstate adjustment (pro-rated for part-time positions). Department (OC) WADS DEHS - Inorganic & Nuclear Chemistry Job Description: Responsibilities Health Research, Inc. is seeking an Assistant Research Scientist to work within the Wadsworth Center’s Division of Environmental Health Sciences (DEHS). In collaboration with the US Department of Agriculture, the incumbent in this position will be part of the DEHS team that participates in a national network in charge of monitoring toxic contaminants in food. The Assistant Research Scientist will support these food monitoring efforts by assisting in the processing and analyzing of samples by mass spectrometry and other spectrochemical methods. The incumbent will also maintain appropriate laboratory documentation, process data, assist in the preparation of reports and standard operating procedures, support quality assurance efforts, along with other appropriate related duties. The incumbent in this position will contribute to ensuring the safety of the US food supply and will be part of a dynamic team in the Wadsworth Center that is an essential part of the New York State Department of Health’s mission to protect and promote the health of New York’s citizens. Come be a part of Science in the Pursuit of Health®! Minimum Qualifications Bachelor's degree in a related field and one year of research experience; OR a Master’s degree in a related field. Preferred Qualifications Bachelor of Science (BS) degree in Chemistry with undergraduate research and/or relevant work experience in sample analysis. Experience processing and analyzing Inductively Coupled Plasma Mass Spectrometry (ICP-MS) data following microwave-assisted digestion. Conditions of Employment Grant funded position. Compliance with funding requirements such as time and effort reporting, grant deliverables, and contract deliverables, is required. Visa sponsorship may be available for this position, in accordance with applicable federal requirements. The selected candidate must reside within a reasonable commuting distance of the official work location specified in the job posting and must also be located in or willing to relocate to one of the following states: New York, New Jersey, Connecticut, Vermont, or Massachusetts, prior to hire. This position is fully onsite and does not allow telecommuting. The incumbent in this position will be required to wear personal protective equipment (PPE). HRI participates in the
+
+---
+
+## 22. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -381,7 +430,7 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 20. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
+## 23. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
 - Link: https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472
 - Location: Richardson, Texas ; Richardson, Texas, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -396,7 +445,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 21. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 24. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -411,7 +460,7 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 22. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 25. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -426,7 +475,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 23. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 26. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -441,7 +490,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 24. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 27. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -456,7 +505,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 25. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 28. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -471,7 +520,7 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 
 ---
 
-## 26. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+## 29. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
 - Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
 - Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -483,4 +532,19 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 ### Job description
 
 Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What you'll do: As a Senior Analyst - Analytics and Reporting you'll play a critical role in driving data-driven decision-making across the organization. You'll develop, maintain, improve reporting solutions, analyze large data sets, and provide actionable insights to stakeholders. One of your key responsibillities is to ensure data analysis needs by the business are met while operating within data governance requirements. You will deliver and communicate complex findings in a clear and concise manner to your assigned business line. Lead the design, build, and maintenance of advanced dashboards and reporting tools to monitor key business performance metrics while upholding data and reporting standards, ensuring consistency and compliance across all projects worked on. Identify and develop automation techniques from available technology to produce efficient and effective processes. Perform deep-dive analysis on large, complex datasets to extract meaningful insights. Identify trends, patterns, and anomalies and provide data-based recommendations to help drive operational improvements and strategy. Understand business unit reporting and analytical needs and translate business questions into analytical tasks that help drive strategic decisions. Present analytical findings and recommendations to senior management and key stakeholders. Design and implement systems to ensure data accuracy and reliability by performing thorough validation and quality checks. Collaborate with IT teams to enhance data infrastructure and improve data accessibility. What you'll need: 3+ years of related experience in Data Analytics & Data Management or similar field. Bachelor's degree in related field required. Entry level to intermediate knowledge of general banking operations, including deposit operations, loan administration, treasury management and/or other commercial banking products and services. Entry level to intermediate knowledge of applicable regulatory and legal compliance obligations, rules and regulations, industry standards and practices. Intermediate experience with data analysis tools (e.g., SQL, Excel) and data visualization platforms (e.g., Tableau, Power BI). Experience with project management and managing multiple priorities and deliverables. Intermediate experience presenting findings from large datasets in a clear, actionable way. Experience with predictive modeling, statistical analysis, or machine learning preferred. Intermediate speaking and writing communication skills. Benefits you’ll love: We offer all the important things you'd want — like competitive salaries, an ownership stake in the company, medical and dental insurance, time off, a great 401k matching program, tuition assistance program, an employee volunteer program, and a wellness program. In addition, you’ll have the opportunity to bolster your business knowledge, learning the ins and outs of how successful companies operate and manage their finances, giving you invaluable hands-on experience to help grow your career! About the company: Western Alliance Bank, Member FDIC, is a wholly owned subsidiary of Western Alliance Bancorporation. Serving clients nationwide, Western Alliance Bank includes six legacy bank brands — Alliance Association Bank, Alliance Bank of Arizona, Bank of Nevada, Bridge Bank, First Independent Bank and Torrey Pines Bank — that remain part of the company’s heritage, as well as AmeriHome Mortgage, a Western Alliance Bank Company. Western Alliance Bancorporation is committed to equal employment and will consider all qualified applicants without regard to race, sex, color, religion, age, nation origin, marital status, disability, protected veteran status, sexual orientation, gender identity or genetic information. Western Alliance Bancorporation is committed to working with and providing
+
+---
+
+## 30. [MAYBE] Bio-Rad Laboratories | Data Scientist II
+- Link: https://careers-biorad.icims.com/jobs/38981/data-scientist-ii/job
+- Location: Irvine, CA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 14 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, machine learning, power bi, python, statistic, fraud, healthcare, research | Lacks: snowflake  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview We are looking for a Data Scientist II to support analytics, machine learning, and AI development work within the Global Supply Chain organization. This role focuses on building and supporting data science models that are used in operational settings. You will work with other data scientists and domain experts to analyze data, develop models, and support their deployment into production. This postion is essential onsite. How You’ll Make An Impact: Build and support machine learning models used in existing business workflows. Work effectively with cross functional teams. Help ensure models are reliable and suitable for production use. Maintain good engineering and coding practices. Contribute to cloud based data science solutions. What You Bring: Education: Bachelor’s, Master’s, or PhD in Computer Science, Data Science, Mathematics, Engineering or a related field. Work Experience: 3+ years of experience with a Master’s or PhD, or 5+ years of experience with a Bachelor’s degree. Strong experience using Python for data analysis and machine learning. Strong communication skills and experience working across product, engineering, and business teams. Solid understanding of statistical methods and machine learning models. Experience with databases and querying. Experience with data visualization tools and dashboarding (Power BI, Dash, Streamlit, Plotly, Seaborn, Matplotlib). Experience working with AWS or similar cloud platforms. Experience supporting models in production. Experience in a diagnostics or healthcare environment is preferred. Familiarity with Gen AI frameworks is a plus. Familiarity with Snowflake. Location: This position must be based in Irvine, CA and requires the employee to be located within commuting distance of the office. Total Rewards Package: At Bio-Rad, we’re empowered by our purpose and recognize that our employees are as well. That’s why we offer a competitive and comprehensive Total Rewards Program that provides value, quality, and inclusivity while satisfying the diverse needs of our evolving workforce. Bio-Rad's robust offerings serve to enrich the overall health, wealth, and wellbeing of our employees and their families through the various stages of an employee’s work and life cycle. Benefits: We’re proud to offer a variety of options, including competitive medical plans for you and your family, free HSA funds, a new fertility offering with stipend, group life and disability, paid parental leave, 401k plus profit sharing, an employee stock purchase program, a new upgraded and streamlined mental health platform, extensive learning and development opportunities, education benefits, student debt relief program, pet insurance, wellness challenges and support, paid time off, Employee Resource Groups (ERG’s), and more! Compensation: The estimated compensation range for this position is posted. Actual compensation will be provided in writing at the time of offer and is based on several factors we believe fairly and accurately impact compensation, including geographic location, experience, knowledge, skills, abilities, and other job-related factors permitted by law. This position is eligible for a variable bonus, which is dependent upon achievement of your individual objectives and Company performance. Who We Are: For 70 years, Bio-Rad has focused on advancing the discovery process and transforming the fields of science and healthcare. As one of the top five life science companies, we are a global leader in developing, manufacturing, and marketing a broad range of high-quality research and clinical diagnostic products. We help people everywhere live longer, healthier lives. Bio-Rad offers a unique employee experience with collaborative teams that span the globe. Here, you are supported by leadership to build your career and are empowered to drive change that makes an impact you can see.
 
