@@ -40,16 +40,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 34 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
 | 35 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 | 36 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 37 | Yale University | Research Assistant 2 HSS | 57 | cap-exempt employer | Dec 01 (board gives the date only) |
-| 38 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 39 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 40 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 41 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 42 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 43 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 44 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 45 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 46 | Match Group | Data Scientist II, Marketing Analytics | 55 | 2 in data/analytics/finance occupations | Nov 30 20:19 ET |
+| 37 | Atlassian | Senior Data Engineer | 59 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 38 | Yale University | Research Assistant 2 HSS | 57 | cap-exempt employer | Dec 01 (board gives the date only) |
+| 39 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 40 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 41 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 42 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 43 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 44 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 45 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 46 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 47 | Match Group | Data Scientist II, Marketing Analytics | 55 | 2 in data/analytics/finance occupations | Nov 30 20:19 ET |
 
 ---
 
@@ -656,7 +657,22 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 37. [MAYBE] Yale University | Research Assistant 2 HSS
+## 37. [MAYBE] Atlassian | Senior Data Engineer
+- Link: https://careers-americas.icims.com/jobs/26572/senior-data-engineer/job
+- Location: Salt Lake City, UT, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~59 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 98 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: etl, postgres, sql, data quality, fraud, git, pipeline, publication, reporting, research | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview Working at Atlassian Atlassians can choose where they work – whether in an office, from home, or a combination of the two. That way, Atlassians have more control over supporting their family, personal goals, and other priorities. We can hire people in any country where we have a legal entity. DX is headquartered in Salt Lake City, Utah and is one of the fastest-growing SaaS companies globally. We help engineering leaders build high-performing, productive teams. DX collects millions of data points daily, powering insights into developer productivity and experience at companies like Pinterest, GitHub, BNY, Xero, and many more . Our business has scaled profitably and grown rapidly—tripling annual recurring revenue in the last several years. DX recently closed on its acquisition by Atlassian . By joining Atlassian, we will expand our resources, accelerate growth and R&D, and ultimately deliver greater impact to our customers. What we value at DX Companies have all kinds of culture slides. At DX, we want to be very clear about what we care about and how we judge performance. For us, it all boils down to individual mastery, becoming the best at your craft. Those who exhibit this quality will thrive here and be unduly rewarded. We can’t control outcomes due to competitors, the economy, decision-makers, etc., but what we can control is doing our jobs at the highest level possible Responsibilities What you’ll do Build and maintain data pipelines that extract, transform, and load live product data into research-ready formats (Postgres, data lake, or analytics warehouse) Design and optimize data models tailored to the recurring analyses behind our AI Impact Reports, DX Core 4 benchmarks, and industry-facing publications Collaborate closely with the research and engineering teams to understand analytical requirements and translate them into scalable, reproducible data infrastructure Ensure data quality and consistency: you care about definitions, edge cases, and making sure the same question gets the same answer every time Support ad hoc data pulls for time-sensitive research and cross-functional requests from Sales, Customer Success, and product teams Document everything - schemas, transformation logic, data dictionaries, and pipeline dependencies so that analysts and researchers can self-serve confidently Compensation At Atlassian, we strive to design equitable, explainable, and competitive compensation programs. We follow consistent hiring practices and account for each candidate's skills, knowledge, and experience when setting base pay within the range. Please visit go.atlassian.com/payzones for more information on which locations are included in each of our geographic pay zones. However, please confirm the zone for your specific location with your recruiter. This role may also be eligible for benefits, bonuses, commissions, and equity. Pay Ranges In The United States , we have three geographic pay zones. For this role, our current base pay ranges for new hires in each zone are: Zone A : $167,400 - $218,550 Zone B : $150,660 - $196,695 Zone C : $138,942 - $181,397 Qualifications What we’re looking for Strong SQL skills: you can write complex queries, optimize performance, and model data for analytical workloads Hands-on experience with Postgres or similar relational databases, including working with semi-structured data (JSONB, nested fields) Experience building and maintaining ETL/ELT pipelines that move data from production systems into analytics-ready formats Comfort working with large, messy, real-world datasets: you know how to clean, normalize, and validate data at scale Strong documentation habits: you write clear schema docs, data dictionaries, and pipeline runbooks without being asked Self-motivated and reliable: you can manage recurring deadlines (e.g., quarterly reporting cycles) with minimal oversight Nice to have: Experience working with SaaS product data, telemetry, or event-driven data Familiarity with developer tooling data: Git/GitHub/GitLab/Bitbucket activity, CI/CD pipeline metrics, Jira issue data Exposure to survey data, time-series analysis, or benchmarking methodologies Why this role High visibility: The data you shape will underpin reports cited by engineering leaders at the world's largest software organizations High ownership: You'll own the full data pipeline from raw product data to research-ready datasets. Meaningful domain: You'll work at the intersection of developer experience, AI measurement, and engineering productivity, a space that's defining how the industry thinks about software development Research-backed environment: Our team includes the researchers behind the DORA, SPACE, and DevEx frameworks. You'll be building the data infrastructure that makes their work possible Benefits & Perks Atlassian offers a wide range of perks and benefits designed to support you, your family and to help you engage with your local community. Our offerings include health and wellbeing resources, paid volunteer days, and so much more. To learn more, visit go.atlassian.com/perksandbenefits . About Atlassian At Atlassian, we're motivated by a common goal: to unleash the potential of every team. Our software products help teams all over the planet and our solutions are designed for all types of work. Team collaboration through our tools makes what may be impossible alone, possible together. We believe that the unique contributions of all Atlassians create our success. To ensure that our products and culture continue to incorporate everyone's perspectives and experience, we never discriminate based on race, religion, national origin, gender identity or expression, sexual orientation, age, or marital, veteran, or disability status. All your information will be kept confidential according to
+
+---
+
+## 38. [MAYBE] Yale University | Research Assistant 2 HSS
 - Link: https://yale.wd1.myworkdayjobs.com/terminated_layoff_external_career_site/job/Lab-For-Sur-Obst-Gyn/Research-Assistant-2-HSS_139749WD-2
 - Location: Lab For Sur, Obst, Gyn ; Lab For Sur, Obst, Gyn (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -671,7 +687,7 @@ Working at Yale means contributing to a better tomorrow. Whether you are a curre
 
 ---
 
-## 38. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 39. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -686,7 +702,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 39. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 40. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -701,7 +717,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 40. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 41. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -716,7 +732,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 41. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 42. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -731,7 +747,7 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 
 ---
 
-## 42. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+## 43. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
 - Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
 - Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -746,7 +762,7 @@ Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What
 
 ---
 
-## 43. [MAYBE] Bio-Rad Laboratories | Data Scientist II
+## 44. [MAYBE] Bio-Rad Laboratories | Data Scientist II
 - Link: https://careers-biorad.icims.com/jobs/38981/data-scientist-ii/job
 - Location: Irvine, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -761,7 +777,7 @@ Overview We are looking for a Data Scientist II to support analytics, machine le
 
 ---
 
-## 44. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
+## 45. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-AI-Engineer---Advanced-AI--applied-ML--Gen-AI--ML-ops-_R0000478792
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -776,7 +792,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 45. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
+## 46. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Specialist---Data-Science--F-I-and-ADI_R2601367
 - Location: 2 Locations ; Detroit, MI ; Schaumburg, IL (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -791,7 +807,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 46. [MAYBE] Match Group | Data Scientist II, Marketing Analytics
+## 47. [MAYBE] Match Group | Data Scientist II, Marketing Analytics
 - Link: https://jobs.lever.co/matchgroup/532a9890-d9c5-4898-bf21-35dbfce85bba
 - Location: Los Angeles, California Los Angeles, California US
 - Posted: Nov 30 20:19 ET
