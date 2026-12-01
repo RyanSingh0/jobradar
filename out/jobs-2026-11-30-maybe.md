@@ -18,49 +18,57 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 12 | Universal Music Group | Analyst, Data & Analytics  | 59 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
 | 13 | WGU | Fraud Analyst | 57 | 15 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 | 14 | ALTEN Technology | Data Analyst, Fleet Operations | 55 | none found (check myvisajobs) | Nov 30 14:03 ET |
-| 15 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
-| 16 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 17 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
-| 18 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
-| 19 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
-| 20 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 21 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 22 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 23 | KeyBank | Investor Reporting Analyst | 50 | 21 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 24 | Dext Capital | Reporting Analyst | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 25 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 26 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 27 | Visa | Data Engineer | 48 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 28 | Braze | People Data Analyst | 48 | 5 in data/analytics/finance occupations | Nov 30 16:35 ET |
-| 29 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
-| 30 | Airgas | Business/Data Analyst | 45 | 1 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 31 | Louisiana State University (LSU) | Research Scientist | 45 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 32 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 33 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 34 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
-| 35 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 36 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 37 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 38 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 39 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 40 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 41 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 42 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 43 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 44 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
-| 45 | Whoop | Business Analyst II, Commercial Analytics (Wholesale) | 62 | 2 in data/analytics/finance occupations | Nov 30 16:51 ET |
-| 46 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 47 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 48 | American Express | Sr Data Engineer II | 58 | 82 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 49 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 50 | Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II | 57 | 3 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 51 | Spotify | Senior Machine Learning Engineer, Personalization | 57 | 25 in data/analytics/finance occupations | Nov 30 15:51 ET |
-| 52 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
-| 53 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 54 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 55 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 56 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
-| 57 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 15 | Pangram Labs | AI Research Scientist (Evaluation) | 55 | none found (check myvisajobs) | Nov 30 18:14 ET |
+| 16 | Google | ML Systems Software Engineer, Cloud AI | 53 | 1053 in data/analytics/finance occupations | Nov 30 12:09 ET |
+| 17 | Liberty Mutual | Analyst I, Data Science | 50 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 18 | University of Miami | Research Associate I | 50 | cap-exempt employer | Nov 29 (board gives the date only) |
+| 19 | Laminar | Data Scientist - Technical Customer Success Team | 50 | none found (check myvisajobs) | Nov 30 09:55 ET |
+| 20 | IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf | 50 | none found (check myvisajobs) | Nov 30 11:14 ET |
+| 21 | AllianceBernstein | Client Group Operations & Reporting Analyst | 50 | 24 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 22 | University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 23 | Medical College of Wisconsin | Biostatistician I - CIBMTR | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 24 | KeyBank | Investor Reporting Analyst | 50 | 21 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 25 | Dext Capital | Reporting Analyst | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 26 | ALTEN Technology | Machine Learning Engineer, Perception Computer Vision | 50 | none found (check myvisajobs) | Nov 30 18:38 ET |
+| 27 | Peraton | Artificial Intelligence & Machine Learning | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 28 | The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics | 48 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 29 | Visa | Data Engineer | 48 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 30 | Braze | People Data Analyst | 48 | 5 in data/analytics/finance occupations | Nov 30 16:35 ET |
+| 31 | Together AI | GTM Data Analytics Engineer  | 46 | none found (check myvisajobs) | Nov 29 19:49 ET |
+| 32 | Airgas | Business/Data Analyst | 45 | 1 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 33 | Louisiana State University (LSU) | Research Scientist | 45 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 34 | Schnucks | Business Intelligence & Reporting Analyst | 43 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 35 | Blue Cross Blue Shield of Michigan | Business Performance Analyst | 40 | 14 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 36 | Jane Street | LLM Researcher | 40 | 20 in data/analytics/finance occupations | Nov 30 10:11 ET |
+| 37 | Wood Mackenzie | Data Analyst - Data Center Intelligence | 40 | 6 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 38 | University of Miami | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 39 | Denver Health | Research Assistant - Grant Funded | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 40 | Clearwater Analytics | Quantitative Financial Analyst II | 76 | 9 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 41 | UnitedHealth Group | Data Scientist 2 | 73 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 42 | KeyBank | Business Analytics - Sr Associate | 71 | 21 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 43 | Premier | Senior Data Scientist | 71 | 2 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 44 | Capital One | Senior Associate, Data Scientist - Applied AI | 69 | 458 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 45 | Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys) | 68 | 51 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 46 | Cleveland Clinic | Senior Data Scientist | 67 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 47 | Ally Bank | Risk Data Analyst II | 67 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 48 | Waymo Llc | Senior Research Scientist, Foundation Models Recipes | 65 | 20 in data/analytics/finance occupations | Nov 30 12:37 ET |
+| 49 | Whoop | Business Analyst II, Commercial Analytics (Wholesale) | 62 | 2 in data/analytics/finance occupations | Nov 30 16:51 ET |
+| 50 | The Home Depot | Data Engineer II (Remote) | 61 | 27 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 51 | The Home Depot | Software Engineer II | ML & AI | 59 | 27 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 52 | Global Payments | Senior Associate AI Engineer | 58 | 8 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 53 | American Express | Sr Data Engineer II | 58 | 82 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 54 | Snap | Senior Research Scientist, Research | 57 | 52 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 55 | Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II | 57 | 3 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 56 | Spotify | Senior Machine Learning Engineer, Personalization | 57 | 25 in data/analytics/finance occupations | Nov 30 15:51 ET |
+| 57 | The Home Depot | Senior Data Engineer (Remote) | 57 | 27 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 58 | Essex | Senior Analyst, Portfolio Management Analytics | 55 | 3 in data/analytics/finance occupations | Nov 29 (board gives the date only) |
+| 59 | Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology | 55 | 39 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 60 | UnitedHealth Group | Senior Data Scientist - Remote | 55 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 61 | Ally Bank | Senior Analyst – Adv Business Analytics | 55 | 54 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 62 | Carvana | Senior Data Engineer | 55 | 21 in data/analytics/finance occupations | Nov 30 13:07 ET |
+| 63 | Merck | Senior Specialist, Market Research & Analytics-Women's Cancers | 55 | 71 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 64 | NVIDIA | Senior Business Intelligence Analyst - Corporate Finance | 55 | 78 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 65 | Paypal Inc. | Sr Machine Learning Engineer | 55 | 188 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
 
 ---
 
@@ -274,7 +282,75 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 15. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
+## 15. [MAYBE] Pangram Labs | AI Research Scientist (Evaluation)
+- Link: https://jobs.ashbyhq.com/pangramlabs/7294a288-cf7f-417c-ab4e-51a156e7d67f
+- Location: Brooklyn United States
+- Posted: Nov 30 18:14 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, statistic, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+A Note on applying to Pangram:
+
+At Pangram, we firmly believe that genuine human expression, and our ability to communicate with each other online and through the written word, is a fundamental right- and a value worth preserving.
+
+Please don't use AI to answer any of the questions as part of your application - we want to hear from you!
+ 
+
+Pangram is hiring an AI Research Scientist specifically to focus on evaluation and benchmarking of Pangram’s AI detection models.
+
+
+
+What you’ll do:
+
+
+
+ - Design and implement challenging benchmarks that push the frontier of AI detection research
+
+ - Work with the GTM and Product teams within Pangram to discover where evaluations and benchmarking is needed
+
+ - Own and improve the signoff, QA, and red-teaming process for new Pangram releases
+
+ - Build adversarial attacks against Pangram’s model to improve its robustness
+
+ - Contribute to research in adjacent areas such as interpretability and monitoring
+
+ - Scope and manage human evaluation and data campaigns
+
+
+
+Qualifications:
+
+
+
+ - 3+ years of experience in applied AI research
+
+ - PhD in AI, machine learning, or computer science or equivalent industry experience working on evaluation and benchmarking
+
+ - Track record of research excellence, particularly in benchmarks, evaluations, open-source, or systems shipped in industry
+
+ - Strong coding fundamentals in Python
+
+ - Strong grounding in experimental design and statistics
+
+
+
+Nice to have:
+
+
+
+ - Experience/interest in AI safety
+
+ - Experience in adversarial ML
+
+ - Experience with human evaluation, annotation, or monitoring labeling workflows
+
+---
+
+## 16. [MAYBE] Google | ML Systems Software Engineer, Cloud AI
 - Link: https://www.google.com/about/careers/applications/jobs/results/123875894824444614
 - Location: Kirkland, WA, USA ; Seattle, WA, USA
 - Posted: Nov 30 12:09 ET
@@ -289,7 +365,7 @@ Google's software engineers develop the next-generation technologies that change
 
 ---
 
-## 16. [MAYBE] Liberty Mutual | Analyst I, Data Science
+## 17. [MAYBE] Liberty Mutual | Analyst I, Data Science
 - Link: https://careers-libertymutual.icims.com/jobs/266279/analyst-i%2c-data-science/job
 - Location: Plano, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -304,7 +380,7 @@ Description Duties: Apply sophisticated data science and analytics techniques to
 
 ---
 
-## 17. [MAYBE] University of Miami | Research Associate I
+## 18. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103372
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -319,7 +395,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 18. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
+## 19. [MAYBE] Laminar | Data Scientist - Technical Customer Success Team
 - Link: https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7
 - Location: Boston, MA Boston, MA US
 - Posted: Nov 30 09:55 ET
@@ -379,7 +455,7 @@ If an Offer Letter is extended, a Background check is conducted
 
 ---
 
-## 19. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
+## 20. [MAYBE] IFS | Forward Deployed Engineer- Asset Management | IFS Copperleaf
 - Link: https://jobs.smartrecruiters.com/IFS1/744000164344460
 - Location: Itasca Illinois us remote
 - Posted: Nov 30 11:14 ET
@@ -394,7 +470,7 @@ About IFS Copperleaf IFS Copperleaf helps the world’s largest asset-intensive 
 
 ---
 
-## 20. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
+## 21. [MAYBE] AllianceBernstein | Client Group Operations & Reporting Analyst
 - Link: https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/San-Antonio-Texas/Client-Group-Operations---Reporting-Analyst_R0020273-2
 - Location: San Antonio, Texas ; San Antonio, Texas (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -409,7 +485,7 @@ We are seeking a San Antonio based Analyst to join our Institutional Client Grou
 
 ---
 
-## 21. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
+## 22. [MAYBE] University of Miami | Research Associate 1, SOM Part Time Bascom Palmer Eye Institute Miami, FL
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1--SOM-Part-Time-Bascom-Palmer-Eye-Institute-Miami--FL_R100102908
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -424,7 +500,7 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 22. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
+## 23. [MAYBE] Medical College of Wisconsin | Biostatistician I - CIBMTR
 - Link: https://mcw.wd503.myworkdayjobs.com/ExternalCareers/job/Milwaukee-WI/Biostatistician-I---CIBMTR_JR104361
 - Location: Milwaukee, WI ; Milwaukee, WI (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -439,7 +515,7 @@ Summary The Center for International Blood and Marrow Transplant Research (CIBMT
 
 ---
 
-## 23. [MAYBE] KeyBank | Investor Reporting Analyst
+## 24. [MAYBE] KeyBank | Investor Reporting Analyst
 - Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Overland-Park-KS/Investor-Reporting-Analyst_R-40905
 - Location: Overland Park, KS ; Overland Park, KS (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -454,7 +530,7 @@ Location: 11501 Outlook Street, Overland Park Kansas Job Summary Under the super
 
 ---
 
-## 24. [MAYBE] Dext Capital | Reporting Analyst
+## 25. [MAYBE] Dext Capital | Reporting Analyst
 - Link: https://ats.rippling.com/dext-capital-llc/jobs/2ea8e301-05f6-4fb7-9ec0-c63bb46b06a6
 - Location: Lake Oswego, OR United States
 - Posted: new since the previous sweep (board shows no date)
@@ -469,7 +545,22 @@ Reporting Analyst Reporting Analyst Dext Capital is a National, innovative, fina
 
 ---
 
-## 25. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
+## 26. [MAYBE] ALTEN Technology | Machine Learning Engineer, Perception Computer Vision
+- Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007
+- Location: Foster City, California, United States
+- Posted: Nov 30 18:38 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, classification, deep learning, segmentation | Lacks: c++  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We’re ALTEN Technology USA, an engineering company helping clients bring groundbreaking ideas to life—from advancing space exploration and life-saving medical devices to building autonomous electric vehicles. With 3,000+ experts across North America, we partner with leading companies in aerospace, medical devices, robotics, automotive, commercial vehicles, EVs, rail, and more. As part of the global ALTEN Group—57,000+ engineers in 30 countries—we deliver across the entire product development cycle, from consulting to full project outsourcing. When you join ALTEN Technology USA, you’ll collaborate on some of the world’s toughest engineering challenges, supported by mentorship, career growth opportunities, and comprehensive benefits. We take pride in fostering a culture where employees feel valued, supported, and inspired to grow. Workplace: On-site, 5 days per week Location: Foster City, CA Salary: $115-130k JOB DESCRIPTION: The Perception team is looking for a machine learning engineer to develop cutting-edge Computer Vision modules to enhance the on-board perception of our robotic fleet, directly impacting safety and fleet efficiency. In this role, the ideal candidate will work on the full design and development cycle, including data collection, data set creation, machine learning models design and implementation.&nbsp; &nbsp; Responsibilities: &nbsp; &nbsp; • Design and develop in-cabin Computer Vision ML modules for safety critical perception and monitoring applications &nbsp; &nbsp; • Implement Perception model architectures and sophisticated training techniques &nbsp; &nbsp; • Build high quality datasets leveraging all the inputs from our sensor stack and the overall large scale data we have collected &nbsp; &nbsp; • Validate and optimize your solutions using real-world driving scenarios, directly contributing to the safety and reliability of our autonomous system &nbsp; Qualifications: &nbsp; &nbsp; • Bachelor's Degree in Computer Science and/or Computer Engineering &nbsp; &nbsp; • 3+ years with a Modern Computer Vision and Machine Learning background, specifically on 3D reconstruction, detection, classification, semantic segmentation &nbsp; &nbsp; • Experience with training and deploying Deep Learning models &nbsp; &nbsp; • Background in C++ and/or python &nbsp; &nbsp; • Excellent communication skills &nbsp; &nbsp; • Creative mindset willing to challenge the norms &nbsp; Bonus qualities: Experience with any of the following: &nbsp; &nbsp; • Self-driving industry experience &nbsp; &nbsp; • Experience delivering ML model integration in latency-sensitive systems &nbsp; &nbsp; • Experience with CUDA code Salary Range:&nbsp; &nbsp; &nbsp; • $115,000-130,000 &nbsp; &nbsp; • The actual salary offered is dependent on various factors including, but not limited to, location, the candidate’s combination of job-related knowledge, qualifications, skills, education, training, and experience&nbsp; All qualified applicants will receive consideration for employment and will not be discriminated against on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, age, genetic information, or pregnancy. Please beware of job seeker scams and see this important notice on our careers page for more information about our recruiting process. Compliance Notice: Alten USA is a federal contractor subject to the requirements of the Vietnam Era Veterans’ Readjustment Assistance Act (VEVRAA) and Executive Order 11246.
+
+---
+
+## 27. [MAYBE] Peraton | Artificial Intelligence & Machine Learning
 - Link: https://careers-peraton.icims.com/jobs/171660/artificial-intelligence-%26-machine-learning/job
 - Location: UNAVAILABLE, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -484,7 +575,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 26. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
+## 28. [MAYBE] The Hartford | Actuarial Analyst - Personal Insurance Pricing Analytics
 - Link: https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Actuarial-Analyst---Personal-Insurance-Pricing-Analytics_R2627918
 - Location: Hartford, CT ; Hartford, CT (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -499,7 +590,7 @@ Actuarial Analyst - AS08CE We’re determined to make a difference and are proud
 
 ---
 
-## 27. [MAYBE] Visa | Data Engineer
+## 29. [MAYBE] Visa | Data Engineer
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Data-Engineer_REF090714W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -514,7 +605,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 28. [MAYBE] Braze | People Data Analyst
+## 30. [MAYBE] Braze | People Data Analyst
 - Link: https://job-boards.greenhouse.io/braze/jobs/8400152
 - Location: New York City
 - Posted: Nov 30 16:35 ET
@@ -529,7 +620,7 @@ At Braze, we have found our people. We’re a genuinely approachable, exceptiona
 
 ---
 
-## 29. [MAYBE] Together AI | GTM Data Analytics Engineer 
+## 31. [MAYBE] Together AI | GTM Data Analytics Engineer 
 - Link: https://job-boards.greenhouse.io/togetherai/jobs/5309022007
 - Location: San Francisco
 - Posted: Nov 29 19:49 ET
@@ -544,7 +635,7 @@ About The Role We are seeking a highly analytical and detail-oriented Data Analy
 
 ---
 
-## 30. [MAYBE] Airgas | Business/Data Analyst
+## 32. [MAYBE] Airgas | Business/Data Analyst
 - Link: https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Lawrenceville-GA---Sever-Rd/Business-Data-Analyst_R10105554
 - Location: Lawrenceville, GA - Sever Rd ; Lawrenceville, GA - Sever Rd (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -559,7 +650,7 @@ R10105554 Business/Data Analyst (Open) Location: Lawrenceville, GA - Sever Rd - 
 
 ---
 
-## 31. [MAYBE] Louisiana State University (LSU) | Research Scientist
+## 33. [MAYBE] Louisiana State University (LSU) | Research Scientist
 - Link: https://lsu.wd1.myworkdayjobs.com/LSU/job/E0144B-Howe-Russell-Kniffen-East-Geoscience-Complex/Research-Scientist_R00122445
 - Location: E0144B Howe Russell Kniffen East Geoscience Complex ; E0144B Howe Russell Kniffen East Geoscience Complex (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -574,7 +665,7 @@ All Job Postings will close at 12:01a.m. CST (1:01a.m. EST) on the specified Clo
 
 ---
 
-## 32. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
+## 34. [MAYBE] Schnucks | Business Intelligence & Reporting Analyst
 - Link: https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Business-Intelligence---Reporting-Analyst_R-0045104
 - Location: Schnucks Store Support Center (Corporate Office) ; Schnucks Store Support Center (Corporate Office) (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -589,7 +680,7 @@ Job Description JOB SUMMARY The Business Intelligence & Reporting Analyst will s
 
 ---
 
-## 33. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
+## 35. [MAYBE] Blue Cross Blue Shield of Michigan | Business Performance Analyst
 - Link: https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14998
 - Location: Detroit, MI, United States US
 - Posted: Nov 30 (board gives the date only)
@@ -604,7 +695,7 @@ Department Preferences 3–5 years of healthcare experience 1–2 years of exper
 
 ---
 
-## 34. [MAYBE] Jane Street | LLM Researcher
+## 36. [MAYBE] Jane Street | LLM Researcher
 - Link: https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002
 - Location: New York, New York, United States
 - Posted: Nov 30 10:11 ET
@@ -619,7 +710,7 @@ About the position We're looking for researchers to work on the science of train
 
 ---
 
-## 35. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
+## 37. [MAYBE] Wood Mackenzie | Data Analyst - Data Center Intelligence
 - Link: https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Boston-US/Data-Analyst---Data-Center-Intelligence_JR3572
 - Location: 2 Locations ; Boston, US ; Calgary, CA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -634,7 +725,7 @@ Wood Mackenzie is the global leader in analytics, insights and proprietary data 
 
 ---
 
-## 36. [MAYBE] University of Miami | Research Associate I
+## 38. [MAYBE] University of Miami | Research Associate I
 - Link: https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100103375
 - Location: Miami, FL ; Miami, FL (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -649,7 +740,22 @@ Current Employees: If you are a current Staff, Faculty or Temporary employee at 
 
 ---
 
-## 37. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
+## 39. [MAYBE] Denver Health | Research Assistant - Grant Funded
+- Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Administrative-Offices---601-Broadway-Denver-CO-80203/Research-Assistant---Grant-Funded_R19799
+- Location: Administrative Offices - 601 Broadway, Denver, CO 80203 ; Administrative Offices - 601 Broadway, Denver, CO 80203 (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, healthcare, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We are recruiting for a mission-driven Research Assistant - Grant Funded to join our team! We're with you for life’s journey. At Denver Health, purpose isn’t just something we believe in—it’s something we live every day, for life’s journey. Our Values Respect | Belonging | Accountability | Transparency Department Research Operations Job Summary The Research Assistant (RA) will be an essential team member in active clinical research and/or quality improvement work being conducted at Denver Health (DHHA). Under general supervision, the RA assists with various research-related activities on projects that focus on a variety of health- and healthcare services topics. The RA may be required to simultaneously support multiple projects at different locations, such as the DHHA main campus, community clinics, and urgent outpatient settings. General responsibilities include subject-related activities, study records' maintenance, confidentiality, regulatory adherence, data collection, and administrative support. **Must be bi-lingual English-Spanish** Essential Functions : Assists with subject-related activities, such as screening and consenting for recruitment, conducting chart review, collecting samples, patient navigation, and tracking outcomes. (25%) Maintains clear, concise, and organized records. (20%) Exercises confidentiality regarding patient and other sensitive information. (10%) Ensures eligibility while treating participants with courtesy, dignity, empathy, and respect. (10%) Assists with data collection and entry, , and intervention fidelity. (10%) Performs literature reviews, which may include literature searches, organizing results and summarizing findings. (10%) Builds and maintains strong relationships with research subjects, teams, collaborators, and colleagues. (5%) Completes training requirements for COMIRB and CITI. (5%) Assists with improving team processes and brings them to leadership’s attention, aligning with DHHA’s Lean management principles. (5%) Education : High School Diploma or GED preferred. Bachelor’s degree a plus. Work Experience : Experience with data collection and entry preferred. Knowledge, Skills and Abilities : Must be bi-lingual English-Spanish. Excellent interpersonal skills to interact with investigators, staff, and study subjects. Must be comfortable working with diverse populations. Sound organizational skills with the ability to manage multiple priorities effectively. Ability to maintain confidentiality. Responsible and punctual individual. Knowledge of protocol adherence and general research practices. Knowledge of research methods and rules of patient confidentiality. Experience with study subject interviews and qualitative research methods. Operating knowledge of Microsoft Office products (Word, Excel, Outlook, etc.). Strong desire for team improvement and growth Conforms to hospital standards of performance and conduct, and values best possible customer service and patient care Shift Days (United States of America) Work Type Regular Salary $21.00 - $28.20 / hr Benefits At Denver Health, we take care of the people who take care of our community. Our benefits are built to support your life, your family, and your future — with generous paid time off, fully paid parental leave, exceptional retirement contributions, comprehensive health coverage, and nationally recognized well-being programs. We invest in your growth through tuition assistance, career advancement pathways, and professional development — while also offering meaningful financial advantages through loan forgiveness eligibility and employer contributions. When you join Denver Health, you’re joining a mission-driven organization that invests in you. Here is a small list of our benefit programs: Paid time off starting at 28 days per year, inclusive of vacation, personal/sick, and 7 Holidays 100% paid parental leave up to 6 weeks Immediate eligibility for retirement plans with employer contribution up to 9.5% Generous medical, dental, vision plans in addition to employer paid disability and life insurance. Comprehensive well-being programs including on-site employee fitness center located on Denver Health main campus and nationally recognized RESTORE Center Free RTD EcoPass (public transportation) Childcare discount programs & exclusive perks on large brands, travel, and more Tuition reimbursement & assistance Education, coaching, and professional development opportunities through the Workforce Development Center (WFDC) that support internal career growth and advancement pathways Professional clinical advancement program & shared governance Public Service Loan Forgiveness (PSLF) eligible employer+ free student loan coaching and assistance navigating the PSLF program National Health Service Corps (NHCS) and Colorado Health Service Corps (CHSC) eligible employer About Denver Health Denver Health is an integrated, high-quality academic healthcare system considered a model for the nation that includes a Level I Trauma Center, a 555-bed acute care medical center, Denver’s 911 emergency medical response system, 10 family health centers, 19 school-based health centers, Rocky Mountain Poison & Drug Safety, the Public Health Institute at Denver Health, Denver Health Medical Plan and Denver Health Foundation. As Colorado’s primary, and essential, safety-net healthcare system, Denver Health is a mission-driven organization that has provided millions in uncompensated care for the uninsured each year. Located near downtown Denver, Denver Health is just minutes away from many of the cultural and recreational activities Denver has to offer. Denver Health
+
+---
+
+## 40. [MAYBE] Clearwater Analytics | Quantitative Financial Analyst II
 - Link: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Quantitative-Financial-Analyst-II_R7273-1
 - Location: Office - Boise ; Office - Boise (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -664,7 +770,7 @@ Job Summary: The Quantitative Analyst / Developer designs, builds, and maintains
 
 ---
 
-## 38. [MAYBE] UnitedHealth Group | Data Scientist 2
+## 41. [MAYBE] UnitedHealth Group | Data Scientist 2
 - Link: https://careers.unitedhealthgroup.com/job/plymouth/data-scientist-2/34088/102460682272
 - Location: Plymouth, Minnesota ; Plymouth, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -679,7 +785,7 @@ Optum Insight is improving the flow of health data and information to create a m
 
 ---
 
-## 39. [MAYBE] KeyBank | Business Analytics - Sr Associate
+## 42. [MAYBE] KeyBank | Business Analytics - Sr Associate
 - Link: https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/Business-Analytics---Sr-Associate_R-42740
 - Location: Brooklyn, OH ; Brooklyn, OH (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -694,7 +800,7 @@ Location: 4910 Tiedeman Road, Brooklyn Ohio Team Consumer Bank Performance Marke
 
 ---
 
-## 40. [MAYBE] Premier | Senior Data Scientist
+## 43. [MAYBE] Premier | Senior Data Scientist
 - Link: https://premierinc.wd1.myworkdayjobs.com/external_professional/job/Remote/Senior-Data-Scientist_R0008616
 - Location: Remote ; Remote (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -709,7 +815,22 @@ Senior Data Scientist What you will be doing: The Senior Data Scientist independ
 
 ---
 
-## 41. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
+## 44. [MAYBE] Capital One | Senior Associate, Data Scientist - Applied AI
+- Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Applied-AI_R1006640-1
+- Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~69 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 458 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, nlp, python, pytorch, statistic, backtest, credit, quantitative, research, risk, validation | Lacks: scala  | Note: title says Senior/II: asks 1 years
+- Eligibility: OK | Basic Qualifications: Currently has, or is in the process of obtaining one of the following with an expectation that the required degree will be obtained on or before the scheduled start date: A Bachelor's Degree in a qu
+
+### Job description
+
+Senior Associate, Data Scientist - Applied AI Data is at the center of everything we do. As a startup, we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Scientist at Capital One, you’ll be part of a team that’s leading the next wave of disruption at a whole new scale, using the latest in computing and machine learning technologies and operating across billions of customer records to unlock the big opportunities that help everyday people save money, time and agony in their financial lives. Team Description The Applied AI team delivers data science solutions to capture value from unstructured, multi-modal data sources - text, image, and audio data. We operate as an applied data science team, building with open source generative AI models and tooling, but prioritizing application over research to scale the adoption of AI with in-market solutions. You will sit on a team of data scientists that collaborates daily with product, tech, and business teams to embed AI in varied domains, including frontline agent servicing, back office document processing, AI for regulatory compliance, and overall customer experience. Your work will apply generative AI on millions of inputs, spanning from extracting key information from unstructured documents to analyzing call transcripts to resolve the root cause of customer friction. As a core member of the team, you will be the driving force to create best-in-class products and experiences powered by the latest emerging generative AI technologies. In this role, you will: Apply expertise in unstructured data (text, image) to harness the power of open source large language models (LLMs) and visual language models (VLMs) Leverage a broad stack of technologies - LangGraph, LlamaIndex, Weights and Biases Weave, Hugging Face, PyTorch, AWS, and more - to automate workflows using huge volumes of text and vision data Build machine learning and NLP models through all phases of development, from design through training, evaluation, and validation; partnering with engineering teams to operationalize them in scalable and resilient production systems that serve 80+ million customers. Assessing GenAI or LLM-Powered application architectures in production, including best practices for Generative AI development and deployments Define requirements for AI observability, focusing on the traceability of autonomous decisions and comprehensive system audit trails Evaluate the dynamic behavior of AI systems and oversee the development of key continuous monitoring controls and testing, ensuring that non-deterministic outputs and autonomous actions remain within risk appetite Get into the weeds of internal business processes and data operations by guiding annotators to curate high quality, consistent datasets for model training, evaluation, and ongoing AI monitoring Collaborate on a team of data scientists through all phases of project development, from design through training, evaluation, validation, implementation, and maintenance Flex your interpersonal skills to translate the complexity of your work into tangible business goals. Interact with a variety of internal stakeholders to ensure the alignment of data science solutions with business outcomes The Ideal Candidate is: Customer focused. You love the process of analyzing and creating, but also share our passion to do the right thing. You prioritize making the right decision for our customers. Creative. You thrive on bringing definition to big, undefined problems. You love asking questions and pushing hard to find answers. You’re not afraid to share a new idea. Innovative. You continually research and evaluate emerging technologies. You stay current on published state-of-the-art methods, technologies, and applications and seek out opportunities to apply them. Technical. You’re comfortable with open-source languages and are passionate about developing further. You have hands-on experience developing data science solutions using open-source tools and cloud computing platforms. Statistically-minded. You’ve built models, validated, and backtested them. You know how to interpret a confusion matrix or a ROC curve. An effective Communicator. You have experience drafting and communicating reports or analytic assessments for executives across job functions. Experienced in Python with a blend of experiences in data science and software engineering This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location. Basic Qualifications: Currently has, or is in the process of obtaining one of the following with an expectation that the required degree will be obtained on or before the scheduled start date: A Bachelor's Degree in a quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, or a related quantitative field) plus 2 years of experience performing data analytics A Master's Degree in a quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, or a related quantitative field) or an MBA with a quantitative concentration Preferred Qualifications: Master’s Degree in “STEM” field (Science, Technology, Engineering, or Mathematics), or PhD in “STEM” field (Science, Technology, Engineering, or Mathematics) At least 2 years of experience working with unstructured data for natural language processing, computer vision, or speech applications At least 2 years of experience working with AI and ML tools and ecosystems (LangGraph, LlamaIndex, Weights and Biases Weave, Pytorch, Hugging Face) At least 2 years of experience with Python At least 1 year of experience with relational databases At least 1 year of experience working with AWS Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $135,600 - $154,800 for Sr Assoc, Data Science New York, NY: $148,000 - $168,900 for Sr Assoc, Data Science Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This ro [...]
+
+---
+
+## 45. [MAYBE] Target | Sr Applied Data Scientist - Personalization (applied ML, PyTorch, RecSys)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Applied-Data-Scientist---Personalization--applied-ML--PyTorch--RecSys-_R0000440807-1
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -724,7 +845,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 42. [MAYBE] Cleveland Clinic | Senior Data Scientist
+## 46. [MAYBE] Cleveland Clinic | Senior Data Scientist
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Administrative-Campus/Senior-Data-Scientist_363599
 - Location: Cleveland Clinic Administrative Campus ; Cleveland Clinic Administrative Campus (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -739,7 +860,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 43. [MAYBE] Ally Bank | Risk Data Analyst II
+## 47. [MAYBE] Ally Bank | Risk Data Analyst II
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Risk-Data-Analyst-II_R2601311
 - Location: 2 Locations ; Detroit, MI ; Charlotte, NC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -754,7 +875,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 44. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
+## 48. [MAYBE] Waymo Llc | Senior Research Scientist, Foundation Models Recipes
 - Link: https://careers.withwaymo.com/jobs?gh_jid=8407414
 - Location: Mountain View, CA, US; San Francisco, CA, US; Kirkland, WA, US
 - Posted: Nov 30 12:37 ET
@@ -769,7 +890,7 @@ Waymo is an autonomous driving technology company with the mission to be the wor
 
 ---
 
-## 45. [MAYBE] Whoop | Business Analyst II, Commercial Analytics (Wholesale)
+## 49. [MAYBE] Whoop | Business Analyst II, Commercial Analytics (Wholesale)
 - Link: https://jobs.ashbyhq.com/whoop/66384960-0795-4311-a805-c5cc17c1280c
 - Location: Boston, MA United States
 - Posted: Nov 30 16:51 ET
@@ -832,7 +953,22 @@ QUALIFICATIONS:
 
 ---
 
-## 46. [MAYBE] The Home Depot | Software Engineer II | ML & AI
+## 50. [MAYBE] The Home Depot | Data Engineer II (Remote)
+- Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367
+- Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 27 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: bigquery, dashboard, gcp, python, sql, data cleaning, data quality, git, pipeline | Lacks: snowflake  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+With a career at The Home Depot, you can be yourself and also be part of something bigger. Position Purpose: At The Home Depot, data engineering connects the decisions and operations of a business spanning stores, digital commerce, supply chain, merchandising, customer experience, and finance. Our engineers build the data products and platforms that help associates serve customers, move products through our distribution network, understand business performance, and deliver new AI capabilities. The scale makes the engineering consequential. Our enterprise environment spans petabytes of data, billions of records, and shared capabilities used across business functions. Data engineers tackle challenges in distributed processing, data modeling, workload performance, and production reliability. A better design can shorten the path from data to decision, simplify work for thousands of users, and reduce operating costs across the enterprise. We expect data engineers to understand the business problem, question assumptions, and take ownership from design through production. Our engineering standards emphasize thoughtful design reviews, automated testing, secure development, observability, and measurable improvements in correctness, freshness, reliability, and cost. We value clear technical reasoning, constructive debate, and solutions that make complex systems easier to operate and evolve. You will work alongside other engineers and business partners with different areas of expertise, deepen your understanding of demanding production systems, and help improve how we build. As your scope grows, so does your opportunity to shape shared capabilities, develop other engineers, and influence technical direction. Key Responsibilities: 60% Delivery & Execution - Data Engineering & Architecture - Uses SQL and programmatic scripting (Python preferred) to execute data cleaning, transformation, and warehouse loading, resulting in accurate, production-ready datasets within core cloud data platforms (e.g., Google Cloud Platform/BigQuery). Pipeline Automation & Optimization: Builds, maintains, and optimizes automated data pipelines and workflow orchestration components to improve data accessibility, reduce manual effort, and ensure stable data availability for downstream consumption. Integrates data pipelines with existing cloud infrastructure, monitoring, and automation tools. Security, Privacy & Governance: Responsible for deploying secure and well-tested data software that strictly meets data privacy, governance, and compliance requirements. Tool Integration: Configures commercial off-the-shelf software and tools to align infrastructure with changing business needs, minimizing custom engineering debt for standard data tasks. Delivery & Collaboration: Works with the Product Team to break down requirements via user stories to construct developer-ready, easy to understand, and testable blocks of delivery code maintaining a predictable sprint velocity and transparent roadmap execution. Engineering Quality: Submits code for evaluation and reviews submitted team pipelines to provide feedback based on best practices, ensuring all data quality, security, and change control standards are met. Adheres to and advocates for software engineering best practices, including rigorous technical design, technical design reviews, unit testing, CI/CD workflows, and version control. 30% Support & Enablement - Production Reliability - Provides direct application support for software running in production by collaborating with team members to investigate, troubleshoot, and resolve data anomalies, maintaining system uptime and established Service Level Objectives (SLOs).Technical Collaboration & Monitoring: Fields technical questions from adjacent product or support teams via collaboration tools while proactively reviewing dashboards, alerts, and capacity processing to address production issues before they impact stakeholders. 10% Learning - Learning & Innovation - Builds technical skills by participating in learning activities and engaging with resources on modern software design, distributed and cloud systems, data engineering, and development practices, enabling readiness for more complex engineering work over time. Direct Manager/Direct Reports: This Position typically reports to Manager or Sr Manager. This Position has 0 direct reports. Travel Requirements: Typically requires overnight travel less than 10% of the time. Physical Requirements: Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions, there may be a need to move or lift light articles Working Conditions: Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable Minimum Qualifications: Must be 18 years of age or older Must be legally permitted to work in the United States Proficiency in SQL, data processing, and a programming language (Python preferred) Experience in effective data warehouse engineering practices and platforms (e.g., BigQuery, Snowflake, Synapse) Experience utilizing version control systems for collaborative development (Git preferred) Working knowledge of software and platform engineering fundamentals, including data structures, algorithms, systems design, distributed systems, infrastructure as code, and CI/CD practices. Preferred Qualifications: Familiarity with Google Cloud Platform (GCP) and data engineering components such as Cloud Composer, Cloud Functions, and Dataproc Familiarity with automated orchestration engines and CI/CD tools e.g., (Jenkins) Familiarity with production systems design including High Availability, Disaster Recovery, Performance, Efficiency, and Security Strong problem-solving skills and attention to detail Familiarity with large-scale distributed data systems and containerization Minimum Education: The knowledge, skills and abilities typically acquired through the completion of a bachelor's degree program or equivalent degree in a field of study related to the job. Preferred Education: No additional education Minimum Years of Work Experience: No previous work experience Preferred Years of Work Experience: No additional years of work experience Minimum Leadership Experience: No previous leadership experience Preferred Leadership Experience: No previous leadership experience Certifications: None Competencies: Action Oriented Collaborates Communicates Effectively Customer Focus Drives Results Nimble Learning For California, Colorado, Connecticut, Rhode Island, Nevada, New York City, Ithaca (NY), Westchester County (NY), and Washington residents: The pay range for this position is between $100,000.00 - $150,000.00
+
+---
+
+## 51. [MAYBE] The Home Depot | Software Engineer II | ML & AI
 - Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971
 - Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -847,7 +983,7 @@ With a career at The Home Depot, you can be yourself and also be part of somethi
 
 ---
 
-## 47. [MAYBE] Global Payments | Senior Associate AI Engineer
+## 52. [MAYBE] Global Payments | Senior Associate AI Engineer
 - Link: https://tsys.wd1.myworkdayjobs.com/tsys/job/ALPHARETTA-GEORGIA/Senior-Associate-AI-Engineer_R0077896
 - Location: ALPHARETTA, GEORGIA ; ALPHARETTA, GEORGIA (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -862,7 +998,7 @@ Job Description AI Engineer Enterprise AI/ML Organization Reports to Leader of A
 
 ---
 
-## 48. [MAYBE] American Express | Sr Data Engineer II
+## 53. [MAYBE] American Express | Sr Data Engineer II
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013159
 - Location: Phoenix, AZ, United States US Palo Alto, CA, United States
 - Posted: Nov 30 (board gives the date only)
@@ -877,7 +1013,7 @@ Joining Amex Tech means discovering and shaping your contribution to something b
 
 ---
 
-## 49. [MAYBE] Snap | Senior Research Scientist, Research
+## 54. [MAYBE] Snap | Senior Research Scientist, Research
 - Link: https://snapchat.wd1.myworkdayjobs.com/snap/job/Bellevue-Washington/Senior-Research-Scientist--Research_R0047616-1
 - Location: 3 Locations ; Bellevue, Washington ; Los Angeles, California ; Sunnyvale, California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -892,7 +1028,7 @@ Snap Inc is a technology company. We believe the camera presents the greatest op
 
 ---
 
-## 50. [MAYBE] Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II
+## 55. [MAYBE] Federal Home Loan Bank of Indianapolis | Quantitative Modeling and Research Analyst II
 - Link: https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Quantitative-Modeling-and-Research-Analyst-II_R644
 - Location: Indianapolis ; Indianapolis (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -907,7 +1043,7 @@ Is it a Bank? A cooperative? A leader in affordable housing? We are all those th
 
 ---
 
-## 51. [MAYBE] Spotify | Senior Machine Learning Engineer, Personalization
+## 56. [MAYBE] Spotify | Senior Machine Learning Engineer, Personalization
 - Link: https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b
 - Location: New York, NY New York, NY Boston, MA US
 - Posted: Nov 30 15:51 ET
@@ -927,7 +1063,22 @@ Spotify
 
 ---
 
-## 52. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
+## 57. [MAYBE] The Home Depot | Senior Data Engineer (Remote)
+- Link: https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Senior-Data-Engineer--Remote-_Req200364
+- Location: GEORGIA - VIRTUAL - GA01 ; GEORGIA - VIRTUAL - GA01 (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 27 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: bigquery, etl, python, sql, data quality, git, pipeline, risk | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+With a career at The Home Depot, you can be yourself and also be part of something bigger. Position Purpose: At The Home Depot, data engineering connects the decisions and operations of a business spanning stores, digital commerce, supply chain, merchandising, customer experience, and finance. Our engineers build the data products and platforms that help associates serve customers, move products through our distribution network, understand business performance, and deliver new AI capabilities. The scale makes the engineering consequential. Our enterprise environment spans petabytes of data, billions of records, and shared capabilities used across business functions. Data engineers tackle challenges in distributed processing, data modeling, workload performance, and production reliability. A better design can shorten the path from data to decision, simplify work for thousands of users, and reduce operating costs across the enterprise. We expect data engineers to understand the business problem, question assumptions, and take ownership from design through production. Our engineering standards emphasize thoughtful design reviews, automated testing, secure development, observability, and measurable improvements in correctness, freshness, reliability, and cost. We value clear technical reasoning, constructive debate, and solutions that make complex systems easier to operate and evolve. You will work alongside other engineers and business partners with different areas of expertise, deepen your understanding of demanding production systems, and help improve how we build. As your scope grows, so does your opportunity to shape shared capabilities, develop other engineers, and influence technical direction. Key Responsibilities: 60% Delivery & Execution - Data Engineering & Architecture - Designs and implements complex data solutions and multi-system architectures, using deep technical expertise to meet business and product requirements. Pipeline Automation & Optimization: Develops and optimizes scalable data pipelines and workflows for performance, reliability, efficiency, and cost within an assigned product or business domain. Security, Privacy & Governance: Ensures data solutions meet security, privacy, governance, and compliance requirements and addresses risks through solution design and implementation. Engineering Quality: Leads technical design and code reviews for assigned projects, ensuring solutions meet engineering standards for testing, CI/CD, version control, data quality, maintainability, and change control. Delivery & Collaboration: Leads technical execution for projects or major features, partnering across teams to clarify requirements, make design decisions, resolve dependencies, and deliver scalable solutions. 30% Support & Enablement - Production Reliability - Owns the reliability and technical health of data solutions within an assigned project or domain, resolving complex production issues and optimizing performance, capacity, and cost. Technical Leadership & Enablement: Provides technical leadership and mentoring to engineers, leads technical discussions and design reviews, and helps teams adopt effective data engineering practices. 10% Learning - Learning & Innovation - Expands expertise in modern data engineering, cloud and distributed systems, and emerging technologies and applies relevant practices to improve team solutions. Direct Manager/Direct Reports: This Position typically reports to Manager or Sr Manager. This Position has 0 direct reports. Travel Requirements: Typically requires overnight travel less than 10% of the time. Physical Requirements: Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions, there may be a need to move or lift light articles Working Conditions: Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable Minimum Qualifications: Must be 18 years of age or older Must be legally permitted to work in the United States Bachelor's degree in computer science, data engineering, or related field (or equivalent experience) Experience designing, developing, and supporting production data solutions Advanced proficiency in SQL and a programming language (Python preferred) Experience designing and optimizing automated ETL/ELT pipelines and orchestration workflows in cloud data platforms Working knowledge of software and platform engineering fundamentals, including systems design, distributed systems, version control, automated testing, infrastructure as code, and CI/CD practices Preferred Qualifications: Experience with Google Cloud Platform and data engineering services such as BigQuery, Cloud Composer, Cloud Functions, and Dataproc Experience designing multi-system data architectures that combine batch and streaming data Experience with production systems design, including high availability, disaster recovery, observability, performance, efficiency, and security Experience optimizing large-volume data workloads for performance, scalability, and cost Experience with data modeling, metadata, lineage, data quality controls, and data governance practices Minimum Education: The knowledge, skills and abilities typically acquired through the completion of a bachelor's degree program or equivalent degree in a field of study related to the job. Preferred Education: No additional education Minimum Years of Work Experience: No previous work experience Preferred Years of Work Experience: No additional years of work experience Minimum Leadership Experience: No previous leadership experience Preferred Leadership Experience: No previous leadership experience Certifications: None Competencies: Action Oriented Collaborates Communicates Effectively Customer Focus Drives Results Manages Ambiguity Nimble Learning For California, Colorado, Connecticut, Rhode Island, Nevada, New York City, Ithaca (NY), Westchester County (NY), and Washington residents: The pay range for this position is between $90,000.00 - $160,000.00
+
+---
+
+## 58. [MAYBE] Essex | Senior Analyst, Portfolio Management Analytics
 - Link: https://essex.wd5.myworkdayjobs.com/essexcareers/job/Orange-County---North/Senior-Analyst--Portfolio-Management-Analytics_R9603
 - Location: Orange County - North ; Orange County - North (United States of America)
 - Posted: Nov 29 (board gives the date only)
@@ -942,7 +1093,7 @@ City Irvine State California Job Location Irvine Regional Office (Derian) Positi
 
 ---
 
-## 53. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
+## 59. [MAYBE] Liberty Mutual | Senior Front-Office Data Analyst, Private Markets - Investments Technology
 - Link: https://careers-libertymutual.icims.com/jobs/265157/senior-front-office-data-analyst%2c-private-markets---investments-technology/job
 - Location: Boston, MA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -957,7 +1108,7 @@ Description We are seeking a proactive and analytically minded Senior Front-Offi
 
 ---
 
-## 54. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
+## 60. [MAYBE] UnitedHealth Group | Senior Data Scientist - Remote
 - Link: https://careers.unitedhealthgroup.com/job/eden-prairie/senior-data-scientist-remote/34088/102826150848
 - Location: Eden Prairie, Minnesota ; Eden Prairie, Minnesota, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -972,7 +1123,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 55. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
+## 61. [MAYBE] Ally Bank | Senior Analyst – Adv Business Analytics
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Analyst---Adv-Business-Analytics_R2601458-1
 - Location: 2 Locations ; Detroit, MI ; Lewisville, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -987,7 +1138,7 @@ Ally and Your Career Ally Financial only succeeds when its people do - and that�
 
 ---
 
-## 56. [MAYBE] Carvana | Senior Data Engineer
+## 62. [MAYBE] Carvana | Senior Data Engineer
 - Link: https://www.carvana.com/careers/apply?gh_jid=8430225
 - Location: Tempe, AZ
 - Posted: Nov 30 13:07 ET
@@ -1002,7 +1153,7 @@ About Carvana “We believe CVNA is in the early stages of becoming the next U.S
 
 ---
 
-## 57. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
+## 63. [MAYBE] Merck | Senior Specialist, Market Research & Analytics-Women's Cancers
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/Senior-Specialist--Market-Research---Analytics-ONC_R421178
 - Location: 2 Locations ; USA - Pennsylvania - North Wales (Upper Gwynedd) ; USA - New Jersey - Rahway (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -1014,4 +1165,34 @@ About Carvana “We believe CVNA is in the early stages of becoming the next U.S
 ### Job description
 
 Job Description As a strategic partner to the business, the Senior Specialist, Primary Market Research, is responsible for understanding business challenges and delivering customer, market, and competitive insights that inform commercial decision-making. This role supports Women's Cancers in oncology, across U.S. and Global markets through the design, execution, and application of primary market research and integration of secondary data sources. Working closely with the Team Leader and cross-functional stakeholders, the Senior Specialist identifies key business questions, develops primary market research approaches, and translates insights into actionable recommendations that support business strategy and execution. This individual is expected to demonstrate curiosity, collaboration, and a learning mindset while leveraging innovative research methodologies, data sources, and emerging technologies to enhance insight generation and business impact. A successful Senior Specialist will demonstrate the ability to work independently in a fast-paced and evolving environment, manage competing priorities, adapt to changing business needs, and contribute to the ongoing transformation of market research capabilities. Primary Responsibilities: In partnership with the Team Leader, the Senior Specialist will contribute to the planning, execution, and application of primary market research by: Framing business questions and identifying information needs that support commercial strategy and decision-making. Developing primary market research and analysis plans aligned with business objectives. Drafting research briefs, requests for proposals, and hypotheses to be tested. Supporting the identification and selection of external research partners. Managing primary market research projects from design through execution and insight delivery. Applying appropriate qualitative and quantitative research methodologies and leveraging innovative research approaches when appropriate. Utilizing primary market research, syndicated data, secondary data, and analytics to develop integrated insights and recommendations. Exploring and applying AI-enabled market research tools, advanced analytics, and emerging technologies, including synthetic respondents, digital personas, or other approved methodologies—to enhance insight generation, improve efficiency, and support decision-making. Synthesizing data and research findings into clear, compelling, and actionable business recommendations. Communicating insights effectively and influencing stakeholders to drive business action. Ensuring adherence to all compliance, privacy, and ethical standards associated with market research activities. Managing project budgets and timelines and adjusting plans as business needs evolve. Education: Minimum Required: BA/BS in Business, Marketing, Healthcare or related field. Preferred: MBA, MS, MPH, or other advanced degree in a relevant discipline. Required Experience and Skills: Minimum of 3 years of relevant experience in primary market research, analytics, marketing, sales, finance, forecasting, business analytics, or related commercial functions. Strong analytical, problem-solving, and critical-thinking skills. Foundational knowledge of quantitative and qualitative market research methodologies and research design. Ability to translate business questions into research objectives and actionable insights. Ability to synthesize multiple sources of information into concise, business-focused recommendations. Working knowledge of the pharmaceutical and healthcare environment. Strong collaboration, communication, and stakeholder engagement skills. Ability to manage multiple projects and priorities in a dynamic environment. Demonstrated curiosity and commitment to continuous learning and capability development. Ability to work independently while contributing effectively within a team environment. Preferred Experience and Skills: Prior pharmaceutical market research experience in Women’s cancers. Experience supporting multiple brands, products, or therapeutic areas. Knowledge of U.S. and Global healthcare markets. Experience working within a large, matrixed, multinational organization. Familiarity with AI-enabled research tools, advanced analytics, or emerging insight-generation methodologies. Experience integrating primary market research with secondary, syndicated, epidemiology, claims, digital, or other commercial data sources. Demonstrated use of generative AI tools and applications in a responsible and compliant manner to improve productivity, insight generation, and business decision support. Required Skills: Business Analysis, Marketing, Researching, Stakeholder Relationship Management, Supplier Management, User Research, Waterfall Model Preferred Skills: Current Employees apply HERE Current Contingent Workers apply HERE US and Puerto Rico Residents Only: Our company is committed to inclusion, ensuring that candidates can engage in a hiring process that exhibits their true capabilities. Please click here if you need an accommodation during the application or hiring process. As an Equal Employment Opportunity Employer, we provide equal opportunities to all employees and applicants for employment and prohibit discrimination on the basis of race, color, age, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability status, or other applicable legally protected characteristics. As a federal contractor, we comply with all affirmative action requirements for protected veterans and individuals with disabilities. For more information about personal rights under the U.S. Equal Opportunity Employment laws, visit: EEOC
+
+---
+
+## 64. [MAYBE] NVIDIA | Senior Business Intelligence Analyst - Corporate Finance
+- Link: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Business-Intelligence-Analyst---Corporate-Finance_JR2026577
+- Location: US, CA, Santa Clara ; US, CA, Santa Clara (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 78 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, forecast, power bi, python, sql, statistic, ai agent, data quality, pipeline, reporting, validation | Lacks: databricks, scala, snowflake  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are seeking a Senior Business Intelligence (BI) Analyst to join our Corporate Finance team, based out of our Santa Clara office. Our organization’s overarching responsibilities are to deliver the highest caliber of relevant financial and business information that is both informative and measurable, enabling effective decision-making at all levels of the Company and improving our financial performance. This critical role within the Finance organization requires strong Power BI expertise, advanced data and modeling skills, and the ability to deliver scalable reporting and analytics solutions. We are looking for an energetic, collaborative, and execution-oriented professional with strong communication skills who thrives in a fast-paced environment. What you’ll be doing: Design, build, and maintain Power BI reports and dashboards for Finance leadership, translating complex Corporate Finance data into clear, decision-ready information. Own reporting and analytics for the company's consolidated P&L, delivering enterprise-wide financial visibility and insight to senior Finance leadership. Design and deliver scalable data solutions that support business reporting and analytics needs, including Databricks data pipelines, reporting layers, semantic models, financial calculations, and reusable metrics. Leverage approved AI tools to accelerate data preparation, modeling, analysis, visualization, testing, and documentation. Partner with Finance leaders and cross-functional teams to translate business requirements into effective, well-governed BI solutions. Ensure BI solutions are reliable, secure, and optimized for performance, and support ongoing operations through data quality monitoring, refresh management, troubleshooting, and maintenance. What we need to see: 8+ years of experience designing and developing enterprise BI and analytics solutions, including at least 3 years working within or directly supporting a Finance organization. Bachelor’s degree or equivalent experience in Computer Science, Information Systems, Data Analytics, Statistics, Business, Finance, or a related field. Strong Power BI expertise, including DAX, Power Query, semantic modeling, performance optimization, and report and dashboard development. Strong SQL skills and working proficiency in Python for data transformation, analysis, and automation. Experience designing data models and developing ETL/ELT pipelines using enterprise databases and modern data platforms, including Databricks, Snowflake, or Microsoft Fabric. Experience using AI-assisted development tools (Claude Code, Cursor, or Codex) to accelerate BI and analytics delivery. Good communication, ownership, and project management skills, with the ability to partner across Finance, business, and technical teams while maintaining high standards for data quality and completeness. Ways to stand out from the crowd: Hands-on experience supporting FP&A processes, including revenue and P&L reporting, gross margin analysis, budgeting, forecasting, and financial close reporting. Demonstrable experience developing executive-level Power BI reports and dashboards that communicate financial performance, trends, and business drivers. Experience building AI agents or reusable AI skills that improve BI and Finance workflows, including data validation, reporting, and dashboard maintenance. Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/ Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 127,500 USD – 240,500 USD. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 4, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an
+
+---
+
+## 65. [MAYBE] Paypal Inc. | Sr Machine Learning Engineer
+- Link: https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Machine-Learning-Engineer_R0139224
+- Location: Chicago, Illinois, United States of America ; Chicago, Illinois, United States of America (United States of America)
+- Posted: Nov 30 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 188 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, gcp, machine learning, pytorch, scikit, tensorflow, credit, data quality, fraud, healthcare, pipeline, risk | Lacks: azure, scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Company PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: This job will design, develop, and implement machine learning models and algorithms to solve complex problems. You will work closely with data scientists, software engineers, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences. Job Description: Essential Responsibilities: Develop and optimize machine learning models for various applications. Preprocess and analyze large datasets to extract meaningful insights. Deploy ML solutions into production environments using appropriate tools and frameworks. Collaborate with cross-functional teams to integrate ML models into products and services. Monitor and evaluate the performance of deployed models. Minimum Qualifications: 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Experience with ML frameworks like TensorFlow, PyTorch, or scikit-learn. Familiarity with cloud platforms (AWS, Azure, GCP) and tools for data processing and model deployment. Several years of experience in designing, implementing, and deploying machine learning models. Additional Responsibilities & Preferred Qualifications : Subsidiary: PayPal Travel Percent: 0 - The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:&#xa; Primary Location | Pay Range: Chicago, Illinois: ($145,000.00 - $215,050.00 Annually)&#xa; Additional Location(s) | Pay Range: No other locations are assigned to this requisition currently.&#xa;&#xa;Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us . For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (
 
