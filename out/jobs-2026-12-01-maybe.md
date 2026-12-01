@@ -4,45 +4,67 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 2 | DriveTime | Total Rewards Analyst | 74 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 3 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 4 | Asurion | Financial Analyst | 70 | 16 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 5 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 6 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
-| 7 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
-| 8 | Blue Sky Innovators | Enterprise Data Scientist  | 61 | none found (check myvisajobs) | Dec 01 13:58 ET |
-| 9 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 10 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 11 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 12 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 13 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
-| 14 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 15 | Ancestry | Data Engineer | 47 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 16 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 17 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 18 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 19 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
-| 20 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 21 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 22 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
-| 23 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 24 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 25 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
-| 26 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 27 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 28 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 29 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 30 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 31 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
-| 32 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 33 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 34 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
-| 35 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 1 | Caris | Clinical Analyst, Digital Pathology Application | 76 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 2 | CareSource | AI Developer | 74 | 17 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 3 | DriveTime | Total Rewards Analyst | 74 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 4 | Cincinnati Children’s Hospital and Medical Center | Research Associate | 71 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 5 | Asurion | Financial Analyst | 70 | 16 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 6 | TJX | Data Analyst – Property Maintenance | 67 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 7 | MEMIC | Business Intelligence Analyst | 67 | none found (check myvisajobs) | Dec 01 14:12 ET |
+| 8 | Agiliti | Data Scientist | 67 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 9 | WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery | 62 | none found (check myvisajobs) | Dec 01 03:00 ET |
+| 10 | Bertelsmann | Data Analyst | 61 | none found (check myvisajobs) | Dec 01 09:25 ET |
+| 11 | Blue Sky Innovators | Enterprise Data Scientist  | 61 | none found (check myvisajobs) | Dec 01 13:58 ET |
+| 12 | Live Oak Bank | Fraud Analyst | 57 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 13 | Dollar Tree | Finance Data Analyst | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 14 | CVS Health | Data Engineer | 55 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 15 | Royal Bank of Canada | Research Associate, Internet | 54 | 7 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 16 | Visa | Product Analyst, Generative AI Platform | 52 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 17 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 01 06:32 ET |
+| 18 | Clemson University | Research Associate | 50 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 19 | DoorDash | Operations Research Scientist | 50 | 200 in data/analytics/finance occupations | Dec 01 14:42 ET |
+| 20 | Ancestry | Data Engineer | 47 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 21 | Procore Technologies | Forward Deployed AI Engineer | 45 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 22 | Waste Management | Data Science Intern | 45 | 3 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 23 | Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern | 45 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
+| 24 | TELUS | DB Data Analyst | 44 | 4 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 25 | Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation | 43 | 2 in data/analytics/finance occupations | Dec 01 10:13 ET |
+| 26 | Ohio State University | Research Associate - Comprehensive Cancer Center | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 27 | PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 28 | Mars | Customer Marketing Analyst | 40 | none found (check myvisajobs) | Nov 30 (board gives the date only) |
+| 29 | Moffitt Cancer Center | Research Associate I | 40 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 30 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 31 | Brown University Health | Sr Research Assistant | 65 | cap-exempt employer | Nov 30 (board gives the date only) |
+| 32 | UnitedHealth Group | Sr. AI/ML Engineer - Remote | 62 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 33 | Huron | Analytics Platform Engineer - Senior Associate | 59 | 2 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 34 | Yale University | Research Assistant 2 HSS | 57 | cap-exempt employer | Dec 01 (board gives the date only) |
+| 35 | JP Morgan Chase | Senior Associate Card Marketing Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 36 | Thomson Reuters | Senior Applied Scientist | 55 | 8 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 37 | JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 38 | HD Supply | Senior Data Analytics Specialist | 55 | 5 in data/analytics/finance occupations | Nov 30 (board gives the date only) |
+| 39 | Western Alliance | Senior Analyst - Analytics and Reporting | 55 | 23 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 40 | Bio-Rad Laboratories | Data Scientist II | 55 | 14 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 41 | Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops) | 55 | 51 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
+| 42 | Ally Bank | Senior Specialist - Data Science, F&I and ADI | 55 | 54 in data/analytics/finance occupations | Dec 01 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] CareSource | AI Developer
+## 1. [MAYBE] Caris | Clinical Analyst, Digital Pathology Application
+- Link: https://carislifesciences.wd12.myworkdayjobs.com/CLS/job/Phoenix---CC17/Clinical-Analyst--Digital-Pathology-Application_JR105799
+- Location: Phoenix - CC17 ; Phoenix - CC17 (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~76 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, machine learning, python, r, sql, statistic, credit, git, healthcare, quantitative, research, risk, validation | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Caris, we understand that cancer is an ugly word—a word no one wants to hear, but one that connects us all. That’s why we’re not just transforming cancer care—we’re changing lives. We introduced precision medicine to the world and built an industry around the idea that every patient deserves answers as unique as their DNA. Backed by cutting-edge molecular science and AI, we ask ourselves every day: “What would I do if this patient were my mom?” That question drives everything we do. But our mission doesn’t stop with cancer. We're pushing the frontiers of medicine and leading a revolution in healthcare—driven by innovation, compassion, and purpose. Join us in our mission to improve the human condition across multiple diseases. If you're passionate about meaningful work and want to be part of something bigger than yourself, Caris is where your impact begins. Position Summary Caris Life Sciences is deploying AI/ML image-analysis algorithms into a high-volume clinical pathology laboratory, where results directly inform patient treatment decisions. The Digital Pathology Applications (DPA) team is responsible for determining whether those algorithms are ready for clinical use. The team designs and executes validation studies, analyzes the resulting data, authors reports for CAP/CLIA review, and transitions finalized workflows to Pathology Operations. The Clinical Analyst is responsible for executing this work, leading validation and implementation projects from protocol development through data collection, analysis, and final signed report in close collaboration with Caris pathologists, the team Scientist, software and engineering partners, and external AI vendors. The Clinical Analyst serves as the primary point of accountability for project status, data interpretation, and the identification and resolution of obstacles to progress. The ideal candidate is rigorous, disciplined in documentation, and consistently carries work through to completion. Prior digital pathology experience is preferred but not required; domain training will be provided to a strong analyst who demonstrates sound study design practices, proficiency in analytical programming, and a quality-system mindset. Job Responsibilities Own assigned validation and implementation projects end to end: draft the protocol, build the sample set, coordinate pathologist review, run the analysis, and author the validation report to CAP/CLIA standards. Perform quantitative analysis of algorithm and workflow performance (concordance, agreement, non-inferiority, reproducibility, throughput) in Python or R, with scripts and results that another analyst can rerun and reproduce. Perform technical assessment of candidate AI/ML solutions, internal and external, and present clear written summaries of capability, limitations, and risk to the DPA team and stakeholders. Maintain complete, traceable project documentation (protocols, deviations, data provenance, decision log) so that a reviewer or auditor can follow the work without the author present. Track timelines, dependencies, and risks across assigned projects; surface slips and roadblocks early, with a proposed path forward, rather than at the deadline. Design and maintain QC and performance-monitoring frameworks for deployed algorithms, and investigate drift or anomalies when metrics move. Lead the transfer of validated workflows to Pathology Operations: write or update SOPs, build training material, train end users, and provide hands-on support during go-live. Serve as the primary technical contact for external vendors on assigned projects: define test requirements, review vendor data and reports, and hold vendors to agreed deliverables. Contribute to the team's shared tooling, templates, and analysis standards, and mentor junior team members on study execution and data handling as the team grows. Required Qualifications Bachelor's degree in a quantitative or life-science field (e.g., biology, biomedical engineering, bioinformatics, statistics, computer science, medical laboratory science) with 3+ years of hands-on analytical or laboratory experience; or a Master's degree with 1+ years. Demonstrated experience designing or executing a structured study (validation, verification, research, or QC) and writing it up for review. Working proficiency in Python or R for data analysis, including cleaning, statistical summary, and visualization of real-world datasets. Experience working under a quality system or regulated framework of any kind (e.g., CLIA, CAP, ISO, GxP, FDA-regulated software or devices, clinical research) with an understanding of documentation and change control. Clear written and verbal communication, including the ability to explain technical results to pathologists, engineers, and operations staff. Proficient in Microsoft Office Suite, specifically Word, Excel, Outlook, and general working knowledge of Internet for business use. Preferred Qualifications Experience with whole-slide imaging, histopathology (H&E, IHC), or image analysis platforms such as HALO, QuPath, Visiopharm, or Indica Labs HALO AP. Experience evaluating machine learning or computer-vision models, including performance metrics, failure-mode analysis, and bias or generalizability assessment. Experience validating software, laboratory-developed tests, or medical devices for clinical use (CAP/CLIA, IVDR, or FDA submissions). Familiarity with statistical methods used in method comparison and agreement studies (e.g., concordance, kappa, Bland-Altman, non-inferiority testing). Experience working directly with external vendors or collaborators on technical deliverables. Experience with SQL, version control (Git), and reproducible analysis workflows. Advanced degree (MS or PhD) in a relevant scientific or engineering discipline. Physical Demands Must possess ability to sit, stand, and/or work at a computer for long periods of time. Occasional presence in the clinical laboratory with potential exposure to bio-hazardous material and chemicals, including formalin, under standard safety controls. Visual acuity and analytical skill to distinguish fine detail in digital images. Training All job specific, safety, and compliance training are assigned based on the job functions associated with this employee. Other This position may require occasional travel to vendor or collaborator sites and periodic evening or weekend work around validation deadlines and go-lives. Job may require after-hours response to issues affecting deployed clinical algorithms Conditions of Employment: Individual must successfully complete pre-employment process, which includes criminal background check, drug screening, credit check ( applicable for certain positions ) and reference verification. This job description reflects management’s assignment of essential functions. Nothing in this job description restricts management’s right to assign or reassign duties and responsibilities to this job at any time. Caris Life Sciences
+
+---
+
+## 2. [MAYBE] CareSource | AI Developer
 - Link: https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/AI-Developer_R12673-1
 - Location: Remote ; Remote (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -57,7 +79,7 @@ Job Summary: The AI Developer plays a key role in designing, developing, and dep
 
 ---
 
-## 2. [MAYBE] DriveTime | Total Rewards Analyst
+## 3. [MAYBE] DriveTime | Total Rewards Analyst
 - Link: https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Specialist--Total-Rewards_R16758
 - Location: 1720 W Rio Salado Pkwy Tempe, AZ 85281 ; 1720 W Rio Salado Pkwy Tempe, AZ 85281 (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -72,7 +94,7 @@ What’s Under the Hood DriveTime Family of Brands is the largest privately owne
 
 ---
 
-## 3. [MAYBE] Cincinnati Children’s Hospital and Medical Center | Research Associate
+## 4. [MAYBE] Cincinnati Children’s Hospital and Medical Center | Research Associate
 - Link: https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Exploration-Avenue/Research-Associate_JR227762
 - Location: Exploration Avenue ; Exploration Avenue (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -87,7 +109,7 @@ Primary Location Exploration Avenue Department Biomedical Informatics Shift Day 
 
 ---
 
-## 4. [MAYBE] Asurion | Financial Analyst
+## 5. [MAYBE] Asurion | Financial Analyst
 - Link: https://asurion.wd5.myworkdayjobs.com/asurioncareers_us/job/US-Nashville/Financial-Analyst_ASU0022063
 - Location: US-Nashville ; US-Nashville (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -102,7 +124,7 @@ JOB CODE FNN0006 Financial Analyst MANAGEMENT LEVEL 8 Professional / Supervisory
 
 ---
 
-## 5. [MAYBE] TJX | Data Analyst – Property Maintenance
+## 6. [MAYBE] TJX | Data Analyst – Property Maintenance
 - Link: https://tjx.wd1.myworkdayjobs.com/tjx_external/job/Marlborough-MA-01752/Data-Analyst---Property-Maintenance_REQ175508-1
 - Location: Marlborough, MA 01752 ; Marlborough, MA 01752 (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -117,7 +139,37 @@ TJX Companies At TJX Companies, every day brings new opportunities for growth, e
 
 ---
 
-## 6. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
+## 7. [MAYBE] MEMIC | Business Intelligence Analyst
+- Link: https://job-boards.greenhouse.io/memic/jobs/8221569003
+- Location: Portland, Maine
+- Posted: Dec 01 14:12 ET
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, excel, power bi, sql, statistic, quantitative, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Note: MEMIC does not offer Stem-OPT EAD Extension for this role.&nbsp;
+
+### Job description
+
+The Business Intelligence Analyst (BIA) is responsible for performing strategic data analysis for the MEMIC Group using internal and third-party datasets. The BIA will be responsible for working across all business areas on developing, maintaining and executing data programs to increase data visualization for the MEMIC Group utilizing enterprise data including underwriting, loss control, finance, and claims as well as external sources. The BIA will also be responsible for presenting data to key stakeholders and disseminating data reports to the appropriate audience(s) with careful attention to sensitive information. The BIA will work closely with the Senior BIA and Manager, Business Intelligence in improving the efficiency and effectiveness of the MEMIC Group’s Data Analytics policies and procedures. Principal Duties and Responsibilities Analyzes complex business problems and issues from internal and external sources to provide insight for decision-makers. Makes recommendations when appropriate. Actively participates in team meetings, offering insights and suggestions to improve business processes. Creates, deploys, maintains and executes data visualization reports. Identifies, analyzes and summarizes trends in results and develops that aid data-driven decision making. Queries large databases and datasets to present relevant data and insights to stakeholders. Actively seeks opportunities for skill development and industry education to stay up-to-date on current technologies and remain efficient. Collaborates with partners throughout the business to understand where data is collected and how various teams are leveraging it. Participates in enterprise analysis and solutioning of data analytics and presentation needs from inception to delivery. Partners with Data &amp; Analytics team to ensure current best practices and policies are followed, and provides continuous feedback to Manager, Business Intelligence to help develop solutions that work for business BI as well as Data &amp; Analytics. Builds strong relationships and communicates effectively with stakeholders and cross-functional teams. Participates in testing and/or data validation efforts for new systems or new data initiatives upon request. Acts as a Subject Matter Expert where appropriate. Attends Industry and Company events as well as internal meetings upon request. Minimum Knowledge, Skills and Abilities Bachelor’s Degree in Mathematics, Statistics, Economics, Computer Science, Quantitative Analysis or related field of study preferred. Three years of data analytics experience preferred. Three years of experience in commercial insurance preferred; Workers’ Compensation experience preferred. AIDA or other pertinent industry or data-related certifications preferred. Demonstrated strong data analytical skills. Advanced knowledge in Microsoft Excel and proficient with Microsoft Access, SharePoint, Power BI, and SQL. Strong written and verbal communication including the ability to communicate results and follow up on corrective actions when/if necessary. Strong working knowledge of Microsoft Office products. Strong attention to detail and the ability to produce with superior accuracy. Ability to self-motivate to meet strict timelines when necessary. Willing to accept new responsibilities and shift priorities as needed. Ability to handle constructive criticism with the willingness to improve. MEMIC is committed to a policy of nondiscrimination and equal opportunity for all employees and qualified applicants without regard to race, color, religious creed, national origin, ancestry, age, disability, genetics, gender identity, veteran's status, sexual orientation, or any other characteristic protected by law. Additionally, we are committed to providing an inclusive and accessible recruitment experience for all candidates. If you need a
+
+---
+
+## 8. [MAYBE] Agiliti | Data Scientist
+- Link: https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Data-Scientist_JR45011-1
+- Location: Minneapolis - Corporate ; Minneapolis - Corporate (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, forecast, machine learning, python, pytorch, scikit, sql, statistic, tensorflow, time series, healthcare, pipeline | Lacks: azure, databricks  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+POSITION SUMMARY The Data Scientist at Agiliti Health contributes to the integration of advanced data analytics across our healthcare technology management and service solutions. This position involves developing and implementing innovative analytics projects that enhance operational efficiency, improve patient care, and support the services we provide to our healthcare clients. PRIMARY OBJECTIVES AND RESPONSIBILITIES Participate in the development and implementation of data analytics projects across various operations. Utilize data science tools such as SQL, Databricks, Azure, and Python to analyze data and identify patterns. Design and develop machine learning solutions to optimize workflows and processes. Deploy and monitor machine learning models within the Databricks environment. Collaborate with Business Analysts to determine additional data needs and communicate process improvements. Assist in troubleshooting and resolving urgent and high-priority production incidents. QUALIFICATIONS Minimum of 2 years of experience in Data Science, Machine Learning Engineering, or a related field. Bachelor's or Master's degree in Data Science, Statistics, or a related discipline. Proficiency in SQL and Python, including experience with libraries such as scikit-learn, TensorFlow, or PyTorch. Experience in developing predictive modeling capabilities within an organization. Ability to extract valuable insights from datasets to guide machine learning model development. Experience in refining and expanding existing machine learning pipelines. KNOWLEDGE, SKILLS, AND ABILITIES Strong analytical skills to identify patterns and insights from complex datasets. Familiarity with time series forecasting techniques. Excellent problem-solving abilities to troubleshoot and resolve production incidents. Effective communication skills for collaboration with Business Analysts and cross-functional teams. Ability to innovate and integrate advanced data analytics solutions. Proficiency in deploying and monitoring machine learning models in Databricks. Adaptability to work in a fast-paced environment. DISCLAIMER This job description in no way states or implies that these are the only duties to be performed by the employee in this position. It is not intended to give all details or a step-by-step account of the way each procedure or task is performed. The incumbent is expected to perform other duties necessary for the effective operation of the department and the company. It is the policy of Agiliti to provide equal employment opportunities to all employees and applicants for employment without regard to race, color, religion, gender identity, sex, sexual orientation, national origin, age, physical or mental disability, genetic information, marital status, status as a veteran, military service, or any other characteristic protected by applicable federal, state, or local civil rights laws. In addition, Agiliti will provide
+
+---
+
+## 9. [MAYBE] WorldEngine AI | Forward Deployed Engineer, Robotics Data Delivery
 - Link: https://jobs.ashbyhq.com/worldengine/89577db4-b07c-4ec6-9017-adfb45ca480e
 - Location: SF Bay Area United States
 - Posted: Dec 01 03:00 ET
@@ -158,7 +210,7 @@ Optional experience. A background in machine learning or computer vision is a pl
 
 ---
 
-## 7. [MAYBE] Bertelsmann | Data Analyst
+## 10. [MAYBE] Bertelsmann | Data Analyst
 - Link: https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164566197
 - Location: Pleasant-Prairie Wisconsin (WI) us
 - Posted: Dec 01 09:25 ET
@@ -173,7 +225,7 @@ We are looking for an individual who has a passion for data! Enhancing our team 
 
 ---
 
-## 8. [MAYBE] Blue Sky Innovators | Enterprise Data Scientist 
+## 11. [MAYBE] Blue Sky Innovators | Enterprise Data Scientist 
 - Link: https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497991008
 - Location: Chantilly, VA
 - Posted: Dec 01 13:58 ET
@@ -188,7 +240,22 @@ Blue Sky Innovators is seeking an Enterprise Data Scientist to join our team in 
 
 ---
 
-## 9. [MAYBE] Dollar Tree | Finance Data Analyst
+## 12. [MAYBE] Live Oak Bank | Fraud Analyst
+- Link: https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak/job/Wilmington-NC/Fraud-Analyst_R-002728
+- Location: Wilmington, NC ; Wilmington, NC (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, credit, fraud, git, reporting, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Us Live Oak Bank is a digital bank that serves small business owners across the country. Our groundbreaking spin on service and technology has fueled our mission to be America’s Small Business Bank. Our products help customers buy, build, and expand their business, and our high-yield savings and CD products help them grow their hard-earned money. At Live Oak, we never lose sight of the well-being of our people. We believe our employees are the heart of our company. Our commitment to our customers and culture is intertwined, and we seek those who embody and embrace what it takes to empower the American dream. How This Role Impacts Live Oak and its People Completes comprehensive analysis on suspect reports or fraud alerts. Investigate suspicious events to resolution. Takes appropriate actions to prevent and/or minimize losses for Live Oak Bank and its customers. Fraud Analysts also work closely with Customer Success and Deposit Operations (re: Chargebacks, Disputes, and New Accounts), as well as Compliance officers and all other internal teams to mitigate risk. What You’ll Do at Live Oak Review system-generated alerts to identify fraudulent activity related to ACH, debit and credit card, wire, digital banking, account openings, and other payment mechanisms. Determine action required to protect the Bank’s assets. Monitor transaction alerts and fraud detection systems for suspicious activity. Handle and respond to internal referrals received from other departments throughout the Bank. Contact customers to verify suspicious transactions and/or conduct discovery conversations regarding their account or application activity. Track and document action taken in a timely and accurate manner. May open cases in the established case management system to include all records as defined by management. Document investigations and escalate fraud cases to investigators as appropriate. Escalate potential fraudulent schemes identified through the research process for the engagement of law enforcement personnel. Monitor consumer transaction and account activity for potential fraudulent activity, including identity theft, account takeover, check fraud, ACH fraud, wire fraud, loan fraud, and other identified risks. Take appropriate protective actions, including freezing or restricting accounts and canceling or placing holds on transactions when fraud is suspected. Communicate, in a professional manner, with customers, financial institutions, and other Bank personnel to resolve problems or request additional information and/or documentation to support a decision on whether fraudulent activity has occurred. How You’ll Do It Remain current on national and global fraud trends to incorporate into daily activities as appropriate. Identify and escalate fraud trends observed during review of detection systems. Assist in maintaining fraud metrics and reporting to support internal and board-level reporting. Escalate system issues to leadership. Required and Preferred Experience A Bachelor's degree - Preferred 1–3 years of experience in payment processing, fraud investigation, chargeback representation, or law enforcement – Required Must have conceptual knowledge of fraud schemes, scams, and fraud systems – Required Knowledge of card processing, payment fraud prevention/detection techniques, and/or online fraud management - Preferred Professional Certifications (CAMS, CFE, etc.) – Preferred Excellent PC and technical proficiency in Microsoft Word, Excel, and PowerPoint - Required Strong analytic and problem-solving skills - Required Our Values Dedication: Possess a deep commitment to Live Oak Bank’s mission and core values, exemplified through a strong work ethic, adaptability and pride in your work. Ownership: Take initiative to deliver positive results by proactively and creatively solving problems, while maintaining a high degree of quality. Respect: Treat everyone with courtesy, politeness, and kindness. Innovation: Embrace fresh ideas and fearlessly contribute new solutions to emerging or existing problems. Teamwork: Foster collaboration, accountability, and trust with others and understand that together, we do more For a detailed overview of our employee benefits please visit: http://www.liveoakbank.com/careers/ Live Oak Bank is an Affirmative Action and
+
+---
+
+## 13. [MAYBE] Dollar Tree | Finance Data Analyst
 - Link: https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Finance-Data-Analyst_R-354317-1
 - Location: VA-Chesapeake ; VA-Chesapeake (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -203,7 +270,7 @@ Finance Data Analyst ABOUT US Based in Chesapeake, VA, Dollar Tree, Inc. operate
 
 ---
 
-## 10. [MAYBE] CVS Health | Data Engineer
+## 14. [MAYBE] CVS Health | Data Engineer
 - Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1110584
 - Location: CT - Hartford ; CT - Hartford (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -218,7 +285,7 @@ We’re building a world of health around every individual — shaping a more co
 
 ---
 
-## 11. [MAYBE] Royal Bank of Canada | Research Associate, Internet
+## 15. [MAYBE] Royal Bank of Canada | Research Associate, Internet
 - Link: https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/Research-Associate--Internet_R-0000183727
 - Location: BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK ; BROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -233,7 +300,7 @@ Job Description What is the Opportunity? Research Associate responsible for fund
 
 ---
 
-## 12. [MAYBE] Visa | Product Analyst, Generative AI Platform
+## 16. [MAYBE] Visa | Product Analyst, Generative AI Platform
 - Link: https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Product-Analyst--Generative-AI-Platform_REF090295W-1
 - Location: US - Austin, TX ; US - Austin, TX (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -248,7 +315,7 @@ About Us Visa is a world leader in payments technology, facilitating transaction
 
 ---
 
-## 13. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 17. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017148976
 - Location: New York City NY us
 - Posted: Dec 01 06:32 ET
@@ -263,7 +330,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 14. [MAYBE] Clemson University | Research Associate
+## 18. [MAYBE] Clemson University | Research Associate
 - Link: https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062
 - Location: FLORENCE, SC ; FLORENCE, SC (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -278,7 +345,22 @@ JOB SUMMARY: This position supports vegetable pathology research through laborat
 
 ---
 
-## 15. [MAYBE] Ancestry | Data Engineer
+## 19. [MAYBE] DoorDash | Operations Research Scientist
+- Link: https://job-boards.greenhouse.io/doordashusa/jobs/8430275
+- Location: Sunnyvale, CA
+- Posted: Dec 01 14:42 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 200 in data/analytics/finance occupations
+- Type: full-time (20 h/week stated)
+- Title scope: core | Has: aws, excel, machine learning, healthcare, reporting, research | Lacks: scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About the Role Come help us build the world's most reliable on-demand logistics engine for delivery! We're bringing on experienced scientists/engineers to help us create the real-time logistics platform that powers DoorDash’s three-sided marketplace of consumers, merchants, and dashers. You will be reporting to an Operations Research manager and this will be a hybrid role. Operations Research Scientists on the Assignment team have the opportunity to dive into a wealth of logistics data, and use advanced optimization and machine learning techniques to maximize the value for our consumers, dashers, merchants, and DoorDash. You will be reporting to an Operations Research manager and this will be a hybrid role. You're excited about this opportunity because you will... Design and implement new algorithm components within our production dispatching system to meet emerging requirements Integrate state-of-the-art optimization and machine learning techniques to improve the efficiency and quality of our dispatching decisions Extract insights from logistics system through analyzing data and modeling and translate those insights into production algorithm components Collaborate with engineers, data scientists, product managers, business operators, and more to develop cross-cutting and scalable solutions to guide value for our consumers, dashers, and merchants We're excited about you because you have... PhD. or masters in operations research, industrial engineering, computer science or a related field 3+ years of research or industry experience working on complex optimization problems through mathematical programming or metaheuristics Programming fundamentals, experience in object-oriented and functional programming languages, and an understanding of algorithms Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, prior relevant experience, and specific work location. Base salary is localized according to employee work location.&nbsp; DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $130,600 &mdash; $192,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination. Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation. If you need any accommodations, please inform your recruiting contact upon initial connection. Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview. How it works:&nbsp; Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool&nbsp; in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. Data Retention, Privacy &amp; Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy https://help.doordash.com/en-us/legal/article/ax-privacy-notice and applicable st [...]
+
+---
+
+## 20. [MAYBE] Ancestry | Data Engineer
 - Link: https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Engineer_R003501
 - Location: Remote ; Remote (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -293,7 +375,7 @@ About Ancestry: When you join Ancestry, you join a human-centered company where 
 
 ---
 
-## 16. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
+## 21. [MAYBE] Procore Technologies | Forward Deployed AI Engineer
 - Link: https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1
 - Location: US - California ; US - California (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -308,7 +390,7 @@ Procore Technologies is the leading technology partner for every stage of constr
 
 ---
 
-## 17. [MAYBE] Waste Management | Data Science Intern
+## 22. [MAYBE] Waste Management | Data Science Intern
 - Link: https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471
 - Location: Franklin, TN, United States US
 - Posted: Dec 01 (board gives the date only)
@@ -323,7 +405,22 @@ I. Job Summary Preferred Degree: Data Science, Finance or Accounting degree prog
 
 ---
 
-## 18. [MAYBE] TELUS | DB Data Analyst
+## 23. [MAYBE] Signet Jewelers | SDS Process Improvement/Analytics & Documentation Intern
+- Link: https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/SDS-Process-Improvement-Analytics---Documentation-Intern_REQ_84852-1
+- Location: Support Center - Akron, OH ; Support Center - Akron, OH (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: llm, tableau, reporting | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We have many opportunities available on our other career site pages. Click here to link to our careers page! Signet Jewelers is the world's largest retailer of diamond jewelry, operating more than 2,800 stores worldwide under the iconic brands: Kay Jewelers, Zales, Jared, H.Samuel, Ernest Jones, Peoples, Banter by Piercing Pagoda, Rocksbox, JamesAllen.com and Diamonds Direct. We are a people-first company and t his core value is at the heart of everything we do, from empowering our valued team members, to collaborating with our customers, to fostering the communities in which we live and serve. People – and the love their actions inspire – are what drive us. We’re not only proud of the love we inspire outside our walls, we’re especially proud of the diversity, inclusion and equity we’re inspiring inside. There are dynamic career paths awaiting you – rewarding opportunities to impact the lives of others and inspire love. Join us! SDS Process Improvement, Analytics & Documentation Intern Responsibilities: Develop a factory scorecard in Tableau: Work with manager to track production versus plan, turnaround time, and demand fulfillment; analyze trends and highlight opportunities to improve performance. Standardize reporting templates: Create and test templates for recurring reporting and data collection to reduce manual preparation, improve accuracy, and ensure consistency. Map processes and data flows: Create flowcharts across sourcing, inventory, pricing, and distribution, showing systems used, key activities, approvals, responsibilities, and team handoffs. Document operating procedures: Develop step-by-step instructions covering required inputs, expected outputs, controls, and exceptions; organize procedures and templates in a shared process guide. Complete a process improvement capstone: Identify repetitive work, bottlenecks, or unclear handoffs; pilot a practical improvement, assess the benefits, and deliver tested tools, instructions, and recommendations Work Environment: Full-time summer hours Remote May 2027 -Aug 2027 The salary range for this opportunity is $18.00–$19.50/hour. Base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience, among other factors.
+
+---
+
+## 24. [MAYBE] TELUS | DB Data Analyst
 - Link: https://lifeworks.wd3.myworkdayjobs.com/External/job/Westwood-Massachusetts-USA/DB-Data-Analyst_R-23164
 - Location: Westwood, Massachusetts, USA ; Westwood, Massachusetts, USA (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -338,7 +435,7 @@ TELUS Health is empowering every person to live their healthiest life. Guided by
 
 ---
 
-## 19. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
+## 25. [MAYBE] Toyota Research Institute | Research Scientist, Robot Dynamics & Simulation
 - Link: https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - Location: Cambridge, MA Cambridge, MA US
 - Posted: Dec 01 10:13 ET
@@ -390,7 +487,7 @@ It is unlawful in Massachusetts to require or administer a lie detector test as 
 
 ---
 
-## 20. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
+## 26. [MAYBE] Ohio State University | Research Associate - Comprehensive Cancer Center
 - Link: https://osu.wd1.myworkdayjobs.com/OSUCareers/job/College-of-MedicineOffice-of-Health-Sciences/Research-Associate---Comprehensive-Cancer-Center_R162738-1
 - Location: College of Medicine/Office of Health Sciences ; College of Medicine/Office of Health Sciences (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -405,7 +502,7 @@ Screen reader users may encounter difficulty with this site. For assistance with
 
 ---
 
-## 21. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
+## 27. [MAYBE] PennState University | Part-Time Research Assistant - Materials Science and Engineering - Poudel Group
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Assistant---Materials-Science-and-Engineering---Poudel-Group_REQ_0000084678-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -420,7 +517,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 22. [MAYBE] Mars | Customer Marketing Analyst
+## 28. [MAYBE] Mars | Customer Marketing Analyst
 - Link: https://mars.wd3.myworkdayjobs.com/external/job/USA-Illinois-Chicago/Customer-Marketing-Analyst_R173032-2
 - Location: USA-Illinois-Chicago ; USA-Illinois-Chicago (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -435,7 +532,7 @@ Job Description: This role is responsible for the execution of customer investme
 
 ---
 
-## 23. [MAYBE] Moffitt Cancer Center | Research Associate I
+## 29. [MAYBE] Moffitt Cancer Center | Research Associate I
 - Link: https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Research-Center/Research-Associate-I_R-6006
 - Location: Moffitt Research Center ; Moffitt Research Center (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -450,7 +547,7 @@ Working at Moffitt is both a career and a mission: to contribute to the preventi
 
 ---
 
-## 24. [MAYBE] Health Research | Assistant Research Scientist
+## 30. [MAYBE] Health Research | Assistant Research Scientist
 - Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002410
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -465,7 +562,7 @@ Applications to be submitted by December 08, 2026 Compensation Grade: P14 Compen
 
 ---
 
-## 25. [MAYBE] Brown University Health | Sr Research Assistant
+## 31. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Sr-Research-Assistant_JR-117022
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -480,7 +577,7 @@ SUMMARY: Under general supervision, but following established policies and proce
 
 ---
 
-## 26. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
+## 32. [MAYBE] UnitedHealth Group | Sr. AI/ML Engineer - Remote
 - Link: https://careers.unitedhealthgroup.com/job/richardson/sr-ai-ml-engineer-remote/34088/101362461472
 - Location: Richardson, Texas ; Richardson, Texas, United States ; Remote
 - Posted: new since the previous sweep (board shows no date)
@@ -495,7 +592,7 @@ Optum is a global organization that delivers care, aided by technology to help m
 
 ---
 
-## 27. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
+## 33. [MAYBE] Huron | Analytics Platform Engineer - Senior Associate
 - Link: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Analytics-Platform-Engineer---Senior-Associate_JR-0016886
 - Location: Chicago - 550 Van Buren ; Chicago - 550 Van Buren (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -510,7 +607,22 @@ Huron is redefining what a global consulting organization can be. Advancing new 
 
 ---
 
-## 28. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
+## 34. [MAYBE] Yale University | Research Assistant 2 HSS
+- Link: https://yale.wd1.myworkdayjobs.com/terminated_layoff_external_career_site/job/Lab-For-Sur-Obst-Gyn/Research-Assistant-2-HSS_139749WD-2
+- Location: Lab For Sur, Obst, Gyn ; Lab For Sur, Obst, Gyn (United States of America)
+- Posted: Dec 01 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, credit, healthcare, publication, research | Lacks: -  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Working at Yale means contributing to a better tomorrow. Whether you are a current resident of our New Haven-based community, eligible for opportunities through the New Haven Hiring Initiative, or a newcomer, interested in exploring all that Yale has to offer, your talents and contributions are welcome. Discover your opportunities at Yale! Overview The Gaston lab is seeking a Research Assistant (RA2) to start as early as February 1st, 2027, though start date can be flexible for the right candidate. This individual will work directly alongside Dr. Gaston, an early career physician-scientist who is starting her independent laboratory, while also receiving senior mentorship from an established principal investigator. Both are pediatric endocrinologists who are deeply committed to mentorship and education, which will provide candidates interested in the biomedical field opportunities to explore both basic research and clinical pediatric endocrinology. The RA will work on an exciting project exploring fundamental questions in endocrine physiology that has the potential to inform the development of novel clinical treatments. Responsibilities include: Performing a variety of laboratory experiments, including bench assays, microscopy, and animal physiology studies. Recording research results and methodologies in an electronic laboratory notebook. Working with the PI to design experiments and generate figures. General laboratory administrative tasks, including ordering reagents and supplies. Required Skills and Abilities 1. Proven ability to work with research protocols and bench work; adept at collecting and managing data. 2. Strong interpersonal skills, excellent written and verbal communication abilities. 3. Intermediate to advanced proficiency with Microsoft Office Suite (Excel, Word), and other relevant software. 4. Excellent organizational skills, attention to detail, and the ability to manage multiple tasks and priorities efficiently in a fast-paced environment. 5. Willingness to work with laboratory mice. Previous experience with animal husbandry is preferred. Preferred Skills and Abilities 1. Bachelor's degree in a related field such as biology, neuroscience, or biochemistry; experience with basic molecular biology assays and techniques. Principal Responsibilities 1. Researches and collects data through site or home visit intakes; library research; structured interviews; or through other means for research projects. 2. Interprets, synthesizes, and analyzes data using scientific or statistical techniques. Modifies and plans research experiments, procedures, tests, or survey instruments. Assists in research design. 3. Writes and edits material for publication and presentation. Reports on status of research activities. Oversees and instructs research and support staff on technical procedures, equipment operation, and laboratory maintenance. 4. Schedules and coordinates research activities. Identifies and recruits study participants. Orders and maintains inventory of supplies. 5. May assist in preparing financial information and monitoring budgets. 6. Performs additional functions incidental to research activities. Required Education and Experience Two years of related work experience in the same job family and a Bachelor's degree in a related field; or an equivalent combination of experience and education. Job Posting Date 12/15/2026 Job Category Technician Bargaining Unit L34 Compensation Grade Labor Grade D Compensation Grade Profile Hourly Range $31.83 Benefits A general description of the benefits to be offered with this Clerical and Technical position is available at: Yale Benefits Time Type Full time Duration Type Staff Fixed Duration (Fixed Term) Work Model On-site Background Check Requirements All candidates for employment will be subject to pre-employment background screening for this position, which may include motor vehicle, DOT certification, drug testing and credit checks based on the position description and job requirements. All offers are contingent upon the successful completion of the background check. For additional information on the background check requirements and process visit "Learn about background checks" under the Applicant Support Resources section of Careers on the It's Your Yale website. Health Requirements This role is a healthcare worker position. Healthcare workers (HCW) are defined as university employees working a healthcare setting who have the potential for direct or indirect exposure to patients, human research subjects or infectious materials including body substance, contaminated medical supplies, devices and equipment, surfaces, or air. HCW have specific health requirements that must be met prior to starting work, including MMR vaccine or immunity, varicella (chickenpox) vaccine or immunity, TB screening, COVID vaccine according to University policy, hepatitis B vaccine or immunity, and annual flu vaccination. Posting Disclaimer The hiring rate of a role is determined in accordance with the provisions outlined in the respective collective bargaining agreement. The intent of this job description is to provide a representative summary of the essential functions that will be required of the position and should not be construed as a declaration of specific duties and responsibilities of the position. Employees will be assigned specific job-related duties through their hiring department. The University is committed to basing judgments concerning the admission, education, and employment of individuals upon their qualifications and abilities and seeks to attract to its faculty, staff, and student body qualified persons from a broad range of backgrounds and perspectives. In accordance with this policy and as delineated by federal and Connecticut law, Yale does not discriminate in admissions, educational programs, or employment against any individual on account of that individual’s sex, sexual orientation, gender identity or expression, race, color, national or ethnic origin, religion, age, disability, status as a special disabled veteran, veteran of the Vietnam era or other covered veteran. Inquiries concerning Yale's Policy Against Discrimination and Harassment may be referred to the Office of Institutional Equity and Accessibility (OIEA). Note Yale University is a tobacco-free campus.
+
+---
+
+## 35. [MAYBE] JP Morgan Chase | Senior Associate Card Marketing Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799318
 - Location: Wilmington, DE, United States US New York, NY, United States
 - Posted: Dec 01 (board gives the date only)
@@ -525,7 +637,7 @@ Join the Card Marketing Analytics team within Consumer and Community Banking Dat
 
 ---
 
-## 29. [MAYBE] Thomson Reuters | Senior Applied Scientist
+## 36. [MAYBE] Thomson Reuters | Senior Applied Scientist
 - Link: https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Senior-Applied-Scientist_JREQ205980
 - Location: United States of America, Eagan, Minnesota (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -540,7 +652,7 @@ JOB DESCRIPTION Most research never leaves a notebook. Yours will. Thomson Reute
 
 ---
 
-## 30. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
+## 37. [MAYBE] JP Morgan Chase | Data Scientist (Small Business Product) – Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805153
 - Location: New York, NY, United States US Columbus, OH, United States Jersey City, NJ, United States Plano, TX, United States Chicago, IL, United States
 - Posted: Dec 01 (board gives the date only)
@@ -555,7 +667,7 @@ Are you passionate about applying data science and AI to build new products and 
 
 ---
 
-## 31. [MAYBE] HD Supply | Senior Data Analytics Specialist
+## 38. [MAYBE] HD Supply | Senior Data Analytics Specialist
 - Link: https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Senior-Data-Analytics-Specialist_R26006357
 - Location: Atlanta-GA-US ; Atlanta-GA-US (United States of America)
 - Posted: Nov 30 (board gives the date only)
@@ -570,7 +682,7 @@ Minimum requirements: Master's degree or equivalent in Business Analytics, Data 
 
 ---
 
-## 32. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
+## 39. [MAYBE] Western Alliance | Senior Analyst - Analytics and Reporting
 - Link: https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Senior-Analyst---Analytics-and-Reporting_R13979
 - Location: 2 Locations ; Columbus, OH ; Phoenix, AZ (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -585,7 +697,7 @@ Job Title: Senior Analyst - Analytics and Reporting Location: OH - Columbus What
 
 ---
 
-## 33. [MAYBE] Bio-Rad Laboratories | Data Scientist II
+## 40. [MAYBE] Bio-Rad Laboratories | Data Scientist II
 - Link: https://careers-biorad.icims.com/jobs/38981/data-scientist-ii/job
 - Location: Irvine, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -600,7 +712,7 @@ Overview We are looking for a Data Scientist II to support analytics, machine le
 
 ---
 
-## 34. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
+## 41. [MAYBE] Target | Sr AI Engineer - Advanced AI (applied ML, Gen AI, ML ops)
 - Link: https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-AI-Engineer---Advanced-AI--applied-ML--Gen-AI--ML-ops-_R0000478792
 - Location: 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 ; 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 (United States of America)
 - Posted: Dec 01 (board gives the date only)
@@ -615,7 +727,7 @@ The pay range is $98,000.00 - $176,000.00 Pay is based on several factors which 
 
 ---
 
-## 35. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
+## 42. [MAYBE] Ally Bank | Senior Specialist - Data Science, F&I and ADI
 - Link: https://ally.wd1.myworkdayjobs.com/ALLY/job/Detroit-MI/Senior-Specialist---Data-Science--F-I-and-ADI_R2601367
 - Location: 2 Locations ; Detroit, MI ; Schaumburg, IL (United States of America)
 - Posted: Dec 01 (board gives the date only)
