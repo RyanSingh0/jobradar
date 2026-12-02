@@ -1,240 +1,85 @@
-# Sweep 2026-12-01 17:07 ET: 4637 boards, 67 new matches, 3 kept, 167 board errors, 385s
+# Sweep 2026-12-02 04:24 ET: 197 boards, 3 new matches, 0 kept, 77 board errors, 843s
 
 Alert inbox: no new relevant alert postings
-Internships this sweep: 3 new, 2 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [HOT] Pfizer | Data Science Associate, Global Commercial Analytics | fit~57 | https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1
-- [HOT] Paypal Inc. | Data Scientist | fit~57 | https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139174
-- [MAYBE] Atlassian | Senior Data Engineer | fit~59 | https://careers-americas.icims.com/jobs/26572/senior-data-engineer/job | title says Senior/II: no years stated, check the level
-- [LOW] Clean Harbors | Senior Financial Analyst | fit~64 | https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168733 | senior title below the bar
-- [LOW] U.S. Bank | Custody Operations Analyst | fit~57 | https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Custody-Operations-Analyst_2026-0036706-1
-- [LOW] AmTrust Financial | Telecom Financial Analyst | fit~54 | https://careers-amtrustgroup.icims.com/jobs/24082/telecom-financial-analyst/job
-- [LOW] PepsiCo | Marketing Senior Analyst, Content & Creator Activation - Sodastream NA | fit~54 | https://uscareers-pepsico.icims.com/jobs/484546/marketing-senior-analyst%2c-content-%26-creator-activation---sodastream-na/job | senior title below the bar
-- [LOW] Kraft Heinz | Analyst, Brand Communications | fit~54 | https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Chicago-IL/Analyst--Brand-Communications_R-102504
-- [LOW] Texas A&M University System | TRS Reporting & Compliance Accountant | fit~54 | https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/Victoria-TAMUV/TRS-Reporting---Compliance-Accountant_R-098892-1
-- [LOW] Howden | Regulatory Operations Business Analyst | fit~53 | https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/Home---USA/Regulatory-Operations-Business-Analyst_R0020568
-- [LOW] JP Morgan Chase | U.S. Private Bank - AWM Program Analyst | fit~50 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813073
-- [LOW] JP Morgan Chase | Data Scientist - Senior Associate in Home Lending Decision Science | fit~50 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813382 | senior title below the bar
-- [LOW] M&T Bank | 2027  Commercial Credit Analyst Program - Radnor | fit~50 | https://mtb.wd5.myworkdayjobs.com/Campus/job/Radnor-PA/XMLNAME-2027--Commercial-Credit-Analyst-Program---Boston_R90517
-- [LOW] Nordic | Tapestry Senior Analyst | fit~50 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Tapestry-Senior-Analyst_R5653 | senior title below the bar
-- [LOW] State of North Carolina | User Support Analyst | fit~50 | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/User-Support-Analyst_JR-127494
-- [LOW] The Home Depot | Sr. Business Analyst - Online Experience | fit~50 | https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Sr-Business-Analyst---Online-Experience_Req197792 | senior title below the bar
-- [LOW] The Home Depot | Senior Data Analyst - CX Analytics (Pro Product) | fit~50 | https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Senior-Data-Analyst---CX-Analytics--Pro-Product-_Req199324 | senior title below the bar
-- [LOW] Wawa | Senior Data Engineer | fit~50 | https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Senior-Data-Engineer_JR122483 | senior title below the bar
-- [LOW] Western Alliance | 2027 Commercial Banking Development Program - Credit Analyst - Phoenix, AZ - CRE-Residential | fit~50 | https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---Phoenix--AZ---CRE-Residential_R13898
-- [LOW] Amazon | Senior Forward Deployed Engineer, AWS Forward Deployed Engineering  | fit~47 | https://www.amazon.jobs/en/jobs/10618371/senior-forward-deployed-engineer-aws-forward-deployed-engineering | senior title below the bar
-- [LOW] Nordic | Epic HIM Senior Analyst | fit~45 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Epic-HIM-Senior-Analyst_R5667 | senior title below the bar
-- [LOW] State of North Carolina | Quality Assurance Analyst | fit~45 | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Quality-Assurance-Analyst_JR-129336
-- [LOW] Paypal Inc. | Sr Data Scientist | fit~45 | https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139186-1 | senior title below the bar
-- [LOW] Stanley Black & Decker | Trade Compliance Analyst | fit~44 | https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/New-Britain-CT-United-States/Trade-Compliance-Analyst_REQ-1000054165-1
-- [LOW] BrightSpring Health Services | PT / Physical Therapist - Home Health - New Grads Welcome | fit~40 | https://careers-brightspring.icims.com/jobs/181738/pt---physical-therapist---home-health---new-grads-welcome/job
-- [LOW] Aledade | Practice Transformation Specialist, West Virginia | fit~40 | https://jobs.lever.co/aledade/3d1605b5-718e-4093-9eb6-e993978c9311
-- [LOW] CVS Health | Analyst, Care Planner - Behavioral Health | fit~40 | https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/UT---Work-from-home/Analyst--Care-Planner---Behavioral-Health_R1103086
-- [LOW] Marathon Petroleum | Process Controls Analyst/Engineer | fit~40 | https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/San-Antonio-Texas/Process-Controls-Analyst-Engineer_00025491
-- [LOW] Nordic | Epic Radiant/Cupid Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Epic-Radiant-Cupid-Senior-Analyst_R5713 | senior title below the bar
-- [LOW] Nordic | Epic Optime/Anesthesia Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Epic-Optime-Anesthesia-Senior-Analyst_R5666 | senior title below the bar
-- [LOW] Nordic | Epic Clin Doc Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Epic-Clin-Doc-Senior-Analyst_R5663 | senior title below the bar
-- [LOW] Nordic | Epic Orders Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Epic-Orders-Senior-Analyst_R5660 | senior title below the bar
-- [LOW] Nordic | Dorothy Comfort- Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Dorothy-Comfort--Senior-Analyst_R5644 | senior title below the bar
-- [LOW] Nordic | Care Everywhere- Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Care-Everywhere--Senior-Analyst_R5643 | senior title below the bar
-- [LOW] Nordic | Healthy Planet Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Healthy-Planet-Application-Advisor_R5546 | senior title below the bar
-- [LOW] Nordic | Beacon Senior Analyst | fit~40 | https://nordic.wd1.myworkdayjobs.com/Nordic/job/US---National/Beacon-Application-Advisor_R5545 | senior title below the bar
-- [LOW] Light & Wonder | Senior Business Analyst | fit~38 | https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Senior-Business-Analyst_R323287 | senior title below the bar
-- [LOW] PENN Entertainment | SUPPORT ANALYST (Full-Time) | fit~33 | https://careersapply-pennentertainment.icims.com/jobs/147137/support-analyst-%28full-time%29/job
-- [SKIP] Bedrock Robotics | Data Scientist, Data Understanding | fit~- | https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b | asks 5+ years
-- [SKIP] Planet | Geospatial Data Scientist | fit~- | https://job-boards.greenhouse.io/planetlabs/jobs/8337790 | eligibility: "...ytics-focused field or equivalent work experience Active TS/SCI clearance What Makes You Stand Out: Pre..."
-- [SKIP] SoFi | Controls Testing IT Senior Analyst | fit~- | https://sofi.com/careers/job/8207533003?gh_jid=8207533003 | asks 4+ years
-- [SKIP] SpaceX | Deal Desk Analyst - Americas  | fit~- | https://boards.greenhouse.io/spacex/jobs/8967231002?gh_jid=8967231002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] Varda Space | Senior Terrestrial Automation and Controls Engineer | fit~- | https://job-boards.greenhouse.io/vardaspace/jobs/8221789003 | eligibility: "ITAR Requirements Varda, like all employers, must ensure that its employees working in the United States are lawfully authorized to work in the U.S."
-- [SKIP] Peraton | Software/Data Engineer | fit~- | https://careers-peraton.icims.com/jobs/178169/software-data-engineer/job | eligibility: "...80 hours of support per year Position requires an active TS/SCI clearance with polygraph Individual Cap..."
-- [SKIP] Peraton | Strategic Assessments Data Scientist | fit~- | https://careers-peraton.icims.com/jobs/178168/strategic-assessments-data-scientist/job | eligibility: "...80 hours of support per year Position requires an active TS/SCI clearance with polygraph Individual Cap..."
-- [SKIP] Vancouver Coastal Health | Senior Functional Analyst, Business Systems & Integration | fit~- | https://careers-vch.icims.com/jobs/180736/senior-functional-analyst%2c-business-systems-%26-integration/job | outside US (CA)
-- [SKIP] Sundt | Support Group Intern - Data Engineering | fit~- | https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007 | student-only internship: "...QL. Minimum Job Requirements 1. Current university student. 2. Experience with at least one programming language (SQL,..."
-- [SKIP] American Family Insurance Group | Senior Competitive Intelligence Product Analyst (Hybrid) | fit~- | https://amfam.wd1.myworkdayjobs.com/Careers/job/WI-Madison/Senior-Competitive-Intelligence-Product-Analyst--Hybrid-_R39871 | eligibility: "We will not consider candidates who require current or future sponsorship for this position Position Compensation Range: $88,000.00 - $145,000.00 Pay Rate Type: Salary Compensation may vary based on the job level and you"
-- [SKIP] Booz Allen | Digital Transformation Specialist | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Digital-Transformation-Specialist_R0254567 | eligibility: "Secret clearance is required."
-- [SKIP] Centene | Data Analyst Undergraduate Summer Intern | fit~- | https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667793-1 | eligibility: "without the need for employment-based visa sponsorship now or in the future."
-- [SKIP] Centene | 2027 Security Engineering Intern – AI & Automation (Undergraduate) | fit~- | https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Security-Engineering-Intern---AI---Automation--Undergraduate-_1667743 | needs current enrollment: "...nce: High school diploma or equivalent. Must be enrolled in an undergraduate program at an accre..."
-- [SKIP] Cigna Group | AI Product Builder | fit~- | https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Texas-Work-at-Home/AI-Product-Builder_26014426-1 | asks 8+ years
-- [SKIP] Daimler Truck | SGI & CI Analyst | fit~- | https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Toluca-MEX-MX/SGI---CI-Analyst_DT-20890-1 | asks 12+ years
-- [SKIP] Fidelity Investments | SVP, Platform AI & Integration Strategy | fit~- | https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Boston-MA/SVP--Platform-AI---Integration-Strategy_2137642-1 | eligibility: "Fidelity will not provide immigration sponsorship for this position."
-- [SKIP] Fiserv | Financial Analyst | fit~- | https://fiserv.wd5.myworkdayjobs.com/ext/job/Milwaukee-Wisconsin/Financial-Analyst_R-10407844 | eligibility: "Individuals with temporary visas including, but not limited to, F-1 (OPT, CPT, STEM), H-1B, H-2, or TN, or any candidate requiring sponsorship, now or in the future, will not be considered for this role."
-- [SKIP] Hancock Whitney | Business Information Analyst - Credit Risk Analytics (On-site) | fit~- | https://hancockwhitney.wd5.myworkdayjobs.com/Careers/job/Hancock-Whitney-Center---New-Orleans-LA/Business-Information-Analyst---Credit-Risk-Analytics--On-site-_R017551 | asks 4+ years
-- [SKIP] HMH | Business Support Analyst | fit~- | https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Tulsa-OK/Business-Support-Analyst_JR102558-2 | eligibility: "Desired Characteristics Strong Communication abilities Teamwork Capabilities and Problem-Solving skills Ability to influence and work creatively Willingness to learn and develop new skills Additional Information: Must be"
-- [SKIP] Huntington Bancshares | Sr AI and Product Transformation Consultant | fit~- | https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Sr-AI-and-Product-Transformation-Consultant_R0078136 | not a W-2 job he can take (fee, corp-to-corp or 1099): "... Agency Recruiters: Huntington will not pay a fee for any placement resulting f..."
-- [SKIP] Integrity | Senior Enterprise Data Analyst | fit~- | https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/West-Des-Moines-IA-Westown-Pkwy/Senior-Enterprise-Data-Analyst_JR4938 | asks 5+ years
-- [SKIP] Iowa State University | Research Scientist I | fit~- | https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Research-Scientist-I_R20302 | eligibility: "on an ongoing basis without sponsorship."
-- [SKIP] Motorola | Security Operations Center (SOC) Analyst I (Night Shift) | fit~- | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69918 | eligibility: "citizen with the ability to obtain necessary security clearance as required by government contract."
-- [SKIP] Ohio State University | Reporting and Analytics Senior Analyst | fit~- | https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Reporting-and-Analytics-Senior-Analyst_R163115 | asks 4+ years
-- [SKIP] RTX | Program Cost Analyst | fit~- | https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-846--1146-E-Aero-Park-Blvd--BLDG-846-AZ201-Tucson-Airport-North/Program-Cost-Analyst_01891109 | eligibility: "citizenship is required, as only U.S."
-- [SKIP] State of North Carolina | Public Regulatory Analyst I | fit~- | https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Regulatory-Analyst-I_JR-129071 | eligibility: "Commerce does not provide employment visa sponsorship."
-- [SKIP] The Federal Reserve System | Associate Data and Information Specialist | fit~- | https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1 | eligibility: "Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future."
-- [SKIP] Google | Senior Financial Analyst, GBO Finance | fit~- | https://www.google.com/about/careers/applications/jobs/results/93673530180149958 | asks 7+ years
-- [SKIP] IMC Trading | 2027 Launchpad Quant Trading Program | fit~- | https://job-boards.eu.greenhouse.io/imc/jobs/5040483101 | needs current enrollment: "...dy during Summer 2028, meaning you will graduate between September 2028 - July 2029 Strong analytical skills Desire to lear..."
+- [LOW] Javelin Global Commodities | Lateral Investment Banking Analyst | fit~45 | https://apply.workable.com/j/DB8882AA87
+- [SKIP] Infleqtion | Associate Machine Learning Engineer | fit~- | https://apply.workable.com/j/F1497F18F3 | eligibility: "export control laws and regulations without sponsorship for an export license."
+- [SKIP] Node.Digital | Intelligent Automation/AI-ML Engineer (Full Stack Engineer) | fit~- | https://apply.workable.com/j/ADC1DE4010 | eligibility: "citizenship is required to meet the project’s eligibility and security clearance requirements."
 
 ## Board errors
-- 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
-- AI Fund (lever:aifund:): HTTPError HTTP Error 404: Not Found
-- AcreTrader (rippling:acretrader-jobs:): HTTPError HTTP Error 404: Not Found
-- Aditude (ashby:aditude:): HTTPError HTTP Error 404: Not Found
-- Age of Learning (lever:aofl:): HTTPError HTTP Error 404: Not Found
-- Aircall (lever:aircall:): HTTPError HTTP Error 404: Not Found
-- Alma (greenhouse:alma:): HTTPError HTTP Error 404: Not Found
-- Amerisure (workday:osv-amerisure.wd5:Amerisure): HTTPError HTTP Error 422: Unprocessable Entity
-- Amigo AI (ashby:amigo:): HTTPError HTTP Error 404: Not Found
-- Amplify (workday:amplify.wd1:Amplify_Careers): HTTPError HTTP Error 403: Forbidden
-- Anysphere (ashby:cursor:): HTTPError HTTP Error 404: Not Found
-- Apera AI (greenhouse:aperaaiinc:): HTTPError HTTP Error 404: Not Found
-- Applied Intuition (greenhouse:appliedintuition:): HTTPError HTTP Error 404: Not Found
-- Aprio (lever:aprio:): HTTPError HTTP Error 404: Not Found
-- Arch (ashby:arch.co:): HTTPError HTTP Error 404: Not Found
-- Arine (greenhouse:arine:): HTTPError HTTP Error 404: Not Found
-- Atlas Energy Solutions (greenhouse:atlassand:): HTTPError HTTP Error 404: Not Found
-- Atomic Semi (ashby:atomicsemi:): HTTPError HTTP Error 404: Not Found
-- Autoroboto (lever:autoroboto:): HTTPError HTTP Error 404: Not Found
-- AvicenaTech (rippling:general:): HTTPError HTTP Error 404: Not Found
-- Bain Capital (ashby:bain-capital:): HTTPError HTTP Error 404: Not Found
-- Beacon Software (ashby:beaconsoftware:): HTTPError HTTP Error 404: Not Found
-- Best Egg (lever:bestegg:): HTTPError HTTP Error 404: Not Found
-- Boar’s Head Brand (workday:boarshead.wd1:BHC): HTTPError HTTP Error 403: Forbidden
-- Breeze Airways (greenhouse:breezeairways:): HTTPError HTTP Error 404: Not Found
-- Brightstar.AI (ashby:brightstar-ai:): HTTPError HTTP Error 404: Not Found
-- Brink (workday:brinks.wd5:brinkscareersus): HTTPError HTTP Error 404: Not Found
-- Busuu (workday:osv-chegg.wd5:Busuu): HTTPError HTTP Error 422: Unprocessable Entity
-- Buyers Edge Platform (greenhouse:buyersedgeplatformrecruiting:): HTTPError HTTP Error 404: Not Found
-- C Spire (workday:cspire-telapex.wd12:external-careers): HTTPError HTTP Error 422: Unprocessable Entity
-- CALSTART (lever:calstart:): HTTPError HTTP Error 404: Not Found
-- CFA Institute (workday:osv-cfainstitute.wd5:Careers): HTTPError HTTP Error 422: Unprocessable Entity
-- CTI (greenhouse:cti:): HTTPError HTTP Error 404: Not Found
-- Capital Rx (greenhouse:capitalrx:): HTTPError HTTP Error 404: Not Found
-- CareBridge (workday:elevancehealth.wd1:ANT): HTTPError HTTP Error 429: Too Many Requests
-- Castleton Commodities International (workday:osv-cci.wd1:CCICareers): HTTPError HTTP Error 422: Unprocessable Entity
-- Cerebras (greenhouse:embed:): HTTPError HTTP Error 404: Not Found
-- CesiumAstro (lever:cesiumastro:): HTTPError HTTP Error 404: Not Found
-- Chainlink Labs (ashby:chainlink-labs:): HTTPError HTTP Error 404: Not Found
-- Chegg (workday:osv-chegg.wd5:Chegg): HTTPError HTTP Error 422: Unprocessable Entity
-- Cherry Technologies (ashby:withcherry:): HTTPError HTTP Error 404: Not Found
-- ClimateAI (greenhouse:climateai:): HTTPError HTTP Error 404: Not Found
-- Color (lever:color:): HTTPError HTTP Error 404: Not Found
-- Computershare (oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com:CX_2001): HTTPError HTTP Error 502: Bad Gateway
-- DESIGNME Hair (greenhouse:designmehair:): HTTPError HTTP Error 404: Not Found
-- DebtBook (greenhouse:debtbook:): HTTPError HTTP Error 404: Not Found
-- Dusty Robotics (greenhouse:dustyrobotics:): HTTPError HTTP Error 404: Not Found
-- EPRI (workday:vhr-epri.wd1:epricareers): HTTPError HTTP Error 422: Unprocessable Entity
-- East Tennessee State University (oracle:fa-evyu-saasfaprod1.fa.ocs.oraclecloud.com:CX_1): HTTPError HTTP Error 502: Bad Gateway
-- Egra (ashby:egra:): HTTPError HTTP Error 404: Not Found
-- Elevation Capital (rippling:elevationcapital:): HTTPError HTTP Error 404: Not Found
-- Energy Vault (lever:energyvault:): HTTPError HTTP Error 404: Not Found
-- Enterprise Bank & Trust (workday:osv-enterprise.wd1:EnterpriseBankTrust_Jobs): HTTPError HTTP Error 422: Unprocessable Entity
-- Environmental Defense Fund (workday:osv-edf.wd5:Confidential): HTTPError HTTP Error 422: Unprocessable Entity
-- EvenUp (ashby:evenup:): HTTPError HTTP Error 404: Not Found
-- Exploration Technology Corp. (rippling:etg:): HTTPError HTTP Error 404: Not Found
-- FanThreeSixty (workday:osv-tifec.wd5:fanthreesixty): HTTPError HTTP Error 422: Unprocessable Entity
-- Farcast (lever:farcast:): HTTPError HTTP Error 404: Not Found
-- Firetiger (ashby:firetiger:): HTTPError HTTP Error 404: Not Found
-- Fireworks AI (greenhouse:fireworksai:): HTTPError HTTP Error 404: Not Found
-- Forerunner (greenhouse:forerunner:): HTTPError HTTP Error 404: Not Found
-- Fractional AI (ashby:fractional-ai:): HTTPError HTTP Error 404: Not Found
-- Fundamental Research Labs (ashby:fundamentalresearchlabs:): HTTPError HTTP Error 404: Not Found
-- GM financial (oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:CX_1): HTTPError HTTP Error 502: Bad Gateway
-- Gap Inc. (workday:gapinc.wd1:gapconfidential): HTTPError HTTP Error 404: Not Found
-- Genesis Therapeutics (ashby:genesis-therapeutics:): HTTPError HTTP Error 404: Not Found
-- Gensler (workday:gensler.wd1:genslercareers): HTTPError HTTP Error 401: Unauthorized
-- Gitar Inc. (rippling:gitar-careers:): HTTPError HTTP Error 404: Not Found
-- GlossGenius (greenhouse:glossgenius:): HTTPError HTTP Error 404: Not Found
-- Grid (lever:grid:): HTTPError HTTP Error 404: Not Found
-- Harness (rippling:harness-careers:): HTTPError HTTP Error 404: Not Found
-- Hiive (ashby:hiive:): HTTPError HTTP Error 404: Not Found
-- Hilbert (ashby:hilberts:): HTTPError HTTP Error 404: Not Found
-- Hitachi (workday:gtsgbu.wd3:Careers): HTTPError HTTP Error 403: Forbidden
-- Honeywell (oracle:ibqbjb.fa.ocs.oraclecloud.com:Honeywell): HTTPError HTTP Error 502: Bad Gateway
-- Inductive Automation (lever:inductiveautomation:): HTTPError HTTP Error 404: Not Found
-- Inspiration Commerce Group (ashby:inspiration-commerce-group:): HTTPError HTTP Error 404: Not Found
-- Instabase (greenhouse:instabase:): HTTPError HTTP Error 404: Not Found
-- Interactive Brokers Group (greenhouse:ibkr:): HTTPError HTTP Error 404: Not Found
-- Klarity (ashby:klarity-ai:): HTTPError HTTP Error 404: Not Found
-- LVT (greenhouse:liveviewtechnologiesinc:): HTTPError HTTP Error 404: Not Found
-- Latitude.io (ashby:latitude:): HTTPError HTTP Error 404: Not Found
-- Legrand (icims:jobs-legrand.icims.com::sitemap): HTTPError HTTP Error 404: Not Found
-- Levels Technologies (ashby:levels:): HTTPError HTTP Error 404: Not Found
-- Lindy (ashby:lindy:): HTTPError HTTP Error 404: Not Found
-- LiveRamp (workday:liveramp.wd5:LiveRampCareers): HTTPError HTTP Error 403: Forbidden
-- Loop (greenhouse:loop:): HTTPError HTTP Error 404: Not Found
-- Lynk (ashby:Lynk:): HTTPError HTTP Error 404: Not Found
-- MARA (greenhouse:mara:): HTTPError HTTP Error 404: Not Found
-- Mach Industries (ashby:mach:): HTTPError HTTP Error 404: Not Found
-- Machina Labs (lever:machinalabs:): HTTPError HTTP Error 404: Not Found
-- Magnite (workday:osv-rubicon.wd5:MagniteCareers): HTTPError HTTP Error 422: Unprocessable Entity
-- MaintainX (greenhouse:maintainx:): HTTPError HTTP Error 404: Not Found
-- Marmon Holdings (workday:marmon.wd501:Marmon_MSIP_Internships): HTTPError HTTP Error 403: Forbidden
-- Marqeta (greenhouse:mqreferrals:): HTTPError HTTP Error 404: Not Found
-- MatX (greenhouse:matx:): HTTPError HTTP Error 404: Not Found
-- Maximor AI (ashby:maximor:): HTTPError HTTP Error 404: Not Found
-- Memphis Meats (greenhouse:memphismeats:): HTTPError HTTP Error 404: Not Found
-- Mentis AI (ashby:mentis:): HTTPError HTTP Error 404: Not Found
-- Mercedes-Benz (lever:mbrdna:): HTTPError HTTP Error 404: Not Found
-- Metlife Group Inc. (lever:metlife:): HTTPError HTTP Error 404: Not Found
-- MintMCP (ashby:mintmcp:): HTTPError HTTP Error 404: Not Found
-- Mistral AI (ashby:mtesting.ai:): HTTPError HTTP Error 404: Not Found
-- Morris Health Technologies Inc. (ashby:morrishealthtech:): HTTPError HTTP Error 404: Not Found
-- National Renewable Energy Laboratory (workday:nrel.wd5:nrel): HTTPError HTTP Error 404: Not Found
-- Navy Federal (oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com:nfcu): HTTPError HTTP Error 502: Bad Gateway
-- Ncino (workday:ncino.wd5:nCinoCareers): HTTPError HTTP Error 403: Forbidden
-- New Jersey State Office of Innovation (lever:njstateofficeofinnovation:): HTTPError HTTP Error 404: Not Found
-- Nomagic (lever:nomagic:): HTTPError HTTP Error 404: Not Found
-- Northrop Grumman (workday:ngc.wd1:northrop_grumman_restricted_site): HTTPError HTTP Error 403: Forbidden
-- OakNorth Bank (lever:oaknorth.ai:): HTTPError HTTP Error 404: Not Found
-- Odin Dynamics Inc (ashby:odin-dynamics:): HTTPError HTTP Error 404: Not Found
-- Omnicom Media Group (greenhouse:omguk:): HTTPError HTTP Error 404: Not Found
-- OneSource Virtual (workday:vhr-osvhr.wd1:OSV_External_Career_Site): HTTPError HTTP Error 422: Unprocessable Entity
-- Otsuka Pharmaceutical (workday:vhr-otsuka.wd1:External): HTTPError HTTP Error 422: Unprocessable Entity
-- PBS (workday:vhr-pbs.wd5:PBSCareers): HTTPError HTTP Error 422: Unprocessable Entity
-- Postman (greenhouse:postman:): HTTPError HTTP Error 404: Not Found
-- Praos Smart Security (rippling:praos-smart-security:): HTTPError HTTP Error 404: Not Found
-- Pryzm (ashby:pryzm:): HTTPError HTTP Error 404: Not Found
-- Qualified Health (greenhouse:qualifiedhealth:): HTTPError HTTP Error 404: Not Found
-- Quantum Workplace (lever:quantumworkplace:): HTTPError HTTP Error 404: Not Found
-- ReCor Medical (workday:vhr-otsuka.wd1:RecorExternal): HTTPError HTTP Error 422: Unprocessable Entity
-- Reach Financial (greenhouse:reach:): HTTPError HTTP Error 404: Not Found
-- Realtor.com (greenhouse:rdccareers:): HTTPError HTTP Error 404: Not Found
-- Redfin (workday:redfin.wd1:redfin_careers): HTTPError HTTP Error 403: Forbidden
-- Regal (lever:regalvoice:): HTTPError HTTP Error 404: Not Found
-- Revolution (icims:careers-revolutioncompany.icims.com::sitemap): HTTPError HTTP Error 404: Not Found
-- Ribbon (workday:vhr-genband.wd1:ribboncareers): HTTPError HTTP Error 422: Unprocessable Entity
-- Ryan (workday:ryan.wd1:Students-Graduates): HTTPError HTTP Error 404: Not Found
-- Sallie Mae (workday:sallie-mae.wd5:Careers): HTTPError HTTP Error 422: Unprocessable Entity
-- Saronic (lever:saronic:): HTTPError HTTP Error 404: Not Found
-- Scout AI (greenhouse:scoutai:): HTTPError HTTP Error 404: Not Found
-- Seamless.AI (greenhouse:seamlessai:): HTTPError HTTP Error 404: Not Found
-- Secureframe (lever:secureframe:): HTTPError HTTP Error 404: Not Found
-- Sennos (rippling:sennos:): HTTPError HTTP Error 404: Not Found
-- Sharp Electronics (icims:careers-sharpusa.icims.com::sitemap): HTTPError HTTP Error 404: Not Found
-- Shield AI (ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:): HTTPError HTTP Error 404: Not Found
-- Shyft Solutions (greenhouse:shyftsolutionsllc:): HTTPError HTTP Error 404: Not Found
-- Simbe Robotics (lever:simberobotics:): HTTPError HTTP Error 404: Not Found
-- Sporting Kansas City (workday:osv-tifec.wd5:SportingKC): HTTPError HTTP Error 422: Unprocessable Entity
-- TalentWerx (lever:talentwerx.io:): HTTPError HTTP Error 404: Not Found
-- Tempo (ashby:Tempo:): HTTPError HTTP Error 404: Not Found
-- The Bergaila Companies (icims:careers-bergaila.icims.com::sitemap): HTTPError HTTP Error 403: Forbidden
-- Thoughtworks (greenhouse:thoughtworksreferral:): HTTPError HTTP Error 404: Not Found
-- Threatlocker (greenhouse:threatlocker:): HTTPError HTTP Error 404: Not Found
-- Ticketmaster (workday:livenation.wd503:en): HTTPError HTTP Error 404: Not Found
-- Tilde Research (ashby:tilderesearch:): HTTPError HTTP Error 404: Not Found
-- Tracer Cloud (ashby:tracer:): HTTPError HTTP Error 404: Not Found
-- Transcarent (greenhouse:transcarent:): HTTPError HTTP Error 404: Not Found
-- Trend Health Partners (lever:trend-health-partners:): HTTPError HTTP Error 404: Not Found
-- Trio (lever:trio:): HTTPError HTTP Error 404: Not Found
-- Tuesday Lab (ashby:tuesday-lab:): HTTPError HTTP Error 404: Not Found
-- Two Dots (ashby:two-dots:): HTTPError HTTP Error 404: Not Found
-- Underdog Fantasy (greenhouse:underdogfantasy:): HTTPError HTTP Error 404: Not Found
-- United Therapeutics Corporation (workday:vhr-unither.wd5:External): HTTPError HTTP Error 422: Unprocessable Entity
-- Uplifter (greenhouse:uplifter:): HTTPError HTTP Error 404: Not Found
-- Veeda AI (ashby:veeda-labs:): HTTPError HTTP Error 404: Not Found
-- Verne Robotics (ashby:Verne%20Robotics:): HTTPError HTTP Error 404: Not Found
-- Visier Solutions (greenhouse:visiersolutionsinc:): HTTPError HTTP Error 404: Not Found
-- Welocalize (lever:welocalize:): HTTPError HTTP Error 404: Not Found
-- WhatNot (ashby:whatnot:): HTTPError HTTP Error 404: Not Found
-- Withum (greenhouse:campusopportunities:): HTTPError HTTP Error 404: Not Found
-- Withum (greenhouse:withumsmithbrown:): HTTPError HTTP Error 404: Not Found
-- Xpansiv (lever:xpansiv%20:): HTTPError HTTP Error 404: Not Found
-- eternal.ag (rippling:eternal:): HTTPError HTTP Error 404: Not Found
-- iHerb (greenhouse:iherb:): HTTPError HTTP Error 404: Not Found
-- xAI (greenhouse:xai:): HTTPError HTTP Error 404: Not Found
+- Currier Plastics (workable:currier-plastics:): HTTPError HTTP Error 404: Not Found
+- Homey (workable:homey:): HTTPError HTTP Error 404: Not Found
+- Porsche (workable:porsche-retail-group:): HTTPError HTTP Error 429: Too Many Requests
+- Praytell (workable:praytell:): HTTPError HTTP Error 429: Too Many Requests
+- Premium Merchant Funding (workable:premium-merchant-funding-3:): HTTPError HTTP Error 429: Too Many Requests
+- Prevail (workable:prevail:): HTTPError HTTP Error 429: Too Many Requests
+- ProNexus (workable:pronexus-1:): HTTPError HTTP Error 429: Too Many Requests
+- Prosync (workable:prosync:): HTTPError HTTP Error 429: Too Many Requests
+- Q5 (workable:q5-partners:): HTTPError HTTP Error 429: Too Many Requests
+- Quadric (workable:quadric-dot-i-o-inc:): HTTPError HTTP Error 429: Too Many Requests
+- RAVE Aerospace (workable:raveaerospace:): HTTPError HTTP Error 429: Too Many Requests
+- RMF Engineering (workable:rmf-engineering-inc:): HTTPError HTTP Error 429: Too Many Requests
+- Rebellion (workable:rebellion:): HTTPError HTTP Error 429: Too Many Requests
+- Red Rabbit Robotics (workable:red-rabbit-robotics:): HTTPError HTTP Error 429: Too Many Requests
+- Resource Innovations (workable:resource-innovations:): HTTPError HTTP Error 429: Too Many Requests
+- ResponsiveAds (workable:responsiveads-inc:): HTTPError HTTP Error 429: Too Many Requests
+- Ripjar (workable:ripjar:): HTTPError HTTP Error 429: Too Many Requests
+- Rokt (workable:rokt:): HTTPError HTTP Error 429: Too Many Requests
+- Rovex Technologies (workable:rovex-technologies-corporation:): HTTPError HTTP Error 429: Too Many Requests
+- Rystad Energy (workable:rystad-energy:): HTTPError HTTP Error 429: Too Many Requests
+- SZNS Solutions (workable:szns:): HTTPError HTTP Error 429: Too Many Requests
+- Saalex (workable:saalex:): HTTPError HTTP Error 429: Too Many Requests
+- SciTec (workable:scitec:): HTTPError HTTP Error 429: Too Many Requests
+- Scientific Systems (workable:ssci:): HTTPError HTTP Error 429: Too Many Requests
+- Scout Clean Energy (workable:scout-clean-energy:): HTTPError HTTP Error 429: Too Many Requests
+- Seeq (workable:seeq:): HTTPError HTTP Error 429: Too Many Requests
+- Sigma Defense (workable:sigmadefense:): HTTPError HTTP Error 429: Too Many Requests
+- SkyGig (workable:skygig:): HTTPError HTTP Error 429: Too Many Requests
+- Slip Robotics (workable:slip-robotics:): HTTPError HTTP Error 429: Too Many Requests
+- Softheon (workable:softheon:): HTTPError HTTP Error 429: Too Many Requests
+- Solirius Reply (workable:solirius-consulting-1:): HTTPError HTTP Error 429: Too Many Requests
+- Somerce (workable:somerce:): HTTPError HTTP Error 429: Too Many Requests
+- Sorting Robotics (workable:sorting-robotics:): HTTPError HTTP Error 429: Too Many Requests
+- Stafford Gray (workable:staffordgray:): HTTPError HTTP Error 429: Too Many Requests
+- Starling Bank (workable:starling-bank:): HTTPError HTTP Error 429: Too Many Requests
+- Stockholm Environment Institute - U.S. (workable:sei:): HTTPError HTTP Error 429: Too Many Requests
+- Swoon Editions (workable:swoon-editions:): HTTPError HTTP Error 429: Too Many Requests
+- Sword Group (workable:sword-group:): HTTPError HTTP Error 429: Too Many Requests
+- Syntiant (workable:syntiant:): HTTPError HTTP Error 429: Too Many Requests
+- TMEIC Corporation Americas (workable:tmeic-corporation-americas:): HTTPError HTTP Error 429: Too Many Requests
+- TP-Link Systems (workable:tp-link-usa-corp:): HTTPError HTTP Error 429: Too Many Requests
+- TWG Global (workable:twgai:): HTTPError HTTP Error 429: Too Many Requests
+- Tecsa (workable:tecsa:): HTTPError HTTP Error 429: Too Many Requests
+- Teguar (workable:teguar-corporation:): HTTPError HTTP Error 429: Too Many Requests
+- Terabase (workable:terabase-energy:): HTTPError HTTP Error 429: Too Many Requests
+- Teserac (workable:teserac-inc:): HTTPError HTTP Error 429: Too Many Requests
+- Texas Sports Academy (workable:texas-sports-academy-main:): HTTPError HTTP Error 429: Too Many Requests
+- The Anywhere (workable:the-anywhere-company:): HTTPError HTTP Error 429: Too Many Requests
+- The Focusrite Group (workable:focusrite:): HTTPError HTTP Error 429: Too Many Requests
+- The Semios Group (workable:semios:): HTTPError HTTP Error 429: Too Many Requests
+- The Shipyard (workable:theshipyard:): HTTPError HTTP Error 429: Too Many Requests
+- Thingtrax (workable:thingtrax:): HTTPError HTTP Error 429: Too Many Requests
+- Thorlabs (workable:thorlabs:): HTTPError HTTP Error 429: Too Many Requests
+- TickPick (workable:tickpick:): HTTPError HTTP Error 429: Too Many Requests
+- Tiger Analytics Inc. (workable:tiger-analytics:): HTTPError HTTP Error 429: Too Many Requests
+- Tokamak Energy (workable:tokamak-energy:): HTTPError HTTP Error 429: Too Many Requests
+- Trexquant (workable:trexquant:): HTTPError HTTP Error 429: Too Many Requests
+- Turabify (workable:turabify-co:): HTTPError HTTP Error 429: Too Many Requests
+- Two Circles (workable:twocircles:): HTTPError HTTP Error 429: Too Many Requests
+- UBDS Group (workable:ubds:): HTTPError HTTP Error 429: Too Many Requests
+- Validus Risk Management (workable:validus-risk-management:): HTTPError HTTP Error 429: Too Many Requests
+- Valsoft Corporation (workable:valsoft-corp:): HTTPError HTTP Error 429: Too Many Requests
+- Vanguard EMS (workable:vanguard-ems-inc:): HTTPError HTTP Error 429: Too Many Requests
+- Vector Atomic (workable:vectoratomic:): HTTPError HTTP Error 429: Too Many Requests
+- Viewline Ventures (workable:viewline-ventures:): HTTPError HTTP Error 429: Too Many Requests
+- Vortexa (workable:vortexa:): HTTPError HTTP Error 429: Too Many Requests
+- WallStreetQuants (workable:wallstreetquants:): HTTPError HTTP Error 429: Too Many Requests
+- We Are Social (workable:we-are-social-1:): HTTPError HTTP Error 429: Too Many Requests
+- Western Magnetics (workable:western-magnetics:): HTTPError HTTP Error 429: Too Many Requests
+- Willis Aviation (workable:willis-aviation:): HTTPError HTTP Error 429: Too Many Requests
+- Xodus Group (workable:xodus-group:): HTTPError HTTP Error 429: Too Many Requests
+- Zaber Technologies (workable:zaber:): HTTPError HTTP Error 429: Too Many Requests
+- Zaizi (workable:zaizi:): HTTPError HTTP Error 429: Too Many Requests
+- Zego (workable:zego:): HTTPError HTTP Error 429: Too Many Requests
+- Zippd (workable:zippd:): HTTPError HTTP Error 429: Too Many Requests
+- qode.world (workable:qodeworld:): HTTPError HTTP Error 429: Too Many Requests
+- tarte cosmetics (workable:tarte-inc:): HTTPError HTTP Error 429: Too Many Requests
