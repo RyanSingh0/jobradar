@@ -7,22 +7,23 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Aristocrat Leisure | AI/ML Engineer | 75 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
 | 2 | Steampunk | Data Scientist | 69 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 3 | BNY | Associate, Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 4 | Emory University | Financial Analyst - Advancement and Alumni Engagement | 62 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 5 | Corebridge Financial | AI Engineer | 57 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 6 | Herald | AI Engineer | 55 | none found (check myvisajobs) | Dec 02 11:08 ET |
-| 7 | Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty | 55 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 8 | American Bureau of Shipping | Data Scientist | 54 | 2 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 9 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 10 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
-| 11 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 12 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 13 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
-| 14 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 15 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 16 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 17 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 18 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 19 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 4 | Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round) | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 5 | Emory University | Financial Analyst - Advancement and Alumni Engagement | 62 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 6 | Corebridge Financial | AI Engineer | 57 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 7 | Herald | AI Engineer | 55 | none found (check myvisajobs) | Dec 02 11:08 ET |
+| 8 | Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty | 55 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 9 | American Bureau of Shipping | Data Scientist | 54 | 2 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 10 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 11 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
+| 12 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 13 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 14 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
+| 15 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 16 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 17 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 18 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 19 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 20 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
 
 ---
 
@@ -71,7 +72,22 @@ BNY assesses market data to ensure a competitive compensation package for our em
 
 ---
 
-## 4. [MAYBE] Emory University | Financial Analyst - Advancement and Alumni Engagement
+## 4. [MAYBE] Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round)
+- Link: https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Reporting---Analytics-Intern--Year-Round-_R08142
+- Location: Charter Manufacturing Company, Inc - Mequon, WI ; Charter Manufacturing Company, Inc - Mequon, WI (United States of America)
+- Posted: Dec 02 (board gives the date only)
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: part-time (15 h/week stated)
+- Title scope: core | Has: dashboard, excel, forecast, llm, power bi, sql, tableau, kpi, reporting, research | Lacks: snowflake  | Note: no H-1B filings found for this employer part-time, about 15 h/week: under the 20 h/week STEM OPT minimum
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Charter Manufacturing is a fourth-generation family-owned business where our will to grow drives us to do it better. Join the team and become part of our family! Charter Manufacturing Company, Inc. is a family-owned group of differentiated metals manufacturing businesses founded in 1936. Our will to grow is our success. It is the result of Charter’s respected team of employees, each person’s dedication to continuous improvement and an entrepreneurial spirit that thrives within the Charter family. Our businesses include Charter Steel, Charter Casting, Charter Wire, and Niles Iron & Metal. About the Finance Reporting & Analytics Internship: Build hands-on experience in financial planning and analysis, including budgeting, forecasting, variance analysis, management reporting, and KPI tracking. Strengthen your technical and analytical skills through advanced Excel, financial systems, data tools such as Snowflake, Tableau, and Power BI, and exposure to SQL, while developing business communication, problem-solving, and data-driven decision-making skills. Program Structure: Schedule: Part-time (15-20 hours/week) during the academic year and full-time (40 hours/week) during the summer. Location: Mequon, WI Start Date: May 2027 Duration: Year-round internship What we're looking for: Enrollment in a four-year degree program in Accounting, Finance, or a related field with current status of at least a Sophomore level. Cumulative GPA of 2.75 or higher. Proficient in Microsoft Office software: Excel, Word, and PowerPoint. Strong verbal and written communication skills. Strong interpersonal and relationship building skills. Ability to succeed in a team environment. Strong organizational skills with the ability to manage multiple priorities. Preferred experience: ​ Accounting or Finance major with multiple related courses completed toward major. Strong attention to details, accuracy, and reliability. Advanced Excel skills. Oracle experience. What you'll focus on: Create and maintain automated financial reporting dashboards and datasets. Prepare management reporting packages that provide clear, actionable financial insights. Conduct ad hoc financial analyses to support leadership decision-making. Research industry trends and relevant market insights. Build scenario analyses to evaluate potential business outcomes and support planning. Improve the accuracy and consistency of financial reporting. Document data sources, reporting processes, and underlying logic. Identify opportunities to streamline and automate manual finance processes. What Sets Our Internship Program Apart: Work on meaningful projects while receiving mentorship, professional development, and networking opportunities that help launch your career. Our paid internship program also includes signature experiences like Charter's Intern Kickoff Day, volunteer opportunities, professional development workshops, and the Intern Summer Showcase. What you'll focus on: #LI-AF1 #CharterManufacturing #LI-Hybrid Internship positions are not benefits-eligible.
+
+---
+
+## 5. [MAYBE] Emory University | Financial Analyst - Advancement and Alumni Engagement
 - Link: https://staff-emory.icims.com/jobs/217152/financial-analyst---advancement-and-alumni-engagement/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -86,7 +102,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 5. [MAYBE] Corebridge Financial | AI Engineer
+## 6. [MAYBE] Corebridge Financial | AI Engineer
 - Link: https://corebridgefinancial.wd1.myworkdayjobs.com/CorebridgeFinancial/job/TX-Houston/AI-Engineer_JR2601098
 - Location: TX-Houston ; TX-Houston (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -101,7 +117,7 @@ Who We Are At Corebridge Financial, we believe action is everything. That’s wh
 
 ---
 
-## 6. [MAYBE] Herald | AI Engineer
+## 7. [MAYBE] Herald | AI Engineer
 - Link: https://job-boards.greenhouse.io/heraldapi/jobs/5497505008
 - Location: Remote (anywhere in the world) or on site in Brussels, New York or Boston
 - Posted: Dec 02 11:08 ET
@@ -116,7 +132,7 @@ About Us Herald is transforming how commercial insurance gets sold. We combine m
 
 ---
 
-## 7. [MAYBE] Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty
+## 8. [MAYBE] Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty
 - Link: https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Risk-Analytics-Consultant---Property---Casualty_R26_0000003971
 - Location: 3 Locations ; Sandy Springs ("Atlanta"), GA, USA ; Remote - Florida ; Remote - Georgia (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -131,7 +147,7 @@ Built on meritocracy, our unique company culture rewards self-starters and those
 
 ---
 
-## 8. [MAYBE] American Bureau of Shipping | Data Scientist
+## 9. [MAYBE] American Bureau of Shipping | Data Scientist
 - Link: https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091
 - Location: Houston, TX, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -146,7 +162,7 @@ The Data Scientist analyzes the complex and unstructured data using state-of-the
 
 ---
 
-## 9. [MAYBE] American Rare Earths | Research Scientist
+## 10. [MAYBE] American Rare Earths | Research Scientist
 - Link: https://ats.rippling.com/usare/jobs/7ecdf9f8-b8c1-45de-8b0f-aed706facf09
 - Location: Stillwater, OK United States
 - Posted: new since the previous sweep (board shows no date)
@@ -161,7 +177,7 @@ Research Scientist Research Scientist USA Rare Earth and the Serra Verde Group a
 
 ---
 
-## 10. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017180076
 - Location: New York City NY us
 - Posted: Dec 02 06:31 ET
@@ -176,7 +192,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 11. [MAYBE] Steampunk | Data Engineer
+## 12. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6413/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -191,7 +207,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 12. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
+## 13. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
 - Link: https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -206,7 +222,7 @@ We are seeking a skilled and detail-oriented Data Engineer to join our cross-fun
 
 ---
 
-## 13. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
+## 14. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
 - Link: https://job-boards.greenhouse.io/newsbreak/jobs/4728809006
 - Location: Mountain View, California, United States
 - Posted: Dec 01 18:53 ET
@@ -221,7 +237,7 @@ About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a m
 
 ---
 
-## 14. [MAYBE] Steampunk | Data Engineer - Databricks
+## 15. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/8217/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -236,7 +252,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 15. [MAYBE] SAIC | Data Scientist with Java
+## 16. [MAYBE] SAIC | Data Scientist with Java
 - Link: https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619641
 - Location: McLean, VA, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -251,7 +267,7 @@ SAIC is seeking a Data Scientist to join our team to provide support specializin
 
 ---
 
-## 16. [MAYBE] Cleveland Clinic | Research Assistant
+## 17. [MAYBE] Cleveland Clinic | Research Assistant
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant_354737
 - Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -266,7 +282,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 17. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
+## 18. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
 - Link: https://main-princeton.icims.com/jobs/23591/sr.-business-intelligence-analyst/job
 - Location: Princeton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -281,7 +297,7 @@ Overview The Senior Business Intelligence Analyst supports Facilities Operations
 
 ---
 
-## 18. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
+## 19. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -296,7 +312,7 @@ As an Applied AI/ML Sr Assoc within Global Private Bank, you will lead the desig
 
 ---
 
-## 19. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
+## 20. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Bureau-Data-Strategy_R1004392-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 02 (board gives the date only)
