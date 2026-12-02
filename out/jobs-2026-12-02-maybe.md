@@ -13,17 +13,19 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 7 | Herald | AI Engineer | 55 | none found (check myvisajobs) | Dec 02 11:08 ET |
 | 8 | Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty | 55 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
 | 9 | American Bureau of Shipping | Data Scientist | 54 | 2 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 10 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 11 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
-| 12 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 13 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 14 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
-| 15 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 16 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 17 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 18 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 19 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 20 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 10 | Clera | Data Scientist | 54 | none found (check myvisajobs) | Dec 02 17:04 ET |
+| 11 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 12 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
+| 13 | Hearst | Regional Audience Insights Analyst | 50 | 3 in data/analytics/finance occupations | Dec 02 16:54 ET |
+| 14 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 15 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 16 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
+| 17 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 18 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 19 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 20 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 21 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 22 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
 
 ---
 
@@ -162,7 +164,53 @@ The Data Scientist analyzes the complex and unstructured data using state-of-the
 
 ---
 
-## 10. [MAYBE] American Rare Earths | Research Scientist
+## 10. [MAYBE] Clera | Data Scientist
+- Link: https://jobs.ashbyhq.com/Clera/3119549b-869d-4591-bb75-96c55aedb916
+- Location: New York United States remote
+- Posted: Dec 02 17:04 ET
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: machine learning, statistic, data quality, pipeline, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Join an early-stage biotech team developing machine learning models for functional screening data. You will help build predictive models and data infrastructure for understanding how compounds act in cells.
+
+
+WHAT YOU'LL DO
+
+ - Develop and refine machine learning models using high-dimensional functional screening data across cell types and assay modalities.
+
+ - Partner with biologists and chemists to turn domain insights into data pipelines and feature engineering.
+
+ - Build infrastructure to integrate and validate multimodal biological and chemical datasets.
+
+ - Improve model performance and interpretability for phenotypic predictions.
+
+ - Contribute to experimental design and analysis to strengthen data quality and model robustness.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Experience applying data science or machine learning to biological or chemical data, including cell-based assays, high-content screening, or multimodal datasets.
+
+ - Experience building or contributing to machine learning models on biological or chemical datasets.
+
+ - Background working across computational and biological domains, with the ability to collaborate across disciplines.
+
+ - Experience in an early-stage startup or research environment, and strong fundamentals in statistics, programming, and data manipulation.
+
+
+LOCATION
+
+On-site in New York, New York, United States.
+
+---
+
+## 11. [MAYBE] American Rare Earths | Research Scientist
 - Link: https://ats.rippling.com/usare/jobs/7ecdf9f8-b8c1-45de-8b0f-aed706facf09
 - Location: Stillwater, OK United States
 - Posted: new since the previous sweep (board shows no date)
@@ -177,7 +225,7 @@ Research Scientist Research Scientist USA Rare Earth and the Serra Verde Group a
 
 ---
 
-## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 12. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017180076
 - Location: New York City NY us
 - Posted: Dec 02 06:31 ET
@@ -192,7 +240,22 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 12. [MAYBE] Steampunk | Data Engineer
+## 13. [MAYBE] Hearst | Regional Audience Insights Analyst
+- Link: https://job-boards.greenhouse.io/hearst/jobs/4529649009
+- Location: Milwaukee, WI, United States
+- Posted: Dec 02 16:54 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, git, quantitative, reporting, research | Lacks: -
+- Eligibility: CHECK | Creating sales presentations around high-profile specials, sports and other sponsorship opportunities.
+
+### Job description
+
+Ready to start your career in media and advertising and with an iconic brand? Hearst Television has an exciting opening for an&nbsp; Audience Insights Analyst to join our team in a position based onsite in Milwaukee, Wisconsin, to support our ABC, CBS, and MeTV-affiliated Hearst Television stations in Milwaukee plus Jackson, Mississippi and Savannah, Georgia. Hearst Television owns and/or operates 35 television and two radio stations serving 27 media markets across 39 states reaching nearly 25 million U.S. television households. Hearst Television stations are leaders in their markets as over 90% of its local newscasts rank first or second in their time periods according to Nielsen. This is a great opportunity to join one of the broadcast industry's most respected companies. As an Audience Insights Analyst, you will work with and report to the Audience Insights and Analytics Director at WISN/Milwaukee, assisting our sales teams in telling the story of our stations' reach and marketing capabilities across linear, streaming, and digital platforms, including our top-rated news programming and high-profile sports including the NFL, NBA, and NCAA. This is a junior-level position as Hearst Television looks to foster growth and cultivate future research talent. The Audience Insights Analyst will analyze viewing and usage data plus other research to build compelling marketing stories. The primary focus of this role is providing research and strategic guidance to our sales teams, with occasional audience development research for the news, programming, and creative services departments. The ideal candidate is curious, analytical, creative, and takes initiative. This role utilizes Nielsen, Marshall Marketing, Google Analytics and Wide Orbit Media Sales software. We also offer and encourage the use of AI platforms to assist you with your analyses. Responsibilities Running, analyzing, and reporting on station and competitive linear and streaming audience performance utilizing Nielsen, Comscore, and other quantitative and qualitative data sources. Reporting on CTV/OTT streaming, digital apps and website performance utilizing Google Analytics and Comscore digital data. Maintaining programming and developing program estimates for linear and streaming inventory in Wide Orbit Media Sales. Creating one-sheets and presentations for our sales team that highlight program performance and promote the marketing power of our linear, streaming, CTV/OTT, and digital media programming and platforms. Creating sales presentations around high-profile specials, sports and other sponsorship opportunities. Updating Nielsen and Comscore with programming lineups. Traveling occasionally to Jackson and Savannah for station visits. Qualifications Coursework or a degree in media analytics, marketing, or a related field preferred. Prior advertising, marketing, or broadcast experience is a plus, but not required. Must be analytical and creative with strong skills in building clear, visually polished one-sheets and presentations. Must be curious and passionate about consumer and media habits, particularly linear television, streaming and digital, with a focus on presenting research data in a clear and compelling way. Proficiency in Nielsen software, Wide Orbit Media Sales, and Marshall Marketing is a plus. Knowledge of AI platforms is also a plus. Proficiency in Excel and PowerPoint required. Related military experience will be considered. Values in Action At Hearst Television, we tell stories every day. Stories about people of all backgrounds, perspectives, and identities. That’s why, behind the scenes, we believe in being an organization that fosters collaboration and open communication, ensuring that the content we create is authentic, accurate, and connected to the communities we serve. Benefits Hearst's benefit programs are modern, flexible, and designed to focus on you. As a Hearst employee, you and your spouse or partner or dependents would have access to the following benefits. Medical | Dental | Vision 401(k) matching Emotional Wellness Support Paid Time Off Paid Parental Leave LGBTQ+ Health Services Additional benefits to meet your and your family's needs
+
+---
+
+## 14. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6413/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -207,7 +270,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 13. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
+## 15. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
 - Link: https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -222,7 +285,7 @@ We are seeking a skilled and detail-oriented Data Engineer to join our cross-fun
 
 ---
 
-## 14. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
+## 16. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
 - Link: https://job-boards.greenhouse.io/newsbreak/jobs/4728809006
 - Location: Mountain View, California, United States
 - Posted: Dec 01 18:53 ET
@@ -237,7 +300,7 @@ About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a m
 
 ---
 
-## 15. [MAYBE] Steampunk | Data Engineer - Databricks
+## 17. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/8217/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -252,7 +315,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 16. [MAYBE] SAIC | Data Scientist with Java
+## 18. [MAYBE] SAIC | Data Scientist with Java
 - Link: https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619641
 - Location: McLean, VA, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -267,7 +330,7 @@ SAIC is seeking a Data Scientist to join our team to provide support specializin
 
 ---
 
-## 17. [MAYBE] Cleveland Clinic | Research Assistant
+## 19. [MAYBE] Cleveland Clinic | Research Assistant
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant_354737
 - Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -282,7 +345,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 18. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
+## 20. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
 - Link: https://main-princeton.icims.com/jobs/23591/sr.-business-intelligence-analyst/job
 - Location: Princeton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -297,7 +360,7 @@ Overview The Senior Business Intelligence Analyst supports Facilities Operations
 
 ---
 
-## 19. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
+## 21. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -312,7 +375,7 @@ As an Applied AI/ML Sr Assoc within Global Private Bank, you will lead the desig
 
 ---
 
-## 20. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
+## 22. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Bureau-Data-Strategy_R1004392-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 02 (board gives the date only)
