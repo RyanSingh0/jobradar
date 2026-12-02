@@ -5,28 +5,30 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Aristocrat Leisure | AI/ML Engineer | 75 | none found (check myvisajobs) | Dec 01 (board gives the date only) |
-| 2 | Steampunk | Data Scientist | 69 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 3 | BNY | Associate, Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 4 | Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round) | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 5 | Emory University | Financial Analyst - Advancement and Alumni Engagement | 62 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 6 | Corebridge Financial | AI Engineer | 57 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 7 | Herald | AI Engineer | 55 | none found (check myvisajobs) | Dec 02 11:08 ET |
-| 8 | Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty | 55 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 9 | American Bureau of Shipping | Data Scientist | 54 | 2 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 10 | Clera | Data Scientist | 54 | none found (check myvisajobs) | Dec 02 17:04 ET |
-| 11 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 12 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
-| 13 | Hearst | Regional Audience Insights Analyst | 50 | 3 in data/analytics/finance occupations | Dec 02 16:54 ET |
-| 14 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 15 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 16 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
-| 17 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 18 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 19 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 20 | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | 40 | 19 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 21 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 22 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 23 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 2 | Cerebras | Applied AI/ML Scientist | 70 | none found (check myvisajobs) | Dec 02 17:49 ET |
+| 3 | Avis Budget Group | Revenue Management Analyst | 70 | 3 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 4 | Steampunk | Data Scientist | 69 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 5 | BNY | Associate, Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 6 | Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round) | 65 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 7 | Emory University | Financial Analyst - Advancement and Alumni Engagement | 62 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 8 | Corebridge Financial | AI Engineer | 57 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 9 | Herald | AI Engineer | 55 | none found (check myvisajobs) | Dec 02 11:08 ET |
+| 10 | Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty | 55 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 11 | American Bureau of Shipping | Data Scientist | 54 | 2 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 12 | Clera | Data Scientist | 54 | none found (check myvisajobs) | Dec 02 17:04 ET |
+| 13 | American Rare Earths | Research Scientist | 50 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 14 | City of New York | Research Assistant (Part-Time) | 50 | none found (check myvisajobs) | Dec 02 06:31 ET |
+| 15 | Hearst | Regional Audience Insights Analyst | 50 | 3 in data/analytics/finance occupations | Dec 02 16:54 ET |
+| 16 | Steampunk | Data Engineer | 46 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 17 | Jefferies | Data Engineering Analyst - Corporate Technology | 45 | 114 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 18 | NewsBreak | Data Infra Engineer, New Grad | 44 | none found (check myvisajobs) | Dec 01 18:53 ET |
+| 19 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 20 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 21 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 22 | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | 40 | 19 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 23 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 24 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 25 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
 
 ---
 
@@ -45,7 +47,117 @@ At Aristocrat, we are on a mission to bring happiness to life through the power 
 
 ---
 
-## 2. [MAYBE] Steampunk | Data Scientist
+## 2. [MAYBE] Cerebras | Applied AI/ML Scientist
+- Link: https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383
+- Location: Sunnyvale, CA United States remote
+- Posted: Dec 02 17:49 ET
+- Scanner fit: ~70 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, python, pytorch, data quality, deep learning, pipeline, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
+
+This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.
+
+About The Role
+
+As an Applied AI Scientist in the FieldML team, you will be responsible for developing and customizing large language models and more broadly large-scale deep learning models to solve specific customer problems. You won't just advise; you will build. You will bridge the gap between state-of-the-art research and real-world applications by helping customers harness the power of the Cerebras Wafer-Scale Engine (WSE) for their AI initiatives.
+
+We are looking for experienced AI Scientists who are passionate about the "applied" side of machine learning - those who enjoy not just reading papers, but implementing, training, and scaling models to solve complex business and scientific problems. You will work on a diverse range of projects, from training bespoke models from scratch to fine-tuning and optimizing the latest Large Language Models (LLMs) for specific industry verticals, to designing and building components for custom agentic systems.
+
+The ideal candidate has experience in large model training and/or post-training, a deep understanding of training dynamics and model convergence, and expertise in data curation, combined with strong communication skills.
+
+Key Responsibilities
+
+ - Customer Use Case Discovery & Project Scoping
+   
+   - Collaborate with customer stakeholders to identify the best approaches to their business problem with AI.
+   
+   - Contribute to the technical scoping of engagements, including feasibility analysis, data quality/availability/readiness assessments, and the selection of optimal model architectures.
+   
+   - Define project milestones, success metrics, and rigorous evaluation benchmarks to ensure the solution delivers measurable value to the customer’s business.
+
+ - Custom SOTA Models and AI Systems Development
+   
+   - Architect and execute end-to-end training recipes for custom models, tailoring model architecture and training recipes to meet customer-specific performance and accuracy requirements.
+   
+   - Design and implement sophisticated adaptation strategies, including continuous pre-training on private datasets, supervised fine-tuning (SFT), and post-training alignment via RLHF or DPO.
+   
+   - Take full ownership of the training pipeline, from high-performance data preprocessing and tokenization to hyperparameter tuning and loss-curve analysis.
+   
+   - Navigate the nuances of model convergence on specialized hardware, performing deep-dive analysis into loss dynamics and gradient stability.
+   
+   - Scale training workloads across Cerebras clusters, ensuring efficient utilization of the hardware for multi-billion parameter models.
+   
+   - Build and optimize the core components of agentic systems, focusing on tool-use capabilities, long-context reasoning, and multi-step planning.
+
+ - Technical Customer Leadership
+   
+   - Serve as an AI/ML subject matter expert during technical deep-dives, translating customer requirements into precise training recipes.
+   
+   - Build and maintain strong customer relationships to become their go-to AI/ML expert.
+
+ - Internal Research and Engineering Collaboration
+   
+   - Act as the "voice of the customer" for internal R&D and engineering teams to drive improvements in our software stack and hardware utilization.
+   
+   - Partner with internal ML teams and product teams on prioritization of novel model architectures with Cerebras software stack, development of training recipes and internal case studies.
+   
+   - Distill customer-facing successful projects into internal playbooks, helping scale the FieldML team’s ability to deliver specialized models.
+
+Skills And Qualifications
+
+ - Education: Master’s or PhD in Computer Science, Machine Learning, or related fields.
+
+ - Broad Deep Learning Expertise: Expert-level understanding of modern model architectures, including dense transformers, MoEs, multimodal and sequence models, scaling laws and training dynamics.
+
+ - Hands-on Trainig Experience: Proven track record of training and/or fine-tuning large models (1B+ parameters) and direct experience with the challenges of large-scale model training.
+
+ - Engineering Proficiency: Mastery of Python and PyTorch, experience with distributed training frameworks and large-scale distributed data processing pipelines and tools.
+
+ - Strong Interpersonal and Communication Skills: Effective in collaborative and fast-paced team settings, able to work autonomously and within a team in a dynamic environment, managing multiple projects and pivoting as customer needs evolve. Able to present complex technical results to diverse audience - from C-level executives to research scientists, and to work collaboratively to solve customers’ unique challenges.
+
+Why Join Cerebras
+
+People who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:
+
+ 1. Build a breakthrough AI platform beyond the constraints of the GPU.
+
+ 2. Publish and open source their cutting-edge AI research.
+
+ 3. Work on one of the fastest AI supercomputers in the world.
+
+ 4. Enjoy job stability with startup vitality.
+
+ 5. Our simple, non-corporate work culture that respects individual beliefs.
+
+Find out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! 
+
+Apply today and become part of the forefront of groundbreaking advancements in AI!
+
+Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an
+
+---
+
+## 3. [MAYBE] Avis Budget Group | Revenue Management Analyst
+- Link: https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Revenue-Analyst---LM_R0190303
+- Location: 379 Interpace Pkwy, Parsippany, 07054 ; 379 Interpace Pkwy, Parsippany, 07054 (United States of America)
+- Posted: Dec 02 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: data visualization, excel, forecast, power bi, sql, statistic, tableau | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Driven to be the Best People. Performance. Purpose. At Avis Budget Group, we’re driven to be the best vehicle rental company in the world, together. Our 25,000 employees raise the bar every day, bringing different perspectives, taking ownership, and leading with integrity. We’re defining the future of mobility with safe, sustainable solutions that move people, businesses, and communities forward. The Revenue Management Analyst will be responsible for driving decisions and executing price strategies that maximize organization profitability for their assigned locations. This individual would be responsible for developing and implementing pricing processes and strategies for assigned rental locations and monitor results on a consistent basis in a role that prepares the analyst for advancement through multiple levels within and outside of the Revenue Management department. We are looking for a self-driven, motivated, and intellectually curious individual to join our team and help drive revenue. What You'll Do: Ensure correct application of pricing strategies and rates into our robotic optimization system to ensure pricing is competitive within the market place based on overall market pricing, fleet levels and data analytics Identify and examine markets, geographic regions, competitor pricing, and overall business trends in relation to pricing (at various levels of detail) Utilize data analytics (Excel, Cognos, Tableau) to help make informed business decisions Interact with internal business stakeholders at multiple levels of management via conference calls, email, and in person/Zoom meetings to ensure current strategy aligns with company goals and recent trends are moving in the right direction Produce and distribute location performance and benchmark reports on a monthly basis and prepare ad-hoc requests and analyses using Tableau, Cognos or Excel Forecast location rental demand and overall booking trends Identify and test targeted promotions to align with the organization’s pricing strategies Perks You’ll Get: Paid time off Relocation eligible role 401K retirement plan with company matched contributions Access to Medical, Dental, Vision, Life and Disability insurance Eligible to elect other voluntary benefits including: Group Legal, Identity Theft, Insurance, FSA, additional life insurance coverages Contribute up to $260 as a tax-free benefit for public transportation or parking expenses Employee discounts, including discounted prices on purchase of Avis / Budget cars Access to an Employee Assistance Program for services including counseling, financial and legal consultation, referrals for care service, and more What We're Looking For: A bachelor’s degree in Business, Economics, Business Analytics, Math or Statistics or related field Entry level - 2 years of experience Strong proficiency in Microsoft Excel Superior problem solving and analytical skills – must be resourceful with creative solutions Ability to prioritize workload and self-manage projects, handle multiple tasks and meet strict deadlines Excellent communication and interpersonal skills, with the ability to work collaboratively with cross-functional teams Ability to work fulltime in-office at World Headquarters in Parsippany, NJ Previous internship or work experience in a related field (Preferred) Experience with SQL and data visualization tools (e.g., Tableau, Power BI) is a plus (Preferred) The annual starting salary for this position is between $60,000 – $75,000 annually. Factors that may affect starting pay within this range include geography/market, skills, education, experience, and other qualifications of the successful candidate. Who We Are: Here at Avis Budget Group, you will be joining a team of 25,000 driven people, performing with purpose. Together, we’re moving the future of transportation forward with our innovative, customer-focused solutions. Our culture is performance driven, where we encourage and support each other to be at our best through leadership, training, tools, and rewards. We are proud to make a positive difference to the lives of our colleagues, customers, and communities where we operate. Avis Budget Group
+
+---
+
+## 4. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/7982/data-scientist/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -60,7 +172,7 @@ Overview We are looking for seasoned Data Scientist to work with our existing te
 
 ---
 
-## 3. [MAYBE] BNY | Associate, Portfolio Analyst
+## 5. [MAYBE] BNY | Associate, Portfolio Analyst
 - Link: https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83758
 - Location: San Francisco, CA, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -75,7 +187,7 @@ BNY assesses market data to ensure a competitive compensation package for our em
 
 ---
 
-## 4. [MAYBE] Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round)
+## 6. [MAYBE] Charter Manufacturing | Finance Reporting & Analytics Intern (Year-Round)
 - Link: https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Reporting---Analytics-Intern--Year-Round-_R08142
 - Location: Charter Manufacturing Company, Inc - Mequon, WI ; Charter Manufacturing Company, Inc - Mequon, WI (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -90,7 +202,7 @@ Charter Manufacturing is a fourth-generation family-owned business where our wil
 
 ---
 
-## 5. [MAYBE] Emory University | Financial Analyst - Advancement and Alumni Engagement
+## 7. [MAYBE] Emory University | Financial Analyst - Advancement and Alumni Engagement
 - Link: https://staff-emory.icims.com/jobs/217152/financial-analyst---advancement-and-alumni-engagement/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -105,7 +217,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 6. [MAYBE] Corebridge Financial | AI Engineer
+## 8. [MAYBE] Corebridge Financial | AI Engineer
 - Link: https://corebridgefinancial.wd1.myworkdayjobs.com/CorebridgeFinancial/job/TX-Houston/AI-Engineer_JR2601098
 - Location: TX-Houston ; TX-Houston (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -120,7 +232,7 @@ Who We Are At Corebridge Financial, we believe action is everything. That’s wh
 
 ---
 
-## 7. [MAYBE] Herald | AI Engineer
+## 9. [MAYBE] Herald | AI Engineer
 - Link: https://job-boards.greenhouse.io/heraldapi/jobs/5497505008
 - Location: Remote (anywhere in the world) or on site in Brussels, New York or Boston
 - Posted: Dec 02 11:08 ET
@@ -135,7 +247,7 @@ About Us Herald is transforming how commercial insurance gets sold. We combine m
 
 ---
 
-## 8. [MAYBE] Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty
+## 10. [MAYBE] Brown & Brown Insurance | Risk Analytics Consultant – Property & Casualty
 - Link: https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Risk-Analytics-Consultant---Property---Casualty_R26_0000003971
 - Location: 3 Locations ; Sandy Springs ("Atlanta"), GA, USA ; Remote - Florida ; Remote - Georgia (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -150,7 +262,7 @@ Built on meritocracy, our unique company culture rewards self-starters and those
 
 ---
 
-## 9. [MAYBE] American Bureau of Shipping | Data Scientist
+## 11. [MAYBE] American Bureau of Shipping | Data Scientist
 - Link: https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091
 - Location: Houston, TX, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -165,7 +277,7 @@ The Data Scientist analyzes the complex and unstructured data using state-of-the
 
 ---
 
-## 10. [MAYBE] Clera | Data Scientist
+## 12. [MAYBE] Clera | Data Scientist
 - Link: https://jobs.ashbyhq.com/Clera/3119549b-869d-4591-bb75-96c55aedb916
 - Location: New York United States remote
 - Posted: Dec 02 17:04 ET
@@ -211,7 +323,7 @@ On-site in New York, New York, United States.
 
 ---
 
-## 11. [MAYBE] American Rare Earths | Research Scientist
+## 13. [MAYBE] American Rare Earths | Research Scientist
 - Link: https://ats.rippling.com/usare/jobs/7ecdf9f8-b8c1-45de-8b0f-aed706facf09
 - Location: Stillwater, OK United States
 - Posted: new since the previous sweep (board shows no date)
@@ -226,7 +338,7 @@ Research Scientist Research Scientist USA Rare Earth and the Serra Verde Group a
 
 ---
 
-## 12. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 14. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017180076
 - Location: New York City NY us
 - Posted: Dec 02 06:31 ET
@@ -241,7 +353,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 13. [MAYBE] Hearst | Regional Audience Insights Analyst
+## 15. [MAYBE] Hearst | Regional Audience Insights Analyst
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4529649009
 - Location: Milwaukee, WI, United States
 - Posted: Dec 02 16:54 ET
@@ -256,7 +368,7 @@ Ready to start your career in media and advertising and with an iconic brand? He
 
 ---
 
-## 14. [MAYBE] Steampunk | Data Engineer
+## 16. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6413/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -271,7 +383,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 15. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
+## 17. [MAYBE] Jefferies | Data Engineering Analyst - Corporate Technology
 - Link: https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -286,7 +398,7 @@ We are seeking a skilled and detail-oriented Data Engineer to join our cross-fun
 
 ---
 
-## 16. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
+## 18. [MAYBE] NewsBreak | Data Infra Engineer, New Grad
 - Link: https://job-boards.greenhouse.io/newsbreak/jobs/4728809006
 - Location: Mountain View, California, United States
 - Posted: Dec 01 18:53 ET
@@ -301,7 +413,7 @@ About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a m
 
 ---
 
-## 17. [MAYBE] Steampunk | Data Engineer - Databricks
+## 19. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/8217/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -316,7 +428,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 18. [MAYBE] SAIC | Data Scientist with Java
+## 20. [MAYBE] SAIC | Data Scientist with Java
 - Link: https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619641
 - Location: McLean, VA, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -331,7 +443,7 @@ SAIC is seeking a Data Scientist to join our team to provide support specializin
 
 ---
 
-## 19. [MAYBE] Cleveland Clinic | Research Assistant
+## 21. [MAYBE] Cleveland Clinic | Research Assistant
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant_354737
 - Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -346,7 +458,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 20. [MAYBE] Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX
+## 22. [MAYBE] Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX
 - Link: https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27664
 - Location: United States US
 - Posted: Dec 02 (board gives the date only)
@@ -361,7 +473,7 @@ Forward Deployed Engineer - Agentic AI - Dallas, TX The Technical Bar PHTN.ai FD
 
 ---
 
-## 21. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
+## 23. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
 - Link: https://main-princeton.icims.com/jobs/23591/sr.-business-intelligence-analyst/job
 - Location: Princeton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -376,7 +488,7 @@ Overview The Senior Business Intelligence Analyst supports Facilities Operations
 
 ---
 
-## 22. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
+## 24. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -391,7 +503,7 @@ As an Applied AI/ML Sr Assoc within Global Private Bank, you will lead the desig
 
 ---
 
-## 23. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
+## 25. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Bureau-Data-Strategy_R1004392-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 02 (board gives the date only)
