@@ -85,7 +85,7 @@ def fetch(hours=26):
     user, pw = os.environ.get("ALERTS_IMAP_USER"), os.environ.get("ALERTS_IMAP_PASSWORD")
     if not (user and pw):
         return []
-    box = imaplib.IMAP4_SSL(os.environ.get("ALERTS_IMAP_HOST", "imap.gmail.com"))
+    box = imaplib.IMAP4_SSL(os.environ.get("ALERTS_IMAP_HOST", "imap.gmail.com"), timeout=30)  # 2 Dec: never wait forever on Gmail
     box.login(user, pw)
     box.select("INBOX", readonly=True)
     since = (datetime.now(timezone.utc) - timedelta(hours=hours)).strftime("%d-%b-%Y")

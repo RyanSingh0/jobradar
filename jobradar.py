@@ -9,6 +9,7 @@ Files: companies.csv (company,ats,slug,site,lca)  state.json  sponsors.csv (opti
 Out:   out/jobs-YYYY-MM-DD.md  full JDs of every kept posting today (the file you hand to Claude)
        out/latest.md  last sweep summary     out/history.csv  posting-time log
 """
+import sys
 import csv, json, os, re, time, html, argparse, urllib.request, urllib.error, urllib.parse, concurrent.futures as cf
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -403,6 +404,29 @@ LIMIT = {"workable": threading.Semaphore(2), "rippling": threading.Semaphore(4),
 # 48 workers hit the same host at once: wd1 alone serves ~700 of our tenants. Each Workday host now takes at most
 # WORKDAY_PER_HOST requests at a time, a 429 waits for Retry-After (or 5, 20, 45 s), and main() retries 429 boards once.
 HOST_LIMIT, _host_lock = {}, threading.Lock()
+_task = threading.local()   # 2 Dec 2026: which board or page this thread works on, so bounded_map can see progress
+PROGRESS = {}               # task key -> time its last request finished, or it last waited its turn for a host
+
+
+def touch():
+    k = getattr(_task, "key", None)
+    if k is not None:
+        PROGRESS[k] = time.time()
+
+
+class SlotWait(Exception):
+    """A host or ATS slot stayed taken too long (its holders are stuck): fail this board instead of waiting forever."""
+
+
+def take(sem, cap=None):
+    """Acquire sem, counting the wait as progress, but give up after SLOT_CAP seconds so a slot held by a stuck
+    request cannot keep every other board on that host waiting until the sweep budget runs out."""
+    cap = float(os.environ.get("SLOT_CAP", "300")) if cap is None else cap
+    t = time.time()
+    while not sem.acquire(timeout=10):
+        if time.time() - t > cap:
+            raise SlotWait(f"waited {cap:.0f}s for a free slot")
+        touch()
 
 
 def host_sem(url):
@@ -418,16 +442,17 @@ def get(url, data=None, timeout=25, raw=False, extra=None):
     for attempt in range(4):
         try:
             if sem:
-                sem.acquire()
+                take(sem)  # waiting its turn for a busy Workday host is progress, up to SLOT_CAP
             try:
                 return _get(url, data, timeout, raw, extra)
             finally:
+                touch()
                 if sem:
                     sem.release()  # released before any back-off sleep
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504) and attempt < 3:
                 ra = (e.headers.get("Retry-After") or "") if e.headers else ""
-                time.sleep(min(float(ra), 60) if ra.strip().isdigit() else 5 * (attempt + 1) ** 2); continue
+                time.sleep(min(float(ra), 60) if ra.strip().isdigit() else 5 * (attempt + 1) ** 2); touch(); continue
             raise
         except (TimeoutError, ConnectionResetError, urllib.error.URLError):
             if attempt < 2:
@@ -937,11 +962,96 @@ def board_key(c):
     return k + ":sitemap" if c["ats"] == "icims" else k
 
 
+SWEEP_T0 = time.time()
+BOARD_CAP = float(os.environ.get("BOARD_CAP", "180"))      # seconds a board or page may go with no request finishing
+# Stage deadlines, seconds after the sweep starts (GitHub kills the job at 25 min; healthy fast-lane sweeps take ~7):
+# boards stop at 15 min, the 429 retry pass at 17, job-page details at 20, the alert inbox at 21.5. The files, the
+# phone alerts and the git commit then still finish inside the limit.
+BOARDS_BY = float(os.environ.get("SWEEP_BUDGET", "900"))
+RETRY_BY, DETAILS_BY, ALERTS_BY = BOARDS_BY + 120, BOARDS_BY + 300, BOARDS_BY + 390
+
+
+def within(fn, deadline, default, what):
+    """Run fn() in a helper thread and stop waiting at the deadline (seconds after SWEEP_T0)."""
+    box = {}
+    def go():
+        try:
+            box["r"] = fn()
+        except Exception as e:
+            box["e"] = e
+    t = threading.Thread(target=go, daemon=True); t.start()
+    t.join(max(5.0, deadline - (time.time() - SWEEP_T0)))
+    if t.is_alive():
+        log(f"{what}: gave up at the stage deadline")
+        return default
+    if "e" in box:
+        raise box["e"]
+    return box["r"]
+
+
+def log(msg):
+    print(f"[{time.time() - SWEEP_T0:6.0f}s] {msg}", file=sys.stderr, flush=True)
+
+
+def bounded_map(fn, items, workers, label, name, fallback, deadline=None):
+    """2 Dec 2026: every fast-lane run since 6 pm ET 1 Dec hung until GitHub's 25-minute limit killed it, and the
+    buffered report never printed. Same as ex.map, but a board is given up (fallback(item)) only when none of its
+    requests has finished for BOARD_CAP seconds: a big board paging slowly, backing off a 429 or waiting for a Workday
+    host slot keeps going. The whole map stops at its stage deadline, boards over 90 s are logged with their time, and a
+    heartbeat names what is still running, so a stalled site shows in the log."""
+    ex = cf.ThreadPoolExecutor(workers)
+
+    def wrapped(i, it):
+        _task.key = (label, i)
+        PROGRESS[_task.key] = t_start[i] = time.time()
+        try:
+            return fn(it)
+        finally:
+            took = time.time() - t_start[i]
+            if took > 90:
+                log(f"{label}: slow but finished: {name(it)} in {took:.0f}s")
+            _task.key = None
+
+    t_start = {}
+    futs = {ex.submit(wrapped, i, it): i for i, it in enumerate(items)}
+    res, pending, last = [None] * len(items), set(futs), 0.0
+    t_map = time.time()
+    while pending:
+        done, pending = cf.wait(pending, timeout=15, return_when=cf.FIRST_COMPLETED)
+        for f in done:
+            i = futs[f]
+            try:
+                res[i] = f.result()
+            except Exception as e:  # fn is expected to catch its own errors; keep the sweep alive regardless
+                res[i] = fallback(items[i], f"{type(e).__name__} {str(e)[:60]}")
+        now = time.time()
+        stuck = [f for f in pending if (label, futs[f]) in PROGRESS and now - PROGRESS[(label, futs[f])] > BOARD_CAP]
+        over = now - SWEEP_T0 > (BOARDS_BY if deadline is None else deadline)
+        for f in (list(pending) if over else stuck):
+            i = futs[f]
+            why = "stage deadline reached" if over else f"no request finished for {BOARD_CAP:.0f}s"
+            log(f"{label}: giving up on {name(items[i])} ({why})")
+            res[i] = fallback(items[i], why)
+            f.cancel()
+            pending.discard(f)
+        if now - last >= 60 and pending:
+            slow = sorted((now - t_start[futs[f]], name(items[futs[f]])) for f in pending if futs[f] in t_start)[-5:]
+            log(f"{label}: {len(items) - len(pending)}/{len(items)} done; longest running: "
+                + ", ".join(f"{n} {t:.0f}s" for t, n in reversed(slow)))
+            last = now
+    ex.shutdown(wait=False, cancel_futures=True)
+    log(f"{label}: finished {len(items)} in {time.time() - t_map:.0f}s")
+    return res
+
+
 def scan(c, cut, seeded):
     out, err = [], None
     sem = LIMIT.get(c["ats"])
-    if sem:
-        sem.acquire()
+    try:
+        if sem:
+            take(sem)
+    except SlotWait as e:
+        return c, [], f"{c['company']} ({board_key(c)}): SlotWait {e}"
     try:
         for j in FETCH[c["ats"]](c, cut):
             if not j["title"] or not TITLE_OK.search(j["title"]) or TITLE_BAD.search(j["title"]):
@@ -1104,7 +1214,8 @@ def ntfy(topic, title, msg, url=None, prio="default"):
     if url:
         h["Click"] = url
     try:
-        urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{topic}", data=msg.encode(), headers=h), timeout=15)
+        within(lambda: urllib.request.urlopen(urllib.request.Request(f"https://ntfy.sh/{topic}", data=msg.encode(), headers=h), timeout=15),
+               time.time() - SWEEP_T0 + 20, None, "phone push")
     except Exception as e:
         print("push failed:", e)
 
@@ -1239,29 +1350,30 @@ def main():
     spons = sponsors()
 
     found, errs = [], []
-    with cf.ThreadPoolExecutor(a.workers) as ex:
-        def run(c):
-            if a.delay:
-                time.sleep(a.delay)
-            return scan(c, cut, board_key(c) in boards)
-        retry = []
-        for c, out, err in ex.map(run, companies):
+    def run(c):
+        if a.delay:
+            time.sleep(a.delay)
+        return scan(c, cut, board_key(c) in boards)
+    bname = lambda c: f"{c['company']} ({board_key(c)})"
+    bfail = lambda c, why: (c, [], f"{bname(c)}: {why}")
+    log(f"scanning {len(companies)} boards with {a.workers} workers")
+    retry = []
+    for c, out, err in bounded_map(run, companies, a.workers, "boards", bname, bfail, BOARDS_BY):
+        found += out
+        if err and "429" in err:
+            retry.append(c)
+        elif err:
+            errs.append(err)
+        else:
+            boards[board_key(c)] = now.isoformat()
+    if retry:  # boards that were still rate-limited after back-off get one slower pass
+        time.sleep(20)
+        for c, out, err in bounded_map(lambda c: scan(c, cut, board_key(c) in boards), retry, 4, "retry", bname, bfail, RETRY_BY):
             found += out
-            if err and "429" in err:
-                retry.append(c)
-            elif err:
+            if err:
                 errs.append(err)
             else:
                 boards[board_key(c)] = now.isoformat()
-    if retry:  # boards that were still rate-limited after back-off get one slower pass
-        time.sleep(20)
-        with cf.ThreadPoolExecutor(4) as ex:
-            for c, out, err in ex.map(lambda c: scan(c, cut, board_key(c) in boards), retry):
-                found += out
-                if err:
-                    errs.append(err)
-                else:
-                    boards[board_key(c)] = now.isoformat()
     uniq, pair = {}, set()
     for j in found:
         p = (norm(j["company"]), j["title"].lower().strip())
@@ -1272,8 +1384,8 @@ def main():
         index.setdefault(jkey(j["company"], j["title"]), now.isoformat())
     new = [j for j in uniq.values() if j["url"] not in seen]
     alert = [j for j in new if not j.get("seed_only")]
-    with cf.ThreadPoolExecutor(a.workers) as ex:
-        alert = list(ex.map(load_detail, alert))
+    alert = bounded_map(load_detail, alert, a.workers, "details",
+                        lambda j: f"{j['company']} | {j['title'][:40]}", lambda j, why: dict(j), DETAILS_BY)
     for j in alert:
         j["tier"], j["why"] = classify(j, spons)
     rank = {"HOT": 0, "CHECK": 1, "MAYBE": 2, "LOW": 3, "SKIP": 4}
@@ -1297,7 +1409,10 @@ def main():
     if not a.dry_run:
         store.write_text(json.dumps([{**r, "posted": r["posted"].isoformat() if r["posted"] else None} for r in rows]), encoding="utf-8")
     daily = out / f"jobs-{day}-maybe.md"
-    cov_line = audit_alerts(a, now, day, out, index, alerts_seen)
+    log("reading the alert inbox")
+    cov_line = within(lambda: audit_alerts(a, now, day, out, index, alerts_seen), ALERTS_BY,
+                      "Alert inbox: skipped this sweep (no answer before the stage deadline)", "alert inbox")
+    log("alert inbox done")
     took = time.time() - t0
     summ = [f"# Sweep {now.astimezone(ET):%Y-%m-%d %H:%M ET}: {len(companies)} boards, {len(alert)} new matches, "
             f"{len(keep)} kept, {len(errs)} board errors, {took:.0f}s\n", cov_line]
@@ -1343,4 +1458,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    code = 0
+    try:
+        main()
+    except BaseException:
+        import traceback
+        traceback.print_exc()
+        code = 1
+    sys.stdout.flush(); sys.stderr.flush()
+    os._exit(code)  # never wait on threads bounded_map gave up on (a normal exit joins every pool thread)
