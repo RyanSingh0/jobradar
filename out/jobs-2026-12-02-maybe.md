@@ -23,9 +23,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 17 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 18 | SAIC | Data Scientist with Java | 40 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
 | 19 | Cleveland Clinic | Research Assistant | 40 | 8 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 20 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 21 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 22 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 20 | Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX | 40 | 19 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 21 | Princeton University | Sr. Business Intelligence Analyst | 76 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 22 | JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc | 68 | 1098 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 23 | Capital One | Senior Associate, Data Scientist - Bureau Data Strategy | 67 | 458 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
 
 ---
 
@@ -345,7 +346,22 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 20. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
+## 20. [MAYBE] Photon | Forward Deployed Engineer - Agentic AI - Dallas, TX
+- Link: https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27664
+- Location: United States US
+- Posted: Dec 02 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: builder | Has: aws, dashboard, llm, python, spark, sql, data quality, docker, kubernetes, pipeline, risk, validation | Lacks: airflow, azure, c++, dbt, java, kafka, scala  | Note: builder role: Python and SQL asked, 0-2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Forward Deployed Engineer - Agentic AI - Dallas, TX The Technical Bar PHTN.ai FDEs must be capable of passing a high technical bar across software engineering, data engineering, AI/ML deployment, cloud-native architecture, and production operations. They are expected to write production-quality code, build integrations, troubleshoot distributed systems, deploy models and inference services, automate environments, and work with enterprise-grade observability, security, and compliance constraints. Consultant Skillset FDEs must also operate effectively with customer stakeholders. They need to understand business workflows, ask strong discovery questions, translate technical trade-offs into business language, facilitate alignment across teams, and explain value to both engineers and executives. The best FDEs can sit with a business owner to understand operational pain, work with architects to resolve integration constraints, and then build a working solution with the engineering team. The Ideal Profile The ideal FDE operates like a hands-on startup CTO embedded within a customer engagement. They take ownership of outcomes, quickly understand requirements, shape the solution and integration approach under pressure, clearly articulate ROI, and convert field learnings into reusable product and delivery assets that strengthen future customer engagements. Role Responsibilities Discovery and Problem Framing The FDE must be able to enter ambiguous customer situations and convert them into a clear delivery path. This includes understanding the customer’s business objective, identifying the workflow to be improved, mapping current-state systems, documenting data and integration constraints, defining success criteria, and identifying stakeholder dependencies. Key activities include: Conducting technical and business discovery workshops. Mapping existing workflows, systems, data sources, APIs, and user journeys. Identifying feasibility constraints across data, platform, security, infrastructure, and operations. Defining measurable success metrics for pilot and scale. Translating ambiguous customer asks into a concrete solution approach. Identifying risks, assumptions, dependencies, and decision points early. Solution Design and Architecture The FDE designs the solution approach required to make the PHTN.ai platform work in the specific customer environment. This includes platform integration, agent orchestration, data connectivity, security model alignment, workflow design, and deployment architecture. Key activities include: Designing end-to-end solution architecture for AI and agentic workflows. Selecting the right integration pattern for customer data sources, applications, APIs, and systems of record. Defining agent configurations, tool integrations, prompt assets, retrieval approaches, and orchestration flows. Aligning with customer architecture, security, compliance, and platform governance teams. Creating implementation and release plans. Ensuring the design is practical, scalable, supportable, and testable. Hands-on Engineering and Build The FDE is expected to build, not merely advise. The role requires strong hands-on engineering capability across backend development, cloud deployment, data pipelines, AI workflows, agent configuration, automation, and integration development. Key activities include: Writing production-quality code in Python, TypeScript/JavaScript, Java, Go, or comparable backend languages. Building APIs, microservices, adapters, SDK extensions, connectors, and integration utilities. Implementing data pipelines for structured and unstructured data. Building RAG pipelines, agent workflows, prompt assets, tool-calling patterns, and evaluation harnesses. Configuring and deploying ML models, inference services, and AI workflows. Automating environments using CI/CD, infrastructure-as-code, Docker, Kubernetes, Helm, Terraform, and cloud-native services. Developing reusable templates, scripts, playbooks, and deployment accelerators. Pilot Execution and Validation The FDE supports controlled pilot rollout and validates whether the solution delivers measurable value in the customer environment. This requires close collaboration with users, business owners, product owners, technical owners, and delivery teams. Key activities include: Supporting pilot rollout and user onboarding. Capturing user feedback and issue logs. Measuring outputs against success criteria. Tuning prompts, retrieval, agent behavior, integrations, and workflow logic. Running technical validation with customer teams. Triaging issues and coordinating fixes. Preparing scale-readiness recommendations. Reliability, Security, and Compliance Enterprise AI solutions must meet enterprise expectations for control, resilience, and governance. The FDE must understand the operational realities of deploying systems into regulated or risk-sensitive environments. Key activities include: Designing resilient, observable, and scalable deployments. Implementing monitoring, alerting, logging, tracing, and performance diagnostics. Applying security best practices for encryption, authentication, authorization, SSO, RBAC, network isolation, and API security. Working within compliance frameworks such as SOC2, HIPAA, GDPR, and customer-specific security standards. Ensuring production deployment patterns are supportable and auditable. Supporting performance tuning, scaling, and reliability improvements. Customer and Stakeholder Management The FDE is often the technical face of the engagement. Strong communication is essential because the FDE must manage expectations, explain trade-offs, align stakeholders, and maintain customer trust while still driving execution. Key activities include: Communicating clearly with both technical and non-technical stakeholders. Leading technical discovery sessions, demos, walkthroughs, and working sessions. Explaining trade-offs related to cost, latency, accuracy, security, architecture, and timeline. Managing scope changes and surfacing delivery risks early. Building trust with customer engineering, product, business, architecture, security, and operations teams. Converting field feedback into structured product and engineering inputs. Product Feedback and Reusability A strong FDE does not only solve one customer problem. The FDE converts repeated patterns from the field into reusable assets that improve future delivery and product maturity. Key activities include: Creating reusable deployment templates and implementation playbooks. Documenting common integration patterns and anti-patterns. Providing feedback to product and core engineering teams. Identifying product gaps, usability friction, and enterprise-readiness needs. Contributing to internal knowledge bases and reusable accelerators. Mentoring other FDEs on field-tested deployment patterns. Required Technical Skills 1. Core Software Engineering Strong proficiency in Python and at least one additional backend or full-stack language suc [...]
+
+---
+
+## 21. [MAYBE] Princeton University | Sr. Business Intelligence Analyst
 - Link: https://main-princeton.icims.com/jobs/23591/sr.-business-intelligence-analyst/job
 - Location: Princeton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -360,7 +376,7 @@ Overview The Senior Business Intelligence Analyst supports Facilities Operations
 
 ---
 
-## 21. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
+## 22. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence/ Machine Learning - Sr Assoc
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 02 (board gives the date only)
@@ -375,7 +391,7 @@ As an Applied AI/ML Sr Assoc within Global Private Bank, you will lead the desig
 
 ---
 
-## 22. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
+## 23. [MAYBE] Capital One | Senior Associate, Data Scientist - Bureau Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Bureau-Data-Strategy_R1004392-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 02 (board gives the date only)
