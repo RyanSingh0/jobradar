@@ -7,7 +7,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | City of New York | Data Analytics & Automation Analyst | 65 | none found (check myvisajobs) | Dec 03 06:32 ET |
 | 2 | Hatch | Forward Deployed Engineer | 62 | 2 in data/analytics/finance occupations | Dec 03 06:15 ET |
 | 3 | PAR Tech | Customer Data Analyst | 62 | none found (check myvisajobs) | Dec 03 01:13 ET |
-| 4 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
+| 4 | Flexion Robotics | Research Scientist / Engineer - World Representations | 62 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 5 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
 
 ---
 
@@ -254,7 +255,22 @@ PAR is proud to provide equal employment opportunities (
 
 ---
 
-## 4. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
+## 4. [MAYBE] Flexion Robotics | Research Scientist / Engineer - World Representations
+- Link: https://apply.workable.com/j/6AC521ADAB
+- Location: San Francisco California United States
+- Posted: Dec 02 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pytorch, deep learning, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Benefits Competitive compensation Enhanced pension plan Enhanced holiday & paid leave perks Relocation & permit sponsorship Central Zürich office with top-tier robotics testing facilities and infrastructure Joining Europ
+
+### Job description
+
+About Flexion At Flexion, we're building the intelligence layer powering the next generation of humanoid robots. Our mission is to accelerate the transition from fragile prototypes to real-world humanoid deployment. We are founded by leading scientists in robot reinforcement learning (ex-Nvidia, ex-ETH Zürich), and backed by leading international VC firms. In just months, we’ve gone from our first line of code to deploying real humanoid capabilities. The role We are looking for a Research Scientist or Research Engineer to advance world representations and spatial understanding at Flexion. The role spans 3D generation, multimodal learning, world models, and simulation, with applications in agent reasoning, evaluation, and robot learning. You will investigate how visual observations and generative models can support useful, interactive environments. Your research will help agents understand and plan in complex scenes, and help teams test and train capabilities across diverse situations. You will own research projects independently, from identifying questions and proposing approaches to designing experiments, developing methods, and delivering results. You will help shape the research agenda and pursue projects aligned with the broader goals across teams. You will have room to explore new ideas and make technical decisions within your projects. The role combines original research with strong engineering. You will collaborate with researchers and engineers to understand what makes an environment useful for learning and evaluation, and turn successful ideas into capabilities others can use. Key responsibilities Identify research opportunities and propose new approaches in world modeling, 3D generation, and spatial understanding. Independently drive research projects through hypothesis formulation, implementation, experimentation, and evaluation. Develop and evaluate representations and methods for generating, understanding, and interacting with 3D/4D environments. Design evaluations that measure usefulness for agent reasoning, planning, simulation testing, and learning. Maintain and advance shared research tools and infrastructure, and integrate successful methods into reusable systems that can be used across multiple teams. Requirements MSc or higher degree in Computer Science, Computer Vision, Machine Learning, Robotics, or a related field. Strong Python skills and practical experience developing, training, and evaluating models with PyTorch or a comparable framework. Strong foundations in deep learning, with a good understanding of 3D scene representations and camera geometry. Substantial research experience in one or more relevant areas, such as 3D or 4D understanding, spatial memory, world models, or generative modeling. Ability to assess recent research critically, understand the limitations of different methods, and identify promising directions. Ability to independently propose ideas, design rigorous experiments, and carry research through to working systems. Clear technical communication and a collaborative approach to research and engineering. Preferred qualifications PhD in a relevant field. Experience with modern feed-forward or generative reconstruction methods, or 3D scene generation and editing. Experience with image or video generation, including conditioning and consistency across views or time. Experience with simulation environments, interactive assets, or applications in robot learning. Understanding of LLM and VLM fundamentals, including multimodal learning and model adaptation. We value depth in a relevant area and the ability to learn across disciplines. Experience in every topic listed is not expected. Benefits Competitive compensation Enhanced pension plan Enhanced holiday & paid leave perks Relocation & permit sponsorship Central Zürich office with top-tier robotics testing facilities and infrastructure Joining Europe's leading robotics team & exposure to never-done-before research Energetic, collaborative culture with a bias for action and regular community events Zurich Enhanced pension plan Relocation & permit sponsorship Enhanced holiday & paid leave perks Central Zürich office with top-tier robotics testing facilities and infrastructure San Franciso 401(k) with company contributions Health, dental & vision coverage with the flexibility to choose your own plan Open PTO policy & paid company holidays
+
+---
+
+## 5. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
 - Link: https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80
 - Location: San Francisco United States remote
 - Posted: Dec 03 01:18 ET
