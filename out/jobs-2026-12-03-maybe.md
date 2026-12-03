@@ -28,10 +28,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 22 | Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core | 40 | cap-exempt employer | new since the previous sweep (board shows no date) |
 | 23 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 | 24 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 25 | Torc Robotics | Machine Learning Engineer II | 57 | 2 in data/analytics/finance occupations | Dec 03 16:40 ET |
-| 26 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
-| 27 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
-| 28 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 25 | Poshmark | Senior Applied AI Scientist  | 71 | 9 in data/analytics/finance occupations | Dec 03 18:07 ET |
+| 26 | Torc Robotics | Machine Learning Engineer II | 57 | 2 in data/analytics/finance occupations | Dec 03 16:40 ET |
+| 27 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
+| 28 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
+| 29 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 
 ---
 
@@ -644,7 +645,77 @@ Senior Associate, Data Scientist - Credit Risk Models and Data Data is at the ce
 
 ---
 
-## 25. [MAYBE] Torc Robotics | Machine Learning Engineer II
+## 25. [MAYBE] Poshmark | Senior Applied AI Scientist 
+- Link: https://jobs.ashbyhq.com/poshmark/2655e8ca-b0d3-4b3e-987f-0e83b915ef8c
+- Location: Redwood City, California, USA United States remote
+- Posted: Dec 03 18:07 ET
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 9 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, probability, python, pytorch, spark, sql, statistic, tensorflow, deep learning, pipeline, quantitative, validation | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT POSHMARK
+
+
+Poshmark is the leading fashion marketplace where style comes alive through discovery, self-expression, and human connection. Powered by a vibrant community of 165 million members, Poshmark brings real people and taste to shopping through a social experience shaped by shared discovery. Buying and selling fashion feels simple, joyful, and personal, while every item tells its own story. Poshmark empowers sellers to grow meaningful businesses, keeps fashion in circulation longer, and gives shoppers access to unique and trusted finds, from everyday pieces to one-of-a-kind vintage and luxury.
+
+ 
+
+Poshmark Inc. is hiring for the following role in Redwood City, CA: Senior Applied AI Scientist to drive end-to-end applied artificial intelligence and data science initiatives, from ideation to deployment, delivering measurable business impact through projects such as multimodal search, personalized product recommendations, and attribute extraction.
+
+ 
+
+
+RESPONSIBILITIES
+
+ - Collaborate with cross-functional teams, including software engineers and business stakeholders, to architect, design, and deploy high-impact, hardware-optimized machine learning models.
+
+ - Develop robust systems design, automated MLOps pipelines, and scalable data science solutions within a cloud-based big data environment.
+
+ - Manage the full machine learning (ML) development lifecycle for advanced architectures, including Large Language Models (LLMs), continuous learning systems, and complex agentic workflows.
+
+ - Design and deploy multi-task machine learning (MTML) architectures for search and feed personalization to simultaneously optimize diverse user engagement metrics.
+
+ - Lead rigorous experimentation and causal inference to validate algorithmic lift.
+
+ - Apply best practices for managing, evaluating, and maintaining machine learning models in big data production environments, ensuring robust human-in-the-loop governance, model moderation, and compliance with privacy-preserving frameworks.
+
+ 
+
+Relocation assistance is not available. Hybrid position: remote work permitted but must live within commuting distance of Redwood City, CA office and remain available to report in-person to office as needed and required. Multiple positions.
+
+ 
+
+
+QUALIFICATIONS
+
+ - Master’s degree (or foreign equivalent) in Computer Science, Data Science, Mathematics, Statistics, or a related quantitative field and
+
+ - Two (2) years of experience in the job offered or related occupation.
+
+ - Position also requires two (2) years of experience in each of the following:
+   
+   - Scalable Infrastructure & MLOps: Architecting distributed data pipelines, implementing hardware-aware model optimization, and designing robust MLOps CI/CD pipelines for continuous model training and deployment.
+   
+   - Advanced Generative AI & LLMs: Working with open-weight LLMs utilizing parameter-efficient fine-tuning (e.g., PEFT, LoRA) and model quantization, alongside engineering complex Retrieval-Augmented Generation (RAG) infrastructure.
+   
+   - Agentic Workflows & Model Evaluation: Architecting stateful AI workflows and multi-agent systems (e.g., utilizing LangGraph or equivalent) while establishing automated evaluation and guardrail frameworks (e.g., LLM-as-a-Judge paradigms).
+   
+   - Multimodal Search & Ranking Optimization: Developing semantic search solutions using contrastive learning models and vector databases, and deploying Multi-Task Machine Learning (MTML) architectures to optimize competing objectives.
+   
+   - Advanced Deep Learning & Continuous Adaptation: Designing neural networks (CNNs and Transformers) and architecting online learning systems for real-time model adaptation and dynamic feature updates.
+   
+   - Experimentation & Mathematical Validation: Applying advanced mathematical foundations (linear algebra, probability, calculus) alongside causal inference methodologies to design multivariate experiments that measure algorithmic lift.
+   
+   - Privacy-Preserving Machine Learning: Implementing privacy-centric AI techniques, including differential privacy and federated learning frameworks.
+   
+   - Core Engineering Stack: Programming in Python and SQL; processing large datasets utilizing Apache Spark; and utilizing PyTorch or TensorFlow deep learning frameworks.
+
+---
+
+## 26. [MAYBE] Torc Robotics | Machine Learning Engineer II
 - Link: https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002
 - Location: Ann Arbor, MI
 - Posted: Dec 03 16:40 ET
@@ -659,7 +730,7 @@ JOB DESCRIPTION: Design and develop neural reconstruction and neural rendering s
 
 ---
 
-## 26. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
+## 27. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007
 - Location: Bellevue
 - Posted: Dec 03 10:53 ET
@@ -674,7 +745,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 27. [MAYBE] Coinbase | Senior Data Scientist, Platform
+## 28. [MAYBE] Coinbase | Senior Data Scientist, Platform
 - Link: https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184
 - Location: Remote - USA
 - Posted: Dec 03 16:01 ET
@@ -689,7 +760,7 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 28. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
+## 29. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
 - Link: https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16978
 - Location: Wilmington, DE, United States US
 - Posted: Dec 03 (board gives the date only)
