@@ -4,31 +4,53 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | City of New York | Data Analytics & Automation Analyst | 65 | none found (check myvisajobs) | Dec 03 06:32 ET |
-| 2 | Hatch | Forward Deployed Engineer | 62 | 2 in data/analytics/finance occupations | Dec 03 06:15 ET |
-| 3 | PAR Tech | Customer Data Analyst | 62 | none found (check myvisajobs) | Dec 03 01:13 ET |
-| 4 | Flexion Robotics | Research Scientist / Engineer - World Representations | 62 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 5 | Kroll | Analyst, Compliance Consulting | 62 | 19 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 6 | Steampunk | Data Scientist | 58 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 7 | Steampunk | Data Analyst | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 8 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
-| 9 | Chubb | Vendor Risk Analyst | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
-| 10 | FactSet | Analytics Product Specialist | 50 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 11 | Gentex Corporation | Research Scientist | 45 | 1 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 12 | Emory University | Biostatistician- Winship Cancer Institute | 45 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 13 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 14 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 15 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
-| 16 | Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core | 40 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 17 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 18 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 19 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
-| 20 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
-| 21 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 1 | TALON | Machine Learning and AI Engineer | 70 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 2 | City of New York | Data Analytics & Automation Analyst | 65 | none found (check myvisajobs) | Dec 03 06:32 ET |
+| 3 | Vanderbilt University | Software Engineer, AI Applications | 64 | cap-exempt employer | Dec 03 (board gives the date only) |
+| 4 | Hatch | Forward Deployed Engineer | 62 | 2 in data/analytics/finance occupations | Dec 03 06:15 ET |
+| 5 | PAR Tech | Customer Data Analyst | 62 | none found (check myvisajobs) | Dec 03 01:13 ET |
+| 6 | Flexion Robotics | Research Scientist / Engineer - World Representations | 62 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
+| 7 | Kroll | Analyst, Compliance Consulting | 62 | 19 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 8 | Steampunk | Data Scientist | 58 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 9 | Steampunk | Data Analyst | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 10 | EPIC Insurance Brokers & Consultants | Actuarial Data Scientist – Insurance Analytics | 55 | none found (check myvisajobs) | Dec 03 16:46 ET |
+| 11 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
+| 12 | Chubb | Vendor Risk Analyst | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
+| 13 | FactSet | Analytics Product Specialist | 50 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 14 | GM financial | Economist I | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
+| 15 | Gentex Corporation | Research Scientist | 45 | 1 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 16 | Emory University | Biostatistician- Winship Cancer Institute | 45 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 17 | Podium | Data Engineer | 44 | none found (check myvisajobs) | Dec 03 16:33 ET |
+| 18 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 19 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 20 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 21 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
+| 22 | Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core | 40 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 23 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 24 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 25 | Torc Robotics | Machine Learning Engineer II | 57 | 2 in data/analytics/finance occupations | Dec 03 16:40 ET |
+| 26 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
+| 27 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
+| 28 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] City of New York | Data Analytics & Automation Analyst
+## 1. [MAYBE] TALON | Machine Learning and AI Engineer
+- Link: https://careers-quantumsky.icims.com/jobs/2274/machine-learning-and-ai-engineer/job
+- Location: Remote, UNAVAILABLE, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~70 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, etl, gcp, llm, machine learning, power bi, python, regression, ai agent, classification, data quality, deep learning, docker, git | Lacks: azure, java  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Clearance: DOD/DoW Secret or Top Secret Location: Remote, US.
+
+### Job description
+
+Description Quantum Sky is seeking a Machine Learning and AI Engineer to join Matrix, the digital platforms team within Project 137, in the Chief Technology Office. Project 137 develops applied research and proprietary technology that support mission needs across the company’s business units. As part of Matrix, you will develop and integrate AI/ML capabilities into digital platforms and enterprise applications. You will work across machine learning, generative AI, data engineering, and application integration, taking solutions from research and rapid prototyping through evaluation and production deployment. Working closely with Matrix engineers and stakeholders across Project 137, you will help deploy reliable AI capabilities on local hardware and in cloud environments, integrate them with enterprise systems, and communicate their value and limitations. Responsibilities Design, develop, train, evaluate, and deploy machine learning and deep learning models, including computer vision models such as YOLO and model export and serving with ONNX. Develop applications using commercial and open-weight large language models (LLMs), deployed on local hardware or in cloud environments. Build and optimize retrieval-augmented generation (RAG) pipelines using document ingestion and parsing, embeddings, vector databases, and hybrid keyword and semantic retrieval. Build reproducible evaluation suites for retrieval and AI workflows, using held-out test data, baseline comparisons, and regression checks. Implement reliable AI services with validated inputs and outputs, explicit timeouts and resource limits, and observable failure handling. Implement agentic AI workflows, including tool calling, orchestration, multi-agent coordination, and effective management of model context. Evaluate and improve models and AI applications through feature engineering, hyperparameter tuning, prompt design, fine-tuning, and performance optimization. Implement AI guardrails for input validation, personally identifiable information (PII), data classification, and safe failure behavior. Integrate AI/ML capabilities into production applications and APIs using modular architectures, reusable components, containers, automated testing, and CI/CD pipelines. Develop ETL/ELT pipelines for structured and unstructured data; maintain data quality, lineage, and appropriate handling of sensitive information. Develop Power BI data models, DAX calculations, advanced analytics, and embedded reporting to make analytical results accessible to users, as needed. Integrate solutions with Microsoft Azure services, including Azure OpenAI, and enterprise authentication using Microsoft Entra ID and OAuth. Translate ambiguous requirements into technical approaches, research emerging methods, and prototype solutions to assess feasibility before production investment. Contribute to architecture, technical planning, code reviews, and documentation; communicate findings to technical and nontechnical audiences. Qualifications Required: Demonstrated professional experience designing, developing, and supporting production software applications. Strong hands-on software development experience with Python, including professional experience developing applications using Django, FastAPI, or a comparable modern framework. Programming experience with Go and familiarity with JavaScript/TypeScript or other modern application development languages. Experience designing, developing, and consuming RESTful APIs and integrating applications with external systems and services. Experience with relational databases, data modeling, backend application architecture, and modern front-end web development technologies. Experience building AI agent or agentic-workflow systems: tool use, multi-step orchestration, and integration with large language models. Experience with modern front-end development, including at least exposure to generative or AI-driven UI. Hands-on experience working in cloud environments such as AWS, GCP, or Azure, with an understanding of how applications are deployed, configured, secured, monitored, and operated in production. Experience working within a CI/CD and DevOps-based software delivery environment, including automated builds, testing, deployments, version control, and release processes. Familiarity with Infrastructure as Code (Terraform, CloudFormation, or similar), sufficient to work effectively alongside the engineers who own it. Experience with Docker, containers, and cloud-native application deployment. Familiarity with Kubernetes or managed container platforms is highly desirable. Demonstrated experience using AI-assisted software development tools such as Claude Code, OpenAI Codex, Cursor, GitHub Copilot, or comparable technologies as part of day-to-day professional software development. Ability to independently troubleshoot software, integration, deployment, and production issues and develop secure, reliable, and maintainable solutions. Comfort operating in a high-ambiguity, early-stage product environment: able to ask clarifying questions, propose trade-offs, and iterate without fully specified requirements. Strong analytical, problem-solving, and communication skills with the ability to collaborate across software engineering, product, cloud, and platform teams. Desired: Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related technical field. Direct experience with the Model Context Protocol (MCP) or comparable agent-tool integration standards. Experience with agent orchestration frameworks (for example LangChain, LlamaIndex, CrewAI, or comparable). Experience developing software for network operations, telemetry, or mission/tactical systems. Experience with AWS and/or GCP cloud-native services, including serverless, container, database, messaging, monitoring, identity, and security services. Hands-on experience with technologies such as Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI, AWS CodePipeline, CloudFormation, or comparable DevOps and cloud automation technologies. Experience with modern JavaScript/TypeScript frameworks (React or similar), including streaming UI patterns. Familiarity with vector databases, retrieval-augmented generation, or other applied large-language-model patterns. Experience with observability and monitoring platforms such as CloudWatch, OpenSearch, Splunk, Datadog, New Relic, or similar technologies. Knowledge of the NIST Risk Management Framework (RMF), NIST SP 800-53 Revision 5, FedRAMP, and FISMA security and compliance requirements. Experience translating operational or mission requirements into application features, automation, workflows, integrations, or reporting capabilities. Prior experience supporting a Defense Information Systems Agency, Army, Air Force, or other Department of War program. Experience developing and operating software supporting federal government, enterprise, or other highly regulated environments. Clearance: DOD [...]
+
+---
+
+## 2. [MAYBE] City of New York | Data Analytics & Automation Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017211256
 - Location: New York City NY us
 - Posted: Dec 03 06:32 ET
@@ -43,7 +65,22 @@ Hours: Full-Time – 35 Hours Work Location: 30-30 Thomson Avenue, LIC, NY 11101
 
 ---
 
-## 2. [MAYBE] Hatch | Forward Deployed Engineer
+## 3. [MAYBE] Vanderbilt University | Software Engineer, AI Applications
+- Link: https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009202
+- Location: Nashville, TN, United States US
+- Posted: Dec 03 (board gives the date only)
+- Scanner fit: ~64 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: broad | Has: aws, excel, postgres, sql, classification, credit, git, pipeline, portfolio, reporting, research, risk | Lacks: java  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Position Summary : The Software Engineer, AI Applications builds and operates the AI-powered tools and applications the College of Connected Computing develops for its faculty, staff, and students. Reporting to the Senior Advisor to the Dean, the Software Engineer works in close daily partnership with the college’s Gen AI Engineer to take AI-powered products from concept through shipped, production-quality software. This is a hands-on, full-stack engineering role. The Software Engineer writes, tests, and ships production code using AI-assisted development tools such as Claude Code, and works through standard engineering workflows — branches, pull requests, code review, continuous integration, and deployment through GitHub. Because the college is new, this is also a build role: the Software Engineer helps establish the engineering practices, testing standards, and release processes that will define how the college builds software as it scales toward its first full incoming class in Fall 2027. The role carries particular responsibility for connecting the college’s tools safely to the university systems its staff depend on, such as finance, travel, faculty-hiring, and research-administration platforms, and for keeping those tools reliable, secure, and appropriately governed as more of the college’s work runs through them. About the Work Unit : The College of Connected Computing (CCC) is Vanderbilt University’s first new college in more than four decades, dedicated to computer science, artificial intelligence, data science, cybersecurity, robotics, cyber-physical systems, and computational approaches to policy, law, the humanities, and the social sciences. Built on a “computing for all” philosophy, the college is designed to foster radical collaboration at the intersection of computing and every other discipline across the university. The Software Engineer sits in the Office of the Dean on a small product team led by the Senior Advisor to the Dean. The team builds and operates the AI-powered applications and computing services that support the college. Key Functions and Expected Performance : Application Development & Delivery • Design, build, test, and maintain fullstack web applications and services for the college’s administrative, faculty, and studentfacing tools, in close daily partnership with the Gen AI Engineer. • Turn wellscoped product requests and bug reports into working, tested changes, and carry them through code review, continuous integration, and deployment to production. • Build AIpowered features using large language model APIs, retrieval, tool use, and agent workflows, with deliberate handling of model uncertainty, latency, errors, and failure states. • Write maintainable, documented code and automated tests so that the college’s tools stay coherent and dependable as the product portfolio grows. Integrations, Data & Security • Build and maintain integrations between the college’s tools and university enterprise systems and thirdparty services, using approved interfaces and appropriate user credentials. • Design data models and data flows that meet university dataclassification, privacy (including FERPA), and security requirements. • Implement authentication, rolebased access, audit logging, and secrets management in line with university security standards. • Apply security updates and dependency patches promptly and respond to vulnerabilities and incidents in partnership with the Vanderbilt Office of Cybersecurity. Operations & Reliability • Monitor production applications for errors, performance, and usage, and diagnose and resolve issues quickly. • Maintain deployment pipelines, environments, and release processes so that fixes reach production safely and predictably. • Triage incoming bug reports and feature requests with the product lead, and keep issues, pull requests, and documentation current in the team’s repositories. • Participate in the team’s planning, standups, and retrospectives as a full member of the product engineering workflow. Collaboration & Institutional Representation • Build productive working relationships with the college’s faculty, staff, and students — the users of the team’s tools — and with university partners whose systems the team’s products touch. • Communicate technical work, tradeoffs, and risks clearly to nontechnical stakeholders, including college leadership. • Perform other duties as assigned. Supervisory Relationships : This position does not have supervisory responsibility, and reports directly to the Senior Advisor to the Dean. Qualifications : Required • Bachelor’s degree from an accredited institution in computer science, software engineering, or a related field. • Minimum of three years of professional software engineering experience, with a record of shipping and maintaining production web applications. • Proficiency in a modern web stack (e.g., TypeScript/JavaScript, React, Node.js, and a framework such as Next.js) and relational databases (e.g., PostgreSQL). • Demonstrated comfort using AIassisted development tools such as Claude Code as part of the daily engineering workflow. • Working proficiency with Git and GitHub, including branching, pull requests, code review, and continuous integration and deployment. • Experience integrating with external APIs and enterprise systems, including authentication and secure handling of credentials and data. • Excellent communication and collaboration skills, including the ability to work directly with nontechnical users to understand and resolve their problems. Note: Consistent with university practice, an equivalent combination of education and relevant professional experience will be considered in place of the stated degree requirement. Preferred: • Experience building applications on large language model APIs (e.g., Anthropic, OpenAI, or AWS Bedrock), including retrieval, tool use, or agentic workflows. • Experience as an early or solo engineer in a startup, new venture, or other zerotoone environment. • Experience with cloud platforms (e.g., Vercel, AWS) and infrastructure as code. • Experience building software that handles regulated or sensitive data (e.g., FERPAprotected, research, or HR data). • Familiarity with higher education users or enterprise/internaltools contexts. Key Attributes for Success: • Builder. Prefers a blank page to a maintained process, and brings structure to an engineering practice that does not yet exist. • Hands-on. Ships working software in small, frequent increments, and treats production as the measure of done. • User centered. Builds from the user’s experience of the tool rather than from the system’s architecture. • Reliable. Writes tests, watches production, and fixes what breaks before users have to report it. • Evidence-minded. Watches how tools are actually used, and changes the software when the data says to. • Steady amid growth. Holds quality and follows through while the team, the tools, and the college itself are still taking [...]
+
+---
+
+## 4. [MAYBE] Hatch | Forward Deployed Engineer
 - Link: https://jobs.ashbyhq.com/Hatch/8721b14c-a9f9-4c55-938c-5d6efc4933f2
 - Location: New York City United States remote
 - Posted: Dec 03 06:15 ET
@@ -162,7 +199,7 @@ Closing
 
 ---
 
-## 3. [MAYBE] PAR Tech | Customer Data Analyst
+## 5. [MAYBE] PAR Tech | Customer Data Analyst
 - Link: https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd
 - Location: Remote - Illinois United States Remote - Colorado Remote - Georgia Remote - North Carolina Remote - Minnesota Remote - Pennsylvania Remote - New York Remote - Illinois Remote - Texas Remote - Florida remote
 - Posted: Dec 03 01:13 ET
@@ -271,7 +308,7 @@ PAR is proud to provide equal employment opportunities (
 
 ---
 
-## 4. [MAYBE] Flexion Robotics | Research Scientist / Engineer - World Representations
+## 6. [MAYBE] Flexion Robotics | Research Scientist / Engineer - World Representations
 - Link: https://apply.workable.com/j/6AC521ADAB
 - Location: San Francisco California United States
 - Posted: Dec 02 (board gives the date only)
@@ -286,7 +323,7 @@ About Flexion At Flexion, we're building the intelligence layer powering the nex
 
 ---
 
-## 5. [MAYBE] Kroll | Analyst, Compliance Consulting
+## 7. [MAYBE] Kroll | Analyst, Compliance Consulting
 - Link: https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015435
 - Location: New York, NY, United States US
 - Posted: Dec 03 (board gives the date only)
@@ -301,7 +338,7 @@ Compliance Consulting Analyst Join Kroll's Global Compliance Consulting Team and
 
 ---
 
-## 6. [MAYBE] Steampunk | Data Scientist
+## 8. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/5791/data-scientist/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -316,7 +353,7 @@ Overview We are looking for seasoned Data Scientist to work with our existing te
 
 ---
 
-## 7. [MAYBE] Steampunk | Data Analyst
+## 9. [MAYBE] Steampunk | Data Analyst
 - Link: https://careers-steampunk.icims.com/jobs/6372/data-analyst/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -331,7 +368,22 @@ Overview We are looking for a Data Analyst to work with our team and our clients
 
 ---
 
-## 8. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
+## 10. [MAYBE] EPIC Insurance Brokers & Consultants | Actuarial Data Scientist – Insurance Analytics
+- Link: https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8957643002
+- Location: Remote US Based
+- Posted: Dec 03 16:46 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, python, sql, statistic, fraud, pipeline, quantitative, risk | Lacks: actuar  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Come join our team! There are many reasons why EPIC Insurance Brokers &amp; Consultants has become one of the fastest-growing firms in the insurance industry. Fueled and driven by capable, committed people who share common beliefs and values and “bring it” every day, EPIC is always looking for people who have “the right stuff” – people who know what they want and aren’t afraid to make it happen. Headquartered in New York City and founded in 2007, our company has over 4,000 employees nationwide. With locations spread out across the U.S., our local market knowledge and industry expertise helps support our clients' regional and global needs. We have grown very quickly since our founding, and we continue to see growth and success thanks to our hard-working and growth-minded employees.&nbsp; Our core values are: Owner mindset, Inspire trust, Think big, and Drive results. If these values and growth align with what you're looking for in your next career? Then consider joining our amazing team! &nbsp; JOB OVERVIEW: Our Chief Analytics Office is looking for underwriters, actuaries and insurance analysts with strong quantitative and programming foundations who wants to grow into a Forward Deployed Engineer (aka Actuarial Data Scientist): someone who works directly alongside brokers and client teams, understands the insurance business exposures and losses in the Transportation and Logistics industry, and builds practical analytical tools that get used in helping clients. LOCATION: This role can be fully remote, or hybrid in one of our EPIC offices. WHO YOU ARE • You have 3+ years of insurance experience in underwriting, actuarial, pricing or insurance analytics. • You studied a quantitative field e.g. statistics, mathematics, actuarial science, economics, engineering, computer science or similar. • You have a good programming hand in Python and SQL, and you are comfortable working with messy real-world data. • You are the go-to analyst on your team: the person colleagues come to when they need an answer from the data. • You have transportation and logistics insurance experience, or you have a solid insurance foundation and can get fully productive in this space within your first 30 days. • You are curious, learn fast, and enjoy turning business knowledge into working solutions. WHAT YOU'LL DO • Partner with the Transportation &amp; Logistics practice leaders and her delegates to understand client needs and where better information makes a difference. • Bring insurance and risk judgment to how data is sourced, cleaned, interpreted and presented. • Build, test and deploy analytical tools and applications that brokers use with prospects and clients. • Explain findings clearly to brokers and clients and help colleagues adopt what you build. &nbsp; WHAT YOU'LL BRING Required • 3+ years of experience in insurance underwriting, actuarial, pricing or insurance analytics. • Solid grasp of core insurance concepts: exposures, premium, loss experience, loss ratios and risk assessment. • Working proficiency in Python and SQL for data analysis. • Applied statistics and analytics skills. • Bachelor's degree in a quantitative field, or equivalent experience. Preferred • Experience with commercial lines; transportation (trucking) and logistics exposure is a strong plus . • Experience building VBA tools, dashboards, data pipelines or analytical applications. • Familiarity with cloud data platforms. • Insurance designations (e.g., CPCU, AU) or progress toward actuarial exams. Why join the Chief Analytics Office • Work with the latest AI technologies and modern development tooling. • Experience firsthand how AI-assisted, coded platforms are designed, built and deployed. • Layer your insurance knowledge onto in-demand engineering skills. • Your work goes directly into the hands of brokers and clients and makes real impact. &nbsp; COMPENSATION: Exempt: The base salary range for this position is $110,000 – $150,000. This range represents the employer’s good faith estimate of the compensation for this role at the time of posting. Actual compensation will be determined based on factors such as experience, skills, training, certifications, education, internal equity, and market data. This role may also be eligible for bonuses and a comprehensive benefits package. &nbsp; COMPENSATION: Compensation will be determined based on factors such as experience, skills, training, certifications, education, internal equity, and market data. This role may also be eligible for bonuses and a comprehensive benefits package. &nbsp; WHY EPIC: EPIC has over 60 offices and 4,000 employees nationwide – and we’re growing! It’s a great time to join the team and be a part of this growth. We offer: Generous Paid Time off Managed PTO for salaried/exempt employees (personal time off without accruals or caps); 22 PTO days starting out for hourly/non-exempt employees; 12 company-observed paid holidays; 4 early-close days Generous leave time options: Paid parental leave, pregnancy disability and bonding leave, and organ donor/bone marrow donor leave Generous employee referral bonus program of $1,500 per hired referral Employee recognition programs for demonstrating EPIC’s values plus additional employee recognition awards and programs (and trips!) Employee Resource Groups: Women’s Coalition, EPIC Veterans Group Professional growth &amp; development: Mentorship Program, Tuition Reimbursement Program, Leadership Development Unique benefits such as Pet Insurance, Identity Theft &amp; Fraud Protection Coverage, Legal Planning, Family Planning, and Menopause &amp; Midlife Support Additional benefits include (but are not limited to): 401(k) matching, medical insurance, dental insurance, vision insurance, and wellness &amp; employee assistance programs 50/50 Work Culture: EPIC fosters a 50/50 culture between producers and the rest of the business, supporting collaboration, teamwork, and an inclusive work environment. It takes both production and service to be EPIC! EPIC Gives Back – Some of our charitable efforts include Donation Connection, Employee Assistance Fund, and People First Foundation We’re in the top 10 of property/casualty agencies according to “Insurance Journal” To learn more about EPIC, visit our Careers Page:&nbsp; https://www.epicbrokers.com/about/epic-careers/ .&nbsp; &nbsp; EPIC embraces diversity in all its various forms—whether it be diversity of thought, background, race, religion, gender, skills or experience. We are committed to fostering a work community where every colleague feels welcomed, valued, respected and heard. It is our belief that diversity drives innovation and that creating an environment where every employee feels included and empowered, helps us to deliver the best outcome to our clients.&nbsp; California Applicants - View your privacy rights at: https://www.epicbrokers.com/wp-content/uploads/2025/01/epic-ca-employee-privacy-notice.pdf .&nbsp; Massachusetts G.L.c. 149 section 19B (b) requires the foll [...]
+
+---
+
+## 11. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
 - Link: https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80
 - Location: San Francisco United States remote
 - Posted: Dec 03 01:18 ET
@@ -397,7 +449,7 @@ OpenAI is an AI research and deployment company dedicated to ensuring that gener
 
 ---
 
-## 9. [MAYBE] Chubb | Vendor Risk Analyst
+## 12. [MAYBE] Chubb | Vendor Risk Analyst
 - Link: https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39005
 - Location: Chicago, IL, United States US
 - Posted: Dec 03 (board gives the date only)
@@ -412,7 +464,7 @@ Chubb Benefits is seeking a Vendor Risk Analyst to join our fast-paced, high ene
 
 ---
 
-## 10. [MAYBE] FactSet | Analytics Product Specialist
+## 13. [MAYBE] FactSet | Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/New-York-NY-USA/Analytics-Product-Specialist_R33128
 - Location: New York, NY, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -427,7 +479,22 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 11. [MAYBE] Gentex Corporation | Research Scientist
+## 14. [MAYBE] GM financial | Economist I
+- Link: https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261393
+- Location: Fort Worth, TX, United States US
+- Posted: Dec 03 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: forecast, statistic, quantitative, reporting, research, risk, validation | Lacks: sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Why GM Financial? GM Financial is the wholly owned captive finance subsidiary of General Motors and is headquartered in Fort Worth, U.S. We are a global provider of auto finance solutions, with operations in North America, South America, and the Asia Pacific region. Through our long-standing relationships with auto dealers, we offer attractive retail financing and lease programs to meet the needs of each customer. We also offer commercial lending products to dealers to help them finance and grow their businesses. At GM Financial, our team members define and shape our culture — an environment that welcomes new ideas, fosters integrity, and creates a sense of community and belonging. Here we do more than work — we thrive. Our Purpose: We pioneer the innovations that move and connect people to what matters. This position will be posted until filled. About the Role The Economist I is responsible for supporting the development, maintenance, and application of data-driven models used to evaluate used vehicle market prices and develop pricing strategies. The Economist I plays a role in the production of research and analysis to quantify the impact of economic, legal and industry factors that affect used vehicle values and pricing decisions. This position is responsible for being a subject matter expert on the used vehicle market, including wholesale pricing trends, market dynamics, and vehicle depreciation. This position is also responsible for summarizing, reporting and providing polished presentations on findings to a variety of internal clients as well as interacting with other departments in the interest of achieving the overall company objectives. Responsibilities include supporting the ongoing used vehicle pricing execution, reviewing model-generated prices, evaluating market conditions and actual sales results, and identifying opportunities to improve pricing accuracy and recommendations. To improve ad-hoc executive decisions, the Economist I applies advanced analytical skills and processes through data analysis, model development and strategy testing to support informed pricing decisions and business strategies. In this role you will: Assist in analyzing key metrics and performing data analysis. Support the used vehicle market monitoring and pricing execution, including detailed analysis of market valuations, pricing recommendations, model performance, monthly reporting and ad-hoc analysis. Develop and maintain various databases. Assist team in preparing and conducting regular used vehicle pricing reviews, including evaluating model-generated prices, market trends, pricing assumptions, and proposed pricing adjustments. Analyze actual vehicle sales results relative to recommended prices and market expectations to identify variances, emerging trends, and opportunities to improve pricing accuracy. Monitor wholesale auction results, vehicle depreciation trends, supply and demand dynamics, and other factors influencing used vehicle prices. Support the production, review, and validation of pricing recommendations, ensuring outputs appropriately reflect current market conditions and business objectives. Assist with ongoing model monitoring and enhancement efforts to improve the accuracy, consistency, and reliability of pricing outputs. Build technical knowledge to support research and analytic responsibilities. Assist in conducting ad-hoc research projects, incorporate project design, data collection and analysis, summarizing findings, developing recommendations and effectively communicating to leadership the impact to the business. Ensure that the delivered products meet the business needs of the company. Partner with and provide recommendations to business leadership on the appropriate application of economic analysis, market data and predictive analytics to used vehicle pricing strategies and effectively communicate risk analysis and implications to senior leadership. What makes you an ideal candidate? Ability to identify and understand business issues and map these issues into quantitative questions. Efficiently work with large datasets. Ability to design and implement model documentation and monitoring protocols, demonstrated understanding and experience with technical systems, relational databases, data warehouses, and data analysis techniques. Understanding of statistical modeling, pricing methodologies, forecasting techniques, and model performance evaluation. Knowledge of economic indicators, wholesale automotive market dynamics, and factors influencing used vehicle pricing preferred. MS Office required. SAS programming experience preferred. Effective written and verbal presentation skills with an ability to communicate well with Senior Management. Ability to interact collaboratively with internal customers and external vendors. Capable of managing multiple and varied projects, including the ability to coordinate and balance numerous tasks in a time-sensitive environment, under pressure. Additional Knowledge and Skills Working effectively within an AI enabled environment: Ability to use AI tools (e.g., Microsoft Copilot) to support daily work Skills in evaluating AI outputs for accuracy, compliance, and bias Experience integrating AI into workflows to improve efficiency or insights Familiarity with AI assisted research, summarization, and content generation Understanding of responsible AI use, including ethics and data protection Experience & Education 1 year corporate business experience preferred Master’s degree in Econ, Finance, Business, Statistics, Mathematics or similar field required Bachelor's degree in Econ, Finance, Business, Statistics, Mathematics or similar field AND 3+ years in analytics modeling will be accepted in lieu of Master’s degree What We Offer: Generous benefits package available on day one to include: 401K matching, bonding leave for new parents (12 weeks, 100% paid), tuition assistance, training, GM employee auto discount, community service pay and nine company holidays. Our Culture: Our team members define and shape our culture — an environment that welcomes innovative ideas, fosters integrity, and creates a sense of community and belonging. Here we do more than work — we thrive. Compensation: Competitive pay and bonus eligibility. Work Life Balance: Hybrid work environment, 3-days a week in office (Tuesday/Wednesday/Thursday). This position is not open to agency submissions #GMFJobs #LI-Hybrid #LI-CH1
+
+---
+
+## 15. [MAYBE] Gentex Corporation | Research Scientist
 - Link: https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Research-Scientist_REQ027191
 - Location: Zeeland, MI ; Zeeland, MI (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -442,7 +509,7 @@ At Gentex, you’ll help create innovative technologies that improve how people 
 
 ---
 
-## 12. [MAYBE] Emory University | Biostatistician- Winship Cancer Institute
+## 16. [MAYBE] Emory University | Biostatistician- Winship Cancer Institute
 - Link: https://staff-emory.icims.com/jobs/216360/biostatistician--winship-cancer-institute/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -457,7 +524,37 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 13. [MAYBE] Steampunk | Data Engineer - Databricks
+## 17. [MAYBE] Podium | Data Engineer
+- Link: https://job-boards.greenhouse.io/podium81/jobs/8439924
+- Location: Lehi, Utah, Open to Remote
+- Posted: Dec 03 16:33 ET
+- Scanner fit: ~44 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, bigquery, etl, gcp, llm, python, sql, ai agent, data quality, pipeline, reporting, validation | Lacks: azure, dbt, java, kafka, scala, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Podium, we build an AI Workforce that helps local businesses turn every conversation into revenue. More than 60,000 businesses across Auto, Home Services, and Aesthetics trust Podium to drive growth 24/7, from capturing new leads to re-engaging past customers. Two and a half years ago, we made a deliberate shift from building software for local businesses to building AI Employees that work for them. Every local business struggles to answer every call, lead, and follow-up. Our AI Operating System and AI Workforce fill that gap. We’ve crossed $150M in AI ARR, deployed more than 20,000 AI Employees, and helped customers generate over $13B in revenue. Inc. Magazine named Podium the Best AI Implementation, OpenAI highlighted us for building AI Agents that drive revenue, and G2 ranked us the #1 AI Agent for Business Operations. Podium is AI-native in every sense. We build AI for our customers, we build AI tools for ourselves, and we use AI in every role across the company. We hire exceptional people, hold them to high standards, and give them room to make an impact. We look for people who are all-in on AI and eager to stay on the cutting edge, both in what we build for customers and in how they operate day to day. If you’re hungry for growth, aligned with our operating principles , and ready to get to work, you won’t find a better place to accelerate your career. About the Role We're looking for a Data Engineer to help design, build, and maintain the data pipelines and infrastructure that power analytics, reporting, and data-driven decision making across the company. You'll work with analysts, data scientists, and software engineers to make sure data is reliable, accessible, and well-governed. You'll also use AI tools and agent-driven workflows to build faster and make our data platform smarter. Responsibilities Design, build, and maintain scalable batch and streaming data pipelines Ingest data from a wide range of sources, using Fivetran as a primary ingestion tool Govern the data platform: manage access and permissions as code, enforce data protection and PII handling, and keep Snowflake secure, compliant, and cost-aware Develop and optimize ETL/ELT workflows to ingest data from multiple sources Configure, manage, and monitor Fivetran connectors to keep source data syncing reliably Use Fivetran to onboard new data sources quickly, and build custom ingestion where connectors don't exist Build and maintain the platform infrastructure (warehouse, access controls, raw data layer) that analytics modeling and reporting rely on Monitor pipeline health, troubleshoot failures, and improve reliability and performance Implement data quality checks, testing, and validation Use AI coding assistants and agent-driven tools to accelerate development, debugging, documentation, and data analysis Partner with engineers, analysts, and product teams to understand data needs Document data flows, schemas, and processes Contribute to code reviews and help improve engineering best practices Support cost optimization and performance tuning of data platforms, including Fivetran usage and sync costs Qualifications Required 3-5 years of experience in data engineering or a related field Strong SQL skills and experience with query optimization Proficiency in Python (or a similar language such as Scala or Java) Hands-on experience ingesting data with Fivetran or similar managed ELT/connector tools Experience with a data warehouse or analytical database (e.g., ClickHouse, Snowflake, BigQuery, Redshift) Hands-on experience with a cloud data platform (AWS, GCP, or Azure) Solid understanding of data modeling and ETL/ELT concepts Familiarity with version control and CI/CD practices Practical experience using AI tools (e.g., LLM-based coding assistants, agents) to improve engineering workflows, with good judgment on validating AI-generated output Nice to Have Experience with streaming technologies (e.g., Kafka) Experience with dbt or similar transformation tools Familiarity with observability and monitoring tools Knowledge of infrastructure as code (e.g., Terraform) Experience building AI/ML data pipelines or agent-driven tooling (e.g., prompt design, MCP integrations, retrieval workflows) What Success Looks Like Data from new sources is ingested quickly and reliably Pipelines are dependable, well monitored, and easy to maintain Fivetran syncs are healthy, cost-aware, and well documented Stakeholders can trust and quickly access the data they need AI tools are used effectively to speed up delivery without sacrificing quality You take ownership of projects from design through delivery You collaborate well and share knowledge with the team Soft Skills Clear written and verbal communication Problem-solving mindset and attention to detail Ability to work independently and manage priorities Curiosity and willingness to learn new tools, including AI
+
+---
+
+## 18. [MAYBE] FactSet | Associate Analytics Product Specialist
+- Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/San-Francisco-CA-USA/Associate-Analytics-Product-Specialist_R33533
+- Location: 5 Locations ; San Francisco, CA, USA ; Chicago, IL, USA ; New York, NY, USA ; United States, Boston, One Beacon Street ; United States, Los Angeles, Temporary Remote (Los Angeles) (United States of America)
+- Posted: Dec 03 (board gives the date only)
+- Scanner fit: ~44 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: python, r, sql, git | Lacks: matlab
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+FactSet creates flexible, open data and software solutions for over 200,000 investment professionals worldwide, providing instant access to financial data and analytics that investors use to make crucial decisions. At FactSet, our values are the foundation of everything we do. They express how we act and operate, serve as a compass in our decision-making, and play a big role in how we treat each other, our clients, and our communities. We believe that the best ideas can come from anyone, anywhere, at any time, and that curiosity is the key to anticipating our clients’ needs and exceeding their expectations. Locations: Boston, MA | Chicago, IL | San Francisco, CA | Los Angeles, Your Team's Impact FactSet's Analytics business continues to grow in size, reach, and complexity. Analytics Product Specialists are a team of subject matter experts, combining deep product and industry knowledge to help ensure customer success. The team plays a critical role in support escalation, solutions re-engineering and optimization, internal training, thought leadership, and regional business growth. We are looking for driven individuals with a passion for working with our Analytics suite to join this dynamic team. What You'll Do In this role, you will have the opportunity to solve complex problems, build elegant solutions, and directly influence the investment process of our clients. You will leverage your exceptional technical skills to deliver clear and effective communication of complex concepts to clients of varying levels of sophistication. As a member of the Analytics Product Specialist team, you will have the opportunity to become a thought leader and trusted resource for our clients. We are looking for someone who is enthusiastic, intellectually curious, and takes pride in the work they do. This role offers a unique opportunity to develop deep expertise across all areas of the Analytics suite, setting you up for a successful and rewarding career at FactSet. Responsibilities: Retention efforts focused on both reactive and proactive analytics support work. Execution on project-based engagements such as solutions optimizations, create a better user experience and/or enable sales opportunities Effectively communicate with our most sophisticated users via a strong understanding of investment principles and their current applications in the industry. Act as a resource for Generalist Sales, Specialty Sales, Client Consulting, and Client User Support teams to address time-sensitive and/or complex Analytics needs. This includes web and on-site visits for demos or projects that need Analytics Product Specialist involvement. Organize and relay client feedback for enhancements and bugs to Product Development. Develop and maintain up-to-date knowledge of the finance industry, current market trends and economic factors in order to maintain a competitive edge and form support strategies. What We're Looking For Requirements: Exposure to investment analytics software, financial markets, or related technologies is a plus. Prior experience is not required; we welcome entry-level candidates with a strong interest in learning. Proficiency with Python, R, Matlab, SQL, or desire to learn these tools Proven technical proficiency, particularly with writing complex screening codes Detail-oriented with the ability to see the big picture Enthusiasm, strong sense of initiative and a desire to take ownership Bachelors degree required What's In It For You At FactSet, our people are our greatest asset, and our culture is our biggest competitive advantage. Being a FactSetter means: The opportunity to join an S&P 500 company with over 45 years of sustainable growth powered by the entrepreneurial spirit of a start-up. Support for your total well-being. This includes health, life, and disability insurance, as well as retirement savings plans and a discounted employee stock purchase program, plus paid time off for holidays, and family leave. Flexible work accommodations. We value work/life harmony and offer our employees a range of accommodations to help them achieve success both at work and in their personal lives. A global community dedicated to volunteerism and sustainability, where collaboration is always encouraged, and individuality drives solutions. Career progression planning with dedicated time each month for learning and development. Business Resource Groups open to all employees that serve as a catalyst for connection, growth, and belonging. Learn more about our benefits here . Salary is just one component of our compensation package and is based on several factors including but not limited to education, work experience, and certifications. The budgeted salary range for this position in the states of California and New York is $67,00-$76,000. Please Note: the salary range may differ in other locations. Company Overview: FactSet ( NYSE:FDS | NASDAQ:FDS ) helps the financial community to see more, think bigger, and work better. Our digital platform and enterprise solutions deliver financial data, analytics, and open technology to more than 8,200 global clients, including over 200,000 individual users. Clients across the buy-side and sell-side, as well as wealth managers, private equity firms, and corporations, achieve more every day with our comprehensive and connected content, flexible next-generation workflow solutions, and client-centric specialized support. As a member of the S&P 500, we are committed to sustainable growth and have been recognized among the Best Places to Work in 2023 by Glassdoor as a Glassdoor Employees’ Choice Award winner. Learn more at www.factset.com and follow us on X and LinkedIn . At FactSet, we celebrate difference of thought, experience, and perspective. Qualified applicants will be considered for employment without regard to race, color, religion, national origin, sex, sexual orientation, gender identity, disability, protected veteran status or other characteristics protected by law. FactSet participates in
+
+---
+
+## 19. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/5999/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -472,7 +569,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 14. [MAYBE] Steampunk | Data Engineer
+## 20. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6814/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -487,7 +584,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 15. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
+## 21. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
 - Link: https://jobs.smartrecruiters.com/PAConsulting/744000165085867
 - Location: Chicago us
 - Posted: Dec 03 11:29 ET
@@ -502,7 +599,7 @@ PA's Growth Strategy team helps organizations identify opportunities for sustain
 
 ---
 
-## 16. [MAYBE] Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core
+## 22. [MAYBE] Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core
 - Link: https://staff-emory.icims.com/jobs/173046/assistant-academic-research-scientist--school-of-medicine%2c-integrated-cellular-imaging-core/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -517,7 +614,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 17. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
+## 23. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805075
 - Location: New York, NY, United States US Jersey City, NJ, United States Columbus, OH, United States
 - Posted: Dec 03 (board gives the date only)
@@ -532,7 +629,7 @@ The Data & Analytics team is the engine that powers JPMorgan Chase with insights
 
 ---
 
-## 18. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
+## 24. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1
 - Location: 3 Locations ; Riverwoods, IL ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -547,7 +644,22 @@ Senior Associate, Data Scientist - Credit Risk Models and Data Data is at the ce
 
 ---
 
-## 19. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
+## 25. [MAYBE] Torc Robotics | Machine Learning Engineer II
+- Link: https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002
+- Location: Ann Arbor, MI
+- Posted: Dec 03 16:40 ET
+- Scanner fit: ~57 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, classification, docker, git, lambda, pipeline, validation | Lacks: scala  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB DESCRIPTION: Design and develop neural reconstruction and neural rendering systems to generate photorealistic, physically consistent 3D scenes for autonomous driving simulation, training, and validation. Architect and implement end-to-end neural rendering pipelines that fuse large-scale multimodal sensor data (e.g., camera, lidar, radar, poses, maps) into reusable scene representations suitable for simulation playback, novel-view synthesis, and data augmentation. Integrate neural rendering outputs into the simulation stack by building scalable data ingestion, asset generation, and scene-serving services that enable high-throughput rendering and scenario replay for model evaluation. Engineer tooling and quality gates to validate render fidelity and physical consistency (geometry, lighting, motion) and to ensure synthesized data measurably improves downstream perception and simulation use cases. Develop automated workflows to curate, generate, and diversify simulation scenes from real-world and synthetic sources. Build and maintain distributed cloud data pipelines and APIs on AWS to orchestrate dataset creation, distributed training, batch rendering, and deployment/monitoring of neural rendering services at scale. Collaborate with cross-functional perception, simulation, and infrastructure teams to deliver production-grade rendering capabilities and continuously improve scalability, reliability, latency, and cost efficiency. Minimum Requirements : Bachelor's degree in Computer Science, Software Engineering, or related field and 4 years of relevant experience. Must have experience with each of the following: 3D Gaussian Splatting-based neural reconstruction and rendering for simulation, validation and training data generation using multimodal data (multi-camera + multi-LiDAR); production-grade Python development, with strong modular software engineering skills, design-pattern-driven architecture and owning systems end-toend; cloud-native distributed data/ML pipelines on AWS (S3, Lambda, Sagemaker) with orchestration/automation (e.g., Terraform, Docker); platform/API integration + ML Ops automation CI/CD and monitoring such as GitHub Actions, Datadog, API development for reliable, scalable operations and cross-system integration; automated scenario identification detection/extraction/classification) on large multimodal AV/robotics datasets using ML/clustering/rule-based methods; physics/geometry-driven optimization to refine trajectories, scene consistency, and kinematic accuracy within auto-labeling or neural rendering pipelines. Alternative Requirements : Master's degree in Computer Science, Software Engineering, or related field and 2 years of relevant experience. Must have experience with each of the following: 3D Gaussian Splatting-based neural reconstruction and rendering for simulation, validation and training data generation using multimodal data (multi-camera + multi-LiDAR); production-grade Python development, with strong modular software engineering skills, design-pattern-driven architecture and owning systems end-toend; cloud-native distributed data/ML pipelines on AWS (S3, Lambda, Sagemaker) with orchestration/automation (e.g., Terraform, Docker); platform/API integration + ML Ops automation CI/CD and monitoring such as GitHub Actions, Datadog, API development for reliable, scalable operations and cross-system integration; automated scenario identification detection/extraction/classification) on large multimodal AV/robotics datasets using ML/clustering/rule-based methods; physics/geometry-driven optimization to refine trajectories, scene consistency, and kinematic accuracy within auto-labeling or neural rendering pipelines. JOB LOCATION:&nbsp; 2211 Old Earhart Road, Suite 250, Ann Arbor, MI 48105 &nbsp; RATE OF PAY: $173,976.25 to $202,200.00
+
+---
+
+## 26. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007
 - Location: Bellevue
 - Posted: Dec 03 10:53 ET
@@ -562,7 +674,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 20. [MAYBE] Coinbase | Senior Data Scientist, Platform
+## 27. [MAYBE] Coinbase | Senior Data Scientist, Platform
 - Link: https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184
 - Location: Remote - USA
 - Posted: Dec 03 16:01 ET
@@ -577,7 +689,7 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 21. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
+## 28. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
 - Link: https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16978
 - Location: Wilmington, DE, United States US
 - Posted: Dec 03 (board gives the date only)
