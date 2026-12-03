@@ -15,12 +15,14 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 9 | Chubb | Vendor Risk Analyst | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
 | 10 | FactSet | Analytics Product Specialist | 50 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 | 11 | Gentex Corporation | Research Scientist | 45 | 1 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 12 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 13 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 14 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
-| 15 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 16 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 17 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
+| 12 | Emory University | Biostatistician- Winship Cancer Institute | 45 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 13 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 14 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 15 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
+| 16 | Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core | 40 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 17 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 18 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 19 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
 
 ---
 
@@ -438,7 +440,22 @@ At Gentex, you’ll help create innovative technologies that improve how people 
 
 ---
 
-## 12. [MAYBE] Steampunk | Data Engineer - Databricks
+## 12. [MAYBE] Emory University | Biostatistician- Winship Cancer Institute
+- Link: https://staff-emory.icims.com/jobs/216360/biostatistician--winship-cancer-institute/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Discover Your Career at Emory University Emory University is a leading research university that fosters excellence and attracts world-class talent to innovate today and prepare leaders for the future. We welcome candidates who can contribute to the excellence of our academic community. Description About Winship Cancer Institute of Emory University Dedicated to discovering cures for cancer and inspiring hope, Winship Cancer Institute of Emory University is Georgia’s only National Cancer Institute-designated Comprehensive Cancer Center, a prestigious distinction given to the top tier of cancer centers nationwide for making breakthroughs against cancer. Winship is researching, developing, teaching, and providing novel and highly effective ways to prevent, detect, diagnose, treat, and survive cancer. Cancer care at Winship includes leading cancer specialists collaborating across disciplines to tailor treatment plans to each patient’s needs and type of cancer; innovative therapies and clinical trials; comprehensive patient and family support services; and a personalized care experience aimed at easing the burden of cancer. Winship is Where Science Becomes Hope®. For more information, visit winshipcancer.emory.edu. Winship is seeking qualified candidates for the Biostatistician position. Position details are as follows: KEY RESPONSIBILITIES: Develops and analyzes a variety of research data using statistical methods. Assists researchers in developing appropriate study protocols and computer analyses. Manages computer systems, writes programs, and trains others in the use of systems. Provides statistical expertise in the areas of study design and data analysis to investigators/researchers interested in conducting clinical or experimental studies. Works effectively within a group setting in areas of design of data collection instruments, study design, database management, statistical programming, analysis of data, statistical graphics, and writing of reports which include explanations of methods used and interpretation of results obtained. Consults with investigators to determine questions of interest and data needed to address those questions. Determines and carries out appropriate statistical analyses. Interprets and presents data descriptions and analysis results including the explanation of statistical techniques used, the assumptions made and the generalization of results. Documents methods and results through preparation of interdepartmental memoranda and reports. Performs related responsibilities as assigned. MINIMUM QUALIFICATIONS: A bachelor's degree in statistics, biostatistics, computer science, or a related field and two years related experience, OR an equivalent combination of education, training, and/or experience. Additional Details Emory
+
+---
+
+## 13. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/5999/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -453,7 +470,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 13. [MAYBE] Steampunk | Data Engineer
+## 14. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6814/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -468,7 +485,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 14. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
+## 15. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
 - Link: https://jobs.smartrecruiters.com/PAConsulting/744000165085867
 - Location: Chicago us
 - Posted: Dec 03 11:29 ET
@@ -483,7 +500,22 @@ PA's Growth Strategy team helps organizations identify opportunities for sustain
 
 ---
 
-## 15. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
+## 16. [MAYBE] Emory University | Assistant Academic Research Scientist- School of Medicine, Integrated Cellular Imaging Core
+- Link: https://staff-emory.icims.com/jobs/173046/assistant-academic-research-scientist--school-of-medicine%2c-integrated-cellular-imaging-core/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, classification, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Discover Your Career at Emory University Emory University is a leading research university that fosters excellence and attracts world-class talent to innovate today and prepare leaders for the future. We welcome candidates who can contribute to the excellence of our academic community. Description The Integrated Cellular Imaging Core seeks an experienced microscopy professional to manage an assigned imaging site. The position supports investigators across Emory through operation, maintenance, user training, and assisted imaging on advanced light-microscopy platforms. The successful candidate will work independently to oversee daily site operations while collaborating closely with the larger ICI team. Under minimal supervision, the Assistant Academic Research Scientist performs a wide range of highly technical and complex tasks necessary to advance basic and/or translational research programs. KEY RESPONSIBILITIES: Responsible for working with experimental platforms specific to the hiring Program. Duties will include but are not limited to experimental design, data analysis, and interpretation and communication of results of basic and/or translational research. Will be required to review literature and apply advanced knowledge, skills, and input necessary for protocol development. May assist in grant and other funding applications, as necessary and appropriate. With the approval of the responsible Emory faculty director, the Assistant Academic Research Scientist may serve as the principal investigator on funded (grant) proposals. Performs other responsibilities as required. ADDITIONAL RESPONSIBILITIES: Operate, maintain, and troubleshoot advanced light-microscopy platforms at an assigned imaging site, including confocal, widefield, light-sheet, and automated slide-scanning systems. Training will be provided to build proficiency with the site’s specific instrumentation. After completing site-specific training, train and assist core users in safe, effective microscope operation; provide assisted imaging sessions and practical guidance on instrument selection and use. Independently coordinate and maintain a schedule for user trainings, assisted sessions, and consultations using PPMS and Bookings. Coordinate routine service, planned maintenance, repairs, and technical support with instrument manufacturers and vendors. MINIMUM QUALIFICATIONS: PhD OR master's degree and two years of professional level experience in a technical or research lab OR bachelor's degree and four years of professional level experience in a technical or research lab. Laboratory experience should be related to area of assignment. Internship experience or experience prior to attaining the qualifying degree is not considered eligible work experience for this job classification. NOTE: Position tasks are required to be performed in-person at an Emory University location; working remote is not an option. Emory reserves the right to change this status with notice to employee. Additional Details Emory
+
+---
+
+## 17. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805075
 - Location: New York, NY, United States US Jersey City, NJ, United States Columbus, OH, United States
 - Posted: Dec 03 (board gives the date only)
@@ -498,7 +530,7 @@ The Data & Analytics team is the engine that powers JPMorgan Chase with insights
 
 ---
 
-## 16. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
+## 18. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1
 - Location: 3 Locations ; Riverwoods, IL ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -513,7 +545,7 @@ Senior Associate, Data Scientist - Credit Risk Models and Data Data is at the ce
 
 ---
 
-## 17. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
+## 19. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007
 - Location: Bellevue
 - Posted: Dec 03 10:53 ET
