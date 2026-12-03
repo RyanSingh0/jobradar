@@ -8,18 +8,19 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | Hatch | Forward Deployed Engineer | 62 | 2 in data/analytics/finance occupations | Dec 03 06:15 ET |
 | 3 | PAR Tech | Customer Data Analyst | 62 | none found (check myvisajobs) | Dec 03 01:13 ET |
 | 4 | Flexion Robotics | Research Scientist / Engineer - World Representations | 62 | none found (check myvisajobs) | Dec 02 (board gives the date only) |
-| 5 | Steampunk | Data Scientist | 58 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 6 | Steampunk | Data Analyst | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 7 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
-| 8 | Chubb | Vendor Risk Analyst | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
-| 9 | FactSet | Analytics Product Specialist | 50 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 10 | Gentex Corporation | Research Scientist | 45 | 1 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
-| 11 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 12 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 13 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
-| 14 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 15 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 16 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
+| 5 | Kroll | Analyst, Compliance Consulting | 62 | 19 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 6 | Steampunk | Data Scientist | 58 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 7 | Steampunk | Data Analyst | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 8 | OpenAI | Research Engineer / Research Scientist, Life Sciences | 54 | 30 in data/analytics/finance occupations | Dec 03 01:18 ET |
+| 9 | Chubb | Vendor Risk Analyst | 50 | none found (check myvisajobs) | Dec 03 (board gives the date only) |
+| 10 | FactSet | Analytics Product Specialist | 50 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 11 | Gentex Corporation | Research Scientist | 45 | 1 in data/analytics/finance occupations | Dec 02 (board gives the date only) |
+| 12 | Steampunk | Data Engineer - Databricks | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 13 | Steampunk | Data Engineer | 43 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 14 | PA Consulting | Early Career | Growth Strategy Analyst (2027) | 40 | 7 in data/analytics/finance occupations | Dec 03 11:29 ET |
+| 15 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 16 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 17 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
 
 ---
 
@@ -281,7 +282,22 @@ About Flexion At Flexion, we're building the intelligence layer powering the nex
 
 ---
 
-## 5. [MAYBE] Steampunk | Data Scientist
+## 5. [MAYBE] Kroll | Analyst, Compliance Consulting
+- Link: https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015435
+- Location: New York, NY, United States US
+- Posted: Dec 03 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, excel, statistic, credit, research, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Compliance Consulting Analyst Join Kroll's Global Compliance Consulting Team and gain hands-on experience in the dynamic field of Compliance. We are seeking motivated and detail-oriented individuals to contribute as new joiners in our Compliance Consulting Group. Kroll’s Compliance Consulting Group provides expert compliance support primarily to hedge funds, private equity firms, wealth managers and broker dealers in satisfying regulatory requirements by the SEC, FINRA, CFTC as well as international regulators. Kroll professionals possess an understanding of regulatory requirements, analytical skills and operations to support our client’s compliance needs and provide tailored solutions in order to navigate the rapidly changing regulatory landscape. As a member of our team, you’ll discover a supportive and collaborative work environment that empowers you to excel. RESPONSIBILITIES: Analysts will work with leaders to provide day-to-day or ad hoc support in the development, implementation and maintenance of compliance programs for a variety of registered investment advisers, including but not limited to: Development and implementation of compliance policies and procedures - ensure compliance policies and procedures are effectively communicated to client’s supervised and access person, in accordance with the Firm's regulatory requirements Conduct annual compliance reviews Prepare and present compliance training Prepare and submit annual and quarterly regulatory filings Monitor employee personal trading and electronic communications Prepare and maintain employee disclosure forms and assist with the management of compliance platforms Organization and maintenance required books and records Monitor relevant regulatory changes on an ongoing basis and assist clients in developing internal controls, accordingly Register clients as investment advisers with appropriate regulatory bodies Assist in conducting mock regulatory exams Assist in providing SEC exam support Provide secondment support to clients and assist with any other ad-hoc client requests We are open to candidates located in New York City, Boston, Chicago, Los Angeles and for the right candidate we would be open to the discussion of a Remote employee. REQUIREMENTS: Recently completed a Bachelor's or Master’s degree in International Relations/Affairs, Journalism, Global Affairs, Regional Studies, Political Science, Law or other related areas of study, Accounting, Finance, Economics, Statistics, Business Administration or Management (with a concentration in Accounting, Finance or Economics), a degree focused on complex problem solutions from an accredited university or college. Graduation date between Dec 2024 and December 2026 Major GPA of 3.0 Excellent written and verbal communication skills Strong, independent self-starter, as well as collaborative problem solver with excellent relationship-building qualities for working in a team Strong research skills Detail-oriented with ability to organize, multitask, and a capacity for clear and logical reasoning Independent, disciplined and possess the skills to work across a range of projects with constantly shifting priorities Excellent time management, organization, and ability to work under pressure Proficient in Microsoft Office package: MS PowerPoint, Word, Excel Preferred Qualifications: 1 year or more of corporate or regulatory experience Knowledge of and familiarity with financial industry operations Knowledge of federal securities laws, law degree a plus Relevant industry certifications (CAMS, FINRA, NFA Series licenses etc.) About Kroll Join the global leader in risk and financial advisory solutions—Kroll. With a nearly century-long legacy, we blend trusted expertise with cutting-edge technology to navigate and redefine industry complexities. As a part of One Team, One Kroll, you'll contribute to a collaborative and empowering environment, propelling your career to new heights. Ready to build, protect, restore and maximize our clients’ value? Your journey begins with Kroll. Kroll is committed to creating an inclusive work environment. We are proud to be an
+
+---
+
+## 6. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/5791/data-scientist/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -296,7 +312,7 @@ Overview We are looking for seasoned Data Scientist to work with our existing te
 
 ---
 
-## 6. [MAYBE] Steampunk | Data Analyst
+## 7. [MAYBE] Steampunk | Data Analyst
 - Link: https://careers-steampunk.icims.com/jobs/6372/data-analyst/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -311,7 +327,7 @@ Overview We are looking for a Data Analyst to work with our team and our clients
 
 ---
 
-## 7. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
+## 8. [MAYBE] OpenAI | Research Engineer / Research Scientist, Life Sciences
 - Link: https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80
 - Location: San Francisco United States remote
 - Posted: Dec 03 01:18 ET
@@ -377,7 +393,7 @@ OpenAI is an AI research and deployment company dedicated to ensuring that gener
 
 ---
 
-## 8. [MAYBE] Chubb | Vendor Risk Analyst
+## 9. [MAYBE] Chubb | Vendor Risk Analyst
 - Link: https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39005
 - Location: Chicago, IL, United States US
 - Posted: Dec 03 (board gives the date only)
@@ -392,7 +408,7 @@ Chubb Benefits is seeking a Vendor Risk Analyst to join our fast-paced, high ene
 
 ---
 
-## 9. [MAYBE] FactSet | Analytics Product Specialist
+## 10. [MAYBE] FactSet | Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/New-York-NY-USA/Analytics-Product-Specialist_R33128
 - Location: New York, NY, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -407,7 +423,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 10. [MAYBE] Gentex Corporation | Research Scientist
+## 11. [MAYBE] Gentex Corporation | Research Scientist
 - Link: https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Research-Scientist_REQ027191
 - Location: Zeeland, MI ; Zeeland, MI (United States of America)
 - Posted: Dec 02 (board gives the date only)
@@ -422,7 +438,7 @@ At Gentex, you’ll help create innovative technologies that improve how people 
 
 ---
 
-## 11. [MAYBE] Steampunk | Data Engineer - Databricks
+## 12. [MAYBE] Steampunk | Data Engineer - Databricks
 - Link: https://careers-steampunk.icims.com/jobs/5999/data-engineer---databricks/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -437,7 +453,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 12. [MAYBE] Steampunk | Data Engineer
+## 13. [MAYBE] Steampunk | Data Engineer
 - Link: https://careers-steampunk.icims.com/jobs/6814/data-engineer/job
 - Location: McLean, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -452,7 +468,7 @@ Overview We are looking for seasoned Data Engineer to work with our team and our
 
 ---
 
-## 13. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
+## 14. [MAYBE] PA Consulting | Early Career | Growth Strategy Analyst (2027)
 - Link: https://jobs.smartrecruiters.com/PAConsulting/744000165085867
 - Location: Chicago us
 - Posted: Dec 03 11:29 ET
@@ -467,7 +483,7 @@ PA's Growth Strategy team helps organizations identify opportunities for sustain
 
 ---
 
-## 14. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
+## 15. [MAYBE] JP Morgan Chase | Marketing Data Science Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805075
 - Location: New York, NY, United States US Jersey City, NJ, United States Columbus, OH, United States
 - Posted: Dec 03 (board gives the date only)
@@ -482,7 +498,7 @@ The Data & Analytics team is the engine that powers JPMorgan Chase with insights
 
 ---
 
-## 15. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
+## 16. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1
 - Location: 3 Locations ; Riverwoods, IL ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -497,7 +513,7 @@ Senior Associate, Data Scientist - Credit Risk Models and Data Data is at the ce
 
 ---
 
-## 16. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
+## 17. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007
 - Location: Bellevue
 - Posted: Dec 03 10:53 ET
