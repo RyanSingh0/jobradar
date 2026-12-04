@@ -11,11 +11,13 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 5 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 | 6 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
 | 7 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 8 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 9 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 10 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
-| 11 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 12 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 8 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
+| 9 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 10 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 11 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 12 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 13 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 14 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
@@ -135,7 +137,42 @@ Our Commitment
 
 ---
 
-## 8. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 8. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
+- Link: https://job-boards.greenhouse.io/scm/jobs/721895
+- Location: Radnor, PA
+- Posted: Dec 04 12:31 ET
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: part-time
+- Title scope: core | Has: econometric, python, r, regression, statistic, quantitative, research | Lacks: c++  | Note: no H-1B filings found for this employer part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We're seeking exceptionally motivated students with a strong interest in the financial markets to contribute to our empirical research process.&nbsp; The range of research ideas to investigate is open-ended and will depend on a candidate's background and strengths. Opportunities, including full-time summer internships and part-time work throughout the school year, are available for qualified students at each of the undergraduate, masters and PhD levels. &nbsp; Primary Responsibilities: Read and analyze academic research or other source material pertaining to anomalies in the global financial markets. Build data sets and conduct statistical analysis on the data. &nbsp; Requirements: Substantial progress toward a degree (graduate level preferred) in a quantitative discipline (e.g. statistics, econometrics, mathematics, engineering, physics or computer science) or finance (with extensive coursework in quantitative disciplines).&nbsp; Programming experience, ideally including R, C++ and/or Python. Experience with regression analysis. Strong interest in learning how to build, organize and analyze large data sets. Strong organizational and communication skills. Stevens Capital Management is committed to a workplace that values and promotes diversity, inclusion and equal employment opportunity by ensuring that all employees are valued, heard, engaged and involved at work and have full opportunities to collaborate, contribute and grow professionally. &nbsp;
+
+---
+
+## 9. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
+- Link: https://jobs.lever.co/bellwetheram-2/4a11479b-0782-4aa3-8658-3c89e73f23f6
+- Location: El Segundo, CA El Segundo, CA US
+- Posted: Dec 04 10:40 ET
+- Scanner fit: ~57 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, excel, tableau, classification, kpi, portfolio, reporting | Lacks: salesforce  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Bellwether is a global advisory firm that helps businesses solve their most complex challenges and enhance enterprise value. We specialize in formulating and executing dynamic growth strategies through true partnership with our clients. Merging deep industry expertise, advanced analytical capabilities and best-in-class talent, we create value across the business lifecycle, from transaction management to operational transformation. Bellwether specializes in the management, analysis, and reporting of over $40 billion of AUM across a wide range of real estate related assets and corporate platforms in North America, Europe and Asia. Bellwether is privately held and has offices in Los Angeles, Newport Beach, London and Dallas. 
+
+
+Overview
+Bellwether is seeking a Portfolio Analytics Analyst to join our Portfolio Management Team. It is a unique opportunity for someone eager to play an integral role in producing highly leveraged and impactful analytical reports. The individual will interact with multiple stakeholders while gaining exposure to various asset classes and fundraising and marketing initiatives. Additionally, this role will be critical in helping conduct portfolio analysis, create new client reporting, and spearhead various production efforts across teams.  
+ Compile investment-level financial information and assist in creating best-in-class investor relationships and marketing reports Build, maintain and assist in automating analytical dashboards across multiple clients Analyze and calculate portfolio-level metrics that will be used to provide KPIs across various client strategies (i.e., Opportunistic, Income, and Debt) Actively engage and coordinate deliverables with Asset and Portfolio management teams Assist with Due Diligence Questionnaires for client fundraising efforts Create and develop marketing and investor reports for new clients Minimum 1-2 years of experience in financial services and/or real estate investment, and at least the same amount of time in an analytical role Advanced Excel and PowerPoint skills Experience in Salesforce and Tableau is a plus Bachelor’s degree required, preferably in Finance, Economics or Engineering fields Bellwether seeks to hire entrepreneurial individuals who are highly motivated, mature and intelligent, with demonstrated excellence in prior endeavors. The successful candidate should have: Job Knowledge & Technical Ability: Strong analytical skills and detailed oriented. Proven ability to grasp new concepts, initiate ideas and implement new processes. Exhibits an eagerness to learn. Ability to work cross-functionally with different parts of the organization. Ability to manage and organize large amounts of data and communications. Initiative & Dependability: Ability to perform responsibilities independently and proactively, solve problems, and improve processes and/or services. Self-directed, takes initiative and responsibility, ensures completion of tasks. Communication: Excellent verbal and written communication skills; strong listening and interpersonal skills. Highly effective at preparing and presenting information. Professionalism & Teamwork: Acts with honesty and integrity and maintains confidentiality, adheres to company policies. Promotes a collaborative and productive work environment. Demonstrates team building, support and respect. No travel is required for this position. Classification: Exempt Position Status: Regular / Full Time Reports To: Managing Director, Portfolio Analytics Direct Reports: No While performing the duties of this job, the employee is regularly required to stand, sit, and walk. Must be able to sit at an office workstation for an extended period of time. May need to reach, stoop, or kneel to access items. Must be able to talk, hear and use wrists, hands and/or fingers frequently and repetitively to operate a computer, telephone and other office productivity machinery. Must frequently prepare or inspect documents, and convey details or important instructions or ideas accurately, loudly, or quickly. Ability to work independently, and prioritize duties to ensure timely completion. The ability to collaborate is also imperative. Requires active listening, critical thinking, making decisions, time management, as well as administration skills. Ability to interact in a courteous professional manner at all times. Regular, predictable attendance is required. The physical and mental demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this position.
+
+---
+
+## 10. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -150,7 +187,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 9. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 11. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -165,7 +202,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 10. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+## 12. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
 - Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
 - Location: London United Kingdom Yerevan Austin
 - Posted: Dec 04 10:46 ET
@@ -256,7 +293,7 @@ Please, note: Moving forward the application form will ask "Which stream are you
 
 ---
 
-## 11. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 13. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -271,7 +308,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 12. [MAYBE] Northwell Health | Research Assistant
+## 14. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
