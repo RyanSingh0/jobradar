@@ -14,17 +14,22 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 8 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
 | 9 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
 | 10 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 11 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 12 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 13 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
-| 14 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 15 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
-| 16 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 17 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 18 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
-| 19 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 20 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 21 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 11 | Institute of Foundation Models | Research Scientist, World Model (Training) | 57 | none found (check myvisajobs) | Dec 04 14:47 ET |
+| 12 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 13 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 14 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 15 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 16 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
+| 17 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
+| 18 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
+| 19 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 20 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 21 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 22 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 23 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
+| 24 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 25 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 26 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
@@ -241,7 +246,67 @@ Bellwether is seeking a Portfolio Analytics Analyst to join our Portfolio Manage
 
 ---
 
-## 11. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 11. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Training)
+- Link: https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932
+- Location: Sunnyvale, CA Sunnyvale, CA US
+- Posted: Dec 04 14:47 ET
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pytorch, deep learning, pipeline, research, risk | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | This position is eligible for visa sponsorship.
+
+### Job description
+
+About the Institute of Foundation Models
+We are a dedicated research lab for building, understanding, using, and risk-managing foundation models. Our mandate is to advance research, nurture the next generation of AI builders, and drive transformative contributions to a knowledge-driven economy.
+ 
+As part of our team, you’ll have the opportunity to work on the core of cutting-edge foundation model training, alongside world-class researchers, data scientists, and engineers, tackling the most fundamental and impactful challenges in AI development. You will participate in the development of groundbreaking AI solutions that have the potential to reshape entire industries. Strategic and innovative problem-solving skills will be instrumental in establishing MBZUAI as a global hub for high-performance computing in deep learning, driving impactful discoveries that inspire the next generation of AI pioneers.
+ 
+Position Summary
+We are looking for Research Scientists to join our World Model team to advance large-scale vision-language and multimodal foundation models. Our research focuses on strengthening visual understanding, reasoning, and world modeling capabilities through scalable model training and data. You will contribute to model architecture, pretraining, post-training, reinforcement learning, and evaluation, with opportunities to explore a broad range of applications.
+ 
+Key Responsibilities
+- Research and develop large-scale vision-language and multimodal foundation models, improving understanding, reasoning, and generalization.
+- Explore model architectures and training strategies across pretraining, supervised post-training, and reinforcement learning.
+- Build and optimize scalable multimodal data and training pipelines to support reliable and efficient model development.
+- Advance model capabilities in visual, temporal, and spatial understanding, and investigate their application to world modeling.
+- Develop and evaluate approaches for adapting foundation models to a broad range of interactive and embodied applications.
+- Design rigorous evaluations and ablation studies, analyze model limitations, and use results to guide research and training priorities.
+ 
+Academic Qualifications
+- PhD in Machine Learning, Computer Science, Robotics, or a related field, or equivalent industry experience.
+ 
+Professional Experience
+Necessary
+- Hands-on experience training large LLMs or VLMs, including pretraining, supervised post-training, or reinforcement learning; strong understanding of model training recipes and scaling.
+- Practical experience with distributed GPU training, PyTorch, and large-scale data pipelines; ability to debug training stability, memory, throughput, and convergence issues.
+- Strong knowledge of multimodal modeling, particularly image/video understanding, vision-language alignment, spatial or temporal reasoning, and model evaluation.
+- Strong Python programming and research implementation skills, with experience designing controlled experiments, analyzing model failures, and iterating on training and data.
+- Ability to independently own technical projects, communicate tradeoffs clearly, and collaborate effectively with research, data, infrastructure, and engineering teams.
+ 
+Preferred
+- Hands-on robotics or embodied AI experience, especially training action policies or vision-language-action (VLA) models and evaluating or deploying them on real robotic systems.
+- Experience with 3D/4D world modeling, physical simulation, action-conditioned prediction, or learning environment dynamics from images, video, and interaction data.
+- Experience with reinforcement learning from verifiable outcomes, tool or simulator feedback, model rollouts, or distillation of capabilities learned through interaction.
+- Experience with computer-use agents, software interaction traces, or connecting multimodal models to tools and interactive environments.
+- Experience scaling multimodal models from scratch, training on long video sequences, or building synthetic and real-world datasets for grounding and physical reasoning.
+- Research contributions to top-tier conferences or journals (e.g., ICML, ICLR, NeurIPS, CVPR, ICCV, ACL, COLM), or substantial contributions to relevant open-source projects.
+  Compensation
+$150,000 – $450,000/year + discretionary performance bonus + benefits
+The posted salary range represents the company’s good faith estimate of the base compensation for this position upon hire. The actual base compensation offered may vary within this range depending on individual qualifications, including but not limited to relevant skills, experience, education, certifications, and specific business needs. In addition to base salary, total compensation includes an annual discretionary performance bonus and comprehensive benefits.
+Benefits Include
+Comprehensive medical, dental, and vision benefits
+Bonus
+401K Plan
+Generous paid time off, sick leave and holidays
+Paid Parental Leave
+Employee Assistance Program
+Life insurance and disability
+This position is eligible for visa sponsorship.
+
+---
+
+## 12. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -256,7 +321,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 12. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 13. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -271,7 +336,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 13. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+## 14. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
 - Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
 - Location: London United Kingdom Yerevan Austin
 - Posted: Dec 04 10:46 ET
@@ -362,7 +427,7 @@ Please, note: Moving forward the application form will ask "Which stream are you
 
 ---
 
-## 14. [MAYBE] Worthington Enterprises | AI Engineer
+## 15. [MAYBE] Worthington Enterprises | AI Engineer
 - Link: https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43421
 - Location: Columbus, OH, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -377,7 +442,143 @@ At Worthington Enterprises, we are not just experimenting with AI—we are embed
 
 ---
 
-## 15. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
+## 16. [MAYBE] DatologyAI | Research Scientist, Post-Training
+- Link: https://jobs.ashbyhq.com/DatologyAI/0f49ad94-74d1-45f4-bcf6-bb6fbef4d1e0
+- Location: San Mateo HQ United States remote
+- Posted: Dec 04 14:15 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, pytorch, spark, deep learning, publication, research | Lacks: snowflake
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE COMPANY
+
+Models are what they eat. But a large portion of training compute is wasted training on data that are already learned, irrelevant, or even harmful, leading to worse models that cost more to train and deploy.
+
+
+
+At DatologyAI, we’ve built a state of the art data curation suite to automatically curate and optimize petabytes of data to create the best possible training data for your models. Training on curated data can dramatically reduce training time and cost (7-40x faster training depending on the use case), dramatically increase model performance as if you had trained on >10x more raw data without increasing the cost of training, and allow smaller models with fewer than half the parameters to outperform larger models despite using far less compute at inference time, substantially reducing the cost of deployment. For more details, check out our recent research on synthetic data scaling (BeyondWeb https://www.datologyai.com/blog/beyondweb) and pretraining with domain-specific data (The Finetuner’s Fallacy https://www.datologyai.com/blog/finetuners-fallacy).
+
+
+
+We raised a total of $57.5M in two rounds, a Seed and Series A. Our investors include Felicis Ventures, Radical Ventures, Amplify Partners, Microsoft, Amazon, and AI visionaries like Geoff Hinton, Yann LeCun, Jeff Dean, and many others who deeply understand the importance and difficulty of identifying and optimizing the best possible training data for models. Our team has pioneered this frontier research area and has the deep expertise on both data research and data engineering necessary to solve this incredibly challenging problem and make data curation easy for anyone who wants to train their own model on their own data.
+
+
+
+This role is based in New York. We are in the office 4 days a week.
+
+
+
+
+ABOUT THE ROLE
+
+We’re looking for Research Scientists to lead work on post-training data curation for foundation models. You’ll design and implement algorithms to generate and improve instruction, preference, and other post-training datasets. You’ll also help bridge the gap between pre-training and post-training by exploring how to jointly optimize data across stages. This role requires strong scientific judgment, fluency with the deep learning literature, and a drive to turn research ideas into real-world impact. You’ll work autonomously, collaborate closely with engineers and product teams, and shape the future of data curation at DatologyAI.
+
+
+
+
+WHAT YOU'LL WORK ON
+
+ - Post-training data curation. You’ll conduct research on how to algorithmically curate post-training data—e.g., how to generate and refine preference and instruction-following data, how to curate capability- and domain-specific data, and make post-training more effective, controllable, and generalizable.
+
+ - Unifying pre-training and post-training data curation. Pushing the bounds on model capabilities requires unifying post-training and pre-training data curation. You will pursue research on end-to-end data curation: how to curate pre-training data to improve the post-trainability of models and how to jointly optimize pre- and post-training data curation, all in service of maximizing the final performance of post-trained models.
+
+ - Transform messy literature into practical improvements. The research literature is vast, rife with ambiguity, and constantly evolving. You will use your skills as a scientist to source, vet, implement, and improve promising ideas from the literature and of your own creation.
+
+ - Conduct science driven by real-world needs. At DatologyAI, we understand that conference reviewers and academic benchmarks don’t always incentivize the most impactful research. Your research will be guided by concrete customer needs and product improvements.
+
+
+
+
+HOW YOU'LL WORK
+
+ - Nobody knows how to do your work better than you. We believe that scientists do their best work when they have the autonomy to pursue problems in the manner they prefer, and we will ensure that you are equipped with the context and resources you need to succeed.
+
+ - Science is more than just experiments. We expect our Research Scientists to collaborate closely with engineers, talk to customers, and shape the product vision.
+
+
+
+
+ABOUT YOU
+
+ - 3+ years of deep learning research experience
+
+ - Experience with post-training large vision, language, and multimodal models
+
+ - Post-training algorithm development, data curation, and/or synthetic data methods for:
+   
+   - Preference-based tuning (e.g. DPO, RLVR, RRHF)
+   
+   - Alternative supervision & self-supervision techniques such as self-training and chain-of-thought distillation
+   
+   - SFT (e.g. instruction tuning and demonstration fine-tuning)
+
+ - Post-training tooling development and engineering experience
+
+ - Strong understanding of the fundamentals of deep learning
+
+ - Sufficient software engineering + deep learning framework (PyTorch or a willingness to learn PyTorch) skills to conduct large-scale research experiments and build production prototypes.
+
+ - Demonstrated track record of success in deep learning research, whether papers, tools, or other research artifacts.
+
+Nice to have
+
+ - Experience with data management and distributed data processing solutions (e.g. Spark, Snowflake, etc.)
+
+ - Experience building + shipping ML products
+
+Candidates do not need a PhD or extensive publications. Some of the best researchers we’ve worked with have no formal training in machine learning, and obtained all of their experience by working in industry and building products. We believe that adaptability, combined with exceptional communication and collaboration skills are the most important ingredients for successful research in a startup environment.
+
+
+
+
+COMPENSATION
+
+At DatologyAI, we are dedicated to rewarding talent with competitive salary and meaningful equity. The salary for this position ranges from $180,000 to $300,000.
+
+ - Starting pay is based on job-related skills, experience, qualifications, and interview performance.
+
+
+
+
+BENEFITS
+
+ - 100% covered health benefits (medical, vision, and dental).
+
+ - 401(k) plan with a generous 4% company match.
+
+ - Unlimited PTO policy
+
+ - Paid Parental Leave of 12 weeks, plus 6 months of WFH flexibility.
+
+ - Annual $2,000 wellness stipend.
+
+ - Annual $1,000 learning and development stipend.
+
+ - Daily lunches and snacks are provided in our office!
+
+ - Relocation assistance for employees moving to the Bay Area.
+
+---
+
+## 17. [MAYBE] AbbVie | Data Scientist
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017260226
+- Location: Worcester MA us
+- Posted: Dec 04 16:07 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, python, sql, statistic, git, pipeline, publication, research | Lacks: databricks, dbt
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+This is an exciting opportunity to work on a cross-functional team preparing data and enabling modeling activities in support of Product Development and Manufacturing Sciences organizations at AbbVie. Within the Product Development laboratories, the objective is to partner with modeling SMEs and the Digital organization to prepare data from source systems and data lakes, and enable model execution for statistical, hybrid and mechanistic models, with the ultimate objective to streamline and automate the process from data collection through model execution in a “Lab-in-the-Loop” environment. This environment should enable end-to-end automation of laboratory data and modeling in a way that is accessible for all laboratory scientists to access. It should also provide an opportunity to gain a deep understanding of bioprocess data, and also to learn multivariate, hybrid and machine learning modeling in support of deeper scientific insights, and upholding the highest standards of quality and productivity. Responsibilities: Partner with Manufacturing Sciences, the objective is to compile, clean and feature engineer the same laboratory and commercial data sets for multivariate and hybrid “Digital Twin” process models, Partner with the Digital organization to deliver end-to-end data pipelines, products, and models from successful proofs of concept. Routinely demonstrate scientific initiative and creativity in research or development activities. Highly autonomous and productive in performing laboratory research or method development, requiring only minimal direction from or interaction with supervisor. Formulate conclusions and design follow-on experiments based on multidisciplinary data. May initiate new areas of investigation that are scientifically meaningful, reliable, and can be incorporated directly into a research or development program. A primary author of publications, presentations, regulatory documents and/or primary inventor of patents. Demonstrates high proficiency across a wide range of relevant technologies. Understand and adhere to corporate standards regarding code of conduct, safety, appropriate handling of materials, controlled drug and radioactive compounds, GxP compliance, and animal care where applicable. Bachelor’s Degree or equivalent education and typically 5 years of experience, Master’s Degree or equivalent education and typically 3 years of experience Possess thorough theoretical and practical understanding of own scientific discipline. Prior experience in biotech or pharmaceuticals Preferred Qualifications: Masters in Data Engineering, Data Science or related Strong experience in programming, including Python, SQL, etc. Experience with standard cloud-based data lake infrastructure Experience using source code management tools (e.g. GitHub) Familiarity with data pipeline tools such as KNime, dbt, etc. Familiarity with model management and pipeline tools preferred (ML Flow, DataBricks, etc.) Familiarity or willingness to learn ServiceNow and support application owner and access review for data and modeling capabilities Experience with biotech data systems preferred: AVEVA PI, LIMS, ELN, MES, ERP, etc. Experience with laboratory automation and data Some experience with BI tools preferred (e.g. Spotfire, PowerBI, etc.) Experience in SIMCA, JMP, or hybrid modeling preferred Interest in learning, or experience with process, statistical, hybrid, mechanistic, and/or machine learning models. Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our short-term incentive programs. ​ Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law. ​ AbbVie
+
+---
+
+## 18. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Cognitive-Axon-Lab---Dietrich-College_2025219-1
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 04 (board gives the date only)
@@ -392,7 +593,7 @@ The Cognitive Axon Lab (PI: Timothy Verstynen) invites applications for a full-t
 
 ---
 
-## 16. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 19. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -407,7 +608,22 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 17. [MAYBE] Northwell Health | Research Assistant
+## 20. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
+- Link: https://staff-emory.icims.com/jobs/222366/financial-operations-%26-automation-analyst---emory-health-plan/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~42 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: builder | Has: excel, forecast, python, sql, healthcare, reporting, research | Lacks: actuar, azure, databricks  | Note: builder role: Python and SQL asked, 0-2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Discover Your Career at Emory University Emory University is a leading research university that fosters excellence and attracts world-class talent to innovate today and prepare leaders for the future. We welcome candidates who can contribute to the excellence of our academic community. Description About Emory Health Plan Emory Health Plan (EHP) administers Emory's self-funded employee health benefits, covering about 77,000 members across Emory University and Emory Healthcare, with roughly $1 billion in annual plan spend. EHP's Finance & Analytics team is newly established and is building the plan's financial operations, reporting, and analytics capabilities from the ground up. Position Summary The Financial Operations & Automation Analyst keeps the plan's money accurate and well controlled, and uses AI and automation to build those processes faster and with less manual effort. The role reconciles claims funding and vendor payments, supports month-end close, and builds the automated workflows and documentation behind that work. It also develops ROI analyses and business cases, and supports the plan's actuarial work. This is an early-career role with broad exposure and a defined path toward specialization in financial operations or actuarial analytics. KEY RESPONSIBILITIES: Financial operations and accounting Reconciles claims funding accounts, comparing bank activity to third-party administrator funding requests and claims data, and researches and resolves variances. Reconciles vendor invoices from third-party administrators, pharmacy benefit managers, and program vendors against contract terms, eligibility, and utilization. Supports month-end close in partnership with Emory University Finance, including accruals, journal entry support, and account analysis. Tracks pharmacy rebates and stop-loss reimbursements from expected to received. Documents internal controls and standard operating procedures, and supports internal and external audits. Process automation and AI enablement Designs, builds, and maintains automated reconciliation and reporting workflows using tools such as Python, SQL, Azure, Databricks, and Power Query. Uses AI tools to draft process documentation, accelerate analysis, and shorten the time from process design to a working process. Identifies and evaluates opportunities to apply AI to finance work, in line with Emory's data and AI governance policies and HIPAA requirements. Helps Finance & Analytics colleagues adopt new tools and workflows. Financial analysis and business cases Builds ROI models and business cases for vendor programs, value-based arrangements, and plan design changes. Supports budget, forecast, and long-range planning. Prepares analysis for leadership that states assumptions clearly and explains what drives the results. Actuarial support Prepares claims lag and incurred-but-not-reported (IBNR) data inputs and supports reserve reviews with the plan's actuarial consultants. Supports cost trend analysis and rate-setting inputs. Performs related responsibilities as required. MINIMUM QUALIFICATIONS: Bachelor's degree in accounting, business management, finance or a related field and two years of financial analysis or accounting experience, OR equivalent combination of experience, education, and training. PREFERRED QUALIFICATIONS: Master's degree in accounting, finance, analytics, or a related field (for example MAcc, MSF, MSBA,orMBA). Pursuing or interested in a professional credential (CPA, SOA, or similar). Experience with Python, SQL, or cloud data platforms such as Azure or Databricks. NOTE: Position tasks are generally required to be performed in-person at an Emory University location. Remote work from home day options may be granted at department discretion. Emory reserves the right to change remote work status with notice to employee. Additional Details Emory
+
+---
+
+## 21. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -422,7 +638,22 @@ Job Description Participates collaboratively in various research projects and pe
 
 ---
 
-## 18. [MAYBE] Twitch | Applied Scientist II, Community
+## 22. [MAYBE] UTHealth Houston | Research Assistant
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8648
+- Location: San Antonio, TX, United States US
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time (20 h/week stated)
+- Title scope: core | Has: excel, healthcare, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Under general supervision, provides routine technical assistance in performing assigned and delegated tasks in support of research projects. Responsibilities include assisting or conducting a variety of scientific experiments and research projects of limited complexity, collecting, evaluating and interpreting data for clinical and diagnostic research. Provides routine technical assistance in performing assigned and delegated tasks in support of research projects. Performs assigned clerical and technical duties in a research or clinical lab setting. Assists investigator or higher level technician with research studies, experiments and assays including collection of data, preparation of solutions and set-up and maintenance of equipment. Performs routine tests with direction from supervisor, manager or higher level technician. Assists in conducting a variety of scientific experiments and research projects of limited complexity, collecting, evaluating, and interpreting data. Carries out general laboratory maintenance. Performs all other duties as assigned. Attention to detail by achieving thoroughness and accuracy when accomplishing a task through concern for all the areas involved. Ability to organize and coordinate work within schedule constraints and handle emergent requirements in a timely manner. Ability to monitor important and complex projects concurrently within a research environment or laboratory schedule. Ability to effectively communicate orally and in writing, to include writing and preparing memorandums, letters, and other official correspondence. Knowledge of Microsoft Word, Excel, PowerPoint, and Lotus Notes/other e-mail software. Education: Bachelor's Degree in a basic science is required. Experience: None Required. The University of Texas at San Antonio (UT San Antonio) is a nationally recognized, top-tier public research university that unites the power of higher education, biomedical discovery and healthcare within one visionary institution. As the third-largest research university in Texas and a Carnegie R1-designated institution, UT San Antonio is a model of access and excellence — advancing knowledge, social mobility and public health across South Texas and beyond. UT San Antonio serves approximately 42,000 students in 320 academic programs spanning science, engineering, medicine, health, liberal arts, AI, cybersecurity, business, education and more. With 17,000 faculty and staff, UT San Antonio has been recognized by Forbes as one of America’s Best Employers for Company Culture . Benefits Overview UT Health San Antonio offers an excellent benefits package for its employees. Employees who work at least 20 hours a week, with an appointment of at least 4.5 months, are eligible for benefits. Medical - UT SELECT Medical insurance is offered free for employees and administered by Blue Cross and Blue Shield of Texas. Family members can be added to the plan through payroll deduction. Employees and their dependents can also receive discounted copays and coinsurance when using UT Health Physicians, a network of 800 premier physicians including more than 100 specialists. Employees receive $50,000 of group term life insurance and $50,000 of basic accidental death and dismemberment insurance for free, with options to purchase additional employee and dependent coverage for both at group rates. Dental - Three dental insurance plan options are available for employees and their families through Delta Dental Insurance Company, two PPOs and one dental HMO plan. Both PPO plans allow employees to choose any licensed dentist. Vision - Fully insured Vision Care benefits are offered by Superior Vision Services. Two vision plan options that offer either standard or enhanced vision benefits. Disability - Employees can enroll in the Disability Insurance which provides income if a non-work related illness or injury prevents you from working. FSAs - Employees can enroll in flexible spending accounts (FSAs) to set aside money from earnings before taxes for qualifying dependent day care expenses or out-of-pocket health care expenses. Retirement - Employees are eligible for either the Teacher Retirement System (TRS) or the Optional Retirement Plan (ORP). TRS is a defined benefit retirement plan which UT Health matches employee contributions. ORP is for eligible faculty staff employees. Voluntary retirement programs are also available to invest before- or after-tax dollars with the choice of five quality retirement plan providers. Time Off - A generous leave program offers multiple paid leave options: Front-loaded Paid Time Off: 128 to 208 hours (16 to 26 days) of Paid Time Off based on years of service, given at the start of each fiscal year. PTO may be prorated in year one based on date of hire. Extended Illness Bank: 8 hours (1 day) accrued per month which can be used for illness or injury after one day of Paid Time Off is taken. Paid Family Leave: Up to 240 hours (6 weeks) to care for a spouse, child, or parent after 6 months of consecutive employment. Holidays: 12 set paid holidays each year. Discounts - Employees enjoy a range of discounts on services, tickets, and gym membership.
+
+---
+
+## 23. [MAYBE] Twitch | Applied Scientist II, Community
 - Link: https://job-boards.greenhouse.io/twitch/jobs/8971851002
 - Location: San Francisco, CA
 - Posted: Dec 04 13:44 ET
@@ -437,7 +668,7 @@ About Us Twitch is the world’s biggest live streaming service, with global com
 
 ---
 
-## 19. [MAYBE] Mayo Clinic | Senior Data Science Analyst
+## 24. [MAYBE] Mayo Clinic | Senior Data Science Analyst
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395779
 - Location: Rochester, MN, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -452,7 +683,7 @@ Must live within 100 miles of any Mayo Clinic campus or willing to relocate. Dat
 
 ---
 
-## 20. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
+## 25. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
 - Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141535
 - Location: Bethesda, MD, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -467,7 +698,7 @@ JOB SUMMARY The Senior Analyst provides analytical support across the Risk Manag
 
 ---
 
-## 21. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
+## 26. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
 - Link: https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950
 - Location: 2 Locations ; South San Francisco ; New York City (United States of America)
 - Posted: Dec 04 (board gives the date only)
