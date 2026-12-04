@@ -21,15 +21,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 15 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
 | 16 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
 | 17 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
-| 18 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
-| 19 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 20 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 21 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 22 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 23 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
-| 24 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 25 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 26 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 18 | Logicbroker Inc. | AI Engineer | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 19 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
+| 20 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 21 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 22 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 23 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 24 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
+| 25 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 26 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 27 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
@@ -578,7 +579,22 @@ This is an exciting opportunity to work on a cross-functional team preparing dat
 
 ---
 
-## 18. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
+## 18. [MAYBE] Logicbroker Inc. | AI Engineer
+- Link: https://ats.rippling.com/logicbroker-inc/jobs/3d23113d-d689-407d-af4b-57907b4e2a61
+- Location: New York, NY United States
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~48 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, llm, python, sql, git, kubernetes, risk | Lacks: azure, databricks  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+AI Engineer AI Engineer About Logicbroker, Inc. Logicbroker is the Agentic Commerce Orchestration Engine helping enterprise retailers, brands, suppliers, and distributors connect and grow. Our Intelligent Commerce Network powers over $10B in GMV for global leaders like Samsung, Walgreens, and Home Depot by automating the entire process from discovery to doorstep and stock to dock. We make products discoverable, shoppable, fulfillable, and returnable so our clients can grow faster, delight customers, and run smarter operations. The Role Logicbroker is looking for an AI Engineer to build product with agents. You'll ship customer-facing features across our commerce domains (orders, catalog, inventory, fulfillment, connectors, intelligence) by directing coding agents rather than writing most of the code yourself. Logicbroker engineering is moving aggressively from writing code by hand to building agents that write it. We're early in that shift, and this role is a chance to help shape it. Your job is to give those agents what they need to succeed: clear specs, the right context, good tools, and tests and evals that prove the result works. You judge the work by its outputs and outcomes, such as behaviour under test, eval scores, production metrics, and customer results, rather than reading every line. This is not a vibe-coding role. We hire strong software engineers, because knowing how good software is designed, tested, secured, and operated is what lets you tell when an agent's work is right and when it isn't. Primary Duties and Responsibilities Deliver product features end to end using coding agents, from requirements through spec, implementation, testing, deployment, and maintenance. Write specs, acceptance criteria, and task breakdowns that agents can execute reliably, and refine them when the output misses. Build and maintain the tests, evals, and checks that define "done" for agent-built work, so quality is verified by outcomes rather than line-by-line review. Build the context and tooling agents rely on: repository guidance, prompts, tool and MCP integrations, and reusable workflows. Build AI and agentic capabilities into the product itself, such as LLM-backed features and agents that act on commerce workflows, with attention to cost, latency, and failure modes. Investigate failures in agent-built code and production incidents, find the root cause, and fix the spec, context, or test that let it through. Help shape how agent-driven development works at Logicbroker: try new approaches, share what works and what doesn't, and improve the team's shared agents, context, and standards. Build security in from the start, including AI-specific risks such as prompt injection, insecure generated code, and data exposure to third-party AI tools. Work closely with Product and your Engineering Manager to turn customer problems into shipped outcomes. Participate in on-call rotation and incident response. What We Need 2+ years of professional software development experience, with depth in at least one of C#/.NET, Python, or Go. Hands-on experience shipping production software with coding agents (for example Claude Code or similar) as your main way of working, not just autocomplete in an IDE. The judgment to tell when an agent's output is right, needs changing, or should be thrown away, and the habit of proving it with tests and evals. Solid fundamentals in software design, testing, and debugging. Experience with cloud platforms (AWS or Azure) and cloud-native applications. Understanding of REST APIs, webhooks, and data flows between systems. Proficiency in SQL and database design. Clear written communication. Specs are how you build now. Preferred Skills Experience building LLM-backed features or agents in production, including evals, retrieval, and tool use. Experience with MCP or other agent tool integrations. Experience with eCommerce, EDI, dropship, or marketplace platforms (Amazon, TikTok, Walmart). CI/CD and Kubernetes (EKS) experience. Experience with Databricks or other data platforms. Why Logicbroker: Mission-Driven Culture: Be part of a company transforming digital commerce through innovation and agility—your work directly shapes how global brands connect with customers. Collaborative, No-Ego Environment: We believe the best ideas win, not the loudest voices. You’ll work alongside teammates who challenge and support each other. Flexibility with High-Performance Energy: Whether remote or in-office, we foster autonomy and accountability—because we trust you to own your success. Leadership That Listens: Our executives are not just accessible—they’re invested in your growth, open to your ideas, and committed to building a company where people thrive. Celebrated Wins, Shared Learnings: From team offsites to Slack shoutouts, we celebrate progress and learn from setbacks together Apply now Engineering New York, NY Share on: Apply now Terms of service Privacy Cookies Powered by Rippling
+
+---
+
+## 19. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Cognitive-Axon-Lab---Dietrich-College_2025219-1
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 04 (board gives the date only)
@@ -593,7 +609,7 @@ The Cognitive Axon Lab (PI: Timothy Verstynen) invites applications for a full-t
 
 ---
 
-## 19. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 20. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -608,7 +624,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 20. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
+## 21. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
 - Link: https://staff-emory.icims.com/jobs/222366/financial-operations-%26-automation-analyst---emory-health-plan/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -623,7 +639,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 21. [MAYBE] Northwell Health | Research Assistant
+## 22. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -638,7 +654,7 @@ Job Description Participates collaboratively in various research projects and pe
 
 ---
 
-## 22. [MAYBE] UTHealth Houston | Research Assistant
+## 23. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8648
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -653,7 +669,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 23. [MAYBE] Twitch | Applied Scientist II, Community
+## 24. [MAYBE] Twitch | Applied Scientist II, Community
 - Link: https://job-boards.greenhouse.io/twitch/jobs/8971851002
 - Location: San Francisco, CA
 - Posted: Dec 04 13:44 ET
@@ -668,7 +684,7 @@ About Us Twitch is the world’s biggest live streaming service, with global com
 
 ---
 
-## 24. [MAYBE] Mayo Clinic | Senior Data Science Analyst
+## 25. [MAYBE] Mayo Clinic | Senior Data Science Analyst
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395779
 - Location: Rochester, MN, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -683,7 +699,7 @@ Must live within 100 miles of any Mayo Clinic campus or willing to relocate. Dat
 
 ---
 
-## 25. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
+## 26. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
 - Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141535
 - Location: Bethesda, MD, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -698,7 +714,7 @@ JOB SUMMARY The Senior Analyst provides analytical support across the Risk Manag
 
 ---
 
-## 26. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
+## 27. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
 - Link: https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950
 - Location: 2 Locations ; South San Francisco ; New York City (United States of America)
 - Posted: Dec 04 (board gives the date only)
