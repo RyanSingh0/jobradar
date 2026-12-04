@@ -4,14 +4,96 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 2 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 3 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 4 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 1 | PepsiCo | Category Management Analyst | 71 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 2 | Cotiviti | Business Operations Analyst CCV | 67 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 3 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 4 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 5 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 6 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 7 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 8 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 9 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 10 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 11 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] UTHealth Houston | Research Assistant
+## 1. [MAYBE] PepsiCo | Category Management Analyst
+- Link: https://uscareers-pepsico.icims.com/jobs/487284/category-management-analyst/job
+- Location: Rogers, AR, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 28 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, dashboard, data visualization, excel, power bi, statistic, credit, portfolio, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview The Commercial Insights Analyst will support the PepsiCo Foods business at Walmart by helping the team understand category performance, shopper behavior, competitive activity, and emerging business trends. This role will work with Commercial Insights leaders and cross-functional partners to turn multiple data sources into clear, accurate, and actionable business insights. The analyst will support recurring reporting, business performance reviews, customer initiatives, and special analytical projects across the PepsiCo Foods portfolio. The position is well suited for someone who enjoys working with data, solving business questions, and communicating findings in a straightforward and visually effective way. Responsibilities Support analysis of category, brand, item, shopper, and competitive performance across the PepsiCo Foods business at Walmart. Maintain and improve recurring performance reporting, scorecards, dashboards, and analytical tools used by the Commercial Insights and sales teams. Monitor weekly and periodic business results, identify meaningful changes or data issues, and help explain the factors influencing performance. Use point-of-sale, syndicated, shopper, panel, and customer data to answer business questions and identify potential opportunities. Support measurement of customer initiatives, including assortment changes, merchandising programs, innovation launches, seasonal activity, and other in-market tests. Assist with pre- and post-event analysis and test-versus-control measurement, working with analytics partners to understand methodology and accurately communicate results. Conduct competitive, marketplace, and emerging-trend analysis to help the team understand changes affecting Walmart and the broader food and snacking landscape. Translate analytical findings into clear charts, summaries, presentations, and retailer-relevant stories. Validate data, investigate reporting gaps, and work with internal data and technology partners to resolve issues. Respond to ad hoc analytical requests from Commercial Insights, sales, shopper insights, and other cross-functional partners. Help organize and maintain shared reporting files, source data, documentation, and analytical best practices. Build knowledge of PepsiCo’s portfolio, Walmart’s business, the consumer-packaged goods industry, and evolving category-management practices. Manage multiple assignments while maintaining strong attention to detail, accuracy, and deadlines. Compensation and Benefits: The expected compensation range for this position is between $73,400 - $122,850. Location confirmed job-related skills, experience, and education will be considered in setting actual starting salary. Your recruiter can share more about the specific salary range during the hiring process. Bonus based on performance and eligibility target payout is 5% of annual salary paid out annually. Paid time off subject to eligibility, including paid parental leave, vacation, sick, and bereavement. In addition to salary, PepsiCo offers a comprehensive benefits package to support our employees and their families, subject to elections and eligibility: Medical, Dental, Vision, Disability, Health, and Dependent Care Reimbursement Accounts, Employee Assistance Program (EAP), Insurance (Accident, Group Legal, Life), Defined Contribution Retirement Plan. Qualifications Bachelor’s degree in business, analytics, marketing, economics, finance, statistics, or a related field. Two or more years of relevant experience in analytics, insights, category management, sales, marketing, or the consumer-packaged goods industry preferred. Strong analytical and problem-solving skills, with the ability to work through large or complex data sets. Proficiency in Microsoft Excel and PowerPoint. Experience with Power BI, data visualization, or other business-intelligence tools is a plus. Experience with syndicated, point-of-sale, shopper, panel, or customer data is preferred. Ability to recognize data-quality issues and validate results before communicating findings. Clear written and verbal communication skills. Ability to convert analysis into concise, easy-to-understand business conclusions. Strong attention to detail and commitment to producing accurate work. Ability to manage multiple priorities and work effectively in a collaborative, cross-functional environment. Curiosity and willingness to learn new analytical tools, data sources, and business processes. This position is limited to persons with indefinite right to work in the United States. > Our Company will consider for employment qualified applicants with criminal histories in a manner consistent with the requirements of the Fair Credit Reporting Act, and all other applicable laws, including but not limited to, San Francisco Police Code Sections 4901-4919, commonly referred to as the San Francisco Fair Chance Ordinance; and Chapter XVII, Article 9 of the Los Angeles Municipal Code, commonly referred to as the Fair Chance Initiative for Hiring Ordinance. All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, or disability status. PepsiCo
+
+---
+
+## 2. [MAYBE] Cotiviti | Business Operations Analyst CCV
+- Link: https://careers-cotiviti.icims.com/jobs/26032/business-operations-analyst-ccv/job
+- Location: Remote, UNAVAILABLE, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~67 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 63 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, power bi, sql, statistic, tableau, quantitative, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview The Business Operations group works in small project teams to identify and address complex business challenges. The team operates like an internal consulting group to define and drive strategic, operational, and organizational improvements across the business. Successful candidates will be self-motivated, intellectually curious, fast learners, comfortable with ambiguity and working independently, and able to focus on details while thinking strategically. He or she will have the ability to solve business problems of moderate scope and deliver insights that enable timely and effective operational decision-making. Responsibilities Partner with key business personnel in answering complex questions with both quantitative and qualitative insights. Support special Business Operations projects to include planning, requirements gathering, development, management, analysis, training, and execution. Gather and analyze large amounts of information quickly and problem solve effectively. Creates, delivers, and maintains basic client/internal reporting. Conduct trend analysis and modeling that translates data into actionable insights and supports business development. Develop, track and report on key operational metrics and playbooks in partnership with key business leaders. Support quality improvement initiatives throughout the company. Track financial impact of insights produced over time. Complete all responsibilities as outlined in the annual performance review and/or goal setting . Complete all special projects and other duties as assigned. Must be able to perform duties with or without reasonable accommodation. This job description is intended to describe the general nature and level of work being performed and is not to be construed as an exhaustive list of responsibilities, duties and skills required. This job description does not constitute an employment agreement and is subject to change as the needs of Cotiviti and requirements of the job change. Qualifications Bachelor's degree with quantitative focus (Economics, Engineering, Computer Science, Mathematics, Statistics, or Accounting) or equivalent practical experience. 1-3 years experience in data analytics, business analytics, data science, management consulting, investment banking, business strategy, operational excellence/process improvement, and/or Finance. Strong analytical, quantitative, written, and interpersonal skills. Experience presenting and analyzing large quantities of data with strong spreadsheet and database query experience. Comfortable working in fast-paced environment with limited guidance. Advanced experience in Excel and PowerPoint. Prior experience with BI tools (e.g. Tableau, Power BI, Microstrategy, or DataMeer) (preferred). SQL and database management experience (preferred). Extremely well-organized and capable of handling multiple projects and ad-hoc requests simultaneously. Process improvement experience. Ability to optimize/automate workload. Mental Requirements: Communicating with others to exchange information. Problem-solving and thinking critically. Completing tasks independently. Interpreting data. Maintaining focus. Assessing the accuracy, neatness and thoroughness of the work assigned. Handling multiple tasks simultaneously. Physical Requirements and Working Conditions: Remaining in a stationary position, often standing or sitting for prolonged periods. Repeating motions that may include the wrists, hands, and/or fingers. Must be able to provide high-speed internet access / connectivity and office setup and maintenance. Must be able to provide a dedicated, secure work area. Base compensation ranges from $66,000 to $85,000 per year. Specific offers are determined by various factors, such as experience, education, skills, certifications, and other business needs. Cotiviti offers team members a competitive benefits package to address a wide range of personal and family needs, including medical, dental, vision, disability, and life insurance coverage, 401(k) savings plans, paid family leave, 9 paid holidays per year, and 17-27 days of Paid Time Off (PTO) per year, depending on specific level and length of service with Cotiviti. For information about our benefits package, please refer to our Careers page. Since this job will be based remotely, all interviews will be conducted virtually. Date of posting: 12/4/2026Applications are assessed on a rolling basis. We anticipate that the application window will close on 2/4/2027, but the application window may change depending on the volume of applications received or close immediately if a qualified candidate is selected. #LI-REMOTE #SENIOR
+
+---
+
+## 3. [MAYBE] EMCOR Group | Business Intelligence & Systems Analyst
+- Link: https://careers-emcorgroup.icims.com/jobs/58024/business-intelligence-%26-systems-analyst/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, excel, power bi, data quality, fraud, kpi, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Us We offer comprehensive HVAC, building automation system, facilities, and energy solutions. From design to delivery, our solutions are tailored to the specific needs of high-profile organizations in commercial buildings, data centers, industrial facilities, and other mission critical sites. Job Summary The Business Intelligence & Systems Analyst supports and enhances the company's business intelligence, CRM, ERP, and maintenance agreement platforms, with a strong focus on building Copilot Studio applications and automated workflows, as well as managing executive dashboards. This role serves as the primary point of coordination for system administration, user support, reporting, training, and continuous improvement initiatives. The position partners with Finance, Operations, IT, Executives, and other functional business leaders to design AI-enabled apps and workflows that streamline team processes, improve data quality, and deliver actionable business insights through reporting and analytics. This role serves as a key leader in business intelligence and reports to the Chief Financial Officer. The position is located in Smyrna, GA. Essential Duties and Responsibilities include but are not limited to the following: Copilot Studio App Development & Workflow Automation Design, build, deploy, and maintain Copilot Studio applications, agents, and related solutions that help team members find information, complete tasks, and make decisions faster. Create automated workflows using Copilot Studio and Power Automate to streamline approvals, notifications, data entry, and other recurring processes across Finance, Operations, and other teams. Connect Copilot apps and workflows to Dynamics 365 CRM, ERP, maintenance agreement, and financial systems to deliver accurate, real-time information to users. Partner with business users to gather requirements, identify automation opportunities, and translate needs into practical app and workflow solutions. Test, document, and manage releases and enhancements for Copilot solutions, and monitor usage and performance to drive continuous improvement. Promote responsible and secure use of Copilot technologies, including appropriate data access controls, governance practices, and compliance with company standards. Reporting, Analytics & Business Intelligence Develop and maintain reporting solutions, including Copilot-enabled reporting tools built through Copilot Studio. Build, manage, and continuously enhance executive dashboards in Power BI that give leadership timely visibility into financial, operational, sales, and service performance. Own executive dashboard refresh schedules, KPI definitions, data accuracy, and user access, and respond to leadership requests for new metrics and views. Integrate operational, financial, CRM, and ERP data into standardized reporting models. Automate recurring reports and improve visibility into business performance. Monitor data quality, reporting accuracy, user activity, and key performance metrics. Systems Administration & User Support Administer Dynamics 365 CRM, GPMA, and related business applications. Manage support requests, troubleshoot issues, coordinate escalations, and communicate resolutions. Maintain user access, system configurations, and platform documentation. Support implementation, onboarding, and adoption of new users. Training & Process Improvement Create and maintain training materials, user guides, videos, and job aids. Train team members on effective use of Copilot and the custom apps and workflows built for their teams. Deliver user training and promote adoption of business systems and reporting tools. Identify opportunities to improve workflows, reporting efficiency, data integrity, and user experience. Program Coordination & Governance Coordinate system enhancements, vendor requests, testing, and implementation activities. Support project tracking, stakeholder communications, and governance meetings. Partner with leadership to prioritize improvements and support strategic initiatives. Maintain documentation related to system changes, reporting standards, and operating procedures. Other Requirements Execute other related duties as needed or assigned to support evolving business priorities. Qualifications High school diploma or GED required. Bachelor's degree in Business, Finance, Accounting, Analytics, Information Systems, or a related field strongly preferred. A minimum of three years of experience business applications, business intelligence, analytics, CRM systems, or related functions. Five or more years strongly preferred. Experience working in HVAC, construction, field service, or mechanical contracting environments a plus but not required. Experience with Microsoft Dynamics 365, Copilot Studio, Power BI, Power Automate workflows, SharePoint, Excel, or similar platforms. Advanced proficiency in Microsoft Excel and Power BI, including data modeling, Power Query, and DAX, preferred. Hands-on experience building apps, agents, or automated workflows in Copilot Studio, Power Apps, or Power Automate strongly preferred. Experience creating and managing executive dashboards and automated reporting strongly preferred. Proficiency with COINS OA or similar ERP system preferred. Self‑driven professional with a strong sense of ownership and a disciplined work ethic. Strong analytical, troubleshooting, organizational, and project coordination skills. Able to manage multiple priorities and meet deadlines. Customer service mindset with a positive and proactive approach to problem-solving. Exceptional written and verbal communication skills, recognizing the importance of responsiveness. Ability to communicate effectively with technical and non-technical stakeholders. Strong cross‑functional coordination ability. Adaptable with the ability to effectively support change management efforts. Commitment to continuous improvement. Why Join Us? At EMCOR Services Aircond, you’ll be part of a team that values integrity, safety, empowerment, teamwork, and continuous improvement. We offer careers where good work is valued, respected, and rewarded and you will have the ability to make a meaningful impact in a growing organization. PHYSICAL DEMANDS: While performing the duties of this job, the employee frequently is required to sit and use hands to operate computer keyboard and telephone. The employee is occasionally required to stand, walk, and reach with hands and arms. The employee must occasionally lift and/or move up to 10 pounds. Specific vision abilities required by this job include close vision, and ability to adjust focus. WORK ENVIRONMENT: This position works in a typical office environment. The noise level in the work environment is usually moderate. We offer our employees a competitive salary and comprehensive benefits package and are always looking for individuals with the talent and skills required to contribute to our continued growth and success.
+
+---
+
+## 4. [MAYBE] Blackhawk Network Holdings | Financial Analyst I
+- Link: https://careers-blackhawknetwork.icims.com/jobs/27294/financial-analyst-i/job
+- Location: Coppell, TX, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, excel, forecast, power bi, kpi, reporting, risk | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Blackhawk Network Today, through BHN’s single global platform, businesses of all kinds can tap into the world’s largest network of branded payment solutions. BHN helps businesses grow revenue, increase loyalty, motivate and reward their teams, disburse funds and engage consumers. Branded payment solutions include the issuance and distribution of gift cards, egifts, corporate payouts and rewards, along with the technology to deliver these products in seamless, integrated ways. BHN’s network spans the globe with more than 400,000 consumer touchpoints. Learn more at BHN.com. Hybrid flexibility: At Blackhawk Network, you’ll enjoy the best of both worlds—focused remote work plus in-person collaboration at our Coppell, TX office. This rhythm gives you the tools, connection, and autonomy you need to make a real impact. Overview We are looking for a motivated and analytical individual to join our team as a Financial Analyst I. In this role, you’ll work closely with Finance, Accounting, and cross-functional business partners to monitor financial performance, support financial planning and expense management, and provide insights that inform strategic and operational decisions. The ideal candidate is detail-oriented, eager to learn, and committed to accuracy, teamwork, and continuous improvement. They thrive in a fast-paced environment and are excited to develop their finance skills while contributing to the success of the business. The position will report to the Sr. Finance Manager. Recent graduates and early-career professionals are encouraged to apply. Responsibilities Conduct financial analysis, forecasting, and variance reporting on a weekly, monthly, and quarterly basis to support business planning and decision-making. Support expense management by monitoring spending, analyzing variances, and identifying trends and opportunities to improve financial performance. Partner with budget owners and cross-functional business teams to understand spending trends, investigate variances, and support effective expense management. Build and maintain financial models to support forecasting and evaluate business performance. Partner with Finance and Accounting teams to gather data, prepare reports, and communicate financial insights to management. Monitor key financial metrics and KPIs to identify trends, risks, and opportunities. Support the annual budgeting process and ongoing forecast cycles to help the business achieve its financial targets. Utilize Oracle, Power BI, and other finance systems to analyze data and support financial reporting. Identify opportunities to improve financial reporting and planning processes, including the use of AI and automation to enhance efficiency and accuracy. Perform ad hoc financial and operational analyses to support business needs and strategic initiatives. Qualifications Bachelor’s degree in Finance, Accounting, Economics, or a related field. Relevant experience in financial analysis, finance internships, or related academic coursework and projects. Proficiency in Microsoft Excel and strong analytical and problem-solving skills. Strong attention to detail and a commitment to accuracy. Ability to work independently and collaboratively in a fast-paced environment. Strong written and verbal communication skills. A proactive, hands-on approach with a willingness to learn and continuously improve. Experience with Oracle, Power BI, or other financial reporting and analysis systems is a plus. We seek candidates who not only demonstrate curiosity and adaptability in emerging technologies but have also successfully implemented and utilized AI tools to enhance their work, improve processes, or deliver measurable results. Our teams embrace continuous learning and the thoughtful integration of AI to create meaningful impact – for our employees and the future of work. Employment is contingent upon the successful completion of a background check and drug screen. Benefits Salary Range for all U.S. Residents (excluding Alaska, California, North Dakota, South Dakota): $48,840.00 to $63,500.00 Salary Range for California Residents Only: $68,380.00 to $88,915.00 Pay is based on several factors including but not limited to education, work experience, certifications, etc. In addition to your salary, Blackhawk Network offers benefits including 401k with employer match, medical, dental, vision, 12 paid holidays throughout the year, sick pay accrual according to state law, parental leave, life insurance, disability insurance, accident and illness insurance, health and dependent care flexible spending accounts, wellness benefits, and flexible time off for all full-time employees.
+
+---
+
+## 5. [MAYBE] Intercontinental Exchange | Analyst, Market Data
+- Link: https://careers-ice.icims.com/jobs/13944/analyst%2c-market-data/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~62 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): 60 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: statistic, credit, data quality, derivatives, futures, fx, quantitative, trading, validation | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description The Analyst, Market Data within the US region is part of the front-line market data quality team, responsible for monitoring, validating and onboarding cross-asset derivatives and listed market pricing into ICE Data Services systems and downstream products. The role owns the US leg of the global 24/5 follow-the-sun coverage model, taking handover from EMEA and handing over to APAC. The analyst is accountable for the integrity of real-time and end-of-day data during Americas market hours. Responsibilities Data Quality Ownership Accountable for monitoring and validation of cross asset raw and derived market data across all in-house analytical and monitoring tools. Own alerts quality and throughput: staleness and obsolescence breaches, threshold breaches, data jumps, source connectivity failures, scheduler and importer failures, and validation-cache rejections. Govern manual interventions such as manual fixings and uploads, assistance or manual flow entry, price modifications and suspect clearing, with documented reason codes and a four-eyes check on material overrides. Own the accuracy of reference and configuration data in scope of T1: trading hours and cut-off windows, holiday calendars, staleness thresholds, and source mappings. Drive root cause analysis on recurring data defects and convert findings into permanent fixes, threshold changes or automation rather than repeated manual correction. Client Query and Incident Management Own the US queue of client and internal data queries end to end, including provider challenges and formal dispute resolution. Ensure accurate real-time and historical responses to data-related queries, with traceable evidence attached to every response. Declare, document and drive incidents to closure; produce post-incident reviews with concrete corrective actions and named owners. Manage communication with stakeholders during outages and degraded data conditions using approved templates. AI-Enabled Analytics and Automation Set and execute the automation roadmap for the team: identify the highest-toil manual tasks each quarter and deliver measurable reductions. Knowledge and Experience BA / BSc in Finance, Economics, Business, Statistics, Financial Engineering, Mathematics or a related quantitative discipline. 0-1 years in market data operations, trade or data support, or financial data quality. Exposure to incident or escalation processes in a production environment is preferred. Working knowledge of cross-asset instruments (interest rate swaps and options, OIS and SOFR-based curves, FX spot, forwards, swaps and options, listed equities and options, commodity futures, bonds and credit derivatives) is preferred. Understanding of the US market structure the team supports (NYSE, Nasdaq and regional venues, OPRA and listed options, CME and ICE futures, US Treasury and SOFR benchmarks, and composite construction) is preferred. Familiarity with end-of-day processing, settlement and official closing prices, the impact of corporate actions on pricing, and security identifiers (ISIN, SEDOL, CUSIP, RIC, MIC) is preferred. Calm and decisive under production pressure; makes a defensible call with incomplete information and documents the reasoning. Clear written communication: can explain a data defect to a trader, a developer and an auditor in the language each one needs. Organized and detail oriented, with the discipline to keep documentation and evidence current. Collaborative across regions and time zones; treats the handover partner as a peer, not a queue. #LI-MK2 ---------- Intercontinental Exchange, Inc.
+
+---
+
+## 6. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8652
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -26,7 +108,33 @@ This position is primarily responsible for supporting research activities relate
 
 ---
 
-## 2. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 7. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
+- Link: https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f
+- Location: Ann Arbor, MI Ann Arbor, MI US
+- Posted: Dec 04 10:40 ET
+- Scanner fit: ~57 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, data visualization, etl, excel, python, sql, git, pipeline, portfolio, validation | Lacks: azure, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society.
+ 
+Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to execute, and together, we’re working toward one bold goal: a world with zero accidents and enhanced well-being for all.
+ The Developer Efficiency Platform team is part of the Development Ecosystem organization within the Automated Driving Group. We operate at the intersection of web development, cloud infrastructure, simulation, and data analytics, building the platforms and workflows that support the autonomy software development lifecycle and our Active Learning Loop. Our team develops modern web applications, reusable front-end and back-end services, and scalable cloud frameworks that enable efficient development, release engineering, lifecycle tracking, and data-driven decision-making. Key focus areas include large-scale virtual validation, data visualization, development velocity, and workflow automation. A central part of our work is building large-scale data pipelines that transform, and analyze real-world and simulated driving data. We create tools that surface critical performance metrics, automate validation at scale, and help engineering and program teams make strategic decisions across the AD lifecycle. We’re seeking an experienced Full-Stack Software Engineer with a strong foundation in modern web technologies, cloud infrastructure, and data pipelines. In this role, you will lead the design, development, and deployment of a web platform for building developer-facing applications focused on large-scale data processing, visualization, and analytics. You will establish engineering best practices, collaborate closely with cross-functional teams, and mentor other developers. Your work will be central to delivering reliable, scalable, mission-critical web tools that support Automated Driving and ADAS development. Fullstack web application development Develop a fullstack web framework for building data analytics web applications with React-based frontends and Python-based backends. Build scalable and reusable UI components and responsive interfaces for visualizing high-volume driving data. Design and implement backend libraries and a service integration SDK to simplify access to cloud-based microservices and data pipelines. Teamwork Collaborate with autonomy, simulation, validation, release, and data engineering teams to define requirements, validate designs, and deliver robust end-to-end solutions. Support developers using the framework, helping them build new analytics applications quickly and effectively. Offer guidance and mentorship to junior developers and interns on the team. Testing & Quality Assurance Drive performance, reliability, and usability improvements through testing, observability, and iterative development. Promote best practices, conduct code reviews, and ensure consistency and quality across the codebase. Bachelor's or Master's degree in Computer Science, Engineering, or a related field. 5+ years of professional fullstack web development experience in React-based frontends, Python backends, and data pipelines. Technical Expertise Experience with Python in a web and data context Experience with the React ecosystem and its core principles, including hooks, context, the component lifecycle, popular React workflows (e.g., Redux, Recoil), and routing (e.g., React Router). Experience with SQL and data schema design. At least 1 year experience with cloud computing (AWS, Microsoft Azure, or Google Cloud) Soft Skills Exceptional problem-solving and debugging capabilities. Strong written and verbal communication skills. Preferred Qualifications Experience with data ingestion and ETL pipelines. Experience with NoSQL database systems such as DynamoDB. Experience with Infrastructure-as-code (e.g., Terraform, Cloudformation, etc.) Experience with API design. Interested candidates are encouraged to submit their application with a current resume and a portfolio/link to recent projects. WHAT WE OFFER
+We are committed to creating a modern work environment that supports our employees and their loved ones. We offer many options of the best programs to allow you to do your most meaningful work and to help you shape the future of mobility.
+・Excellent health, wellness, dental and vision coverage
+・A rewarding 401k program
+・Flexible vacation policy
+・Family planning and care benefits
+ 
+Our Commitment
+・
+
+---
+
+## 8. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -41,7 +149,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 3. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 9. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -56,7 +164,98 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 4. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 10. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+- Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
+- Location: London United Kingdom Yerevan Austin
+- Posted: Dec 04 10:46 ET
+- Scanner fit: ~52 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: machine learning, python, statistic, deep learning, futures, git, publication, quantitative, research, trading | Lacks: c++, java  | Note: internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We ask you to choose one of the following streams for your trading idea and research.
+
+
+Futures Team 
+Location: London, Yerevan
+
+What you will do:
+
+ - Market microstructure and order book dynamics
+
+ - High-frequency and intraday trading
+
+ - Execution, transaction costs and market impact
+
+ - Statistical modeling of market behavior
+
+Requirements:
+
+ - Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, or Information Technologies or a related quantitative discipline.
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Ability to write production-level code in python, java & c++ is viewed as an advantage
+
+
+
+Crypto Team 
+Location: Yerevan
+
+What you will do:
+
+ - Research across digital asset markets
+
+ - Signal research & optimization
+
+ - Infrastructure research
+
+ - Statistical modeling of market behavior
+
+Requirements:
+
+ - Undergrad in Mathematics, Computer Science, or other technical discipline
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Competitive programming experience, and national / international olympiads in Math and Informatics (IMO, IOI, ICPC etc)
+
+ - Proficiency with C++ or Java will be viewed as an advantage
+
+
+
+Equities (ML & AI)
+Location: London, Austin
+
+What you will do:
+
+ - Machine learning for financial prediction and signal generation
+
+ - Deep learning and representation learning
+
+ - Large language models and AI applications in quantitative research
+
+ - Applying ML to alternative and unstructured data
+
+Requirements:
+
+ - Masters or PhD Degree in PhD in Mathematics, Statistics, Physics, Computer Science, Information or AI Technologies, or a related discipline.
+
+ - Strong knowledge of statistics, linear algebra, algorithms, and optimization
+
+ - Strong research or academic performance; publications, graduate courseworks, or research fellow, teaching associate experience.
+
+ - Interest in ML & AI technologies use in Quantitative Disciplines.
+   
+   
+
+Please, note: Moving forward the application form will ask "Which stream are you applying for ?", make sure to click on one of the options.
+
+---
+
+## 11. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
