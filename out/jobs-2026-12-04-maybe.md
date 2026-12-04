@@ -4,37 +4,53 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety) | 73 | none found (check myvisajobs) | Dec 04 13:54 ET |
-| 2 | PepsiCo | Category Management Analyst | 71 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 3 | Cotiviti | Business Operations Analyst CCV | 67 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 4 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 5 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 6 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 7 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 8 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 9 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
-| 10 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 11 | Institute of Foundation Models | Research Scientist, World Model (Training) | 57 | none found (check myvisajobs) | Dec 04 14:47 ET |
-| 12 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 13 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 14 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
-| 15 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 16 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
-| 17 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
-| 18 | Logicbroker Inc. | AI Engineer | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 19 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
-| 20 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 21 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 22 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 23 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 24 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
-| 25 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 26 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 27 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 1 | Arlo Technologies | Social Media Analyst (Contract)  | 74 | 1 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 2 | Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety) | 73 | none found (check myvisajobs) | Dec 04 13:54 ET |
+| 3 | PepsiCo | Category Management Analyst | 71 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 4 | Cotiviti | Business Operations Analyst CCV | 67 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 5 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 6 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 7 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 8 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 9 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 10 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
+| 11 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 12 | Institute of Foundation Models | Research Scientist, World Model (Training) | 57 | none found (check myvisajobs) | Dec 04 14:47 ET |
+| 13 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 14 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 15 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 16 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 17 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
+| 18 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
+| 19 | Logicbroker Inc. | AI Engineer | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 20 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
+| 21 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 22 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 23 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 24 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 25 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
+| 26 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 27 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 28 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety)
+## 1. [MAYBE] Arlo Technologies | Social Media Analyst (Contract) 
+- Link: https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Carlsbad-CA/Social-Media-Analyst--Contract--_JR100428
+- Location: 2 Locations ; Carlsbad, CA ; US - Remote (United States of America)
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~74 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: temporary/contract
+- Title scope: broad | Has: aws, dashboard, data visualization, excel, forecast, nlp, power bi, tableau, reporting | Lacks: -  | Note: broad title temporary or contract: confirm W-2 (not corp-to-corp), no fees, the end client, and the end date against the OPT and STEM OPT dates
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Arlo: At Arlo, we're passionate about creating innovative and reliable solutions that help people protect what matters most to them. Our team is dedicated to delivering products that exceed our customers' expectations, while always pushing the boundaries of what's possible in the world of protection technology. We believe that everyone deserves to feel safe and secure, whether they're at home or away, and we're committed to providing our customers with the peace of mind they need to live their lives without worry. Arlo’s deep expertise in AI- and CV-powered analytics, cloud services, user experience, product design, and innovative wireless and RF connectivity enables the delivery of a seamless, smart security experience for Arlo users that is easy to set up and interact with every day. We are seeking a data-driven and strategic Social Media Analyst to join our Customer Care team. This role will be pivotal in mining and analyzing social media and review data across multiple platforms to uncover product/app/brand sentiment, help quantify the cost of these contacts, and model the impact of issue trends on sales and subscription retention. The ideal candidate will bring a blend of analytical rigor, business acumen, and storytelling ability to influence cross-functional investments that improve customer satisfaction and brand reputation. This role is a 1-year fixed term contract. Key Responsibilities Social Media and Review Mining & Sentiment Analysis Aggregate and analyze social media and review data from multiple sources Identify recurring themes, sentiment trends, and root causes of negative sentiment drivers Cost of Poor Experience Modeling Quantify the financial impact of negative social media comments and reviews, including lost sales, returns, and customer churn. Collaborate with Finance and Product teams to estimate cost of remediation and potential ROI of improvement initiatives . Strategic Forecasting Model the impact on POS performance and subscription renewal based on brand perception and app/retail review ratings Identify, document and present project ideas to improve customer experience on these channels Investment Planning Recommend targeted investments (e.g., product fixes, packaging changes, service enhancements) to drive positive comments/reviews. Partner with Product, Marketing, and Customer Care to prioritize initiatives based on impact and feasibility. Customer Engagement Support Serve as overflow support for the social media response team, responding directly to customers on social channels — building first-hand understanding of Arlo customers, their needs, and their sentiment. Incorporate feedback and performance learnings into future social media engagements, continuously refining tone, timing, and approach so that future engagements improve. Reporting & Communication Create and present a social media dashboard to communicate insights and recommendations to stakeholders and leadership. Build additional dashboards and executive-level presentations to communicate insights and recommendations. Track progress of initiatives and their effect on sentiment, review scores and customer satisfaction metrics – not just activity, but results. Qualifications Bachelor's degree in Marketing, Data Science, Economics, or related field 3+ years of experience in social media management, customer experience, and product insights. Proficiency in data visualization tools (e.g., Tableau, Power BI). Strong knowledge of enterprise social media platforms such as Sprout Social, Sprinklr, and Brandwatch. Strong understanding of eCommerce, retail, and customer feedback ecosystems. Strong project management skills: planning, prioritization, status reporting, and on-time delivery Strong writing skills and excellent communication skills, with the ability to build clear, compelling narratives and storytelling that influences cross-functional stakeholders. Experience working with vendors or third-party partners to drive performance outcomes Preferred Skills Experience with NLP techniques for sentiment and text analysis. Familiarity with review platforms and scraping tools. Background in financial modeling or ROI analysis . The pay range for this position reflects the minimum and maximum target for new hire salaries at commencement of employment and is expected to be between $ 75 ,000– $1 1 0,000/year. However, base pay offered may vary depending on multiple factors, including location, role, job-related knowledge, skills, relevant education, and experience. The total compensation package for this position may also include other elements, including bonus, equity, and a full range of benefits. Details of all benefits will be provided if an employee receives an offer of employment. We’re committed to inclusivity and selecting the strongest candidate—no matter their background. Even if you don’t meet every listed qualification, we encourage you to apply. We’re happy to support growth in areas essential to the role. Interested in learning more about our workplace? Visit and follow our LinkedIn , and Glassdoor pages to read employee insights and get updates of what it’s like to be part of Arlo. Arlo is proud to be an
+
+---
+
+## 2. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety)
 - Link: https://jobs.lever.co/ifm-us/aeccf81c-6995-40b4-8e8d-8a8589590dd7
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 04 13:54 ET
@@ -96,7 +112,7 @@ This position is eligible for visa sponsorship.
 
 ---
 
-## 2. [MAYBE] PepsiCo | Category Management Analyst
+## 3. [MAYBE] PepsiCo | Category Management Analyst
 - Link: https://uscareers-pepsico.icims.com/jobs/487284/category-management-analyst/job
 - Location: Rogers, AR, US
 - Posted: new since the previous sweep (board shows no date)
@@ -111,7 +127,7 @@ Overview The Commercial Insights Analyst will support the PepsiCo Foods business
 
 ---
 
-## 3. [MAYBE] Cotiviti | Business Operations Analyst CCV
+## 4. [MAYBE] Cotiviti | Business Operations Analyst CCV
 - Link: https://careers-cotiviti.icims.com/jobs/26032/business-operations-analyst-ccv/job
 - Location: Remote, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -126,7 +142,7 @@ Overview The Business Operations group works in small project teams to identify 
 
 ---
 
-## 4. [MAYBE] EMCOR Group | Business Intelligence & Systems Analyst
+## 5. [MAYBE] EMCOR Group | Business Intelligence & Systems Analyst
 - Link: https://careers-emcorgroup.icims.com/jobs/58024/business-intelligence-%26-systems-analyst/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -141,7 +157,7 @@ About Us We offer comprehensive HVAC, building automation system, facilities, an
 
 ---
 
-## 5. [MAYBE] Blackhawk Network Holdings | Financial Analyst I
+## 6. [MAYBE] Blackhawk Network Holdings | Financial Analyst I
 - Link: https://careers-blackhawknetwork.icims.com/jobs/27294/financial-analyst-i/job
 - Location: Coppell, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -156,7 +172,7 @@ About Blackhawk Network Today, through BHN’s single global platform, businesse
 
 ---
 
-## 6. [MAYBE] Intercontinental Exchange | Analyst, Market Data
+## 7. [MAYBE] Intercontinental Exchange | Analyst, Market Data
 - Link: https://careers-ice.icims.com/jobs/13944/analyst%2c-market-data/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -171,7 +187,7 @@ Job Description The Analyst, Market Data within the US region is part of the fro
 
 ---
 
-## 7. [MAYBE] UTHealth Houston | Research Assistant
+## 8. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8652
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -186,7 +202,7 @@ This position is primarily responsible for supporting research activities relate
 
 ---
 
-## 8. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
+## 9. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
 - Link: https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f
 - Location: Ann Arbor, MI Ann Arbor, MI US
 - Posted: Dec 04 10:40 ET
@@ -212,7 +228,7 @@ Our Commitment
 
 ---
 
-## 9. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
+## 10. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
 - Link: https://job-boards.greenhouse.io/scm/jobs/721895
 - Location: Radnor, PA
 - Posted: Dec 04 12:31 ET
@@ -227,7 +243,7 @@ We're seeking exceptionally motivated students with a strong interest in the fin
 
 ---
 
-## 10. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
+## 11. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
 - Link: https://jobs.lever.co/bellwetheram-2/4a11479b-0782-4aa3-8658-3c89e73f23f6
 - Location: El Segundo, CA El Segundo, CA US
 - Posted: Dec 04 10:40 ET
@@ -247,7 +263,7 @@ Bellwether is seeking a Portfolio Analytics Analyst to join our Portfolio Manage
 
 ---
 
-## 11. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Training)
+## 12. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Training)
 - Link: https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 04 14:47 ET
@@ -307,7 +323,7 @@ This position is eligible for visa sponsorship.
 
 ---
 
-## 12. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 13. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -322,7 +338,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 13. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 14. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -337,7 +353,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 14. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+## 15. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
 - Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
 - Location: London United Kingdom Yerevan Austin
 - Posted: Dec 04 10:46 ET
@@ -428,7 +444,7 @@ Please, note: Moving forward the application form will ask "Which stream are you
 
 ---
 
-## 15. [MAYBE] Worthington Enterprises | AI Engineer
+## 16. [MAYBE] Worthington Enterprises | AI Engineer
 - Link: https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43421
 - Location: Columbus, OH, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -443,7 +459,7 @@ At Worthington Enterprises, we are not just experimenting with AI—we are embed
 
 ---
 
-## 16. [MAYBE] DatologyAI | Research Scientist, Post-Training
+## 17. [MAYBE] DatologyAI | Research Scientist, Post-Training
 - Link: https://jobs.ashbyhq.com/DatologyAI/0f49ad94-74d1-45f4-bcf6-bb6fbef4d1e0
 - Location: San Mateo HQ United States remote
 - Posted: Dec 04 14:15 ET
@@ -564,7 +580,7 @@ BENEFITS
 
 ---
 
-## 17. [MAYBE] AbbVie | Data Scientist
+## 18. [MAYBE] AbbVie | Data Scientist
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017260226
 - Location: Worcester MA us
 - Posted: Dec 04 16:07 ET
@@ -579,7 +595,7 @@ This is an exciting opportunity to work on a cross-functional team preparing dat
 
 ---
 
-## 18. [MAYBE] Logicbroker Inc. | AI Engineer
+## 19. [MAYBE] Logicbroker Inc. | AI Engineer
 - Link: https://ats.rippling.com/logicbroker-inc/jobs/3d23113d-d689-407d-af4b-57907b4e2a61
 - Location: New York, NY United States
 - Posted: new since the previous sweep (board shows no date)
@@ -594,7 +610,7 @@ AI Engineer AI Engineer About Logicbroker, Inc. Logicbroker is the Agentic Comme
 
 ---
 
-## 19. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
+## 20. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Cognitive-Axon-Lab---Dietrich-College_2025219-1
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 04 (board gives the date only)
@@ -609,7 +625,7 @@ The Cognitive Axon Lab (PI: Timothy Verstynen) invites applications for a full-t
 
 ---
 
-## 20. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 21. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -624,7 +640,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 21. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
+## 22. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
 - Link: https://staff-emory.icims.com/jobs/222366/financial-operations-%26-automation-analyst---emory-health-plan/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -639,7 +655,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 22. [MAYBE] Northwell Health | Research Assistant
+## 23. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -654,7 +670,7 @@ Job Description Participates collaboratively in various research projects and pe
 
 ---
 
-## 23. [MAYBE] UTHealth Houston | Research Assistant
+## 24. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8648
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -669,7 +685,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 24. [MAYBE] Twitch | Applied Scientist II, Community
+## 25. [MAYBE] Twitch | Applied Scientist II, Community
 - Link: https://job-boards.greenhouse.io/twitch/jobs/8971851002
 - Location: San Francisco, CA
 - Posted: Dec 04 13:44 ET
@@ -684,7 +700,7 @@ About Us Twitch is the world’s biggest live streaming service, with global com
 
 ---
 
-## 25. [MAYBE] Mayo Clinic | Senior Data Science Analyst
+## 26. [MAYBE] Mayo Clinic | Senior Data Science Analyst
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395779
 - Location: Rochester, MN, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -699,7 +715,7 @@ Must live within 100 miles of any Mayo Clinic campus or willing to relocate. Dat
 
 ---
 
-## 26. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
+## 27. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
 - Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141535
 - Location: Bethesda, MD, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -714,7 +730,7 @@ JOB SUMMARY The Senior Analyst provides analytical support across the Risk Manag
 
 ---
 
-## 27. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
+## 28. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
 - Link: https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950
 - Location: 2 Locations ; South San Francisco ; New York City (United States of America)
 - Posted: Dec 04 (board gives the date only)
