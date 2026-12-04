@@ -29,10 +29,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 23 | JP Morgan Chase | Marketing Data Science Senior Associate | 73 | 1098 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 | 24 | Capital One | Senior Associate, Data Scientist - Credit Risk Models and Data | 72 | 458 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 | 25 | Poshmark | Senior Applied AI Scientist  | 71 | 9 in data/analytics/finance occupations | Dec 03 18:07 ET |
-| 26 | Torc Robotics | Machine Learning Engineer II | 57 | 2 in data/analytics/finance occupations | Dec 03 16:40 ET |
-| 27 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
-| 28 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
-| 29 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 26 | AbbVie | Associate Data Engineer II | 59 | 96 in data/analytics/finance occupations | Dec 03 20:39 ET |
+| 27 | Torc Robotics | Machine Learning Engineer II | 57 | 2 in data/analytics/finance occupations | Dec 03 16:40 ET |
+| 28 | The Trade Desk |  Senior Applied Scientist, Predictive Clearing  | 55 | 18 in data/analytics/finance occupations | Dec 03 10:53 ET |
+| 29 | Coinbase | Senior Data Scientist, Platform | 55 | 30 in data/analytics/finance occupations | Dec 03 16:01 ET |
+| 30 | CSC | Senior Reporting Analyst / Power BI Developer | 55 | 10 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
 
 ---
 
@@ -715,7 +716,22 @@ QUALIFICATIONS
 
 ---
 
-## 26. [MAYBE] Torc Robotics | Machine Learning Engineer II
+## 26. [MAYBE] AbbVie | Associate Data Engineer II
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017238816
+- Location: Mettawa IL us
+- Posted: Dec 03 20:39 ET
+- Scanner fit: ~59 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, etl, machine learning, python, r, sql, pipeline | Lacks: java  | Note: title says Senior/II: asks 0 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Associate Data Engineer II will build, maintain, and optimize data infrastructure - like databases and data pipelines - that address cross-functional critical business needs. This role is expected to improve existing methods and processes by using various languages to pull and manipulate data, develop and maintain ETL pipelines, implement quality control and monitoring processes to maintain accurate data flows, maintain comprehensive documentation of process designs, test results, and pipeline configurations, etc. This hire is expected to demonstrate proficiency in information technology engineering, including data warehousing. Responsibilities Independently design and develop data solutions to address business challenges. Demonstrate proficiency across a range of technologies related to programming languages, data integration, data warehousing, data visualization and data analysis. Responsible for building, maintaining, and optimizing data infrastructure. Ensure data is collected, processed, and stored efficiently and securely. Integrate different data sources and create the foundations on which analytics and data science can operate. Understand the broad objectives of projects as well as position's role in achieving objectives; modify approach when required. Escalates issues to ensure execution success and keeps stakeholders informed through effective verbal and written communication. Learn, understand and master new methods and technologies, and act as a resource or mentor for others. Produces and maintains required technical documentation associated with work products. Adhere to corporate standards regarding applicable Corporate and Divisional Policies, including code of conduct, safety, GxP compliance, data security, and the software development lifecycle. Required Qualifications Bachelor’s Degree - preferably in Computer Science or Data Science - plus 2 years of experience, Master’s degree with 0 years of experience. Programming skills in Java, Python, R, or SQL. Prior experience with data engineering. Preferred Qualifications Experience interacting with APIs to extract data. Hands-on experience using large language models and machine learning algorithms. Demonstrated experience applying AI/ML in clinical or pharmaceutical contexts. Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this roleat the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on manyfactors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our short-term incentive programs. Note: No amount of pay is considered to be wages or compensation until such amount isearned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits thatare allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole andabsolute discretion, consistent with applicable law. AbbVie
+
+---
+
+## 27. [MAYBE] Torc Robotics | Machine Learning Engineer II
 - Link: https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002
 - Location: Ann Arbor, MI
 - Posted: Dec 03 16:40 ET
@@ -730,7 +746,7 @@ JOB DESCRIPTION: Design and develop neural reconstruction and neural rendering s
 
 ---
 
-## 27. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
+## 28. [MAYBE] The Trade Desk |  Senior Applied Scientist, Predictive Clearing 
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007
 - Location: Bellevue
 - Posted: Dec 03 10:53 ET
@@ -745,7 +761,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 28. [MAYBE] Coinbase | Senior Data Scientist, Platform
+## 29. [MAYBE] Coinbase | Senior Data Scientist, Platform
 - Link: https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184
 - Location: Remote - USA
 - Posted: Dec 03 16:01 ET
@@ -760,7 +776,7 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 29. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
+## 30. [MAYBE] CSC | Senior Reporting Analyst / Power BI Developer
 - Link: https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16978
 - Location: Wilmington, DE, United States US
 - Posted: Dec 03 (board gives the date only)
