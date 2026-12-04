@@ -4,24 +4,93 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | PepsiCo | Category Management Analyst | 71 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 2 | Cotiviti | Business Operations Analyst CCV | 67 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 3 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 4 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 5 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 6 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 7 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 8 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
-| 9 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 10 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 11 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 12 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
-| 13 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 14 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 1 | Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety) | 73 | none found (check myvisajobs) | Dec 04 13:54 ET |
+| 2 | PepsiCo | Category Management Analyst | 71 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 3 | Cotiviti | Business Operations Analyst CCV | 67 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 4 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 5 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 6 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 7 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 8 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 9 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
+| 10 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 11 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 12 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 13 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 14 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 15 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
+| 16 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 17 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 18 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
+| 19 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 20 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 21 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] PepsiCo | Category Management Analyst
+## 1. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Evaluations & Safety)
+- Link: https://jobs.lever.co/ifm-us/aeccf81c-6995-40b4-8e8d-8a8589590dd7
+- Location: Sunnyvale, CA Sunnyvale, CA US
+- Posted: Dec 04 13:54 ET
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pytorch, regression, statistic, deep learning, pipeline, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | This position is eligible for visa sponsorship.
+
+### Job description
+
+About the Institute of Foundation Models
+We are a dedicated research lab for building, understanding, using, and risk-managing foundation models. Our mandate is to advance research, nurture the next generation of AI builders, and drive transformative contributions to a knowledge-driven economy.
+ 
+As part of our team, you’ll have the opportunity to work on the core of cutting-edge foundation model training, alongside world-class researchers, data scientists, and engineers, tackling the most fundamental and impactful challenges in AI development. You will participate in the development of groundbreaking AI solutions that have the potential to reshape entire industries. Strategic and innovative problem-solving skills will be instrumental in establishing MBZUAI as a global hub for high-performance computing in deep learning, driving impactful discoveries that inspire the next generation of AI pioneers.
+ 
+Position Summary
+We are looking for Research Scientists to join our World Model team to advance how we evaluate and ensure the safety of large-scale vision-language and multimodal foundation models. Our research focuses on measuring and understanding visual understanding, reasoning, and world modeling capabilities, along with the risks that come with them. You will contribute to benchmark design, safety assessments, and evaluation across pretraining, post-training, and reinforcement learning, with opportunities to explore a broad range of capabilities and applications.
+ 
+Key Responsibilities
+- Define the evaluation strategy for capabilities including physical and causal reasoning, video and temporal understanding, spatial and 3D/4D understanding, robotics and embodied tasks, and computer-use agents.
+- Select and audit external benchmarks for validity, reliability, and saturation, and ensure comparisons with external models are fair and reproducible.
+- Design new benchmarks where existing ones fall short, including interactive and simulator-based environments, long-horizon agentic tasks, action-conditioned world-model evaluations.
+- Analyze evaluation results across pretraining, supervised post-training, and reinforcement learning to identify regressions and capability shifts, and develop early-signal metrics that predict downstream performance.
+- Conduct safety assessments and red-teaming to measure harmful outputs and unsafe actions, including risks specific to embodied and computer-use agents, and contribute to release-readiness decisions.
+- Investigate model failures and turn them into repeatable evaluation signals, training data, and mitigations that feed back into model development.
+- Design human evaluation studies and model-based judges, and calibrate automated metrics against human judgment.
+- Communicate findings and tradeoffs clearly to research leadership and collaborate closely with pretraining, post-training, data, and robotics teams.
+ 
+Academic Qualifications
+- PhD in Machine Learning, Computer Science, Robotics, or a related field, or equivalent industry experience.
+ 
+Professional Experience
+Necessary
+- Hands-on experience designing and running evaluations for large LLMs or VLMs, with a strong understanding of benchmark validity and statistical rigor such as variance, confidence intervals, and prompt sensitivity.
+- Practical experience with distributed GPU training, PyTorch, and large-scale evaluation pipelines; ability to debug evaluation correctness, reproducibility, memory, and throughput issues.
+- Strong knowledge of multimodal modeling, particularly image/video understanding, vision-language alignment, spatial or temporal reasoning, and model evaluation.
+- Strong Python programming and research implementation skills, with experience designing controlled experiments, analyzing model failures, and iterating on training and data.
+- Ability to independently own technical projects, communicate tradeoffs clearly, and collaborate effectively with research, data, infrastructure, and engineering teams.
+ 
+Preferred
+- Experience designing human evaluation studies or LLM/VLM-as-judge methods.
+- Experience assessing world models for physical plausibility, 3D/4D consistency, video prediction fidelity, or action-conditioned rollouts.
+- Experience evaluating robotics or embodied AI models, including vision-language-action (VLA) policies, in simulation or on real robotic systems.
+- Experience with computer-use agents, software interaction traces, or connecting multimodal models to tools and interactive environments.
+- Background in AI safety, red-teaming, safety benchmarks, or agent safety. Prior safety experience is not required, and we welcome strong researchers motivated to work in this area.
+- Research contributions to top-tier conferences or journals (e.g., ICML, ICLR, NeurIPS, CVPR, ICCV, ACL, COLM), or substantial contributions to relevant open-source projects.
+  Compensation
+$150,000 – $450,000/year + discretionary performance bonus + benefits
+The posted salary range represents the company’s good faith estimate of the base compensation for this position upon hire. The actual base compensation offered may vary within this range depending on individual qualifications, including but not limited to relevant skills, experience, education, certifications, and specific business needs. In addition to base salary, total compensation includes an annual discretionary performance bonus and comprehensive benefits.
+Benefits Include
+Comprehensive medical, dental, and vision benefits
+Bonus
+401K Plan
+Generous paid time off, sick leave and holidays
+Paid Parental Leave
+Employee Assistance Program
+Life insurance and disability
+This position is eligible for visa sponsorship.
+
+---
+
+## 2. [MAYBE] PepsiCo | Category Management Analyst
 - Link: https://uscareers-pepsico.icims.com/jobs/487284/category-management-analyst/job
 - Location: Rogers, AR, US
 - Posted: new since the previous sweep (board shows no date)
@@ -36,7 +105,7 @@ Overview The Commercial Insights Analyst will support the PepsiCo Foods business
 
 ---
 
-## 2. [MAYBE] Cotiviti | Business Operations Analyst CCV
+## 3. [MAYBE] Cotiviti | Business Operations Analyst CCV
 - Link: https://careers-cotiviti.icims.com/jobs/26032/business-operations-analyst-ccv/job
 - Location: Remote, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -51,7 +120,7 @@ Overview The Business Operations group works in small project teams to identify 
 
 ---
 
-## 3. [MAYBE] EMCOR Group | Business Intelligence & Systems Analyst
+## 4. [MAYBE] EMCOR Group | Business Intelligence & Systems Analyst
 - Link: https://careers-emcorgroup.icims.com/jobs/58024/business-intelligence-%26-systems-analyst/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -66,7 +135,7 @@ About Us We offer comprehensive HVAC, building automation system, facilities, an
 
 ---
 
-## 4. [MAYBE] Blackhawk Network Holdings | Financial Analyst I
+## 5. [MAYBE] Blackhawk Network Holdings | Financial Analyst I
 - Link: https://careers-blackhawknetwork.icims.com/jobs/27294/financial-analyst-i/job
 - Location: Coppell, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -81,7 +150,7 @@ About Blackhawk Network Today, through BHN’s single global platform, businesse
 
 ---
 
-## 5. [MAYBE] Intercontinental Exchange | Analyst, Market Data
+## 6. [MAYBE] Intercontinental Exchange | Analyst, Market Data
 - Link: https://careers-ice.icims.com/jobs/13944/analyst%2c-market-data/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -96,7 +165,7 @@ Job Description The Analyst, Market Data within the US region is part of the fro
 
 ---
 
-## 6. [MAYBE] UTHealth Houston | Research Assistant
+## 7. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8652
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -111,7 +180,7 @@ This position is primarily responsible for supporting research activities relate
 
 ---
 
-## 7. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
+## 8. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
 - Link: https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f
 - Location: Ann Arbor, MI Ann Arbor, MI US
 - Posted: Dec 04 10:40 ET
@@ -137,7 +206,7 @@ Our Commitment
 
 ---
 
-## 8. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
+## 9. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
 - Link: https://job-boards.greenhouse.io/scm/jobs/721895
 - Location: Radnor, PA
 - Posted: Dec 04 12:31 ET
@@ -152,7 +221,7 @@ We're seeking exceptionally motivated students with a strong interest in the fin
 
 ---
 
-## 9. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
+## 10. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
 - Link: https://jobs.lever.co/bellwetheram-2/4a11479b-0782-4aa3-8658-3c89e73f23f6
 - Location: El Segundo, CA El Segundo, CA US
 - Posted: Dec 04 10:40 ET
@@ -172,7 +241,7 @@ Bellwether is seeking a Portfolio Analytics Analyst to join our Portfolio Manage
 
 ---
 
-## 10. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 11. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -187,7 +256,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 11. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 12. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -202,7 +271,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 12. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+## 13. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
 - Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
 - Location: London United Kingdom Yerevan Austin
 - Posted: Dec 04 10:46 ET
@@ -293,7 +362,37 @@ Please, note: Moving forward the application form will ask "Which stream are you
 
 ---
 
-## 13. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 14. [MAYBE] Worthington Enterprises | AI Engineer
+- Link: https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43421
+- Location: Columbus, OH, United States US
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, python, sql, docker, git, pipeline | Lacks: snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | work sponsorship.
+
+### Job description
+
+At Worthington Enterprises, we are not just experimenting with AI—we are embedding it into how we operate, make decisions, and create value for our customers. We are looking for a hands-on, forward-thinking AI Engineer to transform governed enterprise data into impactful business solutions. You will build and deploy AI-powered applications, agents, predictive models, and intelligent workflows that help people work more efficiently, make better decisions, and improve operational performance. This is an opportunity to shape reusable enterprise AI patterns, tackle meaningful manufacturing and business challenges, and see your solutions progress from idea to measurable impact. This hybrid role is based in Columbus, Ohio, and requires at 2 to 3 days per week on-site . Occasional travel—approximately 10%—to corporate and manufacturing locations may be required. This position is not eligible for relocation assistance or U.S. work sponsorship. What You'll Do Design, build, deploy, and improve AI applications including enterprise agents, retrieval-augmented generation (RAG), natural-language analytics, predictive models, and workflow automations. Build Snowflake-native AI and ML solutions using capabilities such as Cortex Agents, Cortex Search, semantic views and structured-data tools, Cortex AI functions, Snowpark, Model Registry, and Feature Store where appropriate. Engineer retrieval and context pipelines for structured and unstructured data, including ingestion, chunking, metadata, hybrid search, citations, permissions, and freshness. Create reliable agentic workflows in n8n or comparable orchestration platforms, incorporating tool calling, human approval, retries, idempotency, secrets management, auditability, and exception handling. Develop secure integrations with Microsoft 365, SharePoint, Teams, enterprise APIs, databases, file sources, and Model Context Protocol (MCP) tools. Establish evaluation and monitoring practices for answer quality, task completion, drift, safety, latency, cost, adoption, and business value. Apply software engineering practices including modular design, automated testing, code review, Git-based delivery, CI/CD, documentation, and production support. Partner with business teams to frame opportunities, prototype quickly, translate ambiguity into a delivery plan, and guide adoption of solutions that are useful and trusted. Contribute reusable patterns, standards, and guardrails that help other teams and AI Champions build responsibly. Continuously evaluate new models and capabilities, separating durable value from short-lived hype. What We're Looking For Bachelor’s degree in computer science, data science, engineering, information systems, or a related field—or equivalent practical experience. Typically 3–5 years of relevant experience in AI/ML engineering, software engineering, data engineering, or data science, including evidence of delivering at least one AI-enabled solution beyond a one-off prototype. Strong Python and SQL skills, plus experience with APIs, source control, testing, and maintainable application or pipeline development. Hands-on experience with one or more of the following: LLM applications, RAG, tool-using agents, natural-language analytics, ML pipelines, or intelligent automation. Understanding of data modeling, identity and access control, privacy, secure development, and responsible AI principles. Ability to evaluate AI system quality systematically and diagnose failure modes rather than relying on anecdotal testing. Strong collaboration and communication skills, including the ability to explain tradeoffs to both technical and business partners. Preferred Qualifications Snowflake AI/ML experience, especially Cortex Agents, Cortex Search, semantic views, Snowpark, Model Registry, Feature Store, or related capabilities. n8n or comparable workflow/agent orchestration experience such as Workato, LangGraph, Semantic Kernel, or similar tools. MCP, function/tool calling, structured outputs, event-driven integrations, containers, serverless services, or cloud application delivery. LLMOps/MLOps practices, evaluation frameworks, observability, model/prompt versioning, Docker, CI/CD, or MLflow. Enterprise knowledge and productivity integrations involving Microsoft 365, SharePoint, Teams, or governed data catalogs such as Alation. Experience applying AI in manufacturing, supply chain, finance, operations, or another industrial domain. Team and Collaboration Context You will join the Corporate IT – Data, Analytics & AI team and partner with data engineering, analytics, architecture, security, infrastructure, and business functions. We value curiosity, sound judgment, disciplined experimentation, and people who enjoy turning difficult business problems into simple, reliable experiences. Why Worthington? Worthington is applying modern AI inside a real operating business, where better data, smarter automation, and trusted decision support can improve how work gets done every day. This role offers the opportunity to build enterprise AI products that move beyond demos and become part of the way employees ask questions, automate tasks, and make decisions. Benefits Health, dental, and vision insurance starting on the first day, including employer HSA contribution. On-site medical center, pharmacy, barbershop, and fitness center. 401(k) match plus employer contribution. Employee Assistance Program. Flexible work schedule. Quarterly profit sharing, with no cap.   Worthington Enterprises is proud to foster an inclusive workplace where employees are empowered to innovate, grow, and contribute their unique strengths. Your talents may be a fit for this role or other opportunities across our organization—apply today to explore your potential. We are committed to providing
+
+---
+
+## 15. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
+- Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Cognitive-Axon-Lab---Dietrich-College_2025219-1
+- Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Cognitive Axon Lab (PI: Timothy Verstynen) invites applications for a full-time Research Assistant. Initial appointment will be for 1-year, with additional years contingent upon performance and availability of funding. Position can start as soon as November 1, 2026. The Cognitive Axon Lab is housed in the Department of Psychology at Carnegie Mellon University in Pittsburgh, PA. Collectively our research is on the interface between neuroscience, cognitive science, and artificial intelligence, studying how observers use sensory information that is incorporated into the decision making process during foraging. This is a full-time, paid position with benefits. Core responsibilities include: Assisting with behavioral and human brain imaging experiments on foraging behaviors in virtual environments Work closely with be responsible for providing various forms of research-related support, including recruiting participants, behavioral, fMRI, data collection, payment of human subjects, and data maintenance. Other duties as assigned Adaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work. You should demonstrate: Prior research experience in data collection and analysis (particularly of fMRI data) Strong written and oral communication skills Ability to manage multiple projects, and the ability to work effectively in both teams and independently Qualifications: Applicants should have a B.A. or B. S. degree in psychology, statistics, neuroscience, computer science, decision science, or other related fields 1-3 years of experience in research, research methodology, and/or data collection experience required A combination of education and relevant experience from which comparable knowledge is demonstrated may be considered. Requirements: Successful completion of a pre-employment background check Joining the CMU team opens the door to an array of exceptional benefits. Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous retirement savings program with employer contributions. Unlock your potential with tuition benefits , take well-deserved breaks with ample paid time off and observed holidays , and rest easy with life and accidental death and disability insurance. Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center access , and much more! For a comprehensive overview of the benefits available, explore our Benefits page . At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us is about more than just a job; it’s about finding the perfect fit for your professional growth and personal aspirations. Are you interested in an exciting opportunity with an exceptional organization?! Apply today! Location Pittsburgh, PA Job Function Researchers Position Type Staff – Fixed Term (Fixed Term) Full Time/Part time Full time Pay Basis Hourly More Information: Please visit “ Why Carnegie Mellon ” to learn more about becoming part of an institution inspiring innovations that change the world. Click here to view a listing of employee benefits Carnegie Mellon University
+
+---
+
+## 16. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -308,7 +407,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 14. [MAYBE] Northwell Health | Research Assistant
+## 17. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -320,4 +419,64 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 ### Job description
 
 Job Description Participates collaboratively in various research projects and performs investigative research in a particular area(s) of study. May be a coauthor on a publication or a presentation. The Research Assistant drives participant-facing operations for the Perinatal Nutrition Pathway (PNP) program, a two-phase produce prescription initiative designed to improve maternal and infant health outcomes, manages enrollment, informed consent, survey administration across five timepoints, and participant retention. Responsibilities include distributing monthly benefits, providing technical support, and coordinating 'warm handoffs' to Community Health Workers at 12 weeks postpartum and maintaining data integrity in REDcap. Job Responsibility •Performs research and/or development work under the guidance of an investigator, associate investigator or assistant investigator. •Follows and adheres to experimental protocols in a proficient and meticulous manner.•Provides guidance in research techniques to other lab personnel. •Performs a variety of tasks, including but not limited to, completing correspondence, database maintenance, maintaining records, charts, etc.•Responsible for the collection of data and may assist with analysis. •Participates in laboratory meetings and journal clubs as appropriate. •Learns new experimental procedures as necessary. •Performs related duties as required. All responsibilities noted here are considered essential functions of the job under the Americans with Disabilities Act. Duties not mentioned here, but considered related are not essential functions. Job Qualification Bachelor's Degree required, or equivalent combination of education and related experience. 0-1 years of relevant experience required. 1-3 years of experience in research coordination, patient-facing roles, or community health with underserved populations, highly preferred. Bilingual fluency (English/Spanish), highly preferred. REDCap experience, highly preferred. *Additional Salary Detail The salary range and/or hourly rate listed is a good faith determination of potential base compensation that may be offered to a successful applicant for this position at the time of this job advertisement and may be modified in the future.When determining a team member's base salary and/or rate, several factors may be considered as applicable (e.g., location, specialty, service line, years of relevant experience, education, credentials, negotiated contracts, budget and internal equity).
+
+---
+
+## 18. [MAYBE] Twitch | Applied Scientist II, Community
+- Link: https://job-boards.greenhouse.io/twitch/jobs/8971851002
+- Location: San Francisco, CA
+- Posted: Dec 04 13:44 ET
+- Scanner fit: ~75 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 21 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, llm, machine learning, python, pytorch, sql, statistic, tensorflow, pipeline, quantitative | Lacks: -  | Note: title says Senior/II: asks 1 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn &nbsp;and&nbsp; X ,&nbsp; and discover the projects we’re solving on our&nbsp; Blog . Be sure to explore our&nbsp; Interviewing Guide &nbsp;to learn how to ace our interview process. About the Team Twitch is all about community, and our Community Team is a core pillar of what makes Twitch, Twitch. Teams within Community are responsible for a myriad of product areas impacting the creator, viewer, and moderator journeys on our platform. As a member of our team, you’ll build solutions that improve the experience of millions of daily active users on our platform and create tools that keep both streamers and viewers engaged and connected on our platform.&nbsp; About the Role We are looking for an Applied Scientist to solve challenging and open-ended problems in the domain of recommendations, search, ranking, content understanding and information retrieval. As an Applied Scientist on Twitch's Community team, you will use ML to help viewers find streamers, content and communities they’ll love. You will collaborate with a team of passionate scientists and engineers to develop these models and put them into production, where they can help Twitch's creators and viewers succeed and build communities. You will report to the Applied Science Manager on the Community Discovery Team. This position is located in San Francisco, CA. You Will: Build machine learning products to enrich Twitch’s content understanding and help creators and viewers build and discover their communities&nbsp; Propose, design, and oversee execution for high-impact projects that work backwards from customer problems to develop the right solution for the job. Know when to use a classical ML model versus a state-of-the-art one Collaborate with cross-functional engineering and product teams to prototype and deploy your models into flexible data pipelines and ML-based services Bring innovation and help drive science culture on the team by staying up to date and experimenting with new techniques in LLM, computer vision, inference and model evaluation Participate in the scientific community at Twitch, Amazon, and the broader ML community where you are encouraged to publish your discoveries You Have: A degree in a quantitative field (Computer Science, Mathematics, Statistics, Physics, Engineering, or similar) with: 5+ years of hands-on industry experience with applied ML (Bachelor's), OR 3+ years of applied ML experience (Master's), OR 1+ year of applied ML experience (PhD) Experience with LLM model evaluations Experience owning projects that involve numerous scientists and engineers Experience working with both technical and non-technical partners and stakeholders Expertise with: Python and SQL, modern open source ML libraries (Pytorch, Tensorflow, etc.) Developing software in AWS or similar cloud-computing services Bonus Points PhD with a specialization in Machine Learning Experience with computer vision, LLM inference, content understanding Papers in top ML conferences or journals such as Neurips, Recsys, ICLR, ICML, IEEE journals, etc Familiarity with Twitch, its business, and its community Perks Medical, Dental, Vision &amp; Disability Insurance 401(k) Maternity &amp; Parental Leave Flexible PTO Amazon Employee Discount &nbsp; Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. &nbsp; Job ID: TWR9351 The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, CA, San Francisco $171,600 &mdash; $222,200 USD Twitch
+
+---
+
+## 19. [MAYBE] Mayo Clinic | Senior Data Science Analyst
+- Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395779
+- Location: Rochester, MN, United States US
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 26 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, probability, regression, statistic, deep learning, healthcare, quantitative, research | Lacks: -  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Must live within 100 miles of any Mayo Clinic campus or willing to relocate. Data Scientists at Mayo Clinic perform detailed analysis of large bodies of heterogeneous data in order to discover new patterns and insights having an impact upon patient health and augmenting human capabilities. Candidate has advanced expertise in AI, machine learning, deep learning, statistical data processing, regression techniques, neural networks, decision trees, clustering, pattern recognition, probability theory and data science methods and the mathematical theories underlying these tools used to analyze data. Has advanced knowledge of healthcare data types, topics, and scientific challenges and approaches. May work with knowledge architects, informaticians and clinicians at Mayo, and partner outside companies to develop and deploy applications to bring AI and analytic solutions to nontechnical users, often at the point of care. Applies and modifies existing scripts or software applications to support data management, data extraction, data analysis, and AI as required May develop predictive models on large-scale datasets to address various business problems through leveraging advanced statistical modeling, operations research, machine learning, or data mining techniques. May provide Consultative Services at an enterprise level to departments/divisions and/or support scientific projects under the supervision of a designated senior level data scientist. Other responsibilities: •Provides advanced data insights for complex business problems that can be approached with analytics techniques to collect, explore, and extract insights from structured and unstructured data. •Has advanced expertise in the methods used to analyze data and advanced knowledge of data types, topics, and scientific challenges and approaches. •Will work with other staff in developing data analysis tools and predictive models, using advanced data analysis techniques and artificial intelligence and machine learning. •Participates in discovery processes with stakeholders to identify the business requirements and the expected outcome. •Leads the interpretation of data analysis and writing reports.  A Bachelor’s degree in a relevant field such as engineering, mathematics, computer science, health science and at least 12 graduate level semester hours in domain-relevant sciences or seven years or more of data science and AI experience. The preferred candidate will possess a PhD or Master’s degree with one year experience in a relevant field such as engineering, mathematics, computer science, health science, or other analytical/quantitative field and a minimum of one year of professional or research experience in data. The successful candidate will need to have both technical and business background/experience along with strong leadership skills. Good written and oral communication skills are required. Expertise in the use of scientific computing and data management packages. Ability to prioritize, organize, and delegate various tasks on projects. Demonstrated initiative in administration, education (seminars, training), software development, and technical reports. Demonstrated success in project management and communication skills.Demonstrated ability to develop predictive and prescriptive models on large-scale datasets to address various business problems through leveraging advanced statistical modeling, machine learning, or data mining techniques. Demonstrated ability to provide consultative services to departments/divisions and committees from any Mayo entity requesting assistance is preferred. Demonstrated application of several problem-solving methodologies, planning techniques, continuous improvement methods, project management methods, and analytical tools and methodologies (e.g. machine learning, statistical packages, modeling, etc.) required. Incumbent must have ability to manage a varied workload of projects with multiple priorities and stay current on healthcare trends and enterprise changes. Strong interpersonal skills to include presentation, negotiation, persuasion, and written communications skills are required. Strong time management skills also are required. In addition, requires strong analytical skills, consulting skills, ability to identify and recommend solutions, advanced computer application skills and a commitment to customer service. Experience with data modeling and date exploration tools. Why Mayo Clinic Mayo Clinic is top-ranked in more specialties than any other care provider according to U.S. News & World Report. As we work together to put the needs of the patient first, we are also dedicated to our employees, investing in competitive compensation and comprehensive benefit plans – to take care of you and your family, now and in the future. And with continuing education and advancement opportunities at every turn, you can build a long, successful career with Mayo Clinic. Benefits Highlights Medical: Multiple plan options. Dental: Delta Dental or reimbursement account for flexible coverage. Vision: Affordable plan with national network. Pre-Tax Savings: HSA and FSAs for eligible expenses. Retirement: Competitive retirement package to secure your future.
+
+---
+
+## 20. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
+- Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141535
+- Location: Bethesda, MD, United States US
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 20 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, llm, power bi, statistic, reporting, research, risk | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB SUMMARY The Senior Analyst provides analytical support across the Risk Management organization t including Insurance, Claims, Business Resilience, and Program Services teams by identifying business requirements, and transforming large, complex data sets into meaningful information. This information is to be used to enable business decisions, strengthen risk mitigation efforts, and improve loss and resilience analysis across the organization. This role partners with internal stakeholders across Claims, Finance, Insurance, and Global Safety & Security to develop dashboards, reports, and analysis that identify loss trends, measure program performance and support data-driven action planning. The ideal candidate combines strong analytical capability, technical reporting skills, business curiosity, and the ability to communicate complex information clearly to both technical and non-technical audiences. CANDIDATE PROFILE EDUCATION & EXPERIENCE Required • 3+ years of professional experience in data analytics and business intelligence, with experience in developing dashboards, automated reports, and executive summaries for insurance, risk management, finance, claims, or a related analytical function. • Bachelor’s degree required in Business Administration, Finance, Accounting, Risk Management, Insurance, Data Analytics, Information Systems, Statistics, or a related field. • Experience with advanced Microsoft Office, Power BI, and database tools to extract, analyze, and report data from multiple sources including risk management, claims, and finance platforms. • Experience working with large data sets, reconciling data from multiple sources, identifying trends, and preparing actionable reports for business stakeholders. Preferred • Experience in hospitality. • Experience with configuring and maintaining risk management and/or operational resilience tools supporting insurance, risk management, resilience, finance, claims, and related functions (examples to include Fusion Risk Mgmt and Riskonnect tools.). • Hybrid to Marriott International Headquarters. • Microsoft Certified: Power BI Data Analyst Associate or other relevant data analytics, insurance, or risk management credentials. CORE WORK ACTIVITIES • Design, develop, and maintain data processes, models and recurring reports to support enterprise-wide risk monitoring insurance program analysis and management decision-making. • Develop and analyze key metric reports comparing results across properties, brands, regions, programs, and relevant benchmarks to help management evaluate performance, understand causation factors, monitor claim frequency and severity, identify litigation trends, and focus attention on opportunities for risk mitigation. • Build and maintain presentations that communicate analytical findings, business implications, and recommended actions to key stakeholders. • Support program management activities required to drive awareness and ongoing updates with Rhythm of the Business (ROB) requirements across the Risk Management disciplines. • Support business resilience activities to include operational resilience- scenario presentation development, analyzing resiliency gaps associated with technology and business requirements, and documentation of lessons learned to support after action reporting. • Partner with Insurance leaders to determine loss ratios by line of coverage, evaluate program performance and carrier profitability, calculate Total Cost of Risk (TCOR) to support informed decision-making, renewal strategy, and program evaluation. • Prepare claim escrow estimates and due diligence loss reporting by compiling, validating, and analyzing loss data to support transactions and ownership changes. • Extract, reconcile, validate, and summarize data from systems and other internal or external sources to include Riskonnect and Prepared Risk Management and Resilience tools. Support continuous improvement of risk management tools, reporting processes, and automation opportunities to improve efficiency, accuracy, and scalability. • Maintain hotel operating unit and exposure data as needed for openings, terminations, ownership changes, and program updates. • Interface with brokers or other insurance service providers regarding loss statistic reporting and trend analysis, utilizing their research and/or information tools as appropriate. • Perform special projects and other duties assigned to support the evolving needs of the Risk Management organization. At Marriott International, we are dedicated to being an
+
+---
+
+## 21. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
+- Link: https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950
+- Location: 2 Locations ; South San Francisco ; New York City (United States of America)
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 35 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, machine learning, python, ai agent, healthcare, research | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+A healthier future. It’s what drives us to innovate. To continuously advance science and ensure everyone has access to the healthcare they need today and for generations to come. Creating a world where we all have more time with the people we love. That’s what makes us Roche. Advances in AI, data and computational sciences are transforming drug discovery and development. Roche’s Research and Early Development organizations at Genentech (gRED) and Pharma (pRED) have demonstrated how these technologies accelerate R&D, leveraging data and novel computational models to drive impact. Seamless data sharing and access to models across gRED and pRED are essential to maximising these opportunities. The Computational Sciences Center of Excellence (CS CoE) is a strategic, unified group whose goal is to harness the transformative power of data and Artificial Intelligence (AI) to assist our scientists in both pRED and gRED to deliver more innovative and life-changing medicines for patients worldwide. The Opportunity Within AI for Drug Discovery, the Software Engineering team builds and operates software platforms that put advanced models and computational tools into the hands of scientists. Our focus is on developing technology and deploying reliable, intuitive solutions that are adopted by users and create measurable impact across drug discovery. We are seeking a very talented Machine Learning Engineer to help build our agentic platform for molecule design. The platform enables scientists to use AI agents, computational models, scientific tools, and internal data sources together in coordinated workflows that support the design and evaluation of therapeutic molecules. In this role, you will develop production-quality software, integrate scientific and machine learning capabilities, and improve the experience of scientists using the platform. You will collaborate with software engineers, machine learning researchers, computational scientists, product managers, and drug discovery teams across Roche and Genentech. In this role, you will: Develop and maintain backend services, APIs, and user-facing applications for an agentic drug design platform. Integrate machine learning models, scientific applications, databases, and internal services into reliable end-to-end workflows. Implement agentic capabilities, including tool execution, workflow orchestration, state management, evaluation, and observability. Build software that enables scientists to configure, run, inspect, and reproduce computational molecule design workflows. Deploy models and scientific tools into secure, scalable, cloud-based production environments. Write clean, maintainable, and well-tested code, and contribute to automated testing, documentation, code reviews, and CI/CD practices. Monitor deployed services, troubleshoot issues, and improve platform reliability, performance, and usability. Work closely with users to understand scientific needs, gather feedback, and translate requirements into practical software solutions. Contribute to technical design decisions and the ongoing evolution of the platform’s architecture. Develop familiarity with relevant drug discovery concepts and apply software engineering best practices in a scientific research environment. Who You Are: For the Machine Learning Engineer level, you have a bachelor’s or master’s degree in Computer Science, Software Engineering, or a related technical field, or equivalent practical experience, and 3+ years of professional software engineering experience; and for the Senior Machine Learning Engineer level, you have a bachelor’s or master’s degree in Computer Science, Software Engineering, or a related technical field, or equivalent practical experience, and 5+ years of professional software engineering experience You are proficient in Python and have strong software engineering fundamentals, including API design, automated testing, data modeling, and system design. You have experience independently delivering production software from technical design and implementation through deployment, monitoring, and ongoing support. You have built backend services, platform capabilities, developer tools, or user-facing applications in a cloud environment. You are comfortable working with relational databases, asynchronous workflows, containers, version control, and CI/CD practices. You can translate user and scientific needs into practical technical solutions and communicate effectively with engineers, researchers, product managers, and domain experts. You are interested in AI-enabled applications and in integrating models, scientific tools, and data into reliable workflows. You are motivated by delivering software to users and improving real scientific workflows. Preferred Qualifications: Experience with frontend development using a modern framework such as React. Familiarity with frameworks and standards for agentic applications, such as Model Context Protocol, workflow orchestration, retrieval systems, or evaluation frameworks. Experience developing software for scientific research, cheminformatics, computational chemistry, biology, or drug discovery. Onsite presence, on our South San Francisco or NYC campus, is expected for at least 3 days a week. Relocation benefits are NOT available for this job posting. The expected salary range for this position based on the primary location of California for the Machine Learning Engineer is $147,600 -274,000, and for the Senior Machine Learning Engineer is $168,100 - 312,300. For the primary location of New York, the Machine Learning Engineer is $141,100 - 262,100, and the Senior Machine Learning Engineer is $160,900 - 298,700. Actual pay will be determined based on experience, qualifications, geographic location, and other job-related factors permitted by law. A discretionary annual bonus may be available based on individual and Company performance. This position also qualifies for the benefits detailed at the link provided below. Benefits #ComputationCoE #ArtificialIntelligence #DrugDiscovery Genentech
 
