@@ -11,27 +11,29 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 5 | EMCOR Group | Business Intelligence & Systems Analyst | 67 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 6 | Blackhawk Network Holdings | Financial Analyst I | 65 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 | 7 | Intercontinental Exchange | Analyst, Market Data | 62 | 60 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 8 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 9 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 10 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
-| 11 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
-| 12 | Institute of Foundation Models | Research Scientist, World Model (Training) | 57 | none found (check myvisajobs) | Dec 04 14:47 ET |
-| 13 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 14 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
-| 15 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
-| 16 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 17 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
-| 18 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
-| 19 | Logicbroker Inc. | AI Engineer | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 20 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
-| 21 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
-| 22 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 23 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 24 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
-| 25 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
-| 26 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 27 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
-| 28 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 8 | Charta Health | Forward Deployed AI Engineer | 60 | none found (check myvisajobs) | Dec 04 18:27 ET |
+| 9 | UTHealth Houston | Research Assistant | 57 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 10 | Woven | Fullstack Software Engineer - Data Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 11 | Stevens Capital Management | Quantitative Research Analyst Internship | 57 | none found (check myvisajobs) | Dec 04 12:31 ET |
+| 12 | Bellwether | Financial Analyst, Portfolio Analytics | 57 | none found (check myvisajobs) | Dec 04 10:40 ET |
+| 13 | Institute of Foundation Models | Research Scientist, World Model (Training) | 57 | none found (check myvisajobs) | Dec 04 14:47 ET |
+| 14 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 15 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 04 06:35 ET |
+| 16 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | 52 | 3 in data/analytics/finance occupations | Dec 04 10:46 ET |
+| 17 | Worthington Enterprises | AI Engineer | 50 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 18 | DatologyAI | Research Scientist, Post-Training | 50 | 2 in data/analytics/finance occupations | Dec 04 14:15 ET |
+| 19 | AbbVie | Data Scientist | 50 | 96 in data/analytics/finance occupations | Dec 04 16:07 ET |
+| 20 | Logicbroker Inc. | AI Engineer | 48 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 21 | Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College | 45 | cap-exempt employer | Dec 04 (board gives the date only) |
+| 22 | FactSet | Associate Analytics Product Specialist | 44 | 2 in data/analytics/finance occupations | Dec 03 (board gives the date only) |
+| 23 | Emory University | Financial Operations & Automation Analyst - Emory Health Plan | 42 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 24 | Northwell Health | Research Assistant | 40 | 14 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 25 | UTHealth Houston | Research Assistant | 40 | none found (check myvisajobs) | Dec 04 (board gives the date only) |
+| 26 | Twitch | Applied Scientist II, Community | 75 | 21 in data/analytics/finance occupations | Dec 04 13:44 ET |
+| 27 | Mayo Clinic | Senior Data Science Analyst | 67 | 26 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 28 | Marriott International | Senior Analyst, Risk Management Data Analytics | 55 | 20 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 29 | Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery | 55 | 35 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
+| 30 | DaVita | Customer Experience Reporting and Analytics Senior Developer | 55 | 9 in data/analytics/finance occupations | Dec 04 (board gives the date only) |
 
 ---
 
@@ -187,7 +189,128 @@ Job Description The Analyst, Market Data within the US region is part of the fro
 
 ---
 
-## 8. [MAYBE] UTHealth Houston | Research Assistant
+## 8. [MAYBE] Charta Health | Forward Deployed AI Engineer
+- Link: https://jobs.ashbyhq.com/chartahealth/3088555d-de93-4236-add1-41005bf0933b
+- Location: San Francisco United States New York City
+- Posted: Dec 04 18:27 ET
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, llm, machine learning, python, healthcare | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT CHARTA HEALTH
+
+ 
+
+In an industry where the focus should rightly be on delivering quality care to patients, healthcare providers remain burdened by the complexities of non-clinical operations. Charta is changing that.
+
+ 
+
+We're building the operating system for modern healthcare organizations. Our AI platform streamlines critical workflows across revenue cycle, clinical operations, and administrative functions, helping providers and payers operate more efficiently and deliver better patient care. Backed by Bain Capital Ventures, Charta is on a mission to make every healthcare dollar accountable and every chart accurate, reimagining healthcare infrastructure from the ground up.
+
+
+ABOUT THE OPPORTUNITY
+
+ 
+
+As a Forward Deployed AI Engineer at Charta Health, you will be at the forefront of deploying and customizing AI-powered solutions for our clients. You will work directly with healthcare providers to understand their unique challenges and translate them into practical, data-driven solutions using AI and machine learning. This role requires a blend of technical expertise, problem-solving skills, and a strong customer-centric mindset. You will thrive in a dynamic environment, rapidly deploying and iterating on solutions to deliver immediate value.
+
+ 
+
+
+WHAT YOU’LL DO:
+
+ 
+
+ - Collaborate closely with healthcare clients to understand their workflows and identify opportunities to leverage AI and machine learning.
+
+ - Customize and deploy Charta Health's AI-driven platforms to address specific client needs.
+
+ - Rapidly prototype and iterate on solutions, adapting to client feedback and evolving requirements.
+
+ - Break down complex projects into actionable steps and deliver results in ambiguous environments.
+
+ - Explore and integrate a wide range of AI/ML technologies, adapting to the diverse needs of our clients.
+
+ - Provide technical expertise and support to clients, ensuring successful deployment and adoption of our solutions.
+
+ - Work closely with our internal engineering team to provide feedback and contribute to product development.
+
+ - Stay up-to-date with the latest advancements in AI/ML and their applications in healthcare.
+
+ 
+
+
+YOU'D BE A GREAT FIT IF YOU HAVE:
+
+ 
+
+ - Proficiency and practical coding skills, with a focus on delivering tangible results.
+
+ - Adaptability and the ability to quickly learn and master new technologies and concepts.
+
+ - A priority on delivering business value over solving purely theoretical challenges.
+
+ - A desire to explore a wide range of technologies and problems, rather than specializing in one area.
+
+ - The ability to thrive in ambiguous environments and rapidly produce results.
+
+ - The ability to excel at breaking down complex projects into actionable steps.
+
+ - Resilience and resourcefulness, allowing you to overcome obstacles and find creative solutions.
+
+ - Ambition and a desire for a high-growth opportunity.
+
+ - Strong emotional intelligence, excellent communication, and interpersonal skills.
+
+ - Excitement about working with external customers and building strong relationships.
+
+ - A genuine interest in the medical field and a passion for improving healthcare.
+
+ 
+
+
+NICE TO HAVE:
+
+ 
+
+ - Experience and/or demonstrated interest in healthcare
+
+ - Proficiency in Python.
+
+ - Experience with Large Language Models (LLMs) and prompt engineering.
+
+ - Experience with neural networks and machine learning
+
+ 
+
+
+WHAT WE OFFER:
+
+ 
+
+ - Competitive salary and comprehensive benefits package, including health, dental, and vision.
+
+ - Equity & growth opportunities in a fast-growing, innovative tech startup.
+
+ - Ongoing professional development and access to cutting-edge AI and healthcare tools.
+
+ - Lively, in-person work culture at our SF Headquarters or NYC office
+
+ - $149,000 - $160,000 USD depending on experience + Equity + Benefits
+
+ - Annual performance based bonus up to 30%
+
+ 
+
+
+OUR COMMITMENT TO DIVERSITY
+
+---
+
+## 9. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8652
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -202,7 +325,7 @@ This position is primarily responsible for supporting research activities relate
 
 ---
 
-## 9. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
+## 10. [MAYBE] Woven | Fullstack Software Engineer - Data Analytics
 - Link: https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f
 - Location: Ann Arbor, MI Ann Arbor, MI US
 - Posted: Dec 04 10:40 ET
@@ -228,7 +351,7 @@ Our Commitment
 
 ---
 
-## 10. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
+## 11. [MAYBE] Stevens Capital Management | Quantitative Research Analyst Internship
 - Link: https://job-boards.greenhouse.io/scm/jobs/721895
 - Location: Radnor, PA
 - Posted: Dec 04 12:31 ET
@@ -243,7 +366,7 @@ We're seeking exceptionally motivated students with a strong interest in the fin
 
 ---
 
-## 11. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
+## 12. [MAYBE] Bellwether | Financial Analyst, Portfolio Analytics
 - Link: https://jobs.lever.co/bellwetheram-2/4a11479b-0782-4aa3-8658-3c89e73f23f6
 - Location: El Segundo, CA El Segundo, CA US
 - Posted: Dec 04 10:40 ET
@@ -263,7 +386,7 @@ Bellwether is seeking a Portfolio Analytics Analyst to join our Portfolio Manage
 
 ---
 
-## 12. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Training)
+## 13. [MAYBE] Institute of Foundation Models | Research Scientist, World Model (Training)
 - Link: https://jobs.lever.co/ifm-us/e0e848cc-ec0b-40e4-83ed-4523dfa6e932
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 04 14:47 ET
@@ -323,7 +446,7 @@ This position is eligible for visa sponsorship.
 
 ---
 
-## 13. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 14. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241746
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -338,7 +461,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 14. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 15. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017241716
 - Location: Long Island City NY us
 - Posted: Dec 04 06:35 ET
@@ -353,7 +476,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 15. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
+## 16. [MAYBE] Teza Technologies | Teza 2027 "Quantitative Research" Internship
 - Link: https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8
 - Location: London United Kingdom Yerevan Austin
 - Posted: Dec 04 10:46 ET
@@ -444,7 +567,7 @@ Please, note: Moving forward the application form will ask "Which stream are you
 
 ---
 
-## 16. [MAYBE] Worthington Enterprises | AI Engineer
+## 17. [MAYBE] Worthington Enterprises | AI Engineer
 - Link: https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43421
 - Location: Columbus, OH, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -459,7 +582,7 @@ At Worthington Enterprises, we are not just experimenting with AI—we are embed
 
 ---
 
-## 17. [MAYBE] DatologyAI | Research Scientist, Post-Training
+## 18. [MAYBE] DatologyAI | Research Scientist, Post-Training
 - Link: https://jobs.ashbyhq.com/DatologyAI/0f49ad94-74d1-45f4-bcf6-bb6fbef4d1e0
 - Location: San Mateo HQ United States remote
 - Posted: Dec 04 14:15 ET
@@ -580,7 +703,7 @@ BENEFITS
 
 ---
 
-## 18. [MAYBE] AbbVie | Data Scientist
+## 19. [MAYBE] AbbVie | Data Scientist
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017260226
 - Location: Worcester MA us
 - Posted: Dec 04 16:07 ET
@@ -595,7 +718,7 @@ This is an exciting opportunity to work on a cross-functional team preparing dat
 
 ---
 
-## 19. [MAYBE] Logicbroker Inc. | AI Engineer
+## 20. [MAYBE] Logicbroker Inc. | AI Engineer
 - Link: https://ats.rippling.com/logicbroker-inc/jobs/3d23113d-d689-407d-af4b-57907b4e2a61
 - Location: New York, NY United States
 - Posted: new since the previous sweep (board shows no date)
@@ -610,7 +733,7 @@ AI Engineer AI Engineer About Logicbroker, Inc. Logicbroker is the Agentic Comme
 
 ---
 
-## 20. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
+## 21. [MAYBE] Carnegie Mellon University | Research Assistant - Cognitive Axon Lab - Dietrich College
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Cognitive-Axon-Lab---Dietrich-College_2025219-1
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 04 (board gives the date only)
@@ -625,7 +748,7 @@ The Cognitive Axon Lab (PI: Timothy Verstynen) invites applications for a full-t
 
 ---
 
-## 21. [MAYBE] FactSet | Associate Analytics Product Specialist
+## 22. [MAYBE] FactSet | Associate Analytics Product Specialist
 - Link: https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533
 - Location: 3 Locations ; United States, Boston, One Beacon Street ; Chicago, IL, USA ; New York, NY, USA (United States of America)
 - Posted: Dec 03 (board gives the date only)
@@ -640,7 +763,7 @@ FactSet creates flexible, open data and software solutions for over 200,000 inve
 
 ---
 
-## 22. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
+## 23. [MAYBE] Emory University | Financial Operations & Automation Analyst - Emory Health Plan
 - Link: https://staff-emory.icims.com/jobs/222366/financial-operations-%26-automation-analyst---emory-health-plan/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -655,7 +778,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 23. [MAYBE] Northwell Health | Research Assistant
+## 24. [MAYBE] Northwell Health | Research Assistant
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203622
 - Location: Great Neck, Nassau, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -670,7 +793,7 @@ Job Description Participates collaboratively in various research projects and pe
 
 ---
 
-## 24. [MAYBE] UTHealth Houston | Research Assistant
+## 25. [MAYBE] UTHealth Houston | Research Assistant
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8648
 - Location: San Antonio, TX, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -685,7 +808,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 25. [MAYBE] Twitch | Applied Scientist II, Community
+## 26. [MAYBE] Twitch | Applied Scientist II, Community
 - Link: https://job-boards.greenhouse.io/twitch/jobs/8971851002
 - Location: San Francisco, CA
 - Posted: Dec 04 13:44 ET
@@ -700,7 +823,7 @@ About Us Twitch is the world’s biggest live streaming service, with global com
 
 ---
 
-## 26. [MAYBE] Mayo Clinic | Senior Data Science Analyst
+## 27. [MAYBE] Mayo Clinic | Senior Data Science Analyst
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395779
 - Location: Rochester, MN, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -715,7 +838,7 @@ Must live within 100 miles of any Mayo Clinic campus or willing to relocate. Dat
 
 ---
 
-## 27. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
+## 28. [MAYBE] Marriott International | Senior Analyst, Risk Management Data Analytics
 - Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141535
 - Location: Bethesda, MD, United States US
 - Posted: Dec 04 (board gives the date only)
@@ -730,7 +853,7 @@ JOB SUMMARY The Senior Analyst provides analytical support across the Risk Manag
 
 ---
 
-## 28. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
+## 29. [MAYBE] Genentech | Machine Learning Engineer/Senior Machine Learning Engineer, Agentic Systems, AI for Drug Discovery
 - Link: https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Software-Development-Engineer-Senior-Software-Development-Engineer--Agentic-Systems--AI-for-Drug-Discovery_202607-118950
 - Location: 2 Locations ; South San Francisco ; New York City (United States of America)
 - Posted: Dec 04 (board gives the date only)
@@ -742,4 +865,19 @@ JOB SUMMARY The Senior Analyst provides analytical support across the Risk Manag
 ### Job description
 
 A healthier future. It’s what drives us to innovate. To continuously advance science and ensure everyone has access to the healthcare they need today and for generations to come. Creating a world where we all have more time with the people we love. That’s what makes us Roche. Advances in AI, data and computational sciences are transforming drug discovery and development. Roche’s Research and Early Development organizations at Genentech (gRED) and Pharma (pRED) have demonstrated how these technologies accelerate R&D, leveraging data and novel computational models to drive impact. Seamless data sharing and access to models across gRED and pRED are essential to maximising these opportunities. The Computational Sciences Center of Excellence (CS CoE) is a strategic, unified group whose goal is to harness the transformative power of data and Artificial Intelligence (AI) to assist our scientists in both pRED and gRED to deliver more innovative and life-changing medicines for patients worldwide. The Opportunity Within AI for Drug Discovery, the Software Engineering team builds and operates software platforms that put advanced models and computational tools into the hands of scientists. Our focus is on developing technology and deploying reliable, intuitive solutions that are adopted by users and create measurable impact across drug discovery. We are seeking a very talented Machine Learning Engineer to help build our agentic platform for molecule design. The platform enables scientists to use AI agents, computational models, scientific tools, and internal data sources together in coordinated workflows that support the design and evaluation of therapeutic molecules. In this role, you will develop production-quality software, integrate scientific and machine learning capabilities, and improve the experience of scientists using the platform. You will collaborate with software engineers, machine learning researchers, computational scientists, product managers, and drug discovery teams across Roche and Genentech. In this role, you will: Develop and maintain backend services, APIs, and user-facing applications for an agentic drug design platform. Integrate machine learning models, scientific applications, databases, and internal services into reliable end-to-end workflows. Implement agentic capabilities, including tool execution, workflow orchestration, state management, evaluation, and observability. Build software that enables scientists to configure, run, inspect, and reproduce computational molecule design workflows. Deploy models and scientific tools into secure, scalable, cloud-based production environments. Write clean, maintainable, and well-tested code, and contribute to automated testing, documentation, code reviews, and CI/CD practices. Monitor deployed services, troubleshoot issues, and improve platform reliability, performance, and usability. Work closely with users to understand scientific needs, gather feedback, and translate requirements into practical software solutions. Contribute to technical design decisions and the ongoing evolution of the platform’s architecture. Develop familiarity with relevant drug discovery concepts and apply software engineering best practices in a scientific research environment. Who You Are: For the Machine Learning Engineer level, you have a bachelor’s or master’s degree in Computer Science, Software Engineering, or a related technical field, or equivalent practical experience, and 3+ years of professional software engineering experience; and for the Senior Machine Learning Engineer level, you have a bachelor’s or master’s degree in Computer Science, Software Engineering, or a related technical field, or equivalent practical experience, and 5+ years of professional software engineering experience You are proficient in Python and have strong software engineering fundamentals, including API design, automated testing, data modeling, and system design. You have experience independently delivering production software from technical design and implementation through deployment, monitoring, and ongoing support. You have built backend services, platform capabilities, developer tools, or user-facing applications in a cloud environment. You are comfortable working with relational databases, asynchronous workflows, containers, version control, and CI/CD practices. You can translate user and scientific needs into practical technical solutions and communicate effectively with engineers, researchers, product managers, and domain experts. You are interested in AI-enabled applications and in integrating models, scientific tools, and data into reliable workflows. You are motivated by delivering software to users and improving real scientific workflows. Preferred Qualifications: Experience with frontend development using a modern framework such as React. Familiarity with frameworks and standards for agentic applications, such as Model Context Protocol, workflow orchestration, retrieval systems, or evaluation frameworks. Experience developing software for scientific research, cheminformatics, computational chemistry, biology, or drug discovery. Onsite presence, on our South San Francisco or NYC campus, is expected for at least 3 days a week. Relocation benefits are NOT available for this job posting. The expected salary range for this position based on the primary location of California for the Machine Learning Engineer is $147,600 -274,000, and for the Senior Machine Learning Engineer is $168,100 - 312,300. For the primary location of New York, the Machine Learning Engineer is $141,100 - 262,100, and the Senior Machine Learning Engineer is $160,900 - 298,700. Actual pay will be determined based on experience, qualifications, geographic location, and other job-related factors permitted by law. A discretionary annual bonus may be available based on individual and Company performance. This position also qualifies for the benefits detailed at the link provided below. Benefits #ComputationCoE #ArtificialIntelligence #DrugDiscovery Genentech
+
+---
+
+## 30. [MAYBE] DaVita | Customer Experience Reporting and Analytics Senior Developer
+- Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/01548---Texas-Remote/Customer-Experience-Reporting-and-Analytics-Senior-Developer_R0488469
+- Location: 01548 - Texas Remote ; 01548 - Texas Remote (United States of America)
+- Posted: Dec 04 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 9 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, llm, python, sql, tableau, data quality, git, healthcare, kpi, reporting, risk, validation | Lacks: scala, snowflake  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Posting Date 12/04/2026&#xa;2800 N Loop WestSte 800, Houston, Texas, 77092-8838, United States of America&#xa; General Purpose of the Job Serves as a lead technical authority and subject matter expert responsible for the architectural design, development, and end-to-end optimization of enterprise data solutions, analytical models, and reporting infrastructure supporting DaVita’s Customer Experience (CX) and IT Service Management ecosystems. In this role, you will lead the transformation of complex business requirements into high-performance SQL views, analytical data structures, and executive-ready Tableau analytics suites. You will partner collaboratively with CX Leadership, Technical Product Managers, Systems Analysts, and downstream business stakeholders to ensure enterprise data integrity, architectural scalability, and consistent metric definitions across all customer and agent touchpoints. This position requires deep expertise in advanced T-SQL engineering, relational database design, query performance tuning, Tableau data architecture, and workflow automation. Essential Duties & Responsibilities 1. Advanced SQL Engineering & Reporting Data Models Architect, implement, and maintain complex SQL queries, and optimized analytical views to power mission-critical contact center, ticketing, and operational reporting. Design and maintain optimized SQL views and reporting tables tailored for high-concurrency analytical querying and Tableau visualization. Define and enforce best-in-class database development standards, modular SQL design patterns, and naming conventions across the engineering team. 2. Query Performance Tuning Monitor, diagnose, and optimize query execution plans, indexing strategies, and server resource utilization to ensure sub-second response times on critical dashboards and feeds. Conduct root-cause investigations on long-running or resource-intensive queries, refactoring legacy stored procedures and objects for peak efficiency. Implement data partitioning, indexing architectures, and aggregation strategies to accommodate high-volume telemetry and historical trending. 3. Tableau Architecture & Business Intelligence Delivery Architect and manage enterprise-grade published Tableau data sources, data models, and interactive dashboards that deliver actionable, intuitive insights to operational leaders and executives. Optimize workbook performance through efficient data connection design, extract schedules, calculation logic (including Level of Detail / LOD expressions), and dashboard rendering techniques. Partner with business teams to establish standardized UI/UX guidelines and ensure metric consistency across all CX reporting surfaces. 4. Technical Leadership, Requirements Translation & Agile Delivery Serve as the lead technical liaison translating business requirements and functional specifications into scalable technical designs and schema architectures. Play an active technical leadership role in Agile/Scrum ceremonies—leading technical backlog grooming, user story sizing/estimation, dependency mapping, and release validation. Proactively identify technical roadblocks, data latency risks, and upstream dependencies to mitigate project delivery risks. 5. Quality Assurance, Code Governance & Mentorship Lead peer code reviews and establish standardized QA test harnesses to validate data transformations, edge cases, and business logic prior to production deployment. Provide technical mentorship and skill development for Developer I/II and Analyst teammates in advanced T-SQL concepts, query optimization, and troubleshooting methodologies. Maintain comprehensive technical documentation, including data dictionaries, data lineage maps, and operational runbooks. 6. Analytics Automation, Data Integrity & Tooling Build and maintain Python and PowerShell automation scripts for data reconciliation, scheduled operational tasks, and proactive data validation. Champion modern DevOps practices, including Git-based version control and database change management. 7. Other Duties Support ad-hoc analytical deep-dives and critical production triage as needed. Other duties as assigned. Qualifications & Skills Minimum Qualifications Education: Bachelor’s degree in Computer Science, Information Systems, Software Engineering, Data Analytics, or a related field (or equivalent progressive professional experience). Experience: 5+ years of progressive professional experience in advanced SQL engineering (T-SQL / Microsoft SQL Server) and relational database modeling. 3+ years of hands-on experience designing, deploying, and optimizing enterprise Tableau dashboards and published data models. Proven track record of query tuning, index optimization, and execution plan analysis in high-volume relational database environments. Technical Skills: Expert proficiency in T-SQL (CTEs, window functions, complex joins, indexing strategies, dynamic SQL, stored procedures). Solid proficiency in Python for data manipulation, reconciliation, and workflow automation. Deep understanding of relational database design principles, analytical query optimization, and reporting data structures. Communication & Collaboration: Demonstrated ability to articulate complex technical architectures and trade-offs to both technical teams and non-technical business leaders. Strong project management and prioritization skills within fast-paced Agile sprint cycles. Preferred Qualifications Strong domain knowledge of contact center operational telemetry and KPI frameworks (e.g., NICE CXone, telephony/IVR flows, AHT, FCR, ASA, CSAT, SLA adherence). Hands-on experience working with ServiceNow ITSM / CSM data schemas and operational workspace workflows. Experience with Microsoft SQL Server SQL database environments(snowflake) and modern database CI/CD deployment practices (Bitbucket version control). Demonstrated experience establishing data quality frameworks and automated testing scripts. DaVita Core Values & Teammate Expectations Service Excellence: Delivers high-reliability data solutions that empower frontline teammates and leaders with accurate, timely insights. Integrity: Upholds the highest standards of data governance, security, and metric consistency across all enterprise reporting. Team: Collaborates across cross-functional pods, mentors teammates, and fosters an inclusive, growth-oriented technical environment. Continuous Improvement: Proactively identifies architectural bottlenecks, automates manual processes, and refines development standards. Passion & Accountability: Takes complete end-to-end ownership of data deliverables, from initial schema design to ongoing dashboard performance. Fulfillment: Contributes to a positive team culture, celebrating collective wins and supporting teammate career development. What We’ll Provide: More than just pay, our DaVita Rewards package connects teammates to what matters most. Teammates are eligible to begin receiving benefits on the first day of the month following or c [...]
 
