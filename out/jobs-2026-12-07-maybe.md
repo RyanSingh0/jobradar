@@ -4,31 +4,50 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
-| 2 | Lennox International | EHS & Security Technology Analyst - Co-Op | 70 | 7 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 3 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 4 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 5 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 6 | JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | 67 | 1098 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 7 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 8 | Lovable | Analytics Engineer | 55 | none found (check myvisajobs) | Dec 07 13:45 ET |
-| 9 | Montenson | Data Scientist - Data Acquisition and Automation | 55 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 10 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 11 | GRVTY | AI Scientist Intern  | 54 | none found (check myvisajobs) | Dec 07 13:36 ET |
-| 12 | FluidStack | Machine Learning Engineer | 54 | none found (check myvisajobs) | Dec 07 14:44 ET |
-| 13 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 14 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 15 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
-| 16 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 17 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
-| 18 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 19 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 20 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 21 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
+| 1 | Vertiv | Predictive Analytics Engineer | 75 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 2 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
+| 3 | Lennox International | EHS & Security Technology Analyst - Co-Op | 70 | 7 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 4 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 5 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 6 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 7 | JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | 67 | 1098 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 8 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 9 | Lovable | Analytics Engineer | 55 | none found (check myvisajobs) | Dec 07 13:45 ET |
+| 10 | Montenson | Data Scientist - Data Acquisition and Automation | 55 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 11 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 12 | GRVTY | AI Scientist Intern  | 54 | none found (check myvisajobs) | Dec 07 13:36 ET |
+| 13 | FluidStack | Machine Learning Engineer | 54 | none found (check myvisajobs) | Dec 07 14:44 ET |
+| 14 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 15 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 16 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
+| 17 | Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP | 50 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 18 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 19 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
+| 20 | Caterpillar Inc. | Data Scientist II | 71 | 50 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 21 | Capital One | Senior Data Analyst - Card | 70 | 458 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 22 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 23 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 24 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 25 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
 
 ---
 
-## 1. [MAYBE] Vals AI | Platform Engineer (Early Career)
+## 1. [MAYBE] Vertiv | Predictive Analytics Engineer
+- Link: https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281153
+- Location: Westerville, OH, United States US
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~75 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, forecast, machine learning, python, sql, tableau, data quality, reporting, risk, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+SUMMARY Vertiv is hiring a Data Analyst in Westerville, Ohio to deliver Predictive Analytic Health Score data for Vertiv UPS and Thermal systems. This role will analyze equipment service history, equipment operation and performance, site and environmental conditions, and equipment data acquisition to identify risks and proactively transition emergency repairs into scheduled maintenance. The successful candidate will leverage advanced data analytics, field feedback, and cross-functional collaboration to improve predictive accuracy, mature incident reporting capabilities, and drive operational efficiency across a large-scale asset base. RESPONSIBILITIES Collaborate with cross-functional teams to design and deliver dynamic equipment health scorecards with criticality tiers, providing real-time fleetwide visibility and actionable insights. Validate Next Predict incidents with field results to continuously refine algorithms, strengthen machine learning models, and maximize the tool’s predictive accuracy and operational value. Serve as the bridge between the Next Predict Team and Field Operations to enhance tool functionality, improve incident reporting quality, and ensure a closed-loop feedback process from detection to field resolution. Advance the predictive platform toward delivering fully automated incidents with precise, technician-ready corrective action plans. Develop and deploy analytics solutions —including Python scripts, SQL queries, and Tableau dashboards—to accelerate data processing, increase detection precision, and identify issues before they escalate. Analyze operational trends and escalate systemic issues to subject matter experts, driving swift remediation and long-term reliability improvements. Partner with Engineering and product teams to integrate smart technologies—advanced sensors, vibration monitoring, and environmental tracking—into Vertiv products, enriching Next Predict data streams and enabling continuous model improvement. Enhance predictive algorithms through simulation models that forecast maintenance needs and optimize asset lifecycle performance. Lead customer and stakeholder reviews to present findings, recommend containment actions, and showcase platform enhancements. Curate and expand a living knowledgebase of system symptoms, root causes, and best-practice corrective actions to strengthen machine learning outcomes. Report program updates and performance metrics to management, highlighting optimization wins and capability growth opportunities. Travel occasionally to support field validations, training, and platform deployment. QUALIFICATIONS Bachelor’s degree in Mechanical Engineering, Electrical Engineering, or Mathematics (Master’s degree and/or Professional Engineer certification preferred). Minimum five years of data center critical power or thermal experience, with demonstrated success in predictive maintenance and system optimization. Proficiency in investigative and data analysis techniques, including large-scale telemetry analysis and automation. Strong programming and analytics skills (Python, SQL, Tableau, Excel) with experience creating tools to improve efficiency and data quality. Excellent communication skills for both technical and executive audiences, with proven ability to work between engineering teams and field technicians. Strong analytical, organizational, and time management skills; able to manage multiple complex projects simultaneously. Knowledge of quality system processes such as FMEA and Six Sigma, with experience applying energy efficiency standards (e.g., ASHRAE). Self-motivated, adaptable, and effective in fast-paced, reactive environments. Proficient in Microsoft Office and web-based technologies.
+
+---
+
+## 2. [MAYBE] Vals AI | Platform Engineer (Early Career)
 - Link: https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742
 - Location: San Francisco United States
 - Posted: Dec 06 19:03 ET
@@ -173,7 +192,7 @@ Vals in the Media:
 
 ---
 
-## 2. [MAYBE] Lennox International | EHS & Security Technology Analyst - Co-Op
+## 3. [MAYBE] Lennox International | EHS & Security Technology Analyst - Co-Op
 - Link: https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job
 - Location: Richardson, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -188,7 +207,7 @@ What Drives Success As a Co-op at Lennox, you’re not just gaining experience, 
 
 ---
 
-## 3. [MAYBE] Steampunk | Data Scientist
+## 4. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/9871/data-scientist/job
 - Location: El Paso, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -203,7 +222,7 @@ Overview We are seeking a Data Scientist to design, build, and deliver predictiv
 
 ---
 
-## 4. [MAYBE] Stantec | GIS Analyst
+## 5. [MAYBE] Stantec | GIS Analyst
 - Link: https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009199
 - Location: Solana Beach, CA, United States US San Diego, CA, United States Riverside, CA, United States Los Angeles, CA, United States
 - Posted: Dec 07 (board gives the date only)
@@ -218,7 +237,7 @@ Your Key Responsibilities Collaborate with GIS professionals, project managers, 
 
 ---
 
-## 5. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
+## 6. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
 - Link: https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Remote---USA/Research-Associate--Core-Lab--Echocardiography-_R5526
 - Location: Remote - USA ; Remote - USA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -233,7 +252,7 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 6. [MAYBE] JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst
+## 7. [MAYBE] JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576
 - Location: New York, NY, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -248,7 +267,7 @@ Are you highly motivated to join a dynamic team within our Commercial & Investme
 
 ---
 
-## 7. [MAYBE] Apex Fintech Solutions | Data Engineer
+## 8. [MAYBE] Apex Fintech Solutions | Data Engineer
 - Link: https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266
 - Location: Austin ; Austin (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -263,7 +282,7 @@ WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of dig
 
 ---
 
-## 8. [MAYBE] Lovable | Analytics Engineer
+## 9. [MAYBE] Lovable | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970
 - Location: Boston United States London Stockholm New York City remote
 - Posted: Dec 07 13:45 ET
@@ -370,7 +389,7 @@ Compensation Range: $141,500 - $192,000 USD
 
 ---
 
-## 9. [MAYBE] Montenson | Data Scientist - Data Acquisition and Automation
+## 10. [MAYBE] Montenson | Data Scientist - Data Acquisition and Automation
 - Link: https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24737
 - Location: Minneapolis, MN, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -385,7 +404,7 @@ SUMMARY Mortenson is currently seeking a Data Scientist – Data Acquisition and
 
 ---
 
-## 10. [MAYBE] PennState University | Part-time Research Assistant
+## 11. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -400,7 +419,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 11. [MAYBE] GRVTY | AI Scientist Intern 
+## 12. [MAYBE] GRVTY | AI Scientist Intern 
 - Link: https://job-boards.greenhouse.io/grvty/jobs/4538647009
 - Location: Cambridge, Massachusetts, United States
 - Posted: Dec 07 13:36 ET
@@ -415,7 +434,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 12. [MAYBE] FluidStack | Machine Learning Engineer
+## 13. [MAYBE] FluidStack | Machine Learning Engineer
 - Link: https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58
 - Location: Austin, TX United States New York, NY San Francisco, CA
 - Posted: Dec 07 14:44 ET
@@ -489,7 +508,7 @@ Fluidstack
 
 ---
 
-## 13. [MAYBE] Molina Healthcare | Reporting Analyst
+## 14. [MAYBE] Molina Healthcare | Reporting Analyst
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040664
 - Location: United States US
 - Posted: Dec 07 (board gives the date only)
@@ -504,7 +523,7 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 14. [MAYBE] Greenwood Village South | Market Research Analyst
+## 15. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -519,7 +538,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 15. [MAYBE] Agile Defense | Data Analyst (Contract)
+## 16. [MAYBE] Agile Defense | Data Analyst (Contract)
 - Link: https://jobs.lever.co/agile-defense/228c8e77-c671-44a0-91ca-7c8e4fde2784
 - Location: Quantico, VA Quantico, VA US
 - Posted: Dec 07 14:29 ET
@@ -561,7 +580,22 @@ Hustle - Be Driven.Hustle is reflected in our relentless work ethic, where we a
 
 ---
 
-## 16. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 17. [MAYBE] Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP
+- Link: https://staff-emory.icims.com/jobs/206988/associate-academic-research-scientist-%7c-school-of-medicine---pediatrics%2c-emory-lobp/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, classification, reporting, research, validation | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Discover Your Career at Emory University Emory University is a leading research university that fosters excellence and attracts world-class talent to innovate today and prepare leaders for the future. We welcome candidates who can contribute to the excellence of our academic community. Description The Associate Academic Research Scientist performs a wide range of highly technical and complex research duties and has documented scientific achievements and increasing technical, management, leadership, and professional expertise necessary to advance basic and/or translational research programs. The Associate Research Scientist will serve as a core scientific contributor within the Schinazi Lab, a premier antiviral drug discovery and development program focused on HIV, hepatitis B, herpesviruses, and emerging viral pathogens including flaviviruses, Mpox enterivuses and noroviruses. The laboratory employs a multidisciplinary team spanning medicinal chemistry, virology, molecular biology, toxicology, pharmacology, and immunology, with a track record of advancing compounds from bench to FDA approval. This role is designed for a scientist with strong hands-on laboratory expertise in cellular and molecular virology who can independently execute complex experimental workflows supporting antiviral assay development, drug efficacy testing, and in vivo evaluation in rodents. The successful candidate will contribute to assay validation, data rigor, documentation, and the training of junior personnel within a highly collaborative, high-throughput research environment. KEY RESPONSIBILITIES: Demonstrated knowledge of research and experimental platforms for analyzing, design and interpreting results Investigates and recommends potential alternative approaches to improve the quality of results of basic and/or translational research. Demonstrates increased responsibility through management of teams and leadership of scientific projects by applying advanced knowledge, skills, and input necessary for protocol development, as well as facilitating in some training aspects of other team members. Aids in writing IACUC, IRB, Biosafety and other approval documents. Oversees quality assurance of research conducted by other team members. May assist in grant and other funding applications as necessary and appropriate, or with approval of the responsible faculty director, may have their own research projects and/or have full responsibilities for specific areas of instrumentation or methodology development and user support. With the approval of the responsible Emory faculty director, the Associate Academic Research Scientist may serve as the principal investigator on funded (grant) proposals. Performs other responsibilities as required. ADDITIONAL JOB DETAILS: Experimental Research & Technical Execution Independently perform a broad range of molecular, cellular, and virological techniques in support of antiviral drug discovery and mechanism-of-action studies. Execute complex experiments with precision and reproducibility, including antiviral efficacy assays, cytotoxicity testing, and viral replication inhibition studies, adhering to established protocols and SOPs. Culture and maintain mammalian cell lines, produce and quantify viral stocks, and perform downstream molecular analyses (e.g., nucleic acid purification, qPCR, Western blotting, immunoassays). Troubleshoot routine and moderately complex experimental challenges and recommend practical solutions to improve assay performance and workflow efficiency.Documentation, Reporting & Scientific Communication Prepare and maintain technical documentation, including protocols, SOPs, study records, and technical reports. Analyze and interpret experimental results; prepare charts, graphs, and written summaries for internal review, team meetings, and presentations. Contribute to manuscript preparation and scientific presentations as appropriate.Laboratory Operations & Compliance Support workflow coordination, inventory and supply management, and equipment upkeep within a large, multi-lab research environment. Ensure compliance with biosafety requirements, including work in BSL-2+ and BSL-3 settings as applicable, and adhere to institutional and regulatory guidelines. Maintain proper handling, storage, and disposal of biological and hazardous materials. MINIMUM QUALIFICATIONS: PhD and one year of professional level experience in a technical or research lab OR master's degree and three years of professional level experience in a technical or research lab OR bachelor's degree and five years of professional level experience in a technical or research lab. Laboratory experience should be based on area of assignment. Internship experience or experience prior to attaining the qualifying degree is not considered eligible work experience for this job classification. PREFERRED QUALIFICATIONS Education: PhD in Virology, Molecular Biology, Cellular Biology, Microbiology, or a closely related discipline; or Master's degree with substantial equivalent research experience. Experience: 3–5 years of progressively responsible laboratory research experience in virology, antiviral research, or a related field, including independent execution of complex experimental workflows. Technical Proficiency: Demonstrated competence in mammalian cell culture, viral propagation and quantification, molecular assays (e.g., qPCR, Western blotting, ELISA), and immunoassays. Regulatory Familiarity: Working knowledge of biosafety practices (BSL-2+ required; BSL-3 experience preferred), laboratory safety, and research compliance requirements. Communication: Strong written and verbal scientific communication skills, including documentation and presentation abilities. Collaboration: Proven ability to work within multidisciplinary teams and to mentor junior personnel. Organizational Skills: High attention to detail, strong time-management abilities, and a methodical approach to experimental work in a fast-paced research environment. Maintains a high code of ethics NOTE: Position tasks are required to be performed in-person at an Emory University location; working remote is not an option. Emory reserves the right to change this status with notice to employee. Additional Details Emory
+
+---
+
+## 18. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -576,7 +610,7 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 17. [MAYBE] Cartesian | Applied Research Scientist
+## 19. [MAYBE] Cartesian | Applied Research Scientist
 - Link: https://job-boards.greenhouse.io/cartesiansystems/jobs/4538947009
 - Location: Cambridge, MA
 - Posted: Dec 07 14:40 ET
@@ -591,7 +625,37 @@ About the Company Cartesian &nbsp; is building spatial intelligence for indoor e
 
 ---
 
-## 18. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 20. [MAYBE] Caterpillar Inc. | Data Scientist II
+- Link: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/Data-Scientist-II_R0000408594
+- Location: 2 Locations ; Peoria, Illinois ; Chicago, Illinois (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~71 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 50 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, data visualization, hypothesis test, machine learning, pandas, python, regression, statistic, ai agent, git, random forest, reporting, research, risk | Lacks: azure  | Note: title says Senior/II: asks 1 years
+- Eligibility: OK | Medical, dental, and vision benefits* Paid time off plan (Vacation, Holidays, Volunteer, etc.)* 401(k) savings plans* Health Savings Account (HSA)* Flexible Spending Accounts (FSAs)* Health Lifestyle Programs* Employee A
+
+### Job description
+
+Career Area: Technology, Digital and Data Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it. Cat® Digital is the digital and technology arm of Caterpillar Inc., leveraging the latest technologies to build industry leading digital and analytics solutions for our customers and dealers. We’ve created an inclusive environment for you to explore your passions, make an impact and do the work that really matters. With over 1.5M connected assets worldwide, our business and in the industries, we serve, data is generated continuously by Cat® equipment using the latest technology, advanced analytics, telematics and AI capabilities to help our customers build a better world. Job Summary: Join the Customer Analytics and Applied AI team of Cat Digital and perform analytical tasks and initiatives on huge amounts of data to support data-driven business decision and development. Lens Identifies real world customer behavioral using Historical Customer and Dealer Data to identify customers’ unmet needs and Support Customers Proactively to get their toughest job done. What You Will Do: Performing the data gathering, data mining, and data processing processes in huge volume; creating appropriate data models. Exploring, promoting, and implementing semantic data capabilities through Natural Language Processing, text analysis and machine learning techniques. Defining requirements and scope of data analyses; presenting and reporting possible business insights to management using data visualization technologies. Conducting research on data model optimization and algorithms to improve effectiveness and accuracy on data analyses. What You Will Have: Business Statistics: Working knowledge of statistical tools, processes, and practices to describe business results in measurable scales; ability to use statistical tools and processes to assist in making business decisions. Accuracy and Attention to Detail: Working understanding the necessity and value of accuracy; ability to complete tasks with high levels of precision. Analytical Thinking: Working knowledge of techniques and tools that promote effective analysis; ability to determine the root cause of organizational problems and create alternative solutions that resolve these problems. Machine Learning: Basic knowledge of principles, technologies and algorithms of machine learning; ability to develop, implement and deliver related systems, products and services. Agentic Development: Working knowledge of developing with help of AI Agents and Github Copilot. Programming Languages: Basic knowledge of basic concepts and capabilities of applying Python programming to solve business challenges; ability to use tools, techniques and platforms in order to write and modify programming languages. Query and Database Access Tools: Working knowledge of data management systems; ability to use, support and access facilities for searching, extracting and formatting data for further use. Requirements Analysis: Working knowledge of tools, methods, and techniques of requirement analysis; ability to elicit, analyze and record required business functionality and non-functionality requirements to ensure the success of a system or software development project. Considerations for Top Candidates: Typically, Masters, or PhD degree in Applied Statistics, Data Science, Business Analytics, Predictive Analytics, Business Intelligence & Analytics, Mathematics, Computer Science, Engineering (Aerospace, Electrical, Mechanical, Computer, Industrial, Agricultural, etc.), or equivalent technical degree with 3+ years’ experience. Extensive experience applying Python (NumPy, SciPy, pandas, etc.) programming to solve business challenges. Extensive experience with advanced data analysis and statistical methods such as regression, hypothesis testing, statistical process control, etc. (typically 1+ years) Prior working knowledge in Customer Analytics (2+ Years) Extensive experience in practical applications of Machine Learning techniques such as Clustering, Logistic Regression, Random Forests, SVM or Neural Networks. Extensive experience working on AI tools and Agentic Development e.g. Langchain, bedrock, GitHub Copilot Advanced experience in quantifying the costs, benefits, risks and chances for success before recommending a course of action. Working experience with Customer Analytics. Experience in design / development Analytics for heavy equipment (ex. automotive, aerospace, engine, transmission, construction, mining, industrial, etc.) In-depth technical and problem-solving skills and evidence of continuous learning in the analytics field Working knowledge with cloud technologies (AWS, Azure, Google Cloud, etc.) Advanced experience with version control / repositories such as GitHub Experience operating in an Agile environment Must demonstrate strong initiative, interpersonal skills, and the ability to communicate effectively. What You Will Get: Working with a Fortune 100 leader, you can build your career on a global scale and take advantage of development opportunities with emerging technologies. We’ve created an inclusive environment for you to explore your passions, make an impact and do the work that really matters. Join Us. Additional Details: This position will be based out of our Peoria or Chicago, IL office Relocation Assistance is NOT available for this role About Caterpillar Caterpillar Inc. is the world’s leading manufacturer of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives. For nearly 100 years, we’ve been helping customers build a better, more sustainable world and are committed and contributing to a reduced-carbon future. Our innovative products and services, backed by our global dealer network, provide exceptional value that helps customers succeed. Summary Pay Range: $97,530.00 - $158,480.00 Compensation and benefits offered may vary depending on multiple individualized factors, job level, market location, job-related knowledge, skills, individual performance and experience. Please note that salary is only one component of total compensation at Caterpillar. Benefits: Subject to plan eligibility, terms, and guidelines. This is a summary list of benefits. Medical, dental, and vision benefits* Paid time off plan (Vacation, Holidays, Volunteer, etc.)* 401(k) savings plans* Health Savings Account (HSA)* Flexible Spending Accounts (FSAs)* Health Lifestyle Programs* Employee Assistance Program* Voluntary Benefits and Employee Discounts* Career Devel [...]
+
+---
+
+## 21. [MAYBE] Capital One | Senior Data Analyst - Card
+- Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Card_R1007137-1
+- Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 458 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, python, r, spark, sql, statistic, credit, data quality, git, quantitative, research | Lacks: informatica  | Note: title says Senior/II: asks 1 years
+- Eligibility: OK | Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.
+
+### Job description
+
+Senior Data Analyst - Card At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged on three types of work – Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within AWS services Basic Qualifications Currently has, or is in the process of obtaining a Bachelor’s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master’s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master’s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies – Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $111,200 - $126,900 for Sr. Data Analyst Richmond, VA: $101,100 - $115,400 for Sr. Data Analyst Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan. Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level. This role is expected to accept applications for a minimum of 5 business days. No agencies please. Capital One
+
+---
+
+## 22. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -606,7 +670,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 19. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 23. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -621,7 +685,7 @@ POSITION SUMMARY The Customer & Client Experience (C&CE) team is responsible for
 
 ---
 
-## 20. [MAYBE] Johnson & Johnson | Senior AI Engineer
+## 24. [MAYBE] Johnson & Johnson | Senior AI Engineer
 - Link: https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1
 - Location: 2 Locations ; Titusville, New Jersey, United States of America ; Horsham, Pennsylvania, United States of America (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -636,7 +700,7 @@ At Johnson & Johnson, we believe health is everything. Our strength in healthcar
 
 ---
 
-## 21. [MAYBE] Commvault | Senior AI Engineer
+## 25. [MAYBE] Commvault | Senior AI Engineer
 - Link: https://job-boards.greenhouse.io/commvault/jobs/5493538008
 - Location: Tinton Falls, New Jersey, United States of America
 - Posted: Dec 07 15:03 ET
