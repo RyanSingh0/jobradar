@@ -6,29 +6,37 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | Vertiv | Predictive Analytics Engineer | 75 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
 | 2 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
-| 3 | Lennox International | EHS & Security Technology Analyst - Co-Op | 70 | 7 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 4 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 5 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 6 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 7 | JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | 67 | 1098 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 8 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 9 | Lovable | Analytics Engineer | 55 | none found (check myvisajobs) | Dec 07 13:45 ET |
-| 10 | Montenson | Data Scientist - Data Acquisition and Automation | 55 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 11 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 12 | GRVTY | AI Scientist Intern  | 54 | none found (check myvisajobs) | Dec 07 13:36 ET |
-| 13 | FluidStack | Machine Learning Engineer | 54 | none found (check myvisajobs) | Dec 07 14:44 ET |
-| 14 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 15 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 16 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
-| 17 | Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP | 50 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 18 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 19 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
-| 20 | Caterpillar Inc. | Data Scientist II | 71 | 50 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 21 | Capital One | Senior Data Analyst - Card | 70 | 458 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 22 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 23 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 24 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 25 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
+| 3 | Galaxy | Digital Asset Treasury Analyst, Finance | 73 | 14 in data/analytics/finance occupations | Dec 07 16:11 ET |
+| 4 | Lennox International | EHS & Security Technology Analyst - Co-Op | 70 | 7 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 5 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 6 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 7 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 8 | JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | 67 | 1098 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 9 | First American | Financial Analyst (Hybrid) | 65 | 8 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 10 | Star Dental Partners | Provider Performance Analyst, Marshall Medical Centers, South, Full-Time, Days | 60 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 11 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 12 | Lovable | Analytics Engineer | 55 | none found (check myvisajobs) | Dec 07 13:45 ET |
+| 13 | Montenson | Data Scientist - Data Acquisition and Automation | 55 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 14 | EXL | Applied AI Engineer | 55 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 15 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 16 | GRVTY | AI Scientist Intern  | 54 | none found (check myvisajobs) | Dec 07 13:36 ET |
+| 17 | FluidStack | Machine Learning Engineer | 54 | none found (check myvisajobs) | Dec 07 14:44 ET |
+| 18 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 19 | Southern Company | Data Analyst (Transmission Data Analytics) | 53 | 7 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 20 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 21 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
+| 22 | Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP | 50 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 23 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 24 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 17:01 ET |
+| 25 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
+| 26 | Marathon Petroleum | Senior Data Analyst | 72 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 27 | Caterpillar Inc. | Data Scientist II | 71 | 50 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 28 | Capital One | Senior Data Analyst - Card | 70 | 458 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 29 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 30 | Humana | Senior Business Intelligence | 61 | 72 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 31 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 32 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 33 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
 
 ---
 
@@ -192,7 +200,22 @@ Vals in the Media:
 
 ---
 
-## 3. [MAYBE] Lennox International | EHS & Security Technology Analyst - Co-Op
+## 3. [MAYBE] Galaxy | Digital Asset Treasury Analyst, Finance
+- Link: https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6282535004
+- Location: New York, NY
+- Posted: Dec 07 16:11 ET
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 14 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, dashboard, excel, python, sql, git, pipeline, quantitative, reporting, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Who We Are: Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also develops and operates data center infrastructure to power AI and HPC workloads. Anchored by its Helios campus in Texas, Galaxy is building a multi-gigawatt pipeline of more than 5.7 GW of potential capacity, positioning it among the largest and fastest-growing data center developers in North America. The Company is headquartered in New York City, with offices across North America, Europe, the Middle East, and Asia. Additional information about Galaxy's businesses and products is available on www.galaxy.com . What We Value: We are a diverse team of free thinkers, and fast movers united to help investors and creators energize the global economy. We are looking for individuals&nbsp;who&nbsp;thrive in a culture of builders and overachievers&nbsp;and&nbsp;embrace high performance, transparent feedback, and a mission-first approach. Our culture shapes our way of working and gets us where we want to be. Seek Excellence. Be Selective To Be Effective. Be Highly Aligned, Loosely Coupled. Disagree Transparently. Encourage Independent Decision-Making. Build Dream Teams. Who You Are: The Treasury analyst will support Galaxy’s Group Treasurer in management and analysis of Digital Asset Treasury. He/she will be responsible for publishing periodic liquidity reports for senior management and creating tools and dashboards to monitor Treasury inventory and manage liquidity risk. The Treasury Analyst will work with the Tech team to automate processes and reporting, liaise with business teams (Trading, Lending, Asset Management, Mining etc.) to understand liquidity needs and work closely with Finance, Risk and Operations. What You’ll Do: Produce a daily liquidity report for senior management and explain material cash and digital asset moves Prepare weekly liquidity report and update cash/coin flow projections to support weekly senior management discussion Liaise with trading and other business desks to understand material positions and assess their impact on liquidity Visualize and implement dashboards to monitor Treasury cash and coin inventory and manage liquidity risk Produce analytics to support interest rate setting on internal loans and borrows Understand DeFi protocol mechanics and analyze the pros and cons of sourcing funding on-chain Work with Tech to automate Treasury processes and reports and enhance existing tools Assist in the development and maintenance of systems to calculate liquidity risk metrics Embrace and champion the thoughtful adoption of AI to improve team performance and business outcomes Leverage AI tools (e.g., generative AI, automation platforms, data copilots) to improve productivity, decision-making, and output quality in your day-to-day work What We’re Looking For: Degree in finance, accounting, engineering or other quantitative subjects Experience working in finance, consulting or development Demonstrated usage of AI tools for data reporting, analytics, and automation Experience in Python, SQL, Excel and PowerPoint Knowledge of Digital Assets and DeFi Good communication skills and is a critical thinker Bonus Points: &nbsp; Experience with financial data, models and processes Prior experience in a Treasury or Capital Markets role Knowledge of market What We Offer: Competitive base salary and discretionary bonus Hybrid/Flexible Working Arrangements &nbsp; Flexible Time Off (paid) 3% 401(k) company contribution Company-paid health and protective benefits for employees, partners, and other dependents Generous paid Parental Leave Competitive family planning benefits for US employees &nbsp; Opportunities to learn about the Crypto industry Smart, entrepreneurial, and fun colleagues Free daily snacks and weekly breakfasts/lunches &nbsp; Employee Resource Groups Free coaching and counseling sessions through Headspace Apply now and join us as we grow the economy that runs on code. The base salary ranges included below will be commensurate with candidate experience, expertise and local market. Final offer amounts are determined by multiple factors, including candidate experience and expertise. At Galaxy, we maintain a total compensation philosophy which consists of a competitive base salary, annual bonus, and equity incentives. Base Salary Range $100,000 &mdash; $130,000 USD Galaxy respects diversity and seeks to provide equal employment opportunities to all employees and job applicants for employment without regard to actual or perceived age, race, color, creed, religion, sex or gender (including pregnancy, childbirth, lactation and related medical conditions), gender identity or gender expression (including transgender status), sexual orientation, marital or partnership or caregiver status, ancestry, national origin, citizenship status, disability, military or veteran status, protected medical condition as defined by applicable state or local law, genetic information or predisposing genetic characteristic, or other characteristic protected by applicable federal, state, or local laws and ordinances. We will endeavor to make a
+
+---
+
+## 4. [MAYBE] Lennox International | EHS & Security Technology Analyst - Co-Op
 - Link: https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job
 - Location: Richardson, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -207,7 +230,7 @@ What Drives Success As a Co-op at Lennox, you’re not just gaining experience, 
 
 ---
 
-## 4. [MAYBE] Steampunk | Data Scientist
+## 5. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/9871/data-scientist/job
 - Location: El Paso, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -222,7 +245,7 @@ Overview We are seeking a Data Scientist to design, build, and deliver predictiv
 
 ---
 
-## 5. [MAYBE] Stantec | GIS Analyst
+## 6. [MAYBE] Stantec | GIS Analyst
 - Link: https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009199
 - Location: Solana Beach, CA, United States US San Diego, CA, United States Riverside, CA, United States Los Angeles, CA, United States
 - Posted: Dec 07 (board gives the date only)
@@ -237,7 +260,7 @@ Your Key Responsibilities Collaborate with GIS professionals, project managers, 
 
 ---
 
-## 6. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
+## 7. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
 - Link: https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Remote---USA/Research-Associate--Core-Lab--Echocardiography-_R5526
 - Location: Remote - USA ; Remote - USA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -252,7 +275,7 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 7. [MAYBE] JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst
+## 8. [MAYBE] JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576
 - Location: New York, NY, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -267,7 +290,37 @@ Are you highly motivated to join a dynamic team within our Commercial & Investme
 
 ---
 
-## 8. [MAYBE] Apex Fintech Solutions | Data Engineer
+## 9. [MAYBE] First American | Financial Analyst (Hybrid)
+- Link: https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Santa-Ana/Financial-Analyst--Hybrid-_R059792
+- Location: USA, California, Santa Ana ; USA, California, Santa Ana (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~65 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 8 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, excel, forecast, power bi, sql, tableau, git, reporting, research, risk, validation | Lacks: scala  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Team You'll Join At First American, we help people and businesses navigate every stage of the real estate journey with confidence. From title insurance and settlement services to valuation, data, and technology solutions, our teams work together to simplify complex transactions and protect one of life's most important investments. Across every area of our company, our team members are integral to moving the First American mission forward. Come build your future alongside people who genuinely care about your success and the difference you make.&#xa;&#xa; The Impact You'll Make The Financial Analyst is a member of the Data & Analytics Finance team, supporting financial planning, analysis, reporting, and business partnership across multiple business areas. This role will perform core FP&A activities, including month-end financial analysis, forecasting, budgeting, management reporting, and financial and operational analytics. The Financial Analyst will work closely with Finance team members and business partners to understand business performance, investigate key drivers and variances, and provide accurate and meaningful financial information to support decision-making. We are looking for someone with a strong financial and analytical foundation, attention to detail, and curiosity to understand the business behind the numbers. The successful candidate should be comfortable working independently, investigating financial questions, identifying issues, and taking ownership of assigned responsibilities with appropriate guidance. The role offers opportunities to take on broader responsibilities as the analyst develops deeper business knowledge and FP&A capabilities. The successful candidate should be adaptable, willing to learn across multiple business areas, and contribute to strengthening overall team coverage. We are also looking for someone with a continuous-improvement mindset who actively looks for opportunities to simplify processes, improve reporting and analysis, and appropriately leverage automation, AI, and other tools to make Finance more efficient and effective.&#xa;&#xa; What You'll Do Perform core FP&A activities across assigned business areas, including monthly P&L analysis, forecasting, budgeting, variance analysis, and management reporting Take ownership of assigned financial reports, schedules, and analyses, ensuring accuracy, completeness, and timely delivery Analyze financial and operational performance to identify trends, explain variances, and understand the underlying business drivers. Communicate findings through clear and meaningful financial commentary Critically review financial results, identify items that do not appear reasonable, independently investigate potential drivers or data issues, and present findings and potential solutions before escalating as appropriate Develop, maintain, and troubleshoot financial models and analyses used for forecasting, revenue and expense planning, and business decisions Support month-end close activities, including financial review, accruals, reclasses, reconciliations, and coordination with Accounting and other Finance partners Work across financial and operational data sources to reconcile information, investigate inconsistencies, and validate the accuracy and reliability of reporting Work directly with Finance and business partners to research questions, gather information, understand business developments, and resolve financial issues Manage competing priorities, follow up on outstanding items, and communicate potential issues or risks proactively Develop knowledge across multiple business areas and Finance processes to provide reliable backup and support business continuity Identify and implement opportunities to simplify, standardize, automate, and improve existing financial models, reports, and processes Leverage automation, AI, and other productivity tools where appropriate while applying sound financial judgment and appropriate validation Support ad hoc financial analysis and other Finance initiatives as business needs evolve What You'll Bring Bachelor's degree in Finance, Accounting, Economics, Business Administration, or a related discipline, or an equivalent combination of education and relevant experience 2-4 years of relevant experience in FP&A, financial analysis, accounting, corporate finance, or a related field Demonstrated understanding and practical application of core financial and FP&A concepts, including P&L analysis, budgeting, forecasting, financial reporting, variance analysis, and financial modeling Strong analytical and problem-solving skills, with the ability to independently investigate financial questions, identify underlying drivers, and develop meaningful conclusions Ability to critically review and validate financial results, recognize inconsistencies, and work through issues with appropriate guidance Strong Microsoft Excel skills, including experience with pivot tables, lookups, SUMIFS, logical formulas, and the ability to independently build, maintain, and troubleshoot financial analyses Ability to work with large datasets, reconcile information across multiple sources, and translate financial and operational data into meaningful analysis Strong organizational skills and the ability to take ownership of assigned responsibilities, prioritize competing deadlines, and follow through on commitments Strong attention to detail and accountability for the accuracy and reliability of work Effective written and verbal communication skills, including the ability to explain financial results and findings to both Finance and non-Finance partners Curiosity, adaptability, and willingness to develop knowledge across multiple business areas and financial processes A continuous-improvement mindset, with demonstrated examples of simplifying, standardizing, automating, or improving processes, reporting, or analysis Experience or demonstrated interest in applying AI, automation, or other productivity tools to improve analysis, reporting, or workflows Experience with Oracle, Hyperion/Essbase, SmartView, Power BI, Power Query, Tableau, SQL, or similar financial, reporting, and data tools is preferred &#xa;&#xa; Pay, Benefits, and Support Pay Range: $64,300.00 - $85,700.00 Annually&#xa;&#xa;This hiring range is a reasonable estimate of the base pay range for this position at the time of posting. Pay is based on a number of factors which may include job-related knowledge, skills, experience, business requirements and geographic location.&#xa;&#xa;Based on eligibility, First American offers a comprehensive benefits package including medical, dental, vision, 401k, PTO/paid sick leave and other great benefits like an employee stock purchase plan.&#xa;&#xa;Our people first culture is built on creating a workplace where different perspectives are welcomed, respected, and valued. We believe teams are stronger when employees feel supported, included, and encouraged to contribute as themselves. Here, you’ll [...]
+
+---
+
+## 10. [MAYBE] Star Dental Partners | Provider Performance Analyst, Marshall Medical Centers, South, Full-Time, Days
+- Link: https://careers-hhsys.icims.com/jobs/79723/provider-performance-analyst%2c-marshall-medical-centers%2c-south%2c-full-time%2c-days/job
+- Location: Boaz, AL, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, credit, healthcare, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview The following statements reflect the general duties considered necessary to describe the principal functions of the job as identified and shall not be considered as a detailed description of all the work requirements, which may be inherent in the position. The Provider Performance Analyst is responsible for the collection, maintenance, analysis, and reporting of provider performance data to support medical staff oversight, quality improvement, peer review, and regulatory compliance. This position coordinates bi-annual provider performance reporting, maintains provider-specific performance metrics, and collaborates with the Director of Quality to ensure alignment with organizational quality goals, CMS measures, and applicable accreditation standards. Additional responsibilities include compiling clinical information and supporting documentation for peer review activities, as well as providing designated administrative support for medical staff credentialing functions. Success in this position will be demonstrated through accurate and timely provider performance reporting, reliable maintenance of performance data, effective coordination of peer review activities, support of credentialing requirements, and ongoing alignment of provider performance monitoring with organizational quality and regulatory priorities. This position will report to the Manager of Medical Staff Services. Provider Performance Data Management Maintain and monitor provider performance databases, dashboards, and supporting documentation. Collect, validate, trend, and analyze provider-specific quality, safety, utilization, and clinical performance metrics. Ensure accuracy, consistency, confidentiality, and timely availability of provider performance data. Identify data variances, trends, and opportunities for improvement; communicate findings to appropriate leadership. Provider Performance Reporting Coordinate and facilitate the bi-annual provider performance reporting process. Prepare provider-specific performance profiles and reports for review by Medical Staff Leadership and designated committees. Monitor reporting timelines and ensure required data is available for scheduled evaluations. Maintain historical performance records and documentation to support Ongoing Professional Practice Evaluation (OPPE) and Focused Professional Practice Evaluation (FPPE). Peer Review Coordination and Support Compile clinical records, performance data, and supporting information for peer review cases. Coordinate the collection and organization of documentation necessary for peer review evaluation. Maintain peer review tracking logs, case documentation, and related records in accordance with established policies. Assist with monitoring peer review timelines, follow-up activities, and required documentation. Collaborate with Medical Staff Leadership and the Director of Quality to facilitate the peer review process while maintaining strict confidentiality. Quality and Regulatory Alignment Collaborate with the Director of Quality to align provider performance indicators with current organizational quality priorities, CMS quality measures, and applicable accreditation standards. Assist in identifying, developing, and updating provider performance metrics as organizational goals and regulatory expectations evolve. Support data collection and reporting related to quality initiatives, patient safety, clinical outcomes, and performance improvement activities. Maintain awareness of applicable CMS, Joint Commission, and medical staff regulatory requirements related to provider performance monitoring. Medical Staff Services and Credentialing Support Provide designated administrative support for medical staff credentialing and recredentialing activities. Assist with verification, tracking, and maintenance of provider licenses, certifications, and other required documentation. Maintain accurate and confidential medical staff records. Assist with preparation of reports, meeting materials, and documentation for Medical Staff committees. Qualifications Requirement : Associates degree in Nursing, Healthcare, or related field. Some experience within a clinical healthcare setting required; Strong analytical, organizational, and data management skills. Demonstrated ability to maintain confidentiality, HIPPA compliance, and manage sensitive information. Preferred · Associates degree in Nursing, Healthcare, or related field. · Some experience within a clinical healthcare setting required; · Strong analytical, organizational, and data management skills. · Demonstrated ability to maintain confidentiality, HIPPA compliance, and manage sensitive information. Additional Skills/Abilities : · Strong written and verbal communication skills with the ability to collaborate across clinical and administrative departments. · Proficiency in Microsoft Office, particularly Excel, and experience with reporting databases or data visualization tools preferred. Effective time management skills prioritizing preparedness and efficiency About Us Lake Guntersville, a mountain-lakes jewel, is located approximately 30 miles from metro Huntsville – and is home to Marshall Medical Centers. Marshall Medical Centers , an affiliate of the Huntsville Hospital Health System, serves the residents of Marshall County and the surrounding area (population approximately 125,000). With two hospitals, eight outpatient locations and a highly-trained team of physicians practicing 28 specialties, Marshall Medical is a confident, convenient choice for local healthcare. Residents can remain close to home and receive excellent care – often provided by those who are neighbors and friends. Marshall Medical Center South is a 150-bed hospital in Boaz, Alabama, and opened in 1956. Marshall Medical Center North , in Guntersville, opened in 1990 – and – is a 90-bed facility. In addition to the two hospitals, the Gary R. Gore Medical Complex is conveniently located mid-county and is home to several outpatient clinics and a 22,000 square foot comprehensive Cancer Care Center. Named by the Joint Commission as a “Top Quality Performer” among America’s hospitals, Marshall Medical Centers’ patients can be assured they are being treated in an environment where a premium is placed on quality and best practices.
+
+---
+
+## 11. [MAYBE] Apex Fintech Solutions | Data Engineer
 - Link: https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266
 - Location: Austin ; Austin (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -282,7 +335,7 @@ WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of dig
 
 ---
 
-## 9. [MAYBE] Lovable | Analytics Engineer
+## 12. [MAYBE] Lovable | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970
 - Location: Boston United States London Stockholm New York City remote
 - Posted: Dec 07 13:45 ET
@@ -389,7 +442,7 @@ Compensation Range: $141,500 - $192,000 USD
 
 ---
 
-## 10. [MAYBE] Montenson | Data Scientist - Data Acquisition and Automation
+## 13. [MAYBE] Montenson | Data Scientist - Data Acquisition and Automation
 - Link: https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24737
 - Location: Minneapolis, MN, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -404,7 +457,22 @@ SUMMARY Mortenson is currently seeking a Data Scientist – Data Acquisition and
 
 ---
 
-## 11. [MAYBE] PennState University | Part-time Research Assistant
+## 14. [MAYBE] EXL | Applied AI Engineer
+- Link: https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23378
+- Location: New York, United States US
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, bigquery, dashboard, data visualization, etl, gcp, llm, postgres, power bi, python, regression, spark, sql, statistic | Lacks: airflow, azure, databricks, dbt, kafka, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Title: Applied AI Engineer Location: USA (Hybrid, NY) $100k-135k plus bonus For more information on benefits and what we offer please visit us at https://www.exlservice.com/us-careers-and-benefits The posted range is the hiring range for this role — a subset of the broader range available to employees over time — and reflects base salary across our national hiring scale. Final offers are based on several factors, including the candidate's skills and experience, internal pay equity, work location, market conditions for the role, and the specific scope and responsibilities of the position. The top of the range is reserved for candidates who notably exceed the requirements; the lower end applies to those with less experience or fewer preferred qualifications. For positions based in higher-cost zones (e.g., California, New York, New Jersey), actual compensation may exceed the posted range; your recruiter will share specifics during the process. The Applied AI Engineer builds the data and retrieval foundation that LLM applications and agents depend on and engineers the agent layer on top of it. The role spans AI development, retrieval and search, knowledge graphs and data engineering, and is accountable for the quality of the data and context an agent sees. The Applied AI Engineer works with product managers and data scientists to understand how users search, browse and decide, and where discovery and customer experience break down in e-commerce and related domains. Solutions run on major cloud platforms (AWS, Azure, GCP) and use leading hosted and open-weight LLMs. Mandarin is a plus where the product serves Chinese-language content Key responsibilities: AI development: LLM and agentic applications -Designs, builds and deploys multi-agent systems with LangGraph, LangChain,LlamaIndex, AutoGen or similar frameworks: supervisor and worker patterns, planning and routing, shared state and memory, human-in-the-loop steps and agent-to-agent hand-offs. -Builds and deploys MCP servers that expose enterprise data, search, knowledge graphs and internal APIs to agents as tools, with authentication, schema design, versioning and observability. -Uses tool calling, structured outputs, memory and context management to make agents reliable on long, multi-step tasks. -Tunes prompts, tools and agent behavior across hosted and open-weight LLMs, handling differences in context length, tool-calling support and output formats, and keeps a model abstraction layer so models can be swapped. -Implements guardrails: input and output filters, prompt-injection defenses, content compliance checks, fallbacks and human-in-the-loop steps. Retrieval and search (RAG) -Builds and compares multiple RAG patterns and picks the right one for each use case: naive and advanced RAG with query rewriting and HyDE, hybrid keyword and vector search, reranking, parent-child and hierarchical chunking, multi-query and multi-hopretrieval, GraphRAG, agentic RAG, corrective and self-reflective RAG, and multimodal RAG. -Builds chunking, embedding and indexing pipelines for English and, where relevant, other languages such as Mandarin, tuned to domain vocabulary, with metadata filtering and index refresh strategies. Loads taxonomies, lexicons and knowledge graphs into retrieval and agent workflows. Knowledge graphs -Builds several types of knowledge graph: ontology-driven RDF and OWL graphs, property graphs (Neo4j and similar), taxonomy and hierarchy graphs, product and entity graphs for e-commerce, and graphs extracted from documents with LLMs. -Owns the full construction pipeline: schema and ontology design, entity and relation extraction (rule-based, ML-based and LLM-based), entity resolution and deduplication, validation and continuous updates. -Uses graphs to ground and explain retrieval (GraphRAG, graph traversal, graph-plus-vector search) and exposes them to agents as tools. Data engineering -Cleans, structures and enriches domain data such as product catalogs, attributes, descriptors and content libraries. -Builds reliable batch and streaming pipelines on cloud data services, with data quality checks, lineage and documented ownership; flags data gaps and assigns them to named owners. Evaluation, operations and delivery -Builds evaluation datasets and regression tests for retrieval and agent behavior and works with AI evaluators to act on the results. -Instruments applications with tracing, logging and cost tracking, and works with LLMOps and AI integration engineers on releases. -Tests new releases in the target environment, fixes data and retrieval issues, and documents pipelines, schemas and design decisions. Product partnership -Works with product managers and data scientists on search, discovery and customer experience problems in e-commerce or related domains and turns them into backlog items with clear acceptance criteria. Technical Expertise Required The role requires expert depth in AI development (RAG, knowledge graphs, MCP servers and multi-agent systems) and data engineering, with strong evaluation, operations and deployment skills. Levels: Expert leads and sets standards; Strong owns delivery independently; Working contributes and understands the principles; Foundational applies with guidance. AI Development- Builds LLM and agentic applications. LangGraph: stateful graphs, checkpointing, human-in-the-loop and multi-agent supervisor patterns. LangChain: chains, tools, retrievers, output parsers and LCEL. Also LlamaIndex, AutoGen orCrewAI; tool calling and MCP; structured outputs; memory and context management; prompt engineering. Integrates hosted LLMs (for example through Azure OpenAI, AWS Bedrock or Google Vertex AI) and open-weight models (Llama, Mistral, Qwen, DeepSeek) through APIs or self-hosting. RAG Pipelines- Builds and compares RAG variants: naive and advanced RAG, query rewriting and HyDE, hybrid keyword and vector search, reranking, parent-child and hierarchical chunking, multi-query and multi-hop retrieval, GraphRAG, agentic RAG, corrective and self-reflective RAG, and multimodal RAG. Tunes embeddings (such as BGE or E5), chunking and indexes in Milvus, pgvector, OpenSearch or Elasticsearch, and evaluates retrieval and answer quality. Knowledge Graph Creation- Builds ontology-driven RDF and OWL graphs, property graphs (Neo4j, Amazon Neptune), taxonomy and product or entity graphs, and LLM-extracted graphs from documents. Covers schema design, entity and relation extraction, entity resolution, validation and continuous updates; serves graphs to agents through graph queries (Cypher, Gremlin, SPARQL) and GraphRAG. MCP Servers and Multi-Agent Systems - Builds and deploys MCP servers (tool and resource design, authentication, versioning, observability) that expose data, search, graphs and internal APIs to agents. Designs and deploys multi-agent systems with LangGraph, LangChain, LlamaIndex or AutoGen: supervisor and worker patterns, routing and planning, shared state and memory, human-in-the-loop [...]
+
+---
+
+## 15. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -419,7 +487,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 12. [MAYBE] GRVTY | AI Scientist Intern 
+## 16. [MAYBE] GRVTY | AI Scientist Intern 
 - Link: https://job-boards.greenhouse.io/grvty/jobs/4538647009
 - Location: Cambridge, Massachusetts, United States
 - Posted: Dec 07 13:36 ET
@@ -434,7 +502,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 13. [MAYBE] FluidStack | Machine Learning Engineer
+## 17. [MAYBE] FluidStack | Machine Learning Engineer
 - Link: https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58
 - Location: Austin, TX United States New York, NY San Francisco, CA
 - Posted: Dec 07 14:44 ET
@@ -508,7 +576,7 @@ Fluidstack
 
 ---
 
-## 14. [MAYBE] Molina Healthcare | Reporting Analyst
+## 18. [MAYBE] Molina Healthcare | Reporting Analyst
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040664
 - Location: United States US
 - Posted: Dec 07 (board gives the date only)
@@ -523,7 +591,22 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 15. [MAYBE] Greenwood Village South | Market Research Analyst
+## 19. [MAYBE] Southern Company | Data Analyst (Transmission Data Analytics)
+- Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087
+- Location: Birmingham, AL, United States US
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, power bi, sql, data quality, reporting | Lacks: databricks
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Data Analyst - Transmission Data Analytics The Data Analyst is a member of the Transmission Data Analytics team within Power Delivery Data Analytics (PDDA). This position partners with Southern Company Transmission organizations to transform data into meaningful information, insights, and analytical solutions that support informed decision-making, improve business performance, and create greater efficiency. The successful candidate will combine analytical skills, business understanding, and curiosity to identify business needs, evaluate available data, and develop practical and innovative analytical solutions. The role will also support Transmission and broader Power Delivery Data Analytics initiatives to identify opportunities, improve existing solutions, and advance the effective use of data and analytics across Power Delivery. Relevant experience may come from analytics or from business, operational, engineering, project, or technical roles where data and analytical thinking have been used to solve problems and support decisions. Candidates with diverse professional backgrounds across Southern Company and the electric utility industry are encouraged to apply. Education Bachelor's degree in Data Analytics, Business Analytics, Engineering, Computer Science, Information Systems, Mathematics, Business, or a related analytical or technical field is preferred. Relevant business, utility, technical, or analytical experience may be considered in combination with education and demonstrated analytical capability. Experience Demonstrated experience using data and analysis to solve business problems, evaluate performance, improve processes, or support decisions. Experience analyzing business questions, evaluating trends and relationships, and developing evidence-based conclusions. Experience developing reports, dashboards, visualizations, metrics, or other analytical solutions that make information useful and actionable. Experience working with data from multiple sources and evaluating data quality, consistency, structure, relationships, and business meaning. Experience communicating analytical findings to technical and non-technical audiences and collaborating with business and technical partners. Experience within Southern Company, the electric utility industry, Power Delivery, Transmission, engineering, planning, operations, construction, project management, asset management, financial or business analysis, technology implementation, or process improvement is a plus. Previous work in a formal Data Analyst role is not required. Relevant experience applying data and analytical thinking in other business, operational, engineering, project, or technical roles will be considered. Knowledge, Skills & Abilities Strong analytical and problem-solving skills with the ability to translate business questions into analytical approaches and actionable insights. Ability to understand data structure, relationships, business meaning, and potential quality or usability issues. Ability to interpret analytical results, recognize meaningful trends and relationships, and explain their business significance. Demonstrated experience using Microsoft Excel and Power BI or comparable business intelligence and visualization tools to analyze information and communicate insights. Experience with SQL, Power Query, Databricks, or similar data analysis tools is a plus. Strong written, verbal, interpersonal, and collaboration skills with the ability to work effectively across business and technical disciplines. Curiosity, initiative, and a continuous-improvement mindset with a willingness to explore innovative approaches to business and analytical challenges. Ability to manage multiple priorities while delivering accurate, high-quality work. Key Job Responsibilities Partner with Southern Company Transmission organizations to understand business processes, challenges, objectives, and decision-making needs. Define underlying business questions, identify the data and analysis required, and develop appropriate analytical and decision-support solutions. Analyze data to identify trends, patterns, relationships, performance indicators, and opportunities to improve business outcomes and efficiency. Prepare, combine, validate, and organize data from multiple sources to support reliable analysis and reporting. Identify data quality and usability issues and collaborate with business and technical partners to improve analytical solutions. Develop and enhance Power BI dashboards, reports, metrics, key performance indicators, and other analytical and decision-support solutions. Perform recurring, ad hoc, and exploratory analyses and translate findings into clear business insights and recommendations. Document key data sources, business definitions, calculations, assumptions, and analytical methods to support consistency and transparency. Collaborate with team members and business partners to identify opportunities, develop innovative analytical solutions, and improve existing solutions. Collaborate across Power Delivery Data Analytics, Southern Company Transmission, and other Southern Company organizations to share knowledge, apply best practices, and deliver effective analytical solutions. Behavioral Attributes Demonstrates Southern Company Values: Safety First, Intentional Inclusion, Act with Integrity, and Superior Performance. Strong customer focus with a commitment to understanding business needs and delivering valuable solutions. Intellectual curiosity and willingness to ask questions, explore data, and develop a deeper understanding of the business. Self-motivated with strong ownership and accountability for results. Collaborative and able to build effective relationships across business and technical disciplines. Adaptable, detail-oriented, and committed to continuous improvement and innovation.   Alabama Power provides safe, reliable, and affordable electricity to 1.5 million customers across the lower two-thirds of Alabama. For more information, visit www.AlabamaPower.com and connect with the company on Facebook (Facebook.com/AlabamaPower), Twitter (Twitter.com/AlabamaPower), LinkedIn (Linkedin.com/company/alabama-power), and Instagram (Instagram.com/alabamapower). Southern Company (NYSE: SO ) is a leading energy provider serving 9 million customers across the Southeast and beyond through its family of companies. Providing clean, safe, reliable and affordable energy with excellent service is our mission. The company has electric operating companies in three states, natural gas distribution companies in four states, a competitive generation company, a leading distributed energy solutions provider with national capabilities, a fiber optics network and telecommunications services. Through an industry-leading commitment to innovation, resilience and sustainability, we are taking action to meet customers' and communities' needs while advancing our goal of net-zero greenhouse gas emissions by 2050. Our uncompromising [...]
+
+---
+
+## 20. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -538,7 +621,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 16. [MAYBE] Agile Defense | Data Analyst (Contract)
+## 21. [MAYBE] Agile Defense | Data Analyst (Contract)
 - Link: https://jobs.lever.co/agile-defense/228c8e77-c671-44a0-91ca-7c8e4fde2784
 - Location: Quantico, VA Quantico, VA US
 - Posted: Dec 07 14:29 ET
@@ -580,7 +663,7 @@ Hustle - Be Driven.Hustle is reflected in our relentless work ethic, where we a
 
 ---
 
-## 17. [MAYBE] Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP
+## 22. [MAYBE] Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP
 - Link: https://staff-emory.icims.com/jobs/206988/associate-academic-research-scientist-%7c-school-of-medicine---pediatrics%2c-emory-lobp/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -595,7 +678,7 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 18. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 23. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -610,7 +693,22 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 19. [MAYBE] Cartesian | Applied Research Scientist
+## 24. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017294407
+- Location: South San Francisco CA us
+- Posted: Dec 07 17:01 ET
+- Scanner fit: ~47 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, statistic, quantitative, reporting, research, validation | Lacks: sas
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Statistical Analyst is an integral role in the research and development of new pharmaceutical products. The primary responsibilities for this role include the analysis and reporting of clinical trial data without supervision for routine activities and with supervision for more complex activities. The Statistical Analyst interfaces with Statistics, Clinical Data Strategy & Operations and Development Operations. Responsibilities: Leads the statistical programming activities for routine studies. Create documentation for regulatory filings including reviewers guides and data definition documents Participate in the development of standard SAS Macros, as well as, presenting information on existing Macros Perform exploratory data analyses and visualizations in interaction with the clinical pharmacologist or pharmacometrician. Produce dynamic and static data visualizations to communicate quantitative analyses. Statistics Only: Develop SAS programs for the creation of ADaM data sets following CDISC standards. Develop SAS programs for the creation of Tables, Listings and Figures. Validation of ADaM data sets. Validation of Tables, Listings and Figures. Create specifications for the structure of ADaM data sets for individual studies and integrated data Minimum Qualifications: MS in Statistics, Computer Science or a related field with 2+ years of relevant experience. OR BS in Statistics, Computer Science or a related field with 4+ years of relevant experience. Experience with SAS programming in pharma related industry Preferred Qualifications: Oncology Experience Experience utilizing AI in statistical programming activities Other Required Skills: Demonstrated practical understanding of SAS programming or NONMEM concepts and techniques related to drug development. Basic understanding of CDISC Standards. Basic understanding of the drug development process. Ability to communicate clearly both oral and written. AbbVie
+
+---
+
+## 25. [MAYBE] Cartesian | Applied Research Scientist
 - Link: https://job-boards.greenhouse.io/cartesiansystems/jobs/4538947009
 - Location: Cambridge, MA
 - Posted: Dec 07 14:40 ET
@@ -625,7 +723,22 @@ About the Company Cartesian &nbsp; is building spatial intelligence for indoor e
 
 ---
 
-## 20. [MAYBE] Caterpillar Inc. | Data Scientist II
+## 26. [MAYBE] Marathon Petroleum | Senior Data Analyst
+- Link: https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Senior-Data-Analyst_00025012
+- Location: Findlay, Ohio ; Findlay, Ohio (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~72 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, econometric, forecast, machine learning, power bi, sql, statistic, tableau, git, pipeline, quantitative, reporting, validation | Lacks: databricks  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: CHECK | Detailed benefit information is available at https://mympcbenefits.com .The hired candidate will also be eligible for a discretionary company-sponsored annual bonus program.
+
+### Job description
+
+An exciting career awaits you At MPC, we’re committed to being a great place to work – one that welcomes new ideas, encourages diverse perspectives, develops our people, and fosters a collaborative team environment. Position Summary Do you have a quantitative background? Do you like to solve business problems through data? Marathon Petroleum Company LP (MPC) has an opening in our Commercial organization for a data expert. The Central Commercial Management Data & Insights team’s mission is to provide exceptional, cutting-edge analytics and meaningful insights to empower our Commercial organization to thrive and achieve unparalleled success. We do that by enhancing the trust and confidence in the data and analytics within Commercial, reducing barriers to timely, actionable insights. This role will work closely with Quantitative Analytics teams; the ideal candidate will have a passion to gain experience in that area. This position belongs to a family of jobs with increasing responsibility, competency, and skill level. Actual position title and pay grade will be based on the selected candidate’s experience and qualifications. Key Responsibilities Collaborates with business partners to deliver sustainable solutions for analytics and process improvements Understands business processes and related data sources, models data for reuse across analyst groups Supports analytics data solutions; works with system support teams to correct and/or enhance data Acquires, cleans, and preprocesses raw data from various sources to ensure accuracy and reliability; maintain knowledge of key systems and query those systems for data Conducts in-depth analysis of large datasets to extract meaningful insights and trends Develops and implements analytical models to forecast future trends and outcomes Performs statistical analysis to identify patterns and correlations in the data Creates visually compelling and easy-to-understand dashboards and reports Communicates findings to stakeholders through charts, graphs, and presentations Ensures integrity and quality of data through regular audits and validation processes Works closely with cross-functional teams to understand data requirements and deliver insights Drives continuous improvement in business processes and data analytics best practices Establishes and supports data governance to ensure data is fit for optimum use by the organization Partners and leads initiatives to build sustainable data pipelines, automations, and advanced analytics solutions Education and Experience Bachelor’s Degree required, with a preference in Business, Engineering, Computer Science, Information Systems, Mathematics or related. Senior Data Analyst – Grade 11 Four (4) years experience required. Lead Data Analyst – Grade 12 Six (6) years experience required. Preferred: Strong communication and time management skills. Strong passion for answering difficult questions with data. Experience solving analytical problems using quantitative approaches to generate positive business results. Experience with data analysis efforts: identifying data sources, querying data, performing exploratory data analysis/modeling, presenting historical insights/business justification, and affecting data-driven business changes. Experience with data transformation tools such as SQL, ADF, Synapse, Power Query, M, Databricks or others. Exposure to business intelligence self-service analytics software tools such as Power BI or Tableau. Exposure to quantitative, statistical, econometric, or machine learning models used to predict outcomes and evaluate alternatives. Experience with manipulating and analyzing complex, high-volume, high-dimensional data from varying sources and communicating complex quantitative analysis in a clear, precise, and actionable manner. Proven ability to think critically and solve problems, given incomplete information and/or ambiguous requirements. A flexible analytic approach that provides results at varying levels of precision. Skills Business Partnerships: Acting as a trusted advisor and building strong relationships with colleagues and the business to drive business performance. Communication: Speaking and writing effectively; demonstrating fundamental command of language; communicating well using all mediums. Critical Thinking: Identifying and understanding issues, problems and opportunities; using data analysis to draw conclusions; using judgment in choosing a course of action; intellectually curious. Data Analysis: Identifying, evaluating, interpreting and organizing data so that it can be used for business decisions; sorting through data to identify patterns and establish relationships. Data Operations: Managing, manipulating, and analyzing data throughout its lifecycle; deriving meaningful insights and supporting decision-making through the collection, storage, retrieval, transformation, and visualization of data. Data Reporting: Accessing information from databases, forms, and other sources, and preparing reports according to requirements. Adaptability: Maintaining effectiveness when experiencing major changes in work responsibilities or environment; adjusting effectively to change by exploring the benefits, trying new approaches, and collaborating with others to make the change successful. Digital Transformation: Adopting digital technology to transform services or businesses through replacing non-digital or manual processes with digital processes or replacing older digital technology with newer digital technology. Influencing Others: The ability to garner support for initiatives by gaining the respect of others and inspiring trust and confidence. Metrics Management: The process of monitoring performance indicators that demonstrate how effectively a unit/ business/ function/ company is achieving key objectives. Work Management: Take ownership of actions and behaviors. Effectively managing one’s time and resources to ensure that work is completed efficiently. Time management is the process of planning and exercising conscious control of time spent on specific activities, especially to increase effectiveness, efficiency, and productivity. It involves a juggling act of various demands upon a person relating to work, social life, family, hobbies, personal interests, and commitments with the finiteness of time. Using time effectively gives the person "choice" on spending or managing activities at their own time and expediency. As an energy industry leader, our career opportunities fuel personal and professional growth. Location: Findlay, Ohio Additional locations: Job Requisition ID: 00025012 Location Address: 539 S Main St Education: Employee Group: Full time Employee Subgroup: Regular Marathon Petroleum Company LP
+
+---
+
+## 27. [MAYBE] Caterpillar Inc. | Data Scientist II
 - Link: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/Data-Scientist-II_R0000408594
 - Location: 2 Locations ; Peoria, Illinois ; Chicago, Illinois (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -640,7 +753,7 @@ Career Area: Technology, Digital and Data Job Description: Your Work Shapes the 
 
 ---
 
-## 21. [MAYBE] Capital One | Senior Data Analyst - Card
+## 28. [MAYBE] Capital One | Senior Data Analyst - Card
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Card_R1007137-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -655,7 +768,7 @@ Senior Data Analyst - Card At Capital One, data is at the center of everything w
 
 ---
 
-## 22. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 29. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -670,7 +783,22 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 23. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 30. [MAYBE] Humana | Senior Business Intelligence
+- Link: https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Senior-Business-Intelligence_R-435568-1
+- Location: Remote Nationwide ; Remote Nationwide (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 72 in data/analytics/finance occupations
+- Type: full-time (40 h/week stated)
+- Title scope: core | Has: dashboard, data visualization, forecast, power bi, python, sql, statistic, data quality, healthcare, pipeline, quantitative, reporting | Lacks: databricks, sas  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Become a part of our caring community The Senior Business Intelligence Engineer solves complex business problems and issues using data from internal and external sources to provide insight to decision-makers. The Senior Business Intelligence Engineer work assignments involve moderately complex to complex issues where the analysis of situations or data requires an in-depth evaluation of variable factors. Humana is seeking a Senior Business Intelligence Engineer to develop and maintain critical data infrastructure that enables meaningful comparisons between Original Medicare and Medicare Advantage. This role will integrate internal and external data sources, apply strong business and healthcare knowledge, and leverage advanced analytical and statistical methods to generate actionable insights. Developing, maintaining, and continuously improving critical data infrastructure, with clear ownership and accountability for data quality, reliability, and efficiency. Designing, building, and maintaining visual dashboards and business intelligence solutions that communicate complex Medicare and healthcare insights. Producing and enhancing routine reporting to support ongoing business, policy, and strategic decision-making Use your skills to make an impact Required Qualifications Bachelor's degree and 5 or more years of technical experience in data analysis OR Master's degree and 3 or more years of experience Proficient in SQL and/or Python, with experience writing complex queries to extract, transform, and analyze data from multiple sources Experience building dashboards with Power BI or similar visualization tools, preferably Power BI integrated with Databricks Hands-on Databricks data engineering experience , including building and maintaining pipelines, workflows, and data transformations Experience analyzing data to solve a wide variety of business problems and create data visualizations that drive strategic direction Experience working with large and complex datasets across multiple systems and data sources Strong verbal and written communication skills, with the ability to collaborate effectively across technical and non-technical stakeholders Preferred Qualifications Advanced Degree in a quantitative discipline, such as Mathematics, Economics, Finance, Statistics, Computer Science, Engineering or related field Advanced in SAS and other data systems Expertise in data mining, forecasting, simulation, and/or predictive modeling Exposure to AI/ML, generative AI, or retrieval-augmented generation solutions, preferably in Databricks. Experience with healthcare data, including familiarity with claims-related or operational data. Work at Home Requirements: To ensure Home or Hybrid Home/Office employees’ ability to work effectively, the self-provided internet service of Home or Hybrid Home/Office employees must meet the following criteria: At minimum, a download speed of 25 Mbps and an upload speed of 10 Mbps is required; wireless, wired cable or DSL connection is suggested. In certain roles, the minimum recommended internet speed required by Humana may not be sufficient for business needs. Humana reserves the right to require associates to upgrade their internet service if necessary. Work from a dedicated space lacking ongoing interruptions to protect member PHI / HIPAA information. Travel: While this is a remote position, occasional travel to Humana's offices for training or meetings may be required. Scheduled Weekly Hours 40 Pay Range The compensation range below reflects a good faith estimate of starting base pay for full time (40 hours per week) employment at the time of posting. The pay range may be higher or lower based on geographic location and individual pay will vary based on demonstrated job related skills, knowledge, experience, education, certifications, etc. $89,000 - $121,400 per year This job is eligible for a bonus incentive plan. This incentive opportunity is based upon company and/or individual performance. Description of Benefits Humana, Inc. and its affiliated subsidiaries (collectively, “Humana”) offers competitive benefits that support whole-person well-being. Associate benefits are designed to encourage personal wellness and smart healthcare decisions for you and your family while also knowing your life extends outside of work. Among our benefits, Humana provides medical, dental and vision benefits, 401(k) retirement savings plan, time off (including paid time off, company and personal holidays, paid parental and caregiver leave), short-term and long-term disability, life insurance and many other opportunities. Application Deadline: 12-09-2026 About us About Humana: Humana Inc. (NYSE: HUM) is a leading U.S. healthcare company. Through our Humana insurance services and our CenterWell healthcare services, we make it easier for the millions of people we serve to achieve their best health – delivering the care and service they need, when they need it. These efforts are leading to a better quality of life for people with Medicare and Medicaid, families, individuals, military service personnel, and communities at large. Learn more about what we offer at Humana.com and at CenterWell.com. ​
+
+---
+
+## 31. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -685,7 +813,7 @@ POSITION SUMMARY The Customer & Client Experience (C&CE) team is responsible for
 
 ---
 
-## 24. [MAYBE] Johnson & Johnson | Senior AI Engineer
+## 32. [MAYBE] Johnson & Johnson | Senior AI Engineer
 - Link: https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1
 - Location: 2 Locations ; Titusville, New Jersey, United States of America ; Horsham, Pennsylvania, United States of America (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -700,7 +828,7 @@ At Johnson & Johnson, we believe health is everything. Our strength in healthcar
 
 ---
 
-## 25. [MAYBE] Commvault | Senior AI Engineer
+## 33. [MAYBE] Commvault | Senior AI Engineer
 - Link: https://job-boards.greenhouse.io/commvault/jobs/5493538008
 - Location: Tinton Falls, New Jersey, United States of America
 - Posted: Dec 07 15:03 ET
