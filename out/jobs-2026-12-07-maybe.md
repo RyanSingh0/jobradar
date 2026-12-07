@@ -7,11 +7,13 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
 | 2 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 3 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 4 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 5 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 6 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 7 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 8 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 4 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 5 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 6 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 7 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 8 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 9 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 10 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
 
 ---
 
@@ -190,7 +192,22 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 4. [MAYBE] PennState University | Part-time Research Assistant
+## 4. [MAYBE] Apex Fintech Solutions | Data Engineer
+- Link: https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266
+- Location: Austin ; Austin (United States of America)
+- Posted: Dec 06 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: bigquery, etl, python, sql, data quality, git, healthcare, pipeline | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: OK | Duties/Responsibilities: · Administer and manage Google BigQuery environments, including reservation and slot management (creating, editing, and right-sizing reservations and assignments) to meet workload and performance
+
+### Job description
+
+WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of digital wealth management by building tech-forward solutions that help simplify, automate, and facilitate access to financial markets for all. Our robust suite of fintech software enables us to support clients such as Stash, Betterment, SoFi, Webull, and eToro, amongst many others; collectively, Apex powers access to the stock market for over 22+ million end customers. At Apex, we are changing how the securities industry operates by reinventing the status quo, which was manual, slow, and accessible only by the ultra-wealthy. We're digitizing and democratizing systems so that everyone has an opportunity to invest. When you're at Apex, you drive this change. You're part of a global team with a clear vision: to be the trusted technology that powers the digital economy. Our offices in Austin, Dallas, Chicago, New York, Portland, Belfast, and Manila are home to over 1,000 employees. Together, we’re shaping the future of financial innovation. Embrace change. Solve big. Win together. And be G.R.E.A.T. — grit, results, empathy, accountability, and teamwork — with Apex. We’re proud to be recognized for the innovative work we do, the purpose-driven nature of our work, and the collaborative culture we’ve created. Here are just a few of the many awards we’ve recently received: Best Places to Work 2026, 2025, 2024, 2023 - Presented by BuiltIn WealthTech of the Year 2025 - Presented by US FinTech Awards The World’s Top 250 Fintech Companies 2024 - Presented by CNBC ABOUT THIS ROLE The Data Engineer will operate, maintain, and improve the data quality, accuracy, timeliness, accessibility, and processing speed to meet Apex Fintech Solution's goal in enhancing financial services through technology. By working on innovative data solutions, this role supports the company's mission to empower dynamic fintech initiatives and change the industry landscape. The Data Engineer will bridge the complex world of data with the company's strategic objectives, making information a powerful tool for business transformation. Duties/Responsibilities: · Administer and manage Google BigQuery environments, including reservation and slot management (creating, editing, and right-sizing reservations and assignments) to meet workload and performance needs Perform query tuning and performance optimization, reviewing and improving query patterns, table design, and BigQuery parameters to improve speed and efficiency Drive BigQuery cost optimization by monitoring usage, identifying cost drivers, and recommending and implementing savings measures Define, implement, and review BigQuery best practices across teams, including regular best-practice reviews Operate and maintain data warehousing solutions and database platforms that align with business needs, with a focus on stability, availability, and scalability Support and optimize data pipelines so they remain robust and scalable when handling large data volumes Collaborate with stakeholders to understand data requirements and ensure the platform supports critical business insights and analytics Enhance data quality and reliability by applying modern data management techniques and technologies Drive continuous improvement by identifying and implementing system optimizations that reduce downtime and improve data processing efficiency Document data architecture, processes, and operational runbooks while ensuring compliance with industry standards and company policies Support data platform operations in all environments during business hours Over time, take on administration and operational support for additional databases, including Cloud SQL and MongoDB Required Skills/Abilities: · Hands-on experience as a BigQuery administrator, including setting and editing reservations, parameter tuning, query optimization, and cost optimization (must-have) Proficient in Python, with a minimum of 2+ years of experience with cloud data technologies At least 2 years of experience in data engineering or data management systems, with a proven track record Strong analytical and troubleshooting skills, with the ability to collect, organize, analyze, and share significant amounts of information accurately and with attention to detail Working knowledge of ETL processes and data pipelines, including microservices-based approaches Genuine interest in operations and platform administration work (this is not a development role) Education and/or Experience: · Bachelor's degree in Computer Science, Computer Engineering, or a related field. · At least 2 years of experience in data engineering with a proven track record in data management systems · Experience in the financial services industry preferred but not required Work Environment: · This job operates in a modern hybrid office environment · Collaborative team settings with open communication channels across various departments · Fast-paced atmosphere that values creativity, innovation, and results, with a strong emphasis on data-driven decision making ​ Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. Our Rewards We offer a robust package of employee perks and benefits, including healthcare benefits (medical, dental and vision, EAP), competitive PTO, 401k match, parental leave, and HSA contribution match. We also provide our employees with a paid subscription to the Calm app and offer generous external learning and tuition reimbursement benefits. At AFS, we offer a hybrid work schedule for most roles that allows employees to have the flexibility of working from home and one of our primary offices.
+
+---
+
+## 5. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -205,7 +222,22 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 5. [MAYBE] Greenwood Village South | Market Research Analyst
+## 6. [MAYBE] Molina Healthcare | Reporting Analyst
+- Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040664
+- Location: United States US
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, excel, forecast, power bi, sql, statistic, data quality, healthcare, reporting, research, risk, validation | Lacks: azure, salesforce, scala, ssis
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB DESCRIPTION Job Summary Provides analyst support for data analysis and reporting activities. Responsible for organizing data from multiple sources to produce reports, dashboards, and analyses related to utilization, cost-containment, and business performance. Generates data-related insights that support decision-making and cost-containment. Designs and delivers reporting, analytics, and data solutions across business and healthcare domains, including claims, utilization, finance, and other business areas. Partners with stakeholders to define requirements, develop scalable reporting and data processes, and apply analytical techniques to identify trends, forecast outcomes, and drive business performance. Supports projects, regulatory requests, and initiatives that improve data quality, reporting workflows, and process efficiencies. Essential Job Duties • Analyzes datasets from multiple sources to identify trends, patterns, risks, and opportunities. • Designs, develops, and maintains reports, dashboards, and data solutions using tools such as Structured Query Language (SQL), Microsoft Excel, and SQL Server Reporting Services (SSRS), that support utilization analysis, cost-containment, and operational performance. • Translates business needs into reporting and analytical requirements; partners with stakeholders to deliver actionable insights. • Facilitates healthcare data analysis, including data related to claims, pharmacy, lab, utilization, cost, and other areas. • Develops and maintains data processes for extraction, transformation, validation, and integration. • Ensures data accuracy, integrity, and consistency through quality assurance and validation processes. • Creates forecasts, models, and recommendations based on statistical analysis and business context. • Organizes, documents, and maintains datasets and reporting workflows across multiple business areas. • Consolidates research and analysis into clear summaries and recommendations for business stakeholders. • Supports regulatory, contractual, and enterprise reporting requirements, including state mandated submissions. • Identifies and implements enhancements or fixes to existing reports and reporting processes. • Collaborates with cross-functional teams to define reporting requirements and maintain project/report timelines. • Documents methodologies, reporting processes, and business requirements. • Identifies and drives process improvements, standardization, and automation opportunities. • Presents findings and recommendations to leadership and cross-functional teams. • Supports projects, including timeline management, requirements gathering, and deliverable execution. • Supports regulatory, audit, and ad hoc data requests as needed. Required Qualifications • At least 2 years of experience in data analysis, reporting, or healthcare analytics, or equivalent combination of relevant education and experience. • Analytical problem-solving skills, including ability to interpret datasets, identify patterns, and translate findings into actionable insights. • Technical proficiency with SQL, Excel, and reporting/analytics tools, and ability to learn new technologies quickly. • Attention to detail, accuracy in data validation, report development, and documentation. • Ability to work cross-functionally across a highly matrixed organization. • Effective verbal, written, and interpersonal communication skills, and ability to collaborate with cross-functional teams to clarify requirements, present data-related findings and solutions. • Microsoft Office suite and applicable software programs proficiency. Preferred Qualifications • Experience with SQL Server Reporting Services (SSRS), Crystal Reports, MedInsight, Power BI, relational databases or similar tools. • Experience with customer relationship management (CRM) systems (e.g., Salesforce). • Experience with Extract, Transform, Load (ETL) tools such as SQL Server Integration Services (SSIS) and data warehousing concepts. • Familiarity with cloud data platforms (e.g., Azure data lakes) and business intelligence (BI) tools. • Experience supporting regulatory reporting and healthcare payer systems (e.g., QNXT or similar platforms). • Knowledge of healthcare utilization metrics, medical cost analysis, and performance indicators. • Familiarity with predictive modeling concepts and trend forecasting. • Experience working with healthcare claims, pharmacy, or utilization data. • Project management experience. • Microsoft certification or similar technical credentials. To all current Molina employees: If you are interested in applying for this position, please apply through the Internal Job Board. Molina Healthcare offers a competitive benefits and compensation package. Molina Healthcare
+
+---
+
+## 7. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -220,7 +252,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 6. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 8. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -235,7 +267,7 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 7. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 9. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -250,7 +282,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 8. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 10. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
