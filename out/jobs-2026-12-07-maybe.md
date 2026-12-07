@@ -5,10 +5,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
-| 2 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 3 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 4 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 5 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 2 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 3 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 4 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 5 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 6 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
 
 ---
 
@@ -157,7 +158,22 @@ Vals in the Media:
 
 ---
 
-## 2. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
+## 2. [MAYBE] Steampunk | Data Scientist
+- Link: https://careers-steampunk.icims.com/jobs/9871/data-scientist/job
+- Location: El Paso, TX, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~68 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, gcp, llm, machine learning, nlp, power bi, probability, python, pytorch, scikit, sql, statistic | Lacks: azure, databricks, qlik, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview We are seeking a Data Scientist to design, build, and deliver predictive analytics, machine learning models, and data-driven insights that support mission and business outcomes. This role requires strong analytical and modeling skills, hands-on experience with ML frameworks, and the ability to collaborate across engineering, data, and product teams. The Data Scientist will contribute to the full lifecycle of model development, from data exploration and feature engineering to model training, evaluation, and deployment, while supporting the articulation of insights and recommendations to technical and non-technical stakeholders. Contributions Conduct exploratory data analysis (EDA) to uncover trends, identify data quality issues, and determine modeling opportunities. Develop machine learning models using frameworks such as scikit-learn, XGBoost, PyTorch, TensorFlow, or similar libraries. Perform feature engineering, dataset preparation, and model optimization to improve predictive accuracy and operational performance. Evaluate models using appropriate statistical methods and performance metrics, documenting findings and informing iterative improvements. Work with Data Engineers to understand and enhance data pipelines, ensuring model-ready datasets are accurate, complete, and consistent. Collaborate with AI Developers and LLMOps/MLOps Engineers to integrate ML models into production environments or decision-support applications. Build visualizations, dashboards, data stories, and executive-friendly summaries to communicate insights clearly to stakeholders. Support human-centered design processes by translating user needs into modeling requirements and refining model outputs based on feedback. Contribute to reproducibility and auditability by maintaining well-organized code, notebooks, documentation, and experiment histories. Stay current with modern data science methodologies, ML techniques, data processing tools, and cloud-enabled analytics workflows. You will contribute to the growth of our AI & Data Exploitation Practice! Qualifications Ability to hold a position of public trust with the U.S. government. Bachelor’s Degree + 7 Years of Experience or Master’s degree + 5 Years of Experience in Data Science, Computer Science, Statistics, Mathematics, Analytics, Engineering, Economics, or a related field. 2+ years of experience building and evaluating machine learning models or performing advanced analytics. 4+ years of experience in custom AI training (to include supervised and unsupervised) and Natural Language Processing (NLP) expertise focusing on unstructured data. 5+ years of in-depth knowledge of at least one analytical/statistical language (Closure,Scala, Python, R). 2+ years of experience manipulating unstructured data from different platforms. 2+ years of experience with data visualization tools such as Elastic X-Pack (including Graph), Power BI, Tableau, or Qlik. Hands-on experience with at least one modern ML framework (e.g., PyTorch, TensorFlow, XGBoost). Experience writing efficient SQL queries and working with structured or semi-structured data in cloud or database environments. Familiarity with cloud data and ML platforms such as AWS, Azure, GCP, or Databricks. Strong understanding of statistics, probability, experimental design, and model validation techniques. Ability to communicate technical concepts clearly to stakeholders and collaborate across multidisciplinary teams. Curiosity and adaptability, with a drive to stay current in rapidly evolving data and ML practices. Relevant certifications (helpful but not required): Databricks Data Scientist Associate, AWS ML Specialty, Azure Data Scientist Associate, Google Professional Data Engineer. About steampunk Steampunk relies on several factors to determine salary, including but not limited to geographic location, contractual requirements, education, knowledge, skills, competencies, and experience. The projected compensation range for this position is $120,000 to $160,000. The estimate displayed represents a typical annual salary range for this position. Annual salary is just one aspect of Steampunk’s total compensation package for employees. Learn more about additional Steampunk benefits here. Identity Statement As part of the application process, you are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud. Steampunk is a Change Agent in the Federal contracting industry, bringing new thinking to clients in the Homeland, Federal Civilian, Health and DoD sectors. Through our Human-Centered delivery methodology , we are fundamentally changing the expectations our Federal clients have for true shared accountability in solving their toughest mission challenges. If you want to learn more about our story, visit http://www.steampunk.com.
+
+---
+
+## 3. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
 - Link: https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Remote---USA/Research-Associate--Core-Lab--Echocardiography-_R5526
 - Location: Remote - USA ; Remote - USA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -172,7 +188,7 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 3. [MAYBE] PennState University | Part-time Research Assistant
+## 4. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -187,7 +203,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 4. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 5. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -202,7 +218,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 5. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 6. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
