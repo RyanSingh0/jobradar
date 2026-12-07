@@ -9,13 +9,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 4 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
 | 5 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 6 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 7 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 8 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 9 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 10 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 11 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 12 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 6 | JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst | 67 | 1098 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 7 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 8 | Lovable | Analytics Engineer | 55 | none found (check myvisajobs) | Dec 07 13:45 ET |
+| 9 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 10 | GRVTY | AI Scientist Intern  | 54 | none found (check myvisajobs) | Dec 07 13:36 ET |
+| 11 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 12 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 13 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 14 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 15 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 16 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
 
 ---
 
@@ -224,7 +228,22 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 6. [MAYBE] Apex Fintech Solutions | Data Engineer
+## 6. [MAYBE] JP Morgan Chase | PricingDirect Evaluator - Mortgage-Backed Securities - Analyst
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814576
+- Location: New York, NY, United States US
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, python, statistic, cohort, data quality, portfolio, quantitative, research, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Are you highly motivated to join a dynamic team within our Commercial & Investment Bank Markets business? We are seeking a PricingDirect Analyst to join our agency MBS pricing team in a challenging role that combines complex financial analysis with robust valuation models. As a PricingDirect MBS Valuation Analyst or Associate in our Securities Evaluation team, you will be responsible for generating daily valuations for more than 1.3 million agency MBS pass-through securities across multiple market closes. You will have access to JPMorgan’s SPG trading, research, analytics, and technology resources. You will use your product knowledge and market intelligence to identify growth opportunities, lead projects, and deliver results for your team and clients. If you are results-oriented, intellectually curious, and thrive in a collaborative environment where your contributions directly impact the business, we encourage you to apply. Job Responsibilities Generate daily mortgage-backed securities (MBS) valuations across multiple market closes, including market data collection, price generation, quality control, and client interaction. Identify and develop new product growth opportunities through independent research and collaboration with clients, trading desks, research professionals, and technology teams. Continuously improve product and service quality through market surveillance, data analysis, process reviews, and data quality assurance. Address client concerns and inquiries, with an emphasis on providing first-class service and high-quality support. Perform in-depth analyses of individual securities or cohorts and clearly explain nuanced findings to colleagues and clients. Develop and maintain regular contact with trading desks, research teams, and other market participants. Required Qualifications, Capabilities, and Skills Bachelor’s degree and at least one year of finance industry experience, or a master’s degree or higher in Finance, Mathematics, Statistics, Engineering, or Economics. Strong understanding of finance principles, particularly fixed income, as well as mathematical and statistical modeling. Clear, logical thinking and strong quantitative and qualitative analytical skills, including the ability to process large volumes of market data. Significant programming experience with Python. Proficiency in Excel, including Visual Basic coding. Effective communication skills for interacting with clients, portfolio managers, traders, research professionals, and sales teams. Strong attention to detail and a disciplined approach to processes and quality control. Preferred Qualifications, Capabilities, and Skills Experience with MBS or other structured products. Ability to learn quickly, multitask, and manage priorities in a dynamic environment. Ability to build effective relationships and interact comfortably with a wide range of stakeholders, including research teams, sales professionals, traders, portfolio managers, and technologists.   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 7. [MAYBE] Apex Fintech Solutions | Data Engineer
 - Link: https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266
 - Location: Austin ; Austin (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -239,7 +258,114 @@ WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of dig
 
 ---
 
-## 7. [MAYBE] PennState University | Part-time Research Assistant
+## 8. [MAYBE] Lovable | Analytics Engineer
+- Link: https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970
+- Location: Boston United States London Stockholm New York City remote
+- Posted: Dec 07 13:45 ET
+- Scanner fit: ~55 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: bigquery, dashboard, etl, forecast, llm, python, sql, data quality, kpi, pipeline, reporting | Lacks: databricks, dbt, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+TL;DR - We’re seeking an Analytics Engineer to own the data foundations that fuel the GTM teams: building reliable models, shaping metrics, powering automation, and turning raw data into the insights and data products that drive Sales and Customer Success.
+
+Please Note: this role is not eligible for remote work. Successful candidates must be based in one of the locations listed. 
+
+
+
+
+WHY LOVABLE?
+
+Lovable is the software creation platform that gives people the power to act on the problems closest to them. For decades, turning an idea into software required so much capital, technical fluency, and time that many ideas never came to life. Lovable is the counterargument: a platform for all people with ideas, ambition, and problems worth solving. From solopreneurs to small business owners to teams at companies like Adidas and Zendesk, people have built over 60 million projects on Lovable since its launch in November 2024. And we’re just getting started.
+
+We’re building a generational company from Stockholm, with growing teams in London, Boston, New York, and San Francisco. Our team is small, talent-dense, and moving quickly, with a culture rooted in extreme ownership, high velocity, and low-ego collaboration. We look for people who care deeply, ship fast, and are eager to make a dent in the world.
+
+Lovable is one of TIME’s 100 Most Influential Companies and has been recognized on the Forbes AI 50 and CNBC Disruptor 50, reflecting our momentum as one of Europe’s fastest-growing AI companies and one of the most ambitious places to build in this next era of software.
+
+
+
+
+WHAT WE'RE LOOKING FOR
+
+We’re looking for an Analytics Engineer with a background in Data Engineering or Analytics Engineering who operates as a true full-stack analyst, owning everything from raw data to insights to operationalization.
+
+You bring:
+
+ - Strong SQL and analytical data modeling skills (ideally dbt or SQLMesh).
+
+ - Experience with ELT/ETL workflows and cloud warehouses (Snowflake, BigQuery, Redshift, Databricks).
+
+ - Comfort with Python for automation and light data engineering.
+
+ - Experience with dashboards, BI tools, and self-serve analytics.
+
+ - Clear communication, collaboration, and comfort working in ambiguity.
+
+ - Nice to have: experience with AI/LLM products, instrumentation, experimentation, or early-stage startups.
+
+
+WHAT YOU'LL DO
+
+ - Partner with Sales and CS on data and reporting needs. Translate ambiguous business questions into structured data models, analysis and actionable insights, and data-fueled products.
+
+ - Build and maintain data warehouse models that serve as the source of truth for product usage and GTM metrics.
+
+ - Model CRM data, usage data, and billing data to power Sales and CS automation, CRM enrichment, lead definition and creation, and GTM tooling.
+
+ - Design metrics, dashboards, and data UIs in Hex and Lovable for GTM leadership and teams to access and operationalize data.
+
+ - Partner with Product and Engineering on event instrumentation and schema design.
+
+ - Improve documentation, observability, governance, and data best practices.
+
+ - Contribute to forecasting models, KPI definitions, and experimentation frameworks.
+
+ - Own and improve data pipelines, ingestion workflows, and data quality testing.
+
+
+YOU’LL THRIVE HERE IF YOU
+
+ - Enjoy building clean, reliable, reusable data models.
+
+ - Have experience partnering closely with cross-functional GTM teams to solve real problems with data.
+
+ - Prefer simplicity over complexity in data and tooling design.
+
+ - Communicate clearly and proactively with technical and non-technical teams.
+
+ - Take ownership, move quickly, and iterate often.
+
+ - Want to help define and scale Lovable’s data foundations and culture.
+
+ - Care about the rep experience and view analytics as a product.
+
+
+
+
+
+ABOUT YOUR APPLICATION
+
+ - Please submit your application in English. It’s our company language so you’ll be speaking lots of it if you join.
+
+ - We treat all candidates equally - if you’re interested please apply through our careers portal.
+
+
+
+Compensation:
+
+For sales roles, this range reflects On-Target Earnings (OTE), which includes both annual base salary and target sales commissions or bonuses.
+
+ 
+
+Actual compensation may vary based on factors such as the candidate’s experience, qualifications, location, and applicable market conditions. Only US ranges are shown for this role. 
+
+Compensation Range: $141,500 - $192,000 USD
+
+---
+
+## 9. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -254,7 +380,22 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 8. [MAYBE] Molina Healthcare | Reporting Analyst
+## 10. [MAYBE] GRVTY | AI Scientist Intern 
+- Link: https://job-boards.greenhouse.io/grvty/jobs/4538647009
+- Location: Cambridge, Massachusetts, United States
+- Posted: Dec 07 13:36 ET
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: llm, machine learning, python, healthcare | Lacks: -  | Note: no H-1B filings found for this employer internship open to graduates: confirm paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | Citizenship Currently pursuing or have completed a B.S. / Additional Skills: Algorithms (artificial intelligence, optimization, machine learning) Natural language processing Probabilistic modeling and reasoning (e.g., Bayesian networks) Cyber security Data analytics Benefits: C
+
+### Job description
+
+&nbsp; What Impact You'll Have We are looking for enthusiastic AI Scientist Intern for our Human-Centered AI division. We are seeking students with an interest in learning about and a successful academic background in the following areas: software engineering, computer science, machine learning, artificial intelligence, or applied mathematics. Our interns work on real projects and cutting-edge technology. We believe strongly in promoting within, which is demonstrated by the fact that we not only have hired former interns, but that several of our senior-level staff began their careers at Charles River as interns!&nbsp; You will use a variety of technologies such as machine learning, probabilistic modeling, cybersecurity, data analytics, knowledge representation, natural language processing, computational social science, and search and optimization. During your time at Charles River, you will work in small project-oriented groups of scientists and software engineers to build working prototypes in Human-Centered AI.&nbsp; What You Need: U.S. Citizenship Currently pursuing or have completed a B.S. degree in Computer Science or similar&nbsp; Proven proficiency in Python and a solid background in designing, programming, and documenting complex software systems Demonstrated ability to rapidly learn new programming languages, technologies, and programming tools Candidates should have demonstrated the capability to work independently as well as effectively within a team environment Experience working for a defense customer or contractor&nbsp; Additional Skills: Algorithms (artificial intelligence, optimization, machine learning) Natural language processing Probabilistic modeling and reasoning (e.g., Bayesian networks) Cyber security Data analytics Benefits: Charles River Analytics offers an attractive benefits package that includes, but is not limited to the following: Casual work environment Free snacks and beverages Eligible for medical plan enrollment or opt-out incentive Paid sick/excused time Free onsite parking and easily accessible by public transportation (the MBTA) Internship Activities: Interns at Charles River Analytics can participate in activities such as: Intern challenge problems Seminars Company-wide outings Pay Range: At GRVTY, we understand that compensation is influenced by many factors—such as geographic location, federal contract labor categories, wage rates, prior experience, skillsets, education, and certifications. We’re proud to offer a work environment that empowers our team to achieve a strong work-life balance. GRVTY provides competitive pay, comprehensive benefits, and meaningful opportunities for professional growth. Our benefits package is designed to support the well-being of our employees and their families, and includes coverage in areas such as healthcare, financial wellness, retirement planning, family assistance, continued education, and paid time off. &nbsp; Massachusetts Pay Range $25 &mdash; $28 USD Why Choose GRVTY The toughest national security challenges demand vision and ingenuity, not just resources. We deliver mission and technical expertise to outpace our adversaries. We’re purpose-built to tackle the most entrenched, systemic national security issues around the world. We partner with our customers to help them overcome challenges in every corner of technology and defense—including the ones still being explored. Our growing capabilities create complementary advantages, giving on-the-ground operations the edge they need to succeed. We muster everything we have to answer every challenge presented, every day of our lives. At GRVTY, we believe that when our employees thrive, our company thrives. That’s why we offer a comprehensive and competitive benefits package designed to support your well-being, growth, and work-life balance. • &nbsp; &nbsp;Robust health plan including medical, dental, and vision &nbsp; • &nbsp; &nbsp;Health Savings Account with company contribution &nbsp; • &nbsp; &nbsp;Annual Paid Time Off and Paid Holidays &nbsp; • &nbsp; &nbsp;Paid Parental Leave &nbsp;&nbsp; • &nbsp; &nbsp;401k with generous company match &nbsp; • &nbsp; &nbsp;Training and Development Opportunities &nbsp; • &nbsp; &nbsp;Award Programs &nbsp; • &nbsp; &nbsp;Variety of Company Sponsored Events &nbsp;
+
+---
+
+## 11. [MAYBE] Molina Healthcare | Reporting Analyst
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040664
 - Location: United States US
 - Posted: Dec 07 (board gives the date only)
@@ -269,7 +410,7 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 9. [MAYBE] Greenwood Village South | Market Research Analyst
+## 12. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -284,7 +425,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 10. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 13. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -299,7 +440,7 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 11. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 14. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -314,7 +455,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 12. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 15. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -326,4 +467,19 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 ### Job description
 
 POSITION SUMMARY The Customer & Client Experience (C&CE) team is responsible for the servicing of Cigna customers across multiple lines of business, including US Employer, Pharmacy Benefit Management, Individual and Family Plans, and more. C&CE owns the delivery of exceptional customer experiences while operating Cigna’s call centers effectively and efficiently for the business. The Senior Strategy & Analytics Advisor will be responsible for leading critical analytical work that supports C&CE strategic priorities. This role is part of a Business Analyst team that provides direct support to the Workforce & Footprint Strategy team in the C&CE organization, including driving strategic improvements in customer experience and operating efficiency, as well as supporting improvements in the associate experience through better capabilities and tools. They will work closely with leadership and their teams to deeply understand the business problems at hand, develop analytical models/insights and build compelling business case presentations that positively influence go forward strategy. Senior Advisors are expected to independently structure workstreams, solve problems, and seek additional opportunities across stakeholder domains. Senior Advisors can expect to lead impactful projects across domains or functions, perform hands-on analysis, present to executive (VP+) audiences, and help drive overall business strategy. This role will be highly visible, and the individual will be a critical thought partner to leaders across C&CE. This is a fully remote opportunity for candidates in select geographies. Candidates who reside within 50 miles of the following locations will be required to perform onsite 3 days per week: Bloomfield, CT; Chattanooga, TN; Denver, CO; Scottsdale, AZ; St Louis, MO. Primary Functions Shape C&CE strategy by developing business cases, evaluating options, and assessing costs and benefits to guide prioritization decisions Leverage data to solve business problems by identifying data needs, pulling data from relevant sources, and performing analysis Identify business opportunities using trend analysis and mining operational data for insights Develop testing plans, monitor performance indicators, and be ready to quickly investigate and remediate emerging issues Grow into a thought partner and executive storyteller by distilling work into crisp presentations that educate, inform, and inspire action Employ a product management mindset to translate Operations needs into business requirements that can be delivered by Tech partners Role Components: Analytics – Evaluate business opportunities and make strategic recommendations. Identify an effective method, perform data analysis, and develop recommendations that account for benefits, costs, risks, and alternatives. Strategy – Shape the future of C&CE through data-driven analysis and business acumen. Identify and assess truly transformational opportunities for change over the next 3-5 years. Business Judgment – Develop and use frameworks to scope and address ambiguous problems. Understand where the leverage is and focus problem-solving efforts to uncover insights that drive action. Data – Ground analysis in data as much as possible. Define needs, identify data sources, ensure data quality, and partner with data teams to complete analysis and forecasting future expectations. Coding experience in a relevant language (e.g. SQL or Python) is a core requirement. Communications – Influence senior leaders across C&CE and our stakeholder teams. Distill complex analytical work into key insights, recommendations, and next steps. Grow as a persuasive storyteller and thought leader. Teamwork – Partner extensively across Cigna. Work closely with Operations, Product, Tech, and Finance teams. Learn from supportive Analytics leaders and join an inclusive, empowering team where you can grow professionally and have fun! Basic Qualifications Bachelor’s degree in Mathematics, Economics, Statistics, Engineering, Business, or related field preferred Five years of relevant analytics or management consulting experience Strong communication (oral and written), presentation, and facilitation skills Ability to structure project / program plans and independently drive workstream forward Ability to partner across organizations and roles to influence and deliver work Proficiency in an analytics-focused coding language, e.g. SQL, Python, or R Two years of building, managing, or using business models, e.g. optimization, predictive analysis and forecasting, or financial / credit modeling Preferred Qualifications MBA or other relevant advanced degree (e.g. MS in Analytics) Eight or more years of relevant analytics or management consulting experience Four or more years of end-to-end model design and ownership experience, e.g. optimization, predictive analysis and forecasting, or financial / credit modeling Two or more years of healthcare experience Two or more years of experience in Operations or Customer Experience If you will be working at home occasionally or permanently, the internet connection must be obtained through a cable broadband or fiber optic internet service provider with speeds of at least 10Mbps download/5Mbps upload. For this position, we anticipate offering an annual salary of 112,800 - 188,000 USD / yearly, depending on relevant factors, including experience and geographic location. This role is also anticipated to be eligible to participate in an annual bonus plan. At The Cigna Group, you’ll enjoy a comprehensive range of benefits, with a focus on supporting your whole health. Starting on day one of your employment, you’ll be offered several health-related benefits including medical, vision, dental, and well-being and behavioral health programs. We also offer 401(k), company paid life insurance, tuition reimbursement, a minimum of 18 days of paid time off per year, paid holidays, and leaves of absence. For more details on our employee benefits programs, click here . About The Cigna Group Doing something meaningful starts with a simple decision, a commitment to changing lives. At The Cigna Group, we’re dedicated to improving the health and vitality of those we serve. Through our divisions Cigna Healthcare and Evernorth Health Services, we are committed to enhancing the lives of our clients, customers and patients. Join us in driving growth and improving lives. Qualified applicants will be considered without regard to race, color, age, disability, sex, childbirth (including pregnancy) or related medical conditions including but not limited to lactation, sexual orientation, gender identity or expression, veteran or military status, religion, national origin, ancestry, marital or familial status, genetic information, status with regard to public assistance, citizenship status or any other characteristic protected by applicable equal employment opportunity laws. If you need a
+
+---
+
+## 16. [MAYBE] Johnson & Johnson | Senior AI Engineer
+- Link: https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1
+- Location: 2 Locations ; Titusville, New Jersey, United States of America ; Horsham, Pennsylvania, United States of America (United States of America)
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, data visualization, econometric, excel, llm, machine learning, python, sql, statistic, data cleaning, git, healthcare, quantitative, reporting | Lacks: azure, scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: CHECK | Additional Description for Pay Transparency: Subject to the terms of their respective plans, employees and/or eligible dependents are eligible to participate in the following Company sponsored employee benefit programs: 
+
+### Job description
+
+At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com As guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit. Job Function: Data Analytics & Computational Sciences Job Sub Function: Data Science Job Category: Scientific/Technology All Job Posting Locations: Horsham, Pennsylvania, United States of America, Titusville, New Jersey, United States of America Job Description: We are searching for the best talent for Senior AI Engineer About Innovative Medicine Our expertise in Innovative Medicine is informed and inspired by patients, whose insights fuel our science-based advancements. Visionaries like you work on teams that save lives by developing the medicines of tomorrow. Join us in developing treatments, finding cures, and pioneering the path from lab to life while championing patients every step of the way. Learn more at https://www.jnj.com/innovative-medicine Johnson & Johnson Innovative Medicine is recruiting for a Senior AI Engineer to join our Commercial Data Science & AI organization within J&J Innovative Medicine Technology, located in Titusville, NJ, with consideration to be located in Horsham, PA. Purpose: This role will provide hands-on technical contribution at the intersection of AI Engineering, Forward Deployed Engineering, Data Science, and Enterprise AI delivery. The successful candidate will help translate complex business and Data Science opportunities into scalable AI solutions and accelerate the integration of emerging AI capabilities across Marketing , Commercial Ops, Field Engagement, Advanced AI capabilities, and future AI initiatives. You will work as part of a multidisciplinary team of Data Scientists and Forward Deployed Engineers to turn commercial opportunities into scalable AI products. You will stay at the cutting edge of agentic and generative AI system design, building agents that influence decisions such as omnichannel sales and marketing optimization, patient/payer analytics, distribution demand and commercial strategy. The role needs broad knowledge of agentic design principles and the creativity to customize them when necessary. You will partner with matrixed teams across the business, the AI Platform Engineering team, Data Science, architecture, platforms and external partners.. You will be responsible for: Technical Delivery Design, build and deploy scalable AI and agentic solutions using generative AI technologies, from integration through delivery. Build end-to-end GenAI-powered solutions that drive business value. Translate business and Data Science requirements into scalable, enterprise-ready technical solutions. Deliver AI solutions from prototype through integration, deployment and ongoing enhancement. Produce functionalized, reusable code that scales AI capabilities across brands, Therapeutic Areas and commercial use cases. Support the integration and evolution of AI capabilities across Marketing, Commercial Ops, Field Engagement and Advanced AI capabilities. Apply engineering rigor and operational excellence across AI development and deployment. Perform model creation, feature generation, data cleaning and data exploration where needed. Collaboration & Team Contribution Partner closely with Data Scientists, Forward Deployed Engineers, business partners, architecture and platform teams, and vendors to deliver actionable solutions. Identify appropriate use cases for data science and AI initiatives, and support the creation, testing and operation of models that deliver value. Act as a trusted advisor, translating complex technical findings into actionable business recommendations. Mentor AI engineering and Data Science peers through code reviews and technical guidance. Contribute to technical standards, reference architectures and delivery practices. Promote a culture of engineering rigor, experimentation, reuse, responsible AI and continuous learning. Stay current with advances in machine learning, generative AI and agentic AI. Qualifications / Requirements: Required Ph.D. or M.S. with 3+ years of industry experience in Data Science, Computer Sciences, Statistics, Machine Learning & Artificial Intelligence, Bioinformatics or a related quantitative discipline. Demonstrated experience moving from Data Science or machine learning into AI/ML engineering and production delivery. Experience designing and delivering production AI/ML solutions in enterprise environments, from problem framing and experimentation through deployment, monitoring, adoption and enhancement. Experience with agentic AI frameworks such as LangChain, LangGraph and LlamaIndex, and full-stack AI engineering with generative AI. Experience working with LLMs from OpenAI, Claude, Gemini, Hugging Face, Azure and AWS Bedrock. Proficiency with Python and SQL, and with source control platforms such as GitHub or Bitbucket. Strong software-engineering fundamentals, including APIs, testing, version control, CI/CD, observability and cloud deployment. Strong working knowledge of machine learning techniques and AI platforms/environments. Experience working in multidisciplinary technical teams with Data Scientists and software, ML, AI or Forward Deployed Engineers. Experience in cross-functional product delivery, translating business needs into impactful use cases and collaborating with Data Science, engineering, architecture, platform, AI Platform Engineering and business teams. Ability to assess whether a solution needs predictive ML, generative AI, agents, deterministic software or a combination. Strong communication and stakeholder-management skills, with the ability to explain complex methods and results to diverse audiences. Comfort working in a fast-paced environment with competing priorities, matrixed teams and evolving needs. Preferred Commercial pharmaceutical domain experience, including working knowledge of healthcare data sets such as electronic medical records and medical/pharmacy claims. Experience with generative AI, agentic AI or AI-agent solutions. Evaluation, validation and refinement of LLM frameworks and generative AI applications, including prompting and fine-tuning. Proven track record delivering end-to-end agentic AI projects, from requirements through deployment and post-launch operations. Experience with agentic AI scaling architecture. Experience with en [...]
 
