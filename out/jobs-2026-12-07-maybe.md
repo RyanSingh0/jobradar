@@ -23,20 +23,23 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 17 | FluidStack | Machine Learning Engineer | 54 | none found (check myvisajobs) | Dec 07 14:44 ET |
 | 18 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
 | 19 | Southern Company | Data Analyst (Transmission Data Analytics) | 53 | 7 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 20 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 21 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
-| 22 | Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP | 50 | cap-exempt employer | new since the previous sweep (board shows no date) |
-| 23 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 24 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 17:01 ET |
-| 25 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
-| 26 | Marathon Petroleum | Senior Data Analyst | 72 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 27 | Caterpillar Inc. | Data Scientist II | 71 | 50 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 28 | Capital One | Senior Data Analyst - Card | 70 | 458 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 29 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 30 | Humana | Senior Business Intelligence | 61 | 72 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 31 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 32 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 33 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
+| 20 | G2 | AI Engineering Intern | 53 | none found (check myvisajobs) | Dec 07 17:49 ET |
+| 21 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 22 | Agile Defense | Data Analyst (Contract) | 50 | none found (check myvisajobs) | Dec 07 14:29 ET |
+| 23 | Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP | 50 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 24 | Solace Health | Data Engineer | 49 | none found (check myvisajobs) | Dec 07 17:17 ET |
+| 25 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 26 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 17:01 ET |
+| 27 | Cartesian | Applied Research Scientist | 44 | none found (check myvisajobs) | Dec 07 14:40 ET |
+| 28 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 07 17:40 ET |
+| 29 | Marathon Petroleum | Senior Data Analyst | 72 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 30 | Caterpillar Inc. | Data Scientist II | 71 | 50 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 31 | Capital One | Senior Data Analyst - Card | 70 | 458 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 32 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 33 | Humana | Senior Business Intelligence | 61 | 72 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 34 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 35 | Johnson & Johnson | Senior AI Engineer | 55 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 36 | Commvault | Senior AI Engineer | 55 | 2 in data/analytics/finance occupations | Dec 07 15:03 ET |
 
 ---
 
@@ -606,7 +609,126 @@ Data Analyst - Transmission Data Analytics The Data Analyst is a member of the T
 
 ---
 
-## 20. [MAYBE] Greenwood Village South | Market Research Analyst
+## 20. [MAYBE] G2 | AI Engineering Intern
+- Link: https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537
+- Location: Chicago, IL remote
+- Posted: Dec 07 17:49 ET
+- Scanner fit: ~53 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship (15 h/week stated)
+- Title scope: core | Has: llm, python, sql, git, llm evaluation, risk, validation | Lacks: java  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | Your Choice Matters: If you would prefer that your application be reviewed without AI assistance, you can opt out by entering your email address in the email entry field at the bottom of the Automated Processing Legal No / Choosing to opt out will not disadvantage your application in any way—we will ensure your materials receive a thorough manual review by our hiring team.
+
+### Job description
+
+About G2 - The Company
+
+
+G2 is the world's largest and most trusted software marketplace. When you join G2, you’re joining the industry’s leading team that helps businesses reach their peak potential by powering decisions and strategies with trusted insights from real software users.
+
+
+
+Now, we have joined forces with Capterra https://www.capterra.com/, SoftwareAdvice https://www.softwareadvice.com/, and GetApp https://www.getapp.com/ to create the largest source of online data and software insights to fuel intelligent buying in the age of AI. With 200M+ combined annual visitors and 6M verified reviews, we are now the centralized place to enable software buyers to make better and faster decisions with confidence.
+
+
+
+And we are just getting started! We are setting out to transform the global B2B software industry and become the most trusted data foundation for buyers and sellers of software for the age of AI.
+
+
+
+Does that sound exciting to you? Come join us as we try to reach our next PEAK!
+
+
+
+About G2 - Our People
+
+
+
+At G2, everything we are and what we do is grounded in our  PEAK values— (Performance + Entrepreneurship + Authenticity + Kindness. Working at G2 means you are part of a value-driven, growing global community that climbs PEAKs together. We cheer for each other’s successes, learn from our mistakes, and support and lean on one another during challenging times. With ambition and entrepreneurial spirit we push each other to take on challenging work, which will help us all to grow and learn.
+
+
+
+You will be part of a global, diverse team of smart, dedicated, and kind individuals - each with unique talents, aspirations, and life experiences. At the heart of our community and culture are our people-led ERGs, which celebrate and highlight the diverse identities of our global team. As an organization, we are intentional about our DEI https://company.g2.com/dei and philanthropic work (like our G2 Gives https://company.g2.com/gives program) because it encourages us all to be better people.
+
+
+
+
+ABOUT THE ROLE
+
+
+
+Schedule: Ongoing, year-round, part-time, 15–20 hours per week.
+
+Target start: January 2027
+
+As an AI Engineering Intern, you'll build working AI software, not just presentations or prompt ideas. You will report directly to Tim Handorf and turn promising G2 AI opportunities into small, testable prototypes, evaluate what works, and document recommendations grounded in evidence. This is a hands-on engineering internship with scoped projects, technical feedback, and collaboration with relevant engineering and product partners. No people-management responsibilities.
+
+In this role, you will:
+
+ - Build and iterate on small applications and services using LLM APIs, Python and/or TypeScript, with working code in version control.
+
+ - Connect approved APIs and datasets to prototypes, using structured outputs, retrieval or tool use where the problem calls for them.
+
+ - Create repeatable evaluation datasets and scripts to measure task quality, failure modes, latency and API cost.
+
+ - Debug unreliable model behavior and software failures; add tests, input validation, logging and sensible error handling.
+
+ - Compare approaches against a clear baseline and explain whether an experiment should advance, change or stop.
+
+ - Demo working software regularly to Tim, incorporate feedback and leave clear setup instructions and technical handoffs.
+
+ - Use approved data and tools, protect secrets and customer information, and flag privacy, security or safety risks before expanding access or deploying.
+
+Minimum qualifications:
+
+ - Ability to write and debug working software in Python or JavaScript/TypeScript, demonstrated through coursework, personal projects, open-source contributions or equivalent experience.
+
+ - Comfort with APIs, JSON, Git and basic software testing.
+
+ - Experience building at least one small AI/LLM application or a comparable technical project, with the ability to explain your own implementation and tradeoffs.
+
+ - Ability to learn unfamiliar tools, break an ambiguous problem into manageable experiments and communicate results clearly.
+
+ - Availability for an ongoing 15–20-hour weekly schedule.
+
+What can help your application stand out:
+
+ - A runnable project, repository or demo showing more than a chatbot wrapper.
+
+ - Experience with LLM evaluation, retrieval, agents/tool calling or structured outputs.
+
+ - Experience with SQL, simple web interfaces or deploying small applications.
+
+ - Evidence of testing assumptions, measuring failures and improving an implementation.
+
+ - Chicago-area availability. Formal degree requirements are not proposed; relevant coursework or equivalent practical learning is welcome.
+
+
+
+Our Commitment to Inclusivity and Diversity
+
+
+
+At G2, we are committed to creating an inclusive and diverse environment where people of every background can thrive and feel welcome. We consider applicants without regard to race, color, creed, religion, national origin, genetic information, gender identity or expression, sexual orientation, pregnancy, age, or marital, veteran, or physical or mental disability status. Learn more about our commitments here https://culture.g2.com/commitments. 
+
+
+
+--
+
+
+For job applicants in California, the United Kingdom, and the European Union, please review this applicant privacy notice https://legal.g2.com/applicant-privacy-notice before applying to this job.
+
+
+
+How We Use AI Technology in Our Hiring Process
+G2 incorporates AI-powered technology to enhance our candidate evaluation process. These tools may assist with initial application screening, skills assessment analysis, and identifying candidates whose qualifications align with specific role requirements. While AI technology supports our recruitment workflow, all final hiring decisions remain under human oversight and judgment.
+
+
+Your Choice Matters: If you would prefer that your application be reviewed without AI assistance, you can opt out by entering your email address in the email entry field at the bottom of the Automated Processing Legal Notice. Choosing to opt out will not disadvantage your application in any way—we will ensure your materials receive a thorough manual review by our hiring team.
+For additional details about how we handle your information throughout the application process, please review G2's Applicant Privacy Notice https://legal.g2.com/applicant-privacy-notice.
+
+---
+
+## 21. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -621,7 +743,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 21. [MAYBE] Agile Defense | Data Analyst (Contract)
+## 22. [MAYBE] Agile Defense | Data Analyst (Contract)
 - Link: https://jobs.lever.co/agile-defense/228c8e77-c671-44a0-91ca-7c8e4fde2784
 - Location: Quantico, VA Quantico, VA US
 - Posted: Dec 07 14:29 ET
@@ -663,7 +785,7 @@ Hustle - Be Driven.Hustle is reflected in our relentless work ethic, where we a
 
 ---
 
-## 22. [MAYBE] Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP
+## 23. [MAYBE] Emory University | Associate Academic Research Scientist | School of Medicine - Pediatrics, Emory LOBP
 - Link: https://staff-emory.icims.com/jobs/206988/associate-academic-research-scientist-%7c-school-of-medicine---pediatrics%2c-emory-lobp/job
 - Location: Atlanta, GA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -678,7 +800,108 @@ Discover Your Career at Emory University Emory University is a leading research 
 
 ---
 
-## 23. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 24. [MAYBE] Solace Health | Data Engineer
+- Link: https://jobs.ashbyhq.com/Solace/c1dbfca6-6b0e-47a5-a161-2412af9cdaf3
+- Location: United States United States remote
+- Posted: Dec 07 17:17 ET
+- Scanner fit: ~49 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, gcp, postgres, python, sql, data quality, docker, fraud, git, healthcare, kubernetes, pipeline | Lacks: airflow, dbt, scala, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT SOLACE
+
+Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions—and get better outcomes.
+
+We're a Series C startup, founded in 2022 and backed by Inspired Capital, Craft Ventures, Torch Capital, Menlo Ventures, Signalfire, and IVP. Our U.S. based team is lean, mission-driven, and growing quickly.
+
+Solace isn't a place to coast. We're here to redefine healthcare—and that demands urgency, precision, and heart. If you're looking to stretch yourself, sharpen your edge, and do the best work of your life alongside a team that cares deeply, you're in the right place. We’re intense, and we like it that way.
+
+Read more in our Bloomberg funding announcement here https://www.bloomberg.com/news/articles/2026-02-10/vcs-give-solace-health-1-billion-valuation-for-patient-advocacy-tech?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc3MDczMDg4MywiZXhwIjoxNzcxMzM1NjgzLCJhcnRpY2xlSWQiOiJUQThVUzhLR0NURzEwMCIsImJjb25uZWN0SWQiOiJBRDYxODI0MTc0ODM0MTk0QTRENUZFNzkwMzNGMDJGNSJ9.TE2pFUAOQAPMUXFlzoQ7zeJvctq7cSibbZqtIwhW-2U&leadSource=uverify+wall.
+
+
+
+About the Role
+
+At Solace, we are building the data foundation that will power patient outcomes. We are a small but growing team where everyone wears many hats and moves fast. We are looking for a Data Engineer who loves solving hard problems with clean, maintainable code and thrives in this high-growth startup environment.
+
+In this role, you will architect the infrastructure that allows us to scale. You will be a core builder of our data platform, establishing the frameworks, standards, and best practices that will define our engineering culture for years to come. From raw data ingestion to complex modeling, your work will ensure that our data is not just available, but trusted, reliable, and ready for action. You'll also help own the FastAPI data API that puts that data to work inside our application, powering data-driven decisions for our users.
+
+
+WHAT YOU’LL DO
+
+ - Architect Robust Pipelines: Design, build, and optimize scalable data pipelines using Airflow, Python, dbt, and Snowflake. You will replace brittle manual processes with resilient, automated workflows.
+
+ - Build Infrastructure as Code: Manage and evolve our cloud infrastructure (AWS/GCP) using Terraform, ensuring our platform is reproducible, secure, and scalable.
+
+ - Elevate Code Quality: Write clean, production-grade code for complex data processing. You will champion engineering best practices, including code reviews, testing, and CI/CD.
+
+ - Optimize Data Models: Collaborate with analysts to design performant SQL transformations and data models in Snowflake (experience with dbt is a huge plus).
+
+ - Ensure Data Reliability: Implement observability and monitoring to catch issues before they impact stakeholders. You are the first line of defense for data quality.
+
+ - Partner Cross-Functionally: Work closely with Data Analysts and Product Managers to understand their data needs and deliver high-quality data products that empower decision-making.
+
+ - Own Our Data API: We run a data API built on FastAPI that drives data-driven decisions within the application. You'll help own it and everything that comes with it, including endpoint design, performance, deployment, monitoring, and reliability for the product teams that depend on it.
+
+
+WHAT YOU BRING TO THE TABLE
+
+ - Strong Python Proficiency: You are comfortable writing modular, testable, and efficient Python code for data processing and automation.
+
+ - Advanced SQL & Snowflake: You have deep expertise in SQL and cloud data warehousing (Snowflake preferred), understanding how to optimize queries for performance and cost.
+
+ - Orchestration Mastery: Proven experience building and maintaining complex workflows using Airflow (or similar tools).
+
+ - Infrastructure Mindset: Familiarity with Terraform and cloud services (AWS or GCP). You understand how to provision and manage the resources your pipelines run on.
+
+ - Security & Stewardship: You understand the gravity of handling sensitive medical data. You are experienced in properly handling PHI and PII, implementing secure access controls (RBAC), and adhering to strict governance standards.
+
+ - Startup DNA: You are a self-starter who is comfortable with ambiguity. You take ownership of problems and are willing to wear many hats to get the job done.
+
+ - Communication Skills: You can translate complex technical challenges into clear options for non-technical stakeholders.
+
+
+BONUS POINTS
+
+ - dbt Expertise: Experience using dbt to manage transformations and implement testing/documentation standards.
+
+ - Healthcare Background: Experience working with healthcare data standards or strictly regulated environments (HIPAA) a plus.
+
+ - Containerization: Experience with Docker and Kubernetes for deploying data applications.
+
+ - Backend Development & MLOps: Exposure to building backend services or APIs (e.g., FastAPI, Flask), or to MLOps practices such as model deployment, versioning, and monitoring.
+
+
+OUR TECH STACK
+
+ - Compute & Storage: Snowflake, Postgres
+
+ - Orchestration: Airflow
+
+ - Infrastructure: Terraform, AWS/GCP
+
+ - Transformation: dbt, SQL, Python
+
+ - Backend: FastAPI data service (owned by our team)
+
+Applicants must be based in the United States.
+
+
+
+Up for the Challenge? 
+
+We look forward to meeting you.
+
+
+
+Fraudulent Recruitment Advisory: Solace Health will NEVER request bank details or offer employment without an interview. All legitimate communications come from official solace.health emails only or ashbyhq.com http://ashbyhq.com. Report suspicious activity to recruiting@solace.health or advocate@solace.health.
+
+---
+
+## 25. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -693,7 +916,7 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 24. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
+## 26. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017294407
 - Location: South San Francisco CA us
 - Posted: Dec 07 17:01 ET
@@ -708,7 +931,7 @@ The Statistical Analyst is an integral role in the research and development of n
 
 ---
 
-## 25. [MAYBE] Cartesian | Applied Research Scientist
+## 27. [MAYBE] Cartesian | Applied Research Scientist
 - Link: https://job-boards.greenhouse.io/cartesiansystems/jobs/4538947009
 - Location: Cambridge, MA
 - Posted: Dec 07 14:40 ET
@@ -723,7 +946,22 @@ About the Company Cartesian &nbsp; is building spatial intelligence for indoor e
 
 ---
 
-## 26. [MAYBE] Marathon Petroleum | Senior Data Analyst
+## 28. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
+- Link: https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296046
+- Location: San Francisco CA us
+- Posted: Dec 07 17:40 ET
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: python, sql, credit, data quality, pipeline, reporting | Lacks: dbt, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Data Engineer will be part of our data enablement practice, the portion of the team that helps City departments bring their data onto the platform and put it to work. This position will build and maintain production data pipelines, develop and test data models in dbt on Snowflake, and transition publishing workflows from legacy systems to the platform. The role works closely with senior engineers who provide code review and hands-on mentorship, and spends time with department analysts to understand data at its source. This is a hands-on engineering role—you don’t need years of experience, but you do need to have built things before, care deeply about data accuracy, and learn quickly. Examples of Important and Essential Duties: Build and maintain production data pipelines that bring department data onto the platform, complete with tests and documentation so they can be run and maintained by others. Develop data models in dbt that transform raw department data into clean, well‑documented tables relied on by analysts across the City. Create financial and budget data products—models built on the City’s financial and workforce systems that support migration off legacy reporting and provide departments with accurate numbers for budgeting and planning. Support platform cost and usage reporting so the team and partner departments can understand platform expenses and how resources are used. Help transition publishing workflows from legacy systems onto the platform, including public‑facing open data feeds. Investigate and resolve data quality issues by tracing errors to their source, fixing problems, and adding tests to prevent future occurrences. Support department onboarding by helping analysts understand and use the models you build. Participate in code review and grow into reviewing others’ code as your experience increases. Education: An associate degree in computer science, computer engineering, information systems, or a closely related field from an accredited college or university OR its equivalent in terms of total course credits/units [i.e., at least sixty (60) semester or ninety (90) quarter credits/units with a minimum of twenty (20) semester or thirty (30) quarter credits/units in one of the fields above or a closely-related field]. Experience: One (1) year of experience analyzing, installing, configuring, enhancing, and/or maintaining the components of a system or platform. Substitution: One year of additional experience as described above may be substituted for the required degree. Completion of the 1010 Information Systems Trainee Program may be substituted for the required degree. Note(s): One-year full-time employment is considered equivalent to 2000 hours (2000 hours of qualifying work experience is based on a 40 hour work week). Any overtime hours that you work above forty (40) hours per week are not included in the calculation to determine full-time employment. Applicants must meet minimum qualification requirements by the final filing date unless otherwise noted. Every application is reviewed to ensure that you meet the minimum qualifications as listed in the job ad. Please review our articles on Employment Application and Minimum Qualifications and Verification of Experience and/or Education for considerations taken when reviewing applications. Desirable Qualifications: The stated desirable qualifications may be used to identify job finalists at the end of the selection process when candidates are referred for hiring. Experience building real data-moving or data-transforming projects—whether from a job, internship, or personal work—and the ability to explain how they were designed and what challenges arose. Ability to write SQL and familiarity with at least one programming language, ideally Python; strong attention to numerical accuracy and instinct for identifying when data doesn’t look right. Experience with financial, budget, or ERP data is a plus, as is familiarity with dbt, Snowflake, or Terraform. Strong potential and intuition working with data, with the ability to learn new tools and the platform stack on the job. Selection Procedures The selection process will include evaluation of applications in relation to minimum requirements. Depending on the number of applicants, the Department may establish and implement additional screening mechanisms to comparatively evaluation qualifications of candidates. If this becomes necessary, only those applicants whose qualifications most closely meet the needs of the Department will be invited for an interview. Applicants who meet the minimum qualifications are not guaranteed to advance through all of the steps in the selection process. Verification Please make sure it is clear in your application exactly how you meet the minimum qualifications. Applicants may be required to submit verification of qualifying education and experience at any point in the application and/or departmental selection process. Supplemental Questionnaire After application submission, candidates deemed qualified must complete all subsequent steps to advance in this selection process, which includes completion of a supplemental questionnaire at the time of application. Please see this link to submit the supplemental questionnaire: https://forms.cloud.microsoft/g/S47LJg1nyP Additional Information Regarding Employment with the City and County of San Francisco: Information About The Hiring Process Conviction History Employee Benefits Overview Equal Employment Opportunity Disaster Service Worker ADA Accommodation Right to Work Copies of Application Documents Diversity Statement Applicants will receive a confirmation email from notification@careers.sf.gov that their online application has been received in response to every announcement for which they file. Applicants should retain this confirmation email for their records. Failure to receive this email means that the online application was not submitted or received. Applicants may be contacted by email about this recruitment and, therefore, it is their responsibility to ensure that their registered email address is accurate and kept up-to-date. Also, applicants must ensure that email from CCSF is not blocked on their computer by a spam filter. To prevent blocking, applicants should set up their email to accept CCSF mail from the following addresses (@sfgov.org, @sfdpw.org, @sfport.com, @flysfo.com, @sfwater.org, @sfdph.org, @asianart.org, @sfmta.com, @sfpl.org, @dcyf.org, @first5sf.org, @famsf.org, @ccsf.edu, @smartalerts.info, and @smartrecruiters.com). HR Analyst Information: If you have any questions regarding this recruitment or application process, please contact the exam analyst at Connie.Poon@sfgov.org . The City and County of San Francisco encourages women, minorities and persons with disabilities to apply. Applicants will be considered regardless of their sex, race, age, religion, color, national origin, ancestry, physical disability, mental disability, medical condition (associat [...]
+
+---
+
+## 29. [MAYBE] Marathon Petroleum | Senior Data Analyst
 - Link: https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/Findlay-Ohio/Senior-Data-Analyst_00025012
 - Location: Findlay, Ohio ; Findlay, Ohio (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -738,7 +976,7 @@ An exciting career awaits you At MPC, we’re committed to being a great place t
 
 ---
 
-## 27. [MAYBE] Caterpillar Inc. | Data Scientist II
+## 30. [MAYBE] Caterpillar Inc. | Data Scientist II
 - Link: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/Data-Scientist-II_R0000408594
 - Location: 2 Locations ; Peoria, Illinois ; Chicago, Illinois (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -753,7 +991,7 @@ Career Area: Technology, Digital and Data Job Description: Your Work Shapes the 
 
 ---
 
-## 28. [MAYBE] Capital One | Senior Data Analyst - Card
+## 31. [MAYBE] Capital One | Senior Data Analyst - Card
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Card_R1007137-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -768,7 +1006,7 @@ Senior Data Analyst - Card At Capital One, data is at the center of everything w
 
 ---
 
-## 29. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 32. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -783,7 +1021,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 30. [MAYBE] Humana | Senior Business Intelligence
+## 33. [MAYBE] Humana | Senior Business Intelligence
 - Link: https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Senior-Business-Intelligence_R-435568-1
 - Location: Remote Nationwide ; Remote Nationwide (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -798,7 +1036,7 @@ Become a part of our caring community The Senior Business Intelligence Engineer 
 
 ---
 
-## 31. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 34. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -813,7 +1051,7 @@ POSITION SUMMARY The Customer & Client Experience (C&CE) team is responsible for
 
 ---
 
-## 32. [MAYBE] Johnson & Johnson | Senior AI Engineer
+## 35. [MAYBE] Johnson & Johnson | Senior AI Engineer
 - Link: https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625-1
 - Location: 2 Locations ; Titusville, New Jersey, United States of America ; Horsham, Pennsylvania, United States of America (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -828,7 +1066,7 @@ At Johnson & Johnson, we believe health is everything. Our strength in healthcar
 
 ---
 
-## 33. [MAYBE] Commvault | Senior AI Engineer
+## 36. [MAYBE] Commvault | Senior AI Engineer
 - Link: https://job-boards.greenhouse.io/commvault/jobs/5493538008
 - Location: Tinton Falls, New Jersey, United States of America
 - Posted: Dec 07 15:03 ET
