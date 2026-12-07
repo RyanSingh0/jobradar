@@ -5,15 +5,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Vals AI | Platform Engineer (Early Career) | 73 | none found (check myvisajobs) | Dec 06 19:03 ET |
-| 2 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 3 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 4 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
-| 5 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
-| 6 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 7 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 8 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 9 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
-| 10 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 2 | Lennox International | EHS & Security Technology Analyst - Co-Op | 70 | 7 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 3 | Steampunk | Data Scientist | 68 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 4 | Stantec | GIS Analyst | 68 | 2 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 5 | NAMSA | Research Associate, Core Lab (Echocardiography) | 67 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 6 | Apex Fintech Solutions | Data Engineer | 57 | none found (check myvisajobs) | Dec 06 (board gives the date only) |
+| 7 | PennState University | Part-time Research Assistant | 54 | cap-exempt employer | Dec 06 (board gives the date only) |
+| 8 | Molina Healthcare | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 9 | Greenwood Village South | Market Research Analyst | 50 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 10 | Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT) | 48 | 772 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 11 | LexisNexis Risk Solutions | Senior Data Scientist I | 68 | 30 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
+| 12 | Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote | 55 | 40 in data/analytics/finance occupations | Dec 06 (board gives the date only) |
 
 ---
 
@@ -162,7 +164,22 @@ Vals in the Media:
 
 ---
 
-## 2. [MAYBE] Steampunk | Data Scientist
+## 2. [MAYBE] Lennox International | EHS & Security Technology Analyst - Co-Op
+- Link: https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job
+- Location: Richardson, TX, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~70 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: part-time (20 h/week stated)
+- Title scope: broad | Has: dashboard, excel, power bi, python, sql, tableau, git, reporting | Lacks: -  | Note: broad title part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+What Drives Success As a Co-op at Lennox, you’re not just gaining experience, you’re contributing to meaningful work while balancing your academic journey. You’ll collaborate with innovative, knowledgeable professionals and take on projects that matter in your area of focus. Co-op roles are typically part-time, allowing you to apply classroom learning in real-world scenarios throughout the semester. This is your opportunity to build skills, grow your career, and gain exposure to business leaders who are shaping the future of our industry. Why You’ll #LoveLennox: Impactful Projects: Work on meaningful assignments that drive real business results. Your ideas matter here. Innovation Exposure: Dive into cutting-edge tech and trends shaping the HVAC and manufacturing industries. Competitive Pay and Relocation Support: Receive a competitive compensation package and relocation support if needed. Flexibility: Balance your academic schedule with hands-on experience that complements your coursework. Professional Growth: Learn from experts, access development resources, and gain insights into industry-leading practices. The EHS & Security Technology Intern supports the Environmental, Health, Safety & Security (EHSS) team on special projects involving physical security, digital security, and digital EHS applications.The intern will collaborate with Corporate Security, EHSS Systems and Data Analytics, and IT to help organize and improve the systems and data supporting security and EHS programs. Responsibilities include maintaining accurate records, standardizing documentation, and streamlining workflows with appropriate oversight and system permissions.This is a part-time, year-round co-op opportunity requiring 20–25 hours per week, ideal for a student with a technical or IT background and an interest in Environmental, Health, Safety & Security Potential Projects Physical Security Systems - Maintain security records, documentation, and access request processes. Digital Security Technology - Support access control, CCTV, badge automation, and security system management. Digital EHS Applications - Assist with EHS dashboards, data analytics, system updates, and documentation. What We Are Looking For Preferred Majors Information Technology or Information Systems (MIS/CIS) Cybersecurity or Information Assurance Data Analytics or Data Science Business Analytics Required Technical Skills Microsoft Excel: Experience with sorting, filtering, XLOOKUP/VLOOKUP, pivot tables, and basic data cleanup. Microsoft 365: Proficiency in Word, PowerPoint, Outlook, Teams, SharePoint, and OneDrive. Data Accuracy and Organization: Ability to identify duplicate records, maintain consistent naming conventions, and validate information. Basic System Administration: Understanding of user accounts, roles, permissions, and access management principles. Must-Have Knowledge, Skills, and Abilities Ability to quickly learn new software platforms using vendor documentation and training resources. Strong documentation skills, including creating step-by-step guides, process maps, and job aids. Familiarity with Power BI or Tableau for dashboard and reporting projects. Basic SQL or database knowledge for querying, organizing, and cleaning data. Strong attention to detail, organizational skills, and problem-solving abilities. Nice-to-Have Knowledge, Skills, and Abilities Exposure to access control or video surveillance systems, such as Genea or other cloud-based security platforms. Familiarity with workflow and automation tools, including Power Automate, Microsoft Forms, or ServiceNow. Understanding of cybersecurity fundamentals, including least-privilege access, data privacy, and sensitive information handling. Basic scripting experience with Python or PowerShell. Experience with process mapping tools such as Visio or Lucidchart. Preferred Education Level Undergraduate student What We Offer Compensation: This is an hourly non-exempt role. The starting pay range for this role and market is between $19.80 - $25.00/hour . This rate is based on the intern's current year in their respective university programs. Graduate students may receive a higher rate of pay based on their year in school. Employees in this role are also eligible to earn overtime when they work more than 40 hours in a week (or as otherwise required by state law). Our Culture: At Lennox, our Core Values of Integrity, Respect & Excellence are ingrained in the fabric of the organization. They define our culture – which is about how we do business and how we treat others. Lennox is not just a workplace; we are a global community that values each team member’s contributions. As an
+
+---
+
+## 3. [MAYBE] Steampunk | Data Scientist
 - Link: https://careers-steampunk.icims.com/jobs/9871/data-scientist/job
 - Location: El Paso, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -177,7 +194,22 @@ Overview We are seeking a Data Scientist to design, build, and deliver predictiv
 
 ---
 
-## 3. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
+## 4. [MAYBE] Stantec | GIS Analyst
+- Link: https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009199
+- Location: Solana Beach, CA, United States US San Diego, CA, United States Riverside, CA, United States Los Angeles, CA, United States
+- Posted: Dec 07 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, excel, machine learning, python, sql, credit, git, portfolio | Lacks: -  | Note: broad title
+- Eligibility: CHECK | Ability to obtain the necessary background clearance and access credentials for military installations and other controlled-access facilities.
+
+### Job description
+
+Your Key Responsibilities Collaborate with GIS professionals, project managers, and subject matter experts to understand project requirements, recommend appropriate technical approaches, and implement effective geospatial solutions that meet client needs. Independently execute GIS assignments, including data acquisition, processing, spatial analysis, visualization, and the production of project deliverables. Produce clear, accurate, and visually compelling cartographic products that adhere to company and client GIS standards and industry best practices. Develop, configure, and maintain interactive web maps, dashboards, and web GIS applications. Design and manage geospatial databases and associated metadata to support data integrity, accessibility, and consistency. Support field investigations through the planning, implementation, and processing of mobile GIS and GNSS data collection efforts, with opportunities to join the team in the field. Perform quality assurance and quality control (QA/QC) of geospatial data, analyses, and deliverables, and participate in peer reviews within the GIS team. Coordinate GIS assignments across multiple projects, communicating technical approaches, level of effort, deliverable requirements, and project milestones. Contribute to the advancement of the GIS practice through workflow improvements, knowledge sharing, and the exploration of emerging geospatial technologies. Maintain a strong commitment to personal safety and the safety of others. Your Capabilities and Credentials Strong proficiency in Esri ArcGIS Pro (3.5 or later), including spatial analysis, geoprocessing, data management, and cartographic design. Experience with ArcGIS Online, including web maps, hosted feature layers, and web GIS applications. Experience using Esri and Microsoft Office applications to analyze data, communicate findings, and develop technical reports, presentations, and public-facing informational materials. Experience with geodatabase design, editing, and management, including data governance, documentation, and quality management practices. Experience developing repeatable and well-documented geospatial workflows. Experience designing and implementing digital field data collection workflows using GNSS equipment and applications such as ArcGIS Field Maps and Survey123. Strong understanding of coordinate systems, projections, spatial accuracy, and geospatial data interoperability, including the integration of CAD, Excel, KML/KMZ, LiDAR, raster, and vector datasets. Strong written, verbal, and interpersonal communication skills, with the ability to convey geospatial concepts to both technical and nontechnical audiences. Ability to work independently and collaboratively, manage assignments effectively, and coordinate with colleagues across disciplines and time zones. Strong organizational skills, attention to detail, and a commitment to continuous learning and professional development.  Your Capabilities and Credentials Strong proficiency in Esri ArcGIS Pro (3.5 or later), including spatial analysis, geoprocessing, data management, and cartographic design. Experience with ArcGIS Online, including web maps, hosted feature layers, and web GIS applications. Experience using Esri and Microsoft Office applications to analyze data, communicate findings, and develop technical reports, presentations, and public-facing informational materials. Experience with geodatabase design, editing, and management, including data governance, documentation, and quality management practices. Experience developing repeatable and well-documented geospatial workflows. Experience designing and implementing digital field data collection workflows using GNSS equipment and applications such as ArcGIS Field Maps and Survey123. Strong understanding of coordinate systems, projections, spatial accuracy, and geospatial data interoperability, including the integration of CAD, Excel, KML/KMZ, LiDAR, raster, and vector datasets. Strong written, verbal, and interpersonal communication skills, with the ability to convey geospatial concepts to both technical and nontechnical audiences. Ability to work independently and collaboratively, manage assignments effectively, and coordinate with colleagues across disciplines and time zones. Strong organizational skills, attention to detail, and a commitment to continuous learning and professional development. Preferred Qualifications Experience supporting environmental analysis, natural resource management, environmental permitting, or planning projects for the Department of Defense or other federal, state, and local government entities. Experience with standardized geospatial data models, such as the Spatial Data Standards for Facilities, Infrastructure, and Environment (SDSFIE), Navy Data Model, or GeoFidelis Data Model, and familiarity with Federal Geographic Data Committee (FGDC) metadata standards. Experience developing automated GIS workflows and data integration processes using tools such as Python, ArcPy, Arcade, SQL, FME, ModelBuilder, or the ArcGIS API for Python. Familiarity with emerging geospatial technologies, including AI-assisted workflows, GeoAI, and machine learning applications. Experience developing applications using ArcGIS Experience Builder, ArcGIS Dashboards, or other web GIS development platforms. Experience with advanced spatial analytics, remote sensing, imagery processing, or raster analysis. Experience with GIS system migrations and modernization of legacy geospatial data and products. Experience with Adobe Creative Cloud applications, such as Illustrator, Photoshop, Acrobat, and InDesign, or other graphic design platforms. Experience with AutoCAD, GeoBIM, or the integration of GIS and engineering design data. Professional certifications, such as GISP or Esri Technical Certification, or other demonstrated commitment to continued professional development. Candidates are encouraged to provide a portfolio demonstrating cartographic design, spatial analysis, web GIS applications, workflow automation, or other relevant geospatial work. Examples should not contain confidential or client-restricted information. Education and Experience Bachelor's degree in GIS, geography, urban planning, environmental science, engineering, or a related discipline from an accredited college or university. 2-5 years of professional GIS experience. Permanent, full-time position based in Stantec's Solana Beach, California, office. Ability to travel as project needs require. Ability to obtain the necessary background clearance and access credentials for military installations and other controlled-access facilities. Valid driver's license and satisfactory driving record. Successful completion of a required pre-employment drug screening. This description is not a comprehensive listing of activities, duties or responsibilities that may be required of the employee and other duties, responsibilities and activities may be assigned or may be changed at any time wi [...]
+
+---
+
+## 5. [MAYBE] NAMSA | Research Associate, Core Lab (Echocardiography)
 - Link: https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Remote---USA/Research-Associate--Core-Lab--Echocardiography-_R5526
 - Location: Remote - USA ; Remote - USA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -192,7 +224,7 @@ NAMSA pioneered the industry and was the first independent company in the world 
 
 ---
 
-## 4. [MAYBE] Apex Fintech Solutions | Data Engineer
+## 6. [MAYBE] Apex Fintech Solutions | Data Engineer
 - Link: https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266
 - Location: Austin ; Austin (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -207,7 +239,7 @@ WHO WE ARE Apex Fintech Solutions (Apex) powers innovation and the future of dig
 
 ---
 
-## 5. [MAYBE] PennState University | Part-time Research Assistant
+## 7. [MAYBE] PennState University | Part-time Research Assistant
 - Link: https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Research-Assistant_REQ_0000084743-1
 - Location: Penn State University Park ; Penn State University Park (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -222,7 +254,7 @@ APPLICATION INSTRUCTIONS: CURRENT PENN STATE EMPLOYEE (faculty, staff, technical
 
 ---
 
-## 6. [MAYBE] Molina Healthcare | Reporting Analyst
+## 8. [MAYBE] Molina Healthcare | Reporting Analyst
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040664
 - Location: United States US
 - Posted: Dec 07 (board gives the date only)
@@ -237,7 +269,7 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 7. [MAYBE] Greenwood Village South | Market Research Analyst
+## 9. [MAYBE] Greenwood Village South | Market Research Analyst
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42497
 - Location: Des Moines, IA, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -252,7 +284,7 @@ The Market Research Analyst supports the planning, execution, analysis, and comm
 
 ---
 
-## 8. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
+## 10. [MAYBE] Goldman Sachs | Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190461
 - Location: Salt Lake City, UT, United States US
 - Posted: Dec 07 (board gives the date only)
@@ -267,7 +299,7 @@ About Data Engineering Data plays a critical role in every facet of the Goldman 
 
 ---
 
-## 9. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
+## 11. [MAYBE] LexisNexis Risk Solutions | Senior Data Scientist I
 - Link: https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Senior-Data-Scientist-I_R121982
 - Location: Alpharetta, GA ; Alpharetta, GA (United States of America)
 - Posted: Dec 06 (board gives the date only)
@@ -282,7 +314,7 @@ Sr Data Scientist I About the Business LexisNexis Risk Solutions is the essentia
 
 ---
 
-## 10. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
+## 12. [MAYBE] Cigna Group | Senior Strategy & Analytics Advisor, C&CE - Evernorth - Remote
 - Link: https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Senior-Strategy---Analytics-Advisor--C-CE---Evernorth---Remote_26011888
 - Location: 6 Locations ; United States Work at Home ; Chattanooga, TN ; Bloomfield, CT ; Scottsdale, AZ ; Denver, CO ; St. Louis, MO (United States of America)
 - Posted: Dec 06 (board gives the date only)
