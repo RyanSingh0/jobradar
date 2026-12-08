@@ -5,27 +5,30 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Persona AI | Engineer I, Machine Learning | 75 | none found (check myvisajobs) | Dec 08 12:34 ET |
-| 2 | Clera | Mid-Level AI Engineer | 70 | none found (check myvisajobs) | Dec 08 12:07 ET |
-| 3 | Marriott International | Financial Analyst, Business Support | 70 | 20 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 4 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 5 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 6 | Digital Realty | Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 7 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 8 | JP Morgan Chase | Macro Credit Trading Desk – Analyst | 62 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 9 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 10 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
-| 11 | Legrand | BI Developer/Analyst | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 12 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
-| 13 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
-| 14 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
-| 15 | Coinbase | Data Analytics Engineer | 45 | 30 in data/analytics/finance occupations | Dec 08 15:58 ET |
-| 16 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 17 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
-| 18 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
-| 19 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 20 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
-| 21 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
-| 22 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 2 | JP Morgan Chase | Stress Framework Implementation - Wholesale Credit Risk- Analyst | 71 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 3 | Clera | Mid-Level AI Engineer | 70 | none found (check myvisajobs) | Dec 08 12:07 ET |
+| 4 | Marriott International | Financial Analyst, Business Support | 70 | 20 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 5 | Match Group | Programmatic Yield Analyst | 70 | 2 in data/analytics/finance occupations | Dec 08 16:29 ET |
+| 6 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 7 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 8 | Digital Realty | Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 9 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 10 | JP Morgan Chase | Macro Credit Trading Desk – Analyst | 62 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 11 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 12 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
+| 13 | Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning  | 55 | none found (check myvisajobs) | Dec 08 16:34 ET |
+| 14 | Legrand | BI Developer/Analyst | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 15 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
+| 16 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
+| 17 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
+| 18 | Coinbase | Data Analytics Engineer | 45 | 30 in data/analytics/finance occupations | Dec 08 15:58 ET |
+| 19 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 20 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
+| 21 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
+| 22 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 23 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
+| 24 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
+| 25 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -44,7 +47,22 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 ---
 
-## 2. [MAYBE] Clera | Mid-Level AI Engineer
+## 2. [MAYBE] JP Morgan Chase | Stress Framework Implementation - Wholesale Credit Risk- Analyst
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813597
+- Location: Plano, TX, United States US
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, forecast, python, sql, tableau, credit, portfolio, quantitative, research, risk | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Bring your expertise to JPMorgan Chase. As part of Risk Management and Compliance, you are at the center of keeping JPMorgan Chase strong and resilient. You help the firm grow its business in a responsible way by anticipating new and emerging risks and using your expert judgment to solve real-world challenges that impact our company, customers and communities. Our culture in Risk Management and Compliance is all about thinking outside the box, challenging the status quo and striving to be best-in-class. Job Summary As a Risk Management Specialist within the Credit Stress Framework (CSF) team, you will help redefine how stress testing is applied to day-to-day credit risk management. The Credit Stress Framework (CSF) team is part of the broader Wholesale Credit Loan Loss Forecasting (WCLLF) team within JPMorgan Chase’s Risk organization, focused on enhancing credit risk management practices by designing, calibrating, and maintaining an integrated credit stress testing framework that enables Credit Risk Management to estimate portfolio losses under tailored stress scenarios for portfolio monitoring and limit and threshold management. Job responsibilities Develop and enhance systems used to measure and monitor credit risk. Partner with Credit, Technology, Product, and Quantitative Research teams to design, structure, and build innovative solutions from the ground up. Contribute to the bottom-up design of stress scenarios that reflect emerging risks. Synthesize information, perform analysis, and interpret results to develop recommendations that influence industries and lines of business. Apply critical-thinking and problem-solving skills to address complex challenges and deliver results in a fast-paced environment. Prepare and contribute to presentations for senior management that communicate innovative ideas and showcase tools designed to enhance efficiency in delivering business-as-usual activities. Required qualifications, skills, and capabilities Proficiency in Python, SQL, Tableau, Microsoft Excel, and Microsoft PowerPoint. Strong analytical capabilities, including experience working with large and complex datasets. Foundational understanding of credit risk management principles. Ability to collaborate effectively within a highly team-oriented, fast-paced environment. Excellent written and verbal communication, organizational, and time-management skills. Strong problem-solving skills, intellectual curiosity, and a willingness to approach challenges creatively. A proactive, results-oriented mindset and the ability to learn quickly. Comfort with solving technical problems and academic or professional experience with software development projects, particularly web design.   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 3. [MAYBE] Clera | Mid-Level AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/9fff2278-a6dd-48e7-9507-32a13b2ff178
 - Location: San Francisco United States
 - Posted: Dec 08 12:07 ET
@@ -103,7 +121,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 3. [MAYBE] Marriott International | Financial Analyst, Business Support
+## 4. [MAYBE] Marriott International | Financial Analyst, Business Support
 - Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137269
 - Location: Bethesda, MD, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -118,7 +136,45 @@ JOB SUMMARY As a member of the Finance, Global Operations, Communications, Execu
 
 ---
 
-## 4. [MAYBE] DaVita | Financial Analyst
+## 5. [MAYBE] Match Group | Programmatic Yield Analyst
+- Link: https://jobs.lever.co/matchgroup/48bf7d04-8325-471d-b328-cbf2078fc624
+- Location: New York, New York New York, New York US
+- Posted: Dec 08 16:29 ET
+- Scanner fit: ~70 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, excel, python, spark, sql, git, portfolio, quantitative, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Know where you belong!
+
+Match Group is a leading provider of dating products across the globe. Our portfolio includes Tinder, Hinge, Match, Meetic, PlentyOfFish, OkCupid, The League, HER, and others, each designed to spark meaningful connections for singles worldwide. Creating a sense of belonging doesn’t stop at our products - it’s the foundation of every team we hire.
+ 
+When it comes to dating, the connection starts online, but the real magic happens once you meet in real life (IRL).  We think the same is true for creating the best platforms, so we work together IRL 3 days/week.
+
+
+Match Media Group is the marketing and advertising division within Match Group. Match Media builds and offers advertising solutions across category-leading brands focused on singles and first-time connections, including Tinder, Match.com, OKCupid, BLK, Chispa, Plenty of Fish, and more, to help brands and agencies find innovative ways to reach passionate audiences and connect with their consumers.
+As a Yield Analyst, you'll be responsible for monetization reporting and strategy analyses to maximize the value of the billions of impressions per month that are indirectly sold. You will collaborate with the Yield team to develop and deploy tactics driving up eCPMs across the portfolio of properties and ensure that all data is collected and tracked in an accurate and timely manner.
+ You will compile daily figures from vendors by collecting data from multiple UIs, creating reports, and highlighting trends in addition to designing metrics and building, monitoring, and maintaining dashboards to track key revenue/monetization metrics for upper management You will work cross-functionally with Yield, Accounting, and Finance on revenue reconciliation, pacing, and end-of-month billing close You will manage and evaluate relationships with demand partners and SSPs, including onboarding new partners and assessing their performance against existing demand You will use AI-assisted tools to streamline reporting, automate recurring analyses, and build dashboards and ad hoc analyses You will help drive yield by analyzing floor and pricing-rule performance, measuring the impact of changes on eCPM and revenue per request You will maintain ad quality integration across our portfolio of properties by leveraging creative review in each SSP and daily app/site QA You will work with the Direct Sales Team by maintaining reports on Open Market spend and recommending opportunities to upsell advertisers into Direct-sold or Programmatic Direct relationships You have completed your undergraduate degree, preferably in a quantitative or analytical field, and have at least 1 year of work or internship experience, preferably with digital or programmatic advertising. Equivalent experience will also be considered. You have a strong proficiency in Excel and excellent analytical and problem-solving skills. Experience with Python and/or SQL is a strong plus. Experience with Google Ad Manager is also a plus. You're comfortable moving quickly, switching between priorities, and learning new tools or workflows on the fly. This role evolves fast as the ad tech landscape changes. You are a great communicator and can build rapport quickly with internal teams and external vendors, providing business guidance and recommendations based on insights In this role, you'll be based in our New York office and report to our Senior Director, Programmatic Yield The Analysts who succeed on this team are curious problem solvers who can work autonomously and take ownership of their work The members of this team like the fast-paced environment of programmatic advertising and enjoy a mix of deep analytical work and fast-moving problem-solving #LI-LH1
+
+
+Why Match Group?
+ 
+Our mission is simple – to help people find love and happiness! We love our employees too and understand the importance of all life's milestones. Here are some of the benefits we are proud to offer:
+ 
+Mind & Body – Medical, mental health, and wellness benefits to support your overall health and well-being
+Financial Wellness – Competitive compensation, 100% employer match on 401k contributions up to 10% (cap at $10,000), as well as an employee stock purchase program to help you feel supported in your financial security
+Unplug – Generous PTO and 14 paid holidays so you can unplug
+Career – Annual training allowance for professional development and ERG membership opportunities and events so you feel connected and empowered in your work
+Family – Families come in all shapes and sizes so we offer 20 weeks of 100% paid parental leave, fertility, adoption, and child care resources, as well as pet insurance and discounts  
+Company Gatherings – We host company events where our employees get to know each other and build a sense of connection and belonging!
+ 
+We are proud to be an
+
+---
+
+## 6. [MAYBE] DaVita | Financial Analyst
 - Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Financial-Analyst_R0488455-1
 - Location: 05555 - Casa del Mundo Office (Denver HQ) ; 05555 - Casa del Mundo Office (Denver HQ) (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -133,7 +189,7 @@ Posting Date 12/08/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United St
 
 ---
 
-## 5. [MAYBE] Southern Company | Technology Analyst
+## 7. [MAYBE] Southern Company | Technology Analyst
 - Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23093
 - Location: Birmingham, AL, United States US Montgomery, AL, United States
 - Posted: Dec 08 (board gives the date only)
@@ -148,7 +204,7 @@ This position is responsible for providing daily technology support for employee
 
 ---
 
-## 6. [MAYBE] Digital Realty | Portfolio Analyst
+## 8. [MAYBE] Digital Realty | Portfolio Analyst
 - Link: https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9257
 - Location: Chicago, IL, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -163,7 +219,7 @@ Portfolio Analyst Location: Chicago, IL Your Role As a Portfolio Analyst at Digi
 
 ---
 
-## 7. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 9. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_281525
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -178,7 +234,7 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 8. [MAYBE] JP Morgan Chase | Macro Credit Trading Desk – Analyst
+## 10. [MAYBE] JP Morgan Chase | Macro Credit Trading Desk – Analyst
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809158
 - Location: New York, NY, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -193,7 +249,7 @@ Join the Macro Credit Trading Desk at JPMorganChase, a central part of our broad
 
 ---
 
-## 9. [MAYBE] OptiTrack | Machine Learning Engineer
+## 11. [MAYBE] OptiTrack | Machine Learning Engineer
 - Link: https://apply.workable.com/j/15E18D1357
 - Location: Corvallis Oregon United States remote
 - Posted: Dec 07 (board gives the date only)
@@ -208,7 +264,7 @@ We are seeking a Machine Learning Engineer with 2+ years of experience in comput
 
 ---
 
-## 10. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
+## 12. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
 - Link: https://jobs.smartrecruiters.com/BoschGroup/744000165970869
 - Location: Pittsburgh Pennsylvania us
 - Posted: Dec 08 07:30 ET
@@ -223,7 +279,22 @@ The Physical AI & Reasoning group at the Bosch Research and Technology Center in
 
 ---
 
-## 11. [MAYBE] Legrand | BI Developer/Analyst
+## 13. [MAYBE] Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning 
+- Link: https://jobs.smartrecruiters.com/BoschGroup/744000166070129
+- Location: Pittsburgh Pennsylvania us
+- Posted: Dec 08 16:34 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, pytorch, git, pipeline, publication, research, validation | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Physical AI & Reasoning group at the Bosch Research and Technology Center in Pittsburgh invites talented researchers to help build robot methods that acquire transferable skills, adapt to unfamiliar situations, and improve through real-world experience. Working at the intersection of robot learning, multimodal machine learning, embodied AI, and generative AI, we turn challenging robotics and automation problems into fundamental scientific investigations with industrial impact. Our goal is to develop reliable robotic systems that augment human capabilities and collaborate with people and other agents. Research opportunities include : Robot foundation models: Vision–language–action (VLA) and world–action models (WAMs), generative policies, and methods for post-training, distillation, and efficient adaptation to new tasks and embodiments. Agentic robot systems: coding agents and multi-agent frameworks for skill discovery, composition, long-horizon planning, and robot control. Dexterous and contact-rich manipulation (with robot hands): integrating vision, touch, and proprioception for precise interaction with rigid and deformable objects. Robot learning at deployment: test-time adaptation, policy steering, failure detection and recovery, and agentic frameworks for reasoning, skill composition, and continued improvement. Transferable skills and data: Cross-embodiment learning, human-to-robot transfer, retrievalbased generalization, and methods for collecting and curating human, robot, and synthetic data. Simulation and world modeling: generative digital twins, predictive world models, and Real2Sim2Real pipelines for training, evaluating, and improving robot behavior. You will have the opportunity to shape research questions, build and test systems on physical robots, and carry promising ideas toward industrial deployment. Research Scientists emphasize methodological innovation and scientific contributions; Research Engineers emphasize experimental platforms, scalable learning pipelines, and reliable implementation. Both contribute to research and real-world validation. Responsibilities Own research and development projects: Translate robotics and automation needs into focused scientific questions, measurable objectives, and executable plans. Assess relevant literature, select appropriate methods, and revise hypotheses as evidence emerges. Develop robot learning methods: Implement and evaluate policies, representations, and foundation-model adaptations that improve generalization, data efficiency, dexterity, or reliability. Investigate learning from demonstrations, simulation, and deployment experience as appropriate to the project. Build and instrument robot systems: Integrate manipulators, hands, sensors, and compute with data-collection and control software. Develop interfaces for teleoperation, synchronized multimodal logging, policy inference, and closed-loop execution. Develop reproducible learning pipelines: Curate and version datasets, implement training and fine-tuning workflows, manage experiments and checkpoints, and connect models to simulation and hardware evaluation. Profile data throughput, training efficiency, and inference latency. Use coding agents effectively: Incorporate coding agents into implementation, debugging, testing, and documentation workflows, with careful review and validation of generated code and experimental results. Evaluate beyond benchmark averages: Design informative baselines and ablations; assess performance on held-out tasks, objects, environments, and embodiments; and diagnose failure modes, data biases, and distribution shifts. Measure deployment-relevant properties such as task success, recovery, latency, throughput, and intervention frequency. Advance systems toward industrial use: Work with research and business partners to move prototypes into pilot and production environments, addressing integration, reliability, operational constraints, and safe robot operation. Communicate and contribute: We value work that connects a clear technical contribution to convincing evidence. Share research findings and engineering decisions, collaborate with academic and industrial partners, and contribute to publications at leading venues (e.g., CoRL, RSS, ICLR, NeurIPS, ICML, ICRA, IROS, Science Robotics, IJRR, T-RO, T-RL, CVPR, ICCV, ECCV, etc.), technical reports, invention disclosures, and patent applications. Mentor interns and junior colleagues as appropriate to experience and project needs. Required Qualifications Ph.D. in Robotics, Machine Learning, Computer Science, Computer Engineering, Electrical Engineering, or a closely related field; or an M.S. degree with 3–5 years of post-degree professional experience in a relevant area. Strong foundations in machine learning and robotics, including representation learning, policy learning, optimization, and experimental design. Hands-on experience training or adapting modern robot policies or foundation models, such as autoregressive VLA transformers, diffusion or flow-matching policies that generate action chunks, or WAMs that jointly predict future observations and actions. Relevant experience includes pretraining or supervised fine-tuning with action-token cross-entropy, diffusion denoising, conditional flow-matching, or joint video–action prediction objectives; or reinforcement learning post-training using actor–critic or policy-gradient methods. Strong Python programming skills and experience implementing, debugging, and evaluating neural models using PyTorch or a comparable framework. Hands-on experience using coding agents to develop, test, and maintain robotics or machine learning software, including reviewing and validating agent-generated code. Practical experience with physical robots, including hardware integration, data collection, policy deployment, and closed-loop experimentation. Ability to conduct rigorous evaluations, interpret experimental results, and diagnose model, data, and system failures. Demonstrated ownership of substantial research or engineering projects, supported by publications, research software, experimental systems, or deployed solutions; clear technical communication and effective collaboration Preferred Qualifications Experience combining human demonstrations, robot trajectories, and synthetic data, including data curation, multimodal alignment, cross-embodiment transfer, or human-to-robot learning. Experience with test-time adaptation, policy steering, reinforcement learning from deployment feedback, embodied memory, or agentic frameworks for planning, skill composition, and failure recovery. Experience in dexterous or contact-rich manipulation, tactile and force sensing, deformable object manipulation, or coordinated mobile and whole-body manipulation. Experience with simulation, generative world models, digital twins, or Real2Sim2Real transfer, including assessing how simulation fidelity affects policy performance. Experience with distributed GPU trai [...]
+
+---
+
+## 14. [MAYBE] Legrand | BI Developer/Analyst
 - Link: https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2156
 - Location: Minnetonka, MN, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -238,7 +309,7 @@ At a Glance Legrand has an exciting opportunity for a BI Developer/Analyst to jo
 
 ---
 
-## 12. [MAYBE] City of New York | CRM & Power Platform Data Engineer
+## 15. [MAYBE] City of New York | CRM & Power Platform Data Engineer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756
 - Location: New York City NY us
 - Posted: Dec 08 06:30 ET
@@ -253,7 +324,7 @@ IMPORTANT NOTE: CANDIDATES MUST BE PERMANENT IN THE COMPUTER SYSTEMS MANAGER CIV
 
 ---
 
-## 13. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
+## 16. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017294536
 - Location: North Chicago IL us
 - Posted: Dec 07 16:59 ET
@@ -268,7 +339,7 @@ The Statistical Analyst is an integral role in the research and development of n
 
 ---
 
-## 14. [MAYBE] Clera | Founding Applied AI Engineer
+## 17. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53
 - Location: San Francisco United States
 - Posted: Dec 08 07:42 ET
@@ -323,7 +394,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 15. [MAYBE] Coinbase | Data Analytics Engineer
+## 18. [MAYBE] Coinbase | Data Analytics Engineer
 - Link: https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396
 - Location: Remote - USA
 - Posted: Dec 08 15:58 ET
@@ -338,7 +409,7 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 16. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 19. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -353,7 +424,7 @@ About the Role Uber is launching AV Labs to accelerate the autonomous technology
 
 ---
 
-## 17. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
+## 20. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
 - Link: https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017317326
 - Location: San Francisco CA us
 - Posted: Dec 08 13:31 ET
@@ -368,7 +439,7 @@ The Data Engineer will be part of our data enablement practice, the portion of t
 
 ---
 
-## 18. [MAYBE] GRAIL | Senior Biostatistician #5044
+## 21. [MAYBE] GRAIL | Senior Biostatistician #5044
 - Link: https://jobs.lever.co/grailbio/41e7f35a-01a2-46c0-b898-37bb3a8c6e46
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 08 15:05 ET
@@ -401,7 +472,7 @@ GRAIL
 
 ---
 
-## 19. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
+## 22. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist--Gen-AI--Business-Cards---Payments-_R1006118
 - Location: New York, NY ; New York, NY (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -416,7 +487,7 @@ Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) Data is at 
 
 ---
 
-## 20. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
+## 23. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007
 - Location: New York
 - Posted: Dec 08 09:13 ET
@@ -431,7 +502,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 21. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
+## 24. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007
 - Location: Bellevue
 - Posted: Dec 08 09:12 ET
@@ -446,7 +517,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 22. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
+## 25. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 08 (board gives the date only)
