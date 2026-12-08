@@ -12,23 +12,25 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 6 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
 | 7 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 | 8 | Digital Realty | Portfolio Analyst | 65 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 9 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 10 | JP Morgan Chase | Macro Credit Trading Desk – Analyst | 62 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 11 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 12 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
-| 13 | Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning  | 55 | none found (check myvisajobs) | Dec 08 16:34 ET |
-| 14 | Legrand | BI Developer/Analyst | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 15 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
-| 16 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
-| 17 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
-| 18 | Coinbase | Data Analytics Engineer | 45 | 30 in data/analytics/finance occupations | Dec 08 15:58 ET |
-| 19 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 20 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
-| 21 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
-| 22 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 23 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
-| 24 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
-| 25 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 9 | Thorlabs | Analytics Engineer I | 64 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 10 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 11 | JP Morgan Chase | Macro Credit Trading Desk – Analyst | 62 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 12 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 13 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
+| 14 | Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning  | 55 | none found (check myvisajobs) | Dec 08 16:34 ET |
+| 15 | Legrand | BI Developer/Analyst | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 16 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
+| 17 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
+| 18 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
+| 19 | Coinbase | Data Analytics Engineer | 45 | 30 in data/analytics/finance occupations | Dec 08 15:58 ET |
+| 20 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 21 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
+| 22 | JeffreyM Consulting | Research Scientist | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 23 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
+| 24 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 25 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
+| 26 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
+| 27 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -219,7 +221,22 @@ Portfolio Analyst Location: Chicago, IL Your Role As a Portfolio Analyst at Digi
 
 ---
 
-## 9. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 9. [MAYBE] Thorlabs | Analytics Engineer I
+- Link: https://apply.workable.com/j/40BC2A67B2
+- Location: Newton New Jersey United States
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~64 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, power bi, python, sql, statistic, data quality, kpi, reporting, research | Lacks: azure  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Thorlabs, we design and manufacture components, instruments, and systems that transform the world by identifying, enabling, and accelerating key photonics (i.e., light-based) technologies. Backed by a dedicated workforce of more than 3,000 employees worldwide, Thorlabs contributes to cutting-edge research and real-world innovation. Whether you're early in your career or bringing years of experience, you’ll find opportunities to grow, take ownership, and make meaningful contributions from day one. We know every employee brings unique talents and perspectives that fuel our success, and we seek driven individuals who are excited to make an impact in a fun, fast-moving culture. The responsibilities of this position are to contribute to Thorlabs’ data management initiatives. The Analytics Engineer I supports the design, development, and maintenance of data products, like data models, datasets, and reporting solutions. This role focuses on building a strong foundation in analytics engineering by contributing to structured data models, ensuring data quality, and supporting business reporting and analytics needs. The position works closely with the analytics engineer supervisor, analysts, and data engineers to translate business requirements into reliable and well-structured data solutions, while developing expertise in data modeling, transformation, and visualization. The location of the position can be either Newton, NJ or Lafayette, CO, but from time to time it may be required to undertake duties at other Thorlabs locations. Essential Job Functions include the following, but are not limited to: Support the design, development and deployment of structured data products (for example data models), especially in Power BI and Fabric environment. Perform data transformation and preparation using Dax, SQL, Python, Tabular Editor, Power Query, or similar tools. Validate, clean and structure data to ensure consistency, usability, accuracy and completeness within all data products. Apply quality standards and governance frameworks to all data products. Support data lineage and documentation efforts. Apply basic performance optimization techniques (e.g., reducing data volumes, efficient queries). Work with business users and analysts to understand reporting needs and translate these clearly defined requirements into data products. Provides solutions to internal end customers both technically and as a business partner. Troubleshoot basic data and reporting issues. Document data models, transformations, and KPIs in a structured and standardized format. Continuously improve technical skills in data modeling, DAX, Python and SQL or other required tools. Meeting company standards pertaining to quantity and quality of work performed on an ongoing basis, performing all work-related tasks in a manner that is compliant with all Company policies and procedures. Adhering to Company policies, procedures, and directives regarding standards of workplace behavior in completing job duties and assignments. The Company retains the right to change or assign other duties to this position. Salary range for this position in $85,000 -$90,000 depending on experience Requirements Experience: Entry–2 years in analytics engineering, data engineering roles or a related role. Initial hands-on experience with data modeling, deployment of data solutions, governance frameworks, code optimization and project work Initial experience with Power BI or similar tools, including: Report building, basic data modeling and introduction to DAX. Basic understanding of data modeling concepts Initial experience with Python and SQL, Azure and Microsoft Fabric. Education: Bachelor’s degree in Data Science, Analytics, Computer Science, Information Systems, or a related field. Equivalent practical experience (e.g., internships, projects, certifications) may be considered. Specialized Knowledge and Skills: Excellent knowledge in data modeling to build basic data products. Good knowledge of DAX and Power BI Basic proficiency in Python and SQL for querying, transforming and analyzing data. Ability to analyze structured data and identify basic patterns or inconsistencies. Applies data quality rules and governance frameworks. Ability to communicate clearly with both technical and non-technical stakeholders. Basic understanding of data architecture and data warehousing. Learns quickly and applies feedback to improve technical skills. Ideally, knowledge of reporting, statistics, or machine learning. Thorlabs values its diverse environment and is proud to be an
+
+---
+
+## 10. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_281525
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -234,7 +251,7 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 10. [MAYBE] JP Morgan Chase | Macro Credit Trading Desk – Analyst
+## 11. [MAYBE] JP Morgan Chase | Macro Credit Trading Desk – Analyst
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809158
 - Location: New York, NY, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -249,7 +266,7 @@ Join the Macro Credit Trading Desk at JPMorganChase, a central part of our broad
 
 ---
 
-## 11. [MAYBE] OptiTrack | Machine Learning Engineer
+## 12. [MAYBE] OptiTrack | Machine Learning Engineer
 - Link: https://apply.workable.com/j/15E18D1357
 - Location: Corvallis Oregon United States remote
 - Posted: Dec 07 (board gives the date only)
@@ -264,7 +281,7 @@ We are seeking a Machine Learning Engineer with 2+ years of experience in comput
 
 ---
 
-## 12. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
+## 13. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
 - Link: https://jobs.smartrecruiters.com/BoschGroup/744000165970869
 - Location: Pittsburgh Pennsylvania us
 - Posted: Dec 08 07:30 ET
@@ -279,7 +296,7 @@ The Physical AI & Reasoning group at the Bosch Research and Technology Center in
 
 ---
 
-## 13. [MAYBE] Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning 
+## 14. [MAYBE] Robert Bosch Venture Capital | AI Research Scientist- Robotic Learning 
 - Link: https://jobs.smartrecruiters.com/BoschGroup/744000166070129
 - Location: Pittsburgh Pennsylvania us
 - Posted: Dec 08 16:34 ET
@@ -294,7 +311,7 @@ The Physical AI & Reasoning group at the Bosch Research and Technology Center in
 
 ---
 
-## 14. [MAYBE] Legrand | BI Developer/Analyst
+## 15. [MAYBE] Legrand | BI Developer/Analyst
 - Link: https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2156
 - Location: Minnetonka, MN, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -309,7 +326,7 @@ At a Glance Legrand has an exciting opportunity for a BI Developer/Analyst to jo
 
 ---
 
-## 15. [MAYBE] City of New York | CRM & Power Platform Data Engineer
+## 16. [MAYBE] City of New York | CRM & Power Platform Data Engineer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756
 - Location: New York City NY us
 - Posted: Dec 08 06:30 ET
@@ -324,7 +341,7 @@ IMPORTANT NOTE: CANDIDATES MUST BE PERMANENT IN THE COMPUTER SYSTEMS MANAGER CIV
 
 ---
 
-## 16. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
+## 17. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017294536
 - Location: North Chicago IL us
 - Posted: Dec 07 16:59 ET
@@ -339,7 +356,7 @@ The Statistical Analyst is an integral role in the research and development of n
 
 ---
 
-## 17. [MAYBE] Clera | Founding Applied AI Engineer
+## 18. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53
 - Location: San Francisco United States
 - Posted: Dec 08 07:42 ET
@@ -394,7 +411,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 18. [MAYBE] Coinbase | Data Analytics Engineer
+## 19. [MAYBE] Coinbase | Data Analytics Engineer
 - Link: https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396
 - Location: Remote - USA
 - Posted: Dec 08 15:58 ET
@@ -409,7 +426,7 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 19. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 20. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -424,7 +441,7 @@ About the Role Uber is launching AV Labs to accelerate the autonomous technology
 
 ---
 
-## 20. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
+## 21. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
 - Link: https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017317326
 - Location: San Francisco CA us
 - Posted: Dec 08 13:31 ET
@@ -439,7 +456,22 @@ The Data Engineer will be part of our data enablement practice, the portion of t
 
 ---
 
-## 21. [MAYBE] GRAIL | Senior Biostatistician #5044
+## 22. [MAYBE] JeffreyM Consulting | Research Scientist
+- Link: https://apply.workable.com/j/760B75BDAF
+- Location: San Francisco California United States
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, data quality, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+***This is a full-time W2 position onsite in San Francisco, CA*** Our applied research lab client is building out their post-training research team and hiring 2–3 Research Scientists to work together on this mission. Your job is to prove that our data works. You’ll design and run controlled training experiments that isolate the impact of their datasets on model behavior, using SFT and RL-based post-training to measure how different data sources affect capability, generalization, and alignment. You’ll translate those results into actionable recommendations for improving how their data is structured, selected, and produced. Working closely with partner labs, you’ll turn their datasets into clear, defensible evidence: this data --> this improvement --> under these conditions. You’ll also help build the shared evaluation infrastructure and benchmarks that make these findings reproducible across models, capabilities, and domains. It’s experimental, customer-facing, high-leverage work at the edge of model development. What You'll Own - Run controlled SFT and RL experiments to measure the impact of our datasets on model performance. - Help build public evals and new data types that push the frontier. - Publish external-facing research, blog posts, and technical reports. - Work with internal SPLs to iterate on data quality based on your results. Requirements Required Qualifications - Strong familiarity with LLM training and evaluation methodologies - Ability to independently design, implement, and analyze controlled experiments - Design lightweight experiments and extract actionable insights from messy results - Work across multiple domains including finance, software engineering, and policy - Must come from a Frontier Lab - Bias toward building over theorizing Benefits - 401(k) with employer match - Health insurance - Free gym membership - Daily lunch & dinner covered
+
+---
+
+## 23. [MAYBE] GRAIL | Senior Biostatistician #5044
 - Link: https://jobs.lever.co/grailbio/41e7f35a-01a2-46c0-b898-37bb3a8c6e46
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 08 15:05 ET
@@ -472,7 +504,7 @@ GRAIL
 
 ---
 
-## 22. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
+## 24. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist--Gen-AI--Business-Cards---Payments-_R1006118
 - Location: New York, NY ; New York, NY (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -487,7 +519,7 @@ Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) Data is at 
 
 ---
 
-## 23. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
+## 25. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007
 - Location: New York
 - Posted: Dec 08 09:13 ET
@@ -502,7 +534,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 24. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
+## 26. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007
 - Location: Bellevue
 - Posted: Dec 08 09:12 ET
@@ -517,7 +549,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 25. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
+## 27. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 08 (board gives the date only)
