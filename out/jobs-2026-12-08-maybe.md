@@ -5,14 +5,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 2 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 3 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 4 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
-| 5 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
-| 6 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
-| 7 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 8 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
-| 9 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
+| 2 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 3 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 4 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 5 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
+| 6 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
+| 7 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
+| 8 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 9 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
+| 10 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
 
 ---
 
@@ -31,7 +32,22 @@ Posting Date 12/08/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United St
 
 ---
 
-## 2. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 2. [MAYBE] Southern Company | Technology Analyst
+- Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23093
+- Location: Birmingham, AL, United States US Montgomery, AL, United States
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, excel, power bi, sql, statistic, git, quantitative | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+This position is responsible for providing daily technology support for employees in the Alabama Power Customer Service Organization. Duties include, but are not limited to, support in the following areas: Speech Analytics Avaya IVR/VRU Automated Phone System Online Customer Care Self Service website CTI Screen Pops Internal and External Self-Service Knowledgebases Employee Performance Dashboards Power BI DataMart, Data Bricks Avaya phone system Robotic Process Automation (RPAs) Digital Assistant, Chatbot Avaya Workforce Engagement. This position works as a liaison between the Customer Service Organization and the Technology Organization. RESPONSIBILITIES Provide daily technology support to Customer Service employees and APC customers Perform analysis on system enhancements and requests; write formal change requests for changes Represent Alabama Power in committee meetings to determine project requirements for system solutions Develop relationships with personnel in various APC and Southern Company business units, as well as outside vendors, customers, and other utilities Communicate system changes to key stakeholders and users, provide training for major change impacts Identify and implement process efficiencies Represent the Customer Service Organization as the subject matter expert related to customer service, customer experience, CSS/C2M, and CSO technology Design, develop, and update reports, Power BI dashboards, and spreadsheets to track various performance metrics Analyze data to report on trends and communicate insights to leadership - Maintain monthly agent and supervisor report cards; enhance and migrate to new systems as needed Provide support for departmental reports that track performance for the leadership team Insure internal and external reports are issued accurately and timely and provide the department’s performance measurements Produce routine and ad hoc reports to meet request for Customer Service related data Prepare business cases: present proposals to peers, management and system wide committees Manage project functions – gather requirements, analyze data, identify solutions, perform pre and post implementation testing; coordinate training and document results JOB REQUIREMENTS Bachelor’s degree in Business, Computer Science, Data Science, Mathematics, Statistics, Accounting, Finance or a related field preferred. Project management experience, SAFe Agile experience, Project Management Professional (PMP), or Six Sigma certification preferred Working knowledge of Verint or Avaya call center workforce applications a plus Excel and Power BI knowledge, including Pivot Tables, complex formulas, and the ability to process, analyze, and trend large amounts of data Experience with database applications, datamarts, Microsoft Power BI, or SQL Solid analytical/quantitative abilities and skills; must be able to analyze data and trends independently Ability to communicate and collaborate across complex matrix organizations and with leadership at all levels Good interpersonal skills—ability to work with managers, peers, and vendors Strong project management skills: manages projects from beginning to end with minimal assistance Proficient in oral and written communications; able to put together presentations with minimal assistance Coordinate activities related to the scheduling of staff to achieve targeted service level for the organization KNOWLEDGE, SILLS, & ABILITIES Management of the Avaya Workforce Engagement software Excellent analytical, organizational, and problem-solving skills Strong technical sills working with Microsoft suite of applications, Excel, Power BI, SharePoint, Teams, Avaya applications are a plus Strong Oral and written communication skills with ability to communicate effectively at all levels Ability to make sound decisions with minimum or no supervision Demonstrates initiative and personal accountability Ability to manage multiple assignments, work efficiently under pressure, and meet deadlines Ability to work effectively in a team environment and assume a leadership role on project assignments Strong focus on Safety Excellence, Our Values, and Diversity, Equity, and Inclusion Self-directed with strong initiative Demonstrates good judgment and personal responsibility in all aspects of performance Consistently sets and maintains high performance standards - Builds teamwork and trust - Seeks continual growth and development OTHER REQUIREMENTS No relocation is offered must live within a reasonable commuting distance as this position reports to the Birmingham or Montgomery office. Some teleworking may be possible at times. This position may require occasional overnight travel.   Alabama Power provides safe, reliable, and affordable electricity to 1.5 million customers across the lower two-thirds of Alabama. For more information, visit www.AlabamaPower.com and connect with the company on Facebook (Facebook.com/AlabamaPower), Twitter (Twitter.com/AlabamaPower), LinkedIn (Linkedin.com/company/alabama-power), and Instagram (Instagram.com/alabamapower). Southern Company (NYSE: SO ) is a leading energy provider serving 9 million customers across the Southeast and beyond through its family of companies. Providing clean, safe, reliable and affordable energy with excellent service is our mission. The company has electric operating companies in three states, natural gas distribution companies in four states, a competitive generation company, a leading distributed energy solutions provider with national capabilities, a fiber optics network and telecommunications services. Through an industry-leading commitment to innovation, resilience and sustainability, we are taking action to meet customers' and communities' needs while advancing our goal of net-zero greenhouse gas emissions by 2050. Our uncompromising values ensure we put the needs of those we serve at the center of everything we do and are the key to our sustained success. We are transforming energy into economic, environmental and social progress for tomorrow. Our corporate culture has been recognized by a variety of organizations, earning the company awards and recognitions that reflect Our Values and dedication to service. To learn more, visit www.southerncompany.com . Southern Company invests in the well-being of its employees and their families through a comprehensive total rewards strategy that includes competitive base salary, annual incentive awards for eligible employees and health, welfare and retirement benefits designed to support physical, financial, and emotional/social well-being. This position may also be eligible for additional compensation, such as an incentive program, with the amount of any bonus/awards subject to the terms and conditions of the applicable incentive plan(s). A summary of the benefits offered for this position can be found here https://seo.nlx.org/southernco/pdf/SOCO-Benefits.pdf . Additional and specific details about total compensation and beneﬁts will also b [...]
+
+---
+
+## 3. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_281525
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -46,7 +62,7 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 3. [MAYBE] OptiTrack | Machine Learning Engineer
+## 4. [MAYBE] OptiTrack | Machine Learning Engineer
 - Link: https://apply.workable.com/j/15E18D1357
 - Location: Corvallis Oregon United States remote
 - Posted: Dec 07 (board gives the date only)
@@ -61,7 +77,7 @@ We are seeking a Machine Learning Engineer with 2+ years of experience in comput
 
 ---
 
-## 4. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
+## 5. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
 - Link: https://jobs.smartrecruiters.com/BoschGroup/744000165970869
 - Location: Pittsburgh Pennsylvania us
 - Posted: Dec 08 07:30 ET
@@ -76,7 +92,7 @@ The Physical AI & Reasoning group at the Bosch Research and Technology Center in
 
 ---
 
-## 5. [MAYBE] City of New York | CRM & Power Platform Data Engineer
+## 6. [MAYBE] City of New York | CRM & Power Platform Data Engineer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756
 - Location: New York City NY us
 - Posted: Dec 08 06:30 ET
@@ -91,7 +107,7 @@ IMPORTANT NOTE: CANDIDATES MUST BE PERMANENT IN THE COMPUTER SYSTEMS MANAGER CIV
 
 ---
 
-## 6. [MAYBE] Clera | Founding Applied AI Engineer
+## 7. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53
 - Location: San Francisco United States
 - Posted: Dec 08 07:42 ET
@@ -146,7 +162,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 7. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 8. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -161,7 +177,7 @@ About the Role Uber is launching AV Labs to accelerate the autonomous technology
 
 ---
 
-## 8. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
+## 9. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007
 - Location: New York
 - Posted: Dec 08 09:13 ET
@@ -176,7 +192,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 9. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
+## 10. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007
 - Location: Bellevue
 - Posted: Dec 08 09:12 ET
