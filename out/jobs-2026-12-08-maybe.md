@@ -4,20 +4,98 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 2 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 3 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
-| 4 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 5 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
-| 6 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
-| 7 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
-| 8 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 9 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
-| 10 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
+| 1 | Clera | Mid-Level AI Engineer | 70 | none found (check myvisajobs) | Dec 08 12:07 ET |
+| 2 | Marriott International | Financial Analyst, Business Support | 70 | 20 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 3 | DaVita | Financial Analyst | 67 | 9 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 4 | Southern Company | Technology Analyst | 67 | 7 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 5 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 07 (board gives the date only) |
+| 6 | JP Morgan Chase | Macro Credit Trading Desk – Analyst | 62 | 1098 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 7 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
+| 8 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
+| 9 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
+| 10 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
+| 11 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
+| 12 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 13 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
+| 14 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
 
 ---
 
-## 1. [MAYBE] DaVita | Financial Analyst
+## 1. [MAYBE] Clera | Mid-Level AI Engineer
+- Link: https://jobs.ashbyhq.com/Clera/9fff2278-a6dd-48e7-9507-32a13b2ff178
+- Location: San Francisco United States
+- Posted: Dec 08 12:07 ET
+- Scanner fit: ~70 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, gcp, llm, python, regression, sql, healthcare, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Join the core product team at a pre-seed B2B SaaS company building AI systems for complex workflows. You will ship production LLM services across regulated and enterprise domains, with a focus on reliability, safety, and measurable user impact.
+
+
+WHAT YOU'LL DO
+
+ - Build and maintain agentic systems that automate multi-step workflows across healthcare, legal, fintech, logistics, and compliance.
+
+ - Own production RAG pipelines and retrieval infrastructure, including vector databases, embeddings, and indexing.
+
+ - Implement agent orchestration, tool-calling, memory, and reasoning components.
+
+ - Develop evaluation and safety systems to measure model performance, detect regressions, and support reliable enterprise use.
+
+ - Ship full-stack AI products by designing APIs and data models, writing frontend and backend code, and operating production systems with CI/CD, monitoring, and testing.
+
+ - Work with product and design partners to prioritize work, define success metrics, and iterate using user feedback and telemetry.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 2 to 8 years of software engineering experience delivering user-facing or backend products.
+
+ - Production experience deploying LLMs or LLM-based services, including prompt design, orchestration, and tool integration.
+
+ - Proficiency with Python and TypeScript, React, or equivalent technologies.
+
+ - Experience with AWS or GCP, relational or NoSQL databases, and RAG patterns, vector databases, embeddings, and retrieval pipelines.
+
+ - Experience building automated tests, evaluations, and monitoring for AI systems, as well as agentic systems for multi-step workflows.
+
+ - Familiarity with agent frameworks such as LangGraph or CrewAI, orchestration tools such as Temporal or Trigger, and fine-tuning or multimodal models.
+
+ - Experience with enterprise-ready or multi-tenant systems, regulated industries, or API-driven, high-throughput and real-time products is valuable.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: $150,000 to $180,000 annually.
+
+
+LOCATION
+
+On-site in San Francisco, California.
+
+---
+
+## 2. [MAYBE] Marriott International | Financial Analyst, Business Support
+- Link: https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26137269
+- Location: Bethesda, MD, United States US
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 20 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, data visualization, excel, forecast, llm, power bi, quantitative, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB SUMMARY As a member of the Finance, Global Operations, Communications, Executive Office, Human Resources and Law (Business Operations) Finance Business Partnership (FBP), the Financial Analyst, Business Support will support the management and execution of financial management processes that support financial and operational business strategies and plans designed to enable Business Operations to achieve its business objectives. Specifically, this position will contribute with emphasis for the Global Operations and Human Resources Disciplines: The ongoing monitoring, measuring, and forecasting of Business Operations’ financial performance plus the development and implementation of actionable recommendations to address identified business challenges and opportunities. The ongoing monitoring and analysis of Business Operations’ programs, services, and/or initiative costs to ensure funding and cost allocation methodologies are appropriately and consistently applied; and that the spending levels are aligned with business priorities and plans. Perform financial analyses and other projects in support of discipline initiatives. Assisting with the enterprise-wide annual budget and planning process to ensure timely and efficient execution of these processes within Business Operations. The Financial Analyst, Business Support, will also provide proactive support to ensure the financial management, reporting, and analysis needs of Business Operations are met through effective partnerships with the various groups. The role will establish and maintain strong relationships with these Discipline groups to help effectively address business issues, identify and implement appropriate solutions, influence, as appropriate, business decisions, and improve overall business results. CANDIDATE PROFILE Education and Experience Required Bachelor’s degree in accounting, finance, or related discipline. 1 – 2 years of relevant professional experience Solid knowledge of accounting principles and practices. Solid PC skills: knowledge of MS Excel and MS PowerPoint, knowledge of data visualization tools, such as PowerBI, a plus Preferred Strong quantitative and qualitative analysis skills; presents complex information clearly and concisely to support decision-making. Experience prioritizing and managing multiple priorities and deadlines, communicating effectively, collaborating across stakeholders, and working in a complex changing environment. CORE WORK ACTIVITIES Contribute to execution of activities designed to monitor and measure the financial performance of Business Operations and its applicable programs and services. Assist Marriott Business Services (MBS) and other Global Operations and Human Resources groups, as appropriate, to provide routine and ad-hoc operating results and analysis to Business Operations staff. Contribute knowledge of the business environment in Business Operations and interpret data and reports to ensure the completeness and accuracy of financial information, identify trends and/or variations in results vs. expectations. Monitor and analyze programs, services, and initiatives cost to ensure compliance with funding and cost allocation methodologies, to determine over/under recovery positions. Support analysis related to the development and implementation of new programs, services, and initiatives in Business Operations. Support the development of funding approaches/recommendations compliant with management and franchise agreements. Work with the business and/or other internal groups to provide financial support and analysis of proposed projects. Support the timely and effective execution of the enterprise-wide annual budget and forecasting, partnering with Global Operations and Human Resources FBP team, discipline, Projects staff, and MBS. Assist with preparation of inputs to budget for Business Operations programs and services costs. Assist in the consolidation of all Business Operations budgets, including variance analyses, required by the Global Operations and Human Resources FBP team. Participate in review meetings with Business Operations staff to support presentation of budgets and long-range plans for approvals. Support the preparation of financial information packages as required. Support all billing and recovery processes for Global Operations and Human Resources programs and services. Understand processes for each area and track deliverables by week, month and year. Support the design and maintenance of Power BI dashboards and create accurate reports and dashboards to provide actionable insights into financial performance and key business metrics Identify and help implement process improvement opportunities in all areas of Global Operations and Human Resources. Perform ad-hoc analyses for and/or provide information to and advise, as appropriate, entire staff and other Global Operations and Human Resources groups on the business environment and key operating issues within the discipline. At Marriott International, we are dedicated to being an
+
+---
+
+## 3. [MAYBE] DaVita | Financial Analyst
 - Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Financial-Analyst_R0488455-1
 - Location: 05555 - Casa del Mundo Office (Denver HQ) ; 05555 - Casa del Mundo Office (Denver HQ) (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -32,7 +110,7 @@ Posting Date 12/08/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United St
 
 ---
 
-## 2. [MAYBE] Southern Company | Technology Analyst
+## 4. [MAYBE] Southern Company | Technology Analyst
 - Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23093
 - Location: Birmingham, AL, United States US Montgomery, AL, United States
 - Posted: Dec 08 (board gives the date only)
@@ -47,7 +125,7 @@ This position is responsible for providing daily technology support for employee
 
 ---
 
-## 3. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 5. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_281525
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 07 (board gives the date only)
@@ -62,7 +140,22 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 4. [MAYBE] OptiTrack | Machine Learning Engineer
+## 6. [MAYBE] JP Morgan Chase | Macro Credit Trading Desk – Analyst
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809158
+- Location: New York, NY, United States US
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, python, credit, futures, quantitative, reporting, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Join the Macro Credit Trading Desk at JPMorganChase, a central part of our broader credit trading division within markets. We seek a highly motivated Analyst to help the desk support continued growth across the macro credit ecosystem from the trading side. As volumes rise, you will help scale the desk’s day-to-day processes across CDS indices and tranches, index options, futures, and total return swaps (TRS) . Position Overview As an Analyst on our Macro Credit Trading Desk, you will help run the business day-to-day—supporting P&L and risk , trade booking , pricing/marking , and client-driven execution . You’ll work closely with senior traders and take on increasing responsibility over time. Job Responsibilities Run daily P&L and risk processes, ensuring accuracy and timely reporting. Assist in booking, pricing, and marking trades across macro credit products (indices/tranches, options, futures, TRS). Support client coverage by preparing trade color/ideas, responding to inquiries, and helping facilitate transactions. Monitor and analyze risk exposures, including scenario analysis and stress testing . Build and enhance analytics and tooling (dashboards, monitoring, automation) to improve workflow and decision-making. Qualifications Strong analytical and quantitative skills; able to learn new products quickly. Strong attention to detail and ownership mindset; comfortable running recurring daily processes under time pressure. Clear communicator—able to explain work succinctly to desk and partner teams. Technical/programming capability (e.g., Python ; other languages a plus) and comfort working with data. Demonstrated interest in financial markets. Collaborative, proactive problem-solver who thrives in a fast-paced environment.   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 7. [MAYBE] OptiTrack | Machine Learning Engineer
 - Link: https://apply.workable.com/j/15E18D1357
 - Location: Corvallis Oregon United States remote
 - Posted: Dec 07 (board gives the date only)
@@ -77,7 +170,7 @@ We are seeking a Machine Learning Engineer with 2+ years of experience in comput
 
 ---
 
-## 5. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
+## 8. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
 - Link: https://jobs.smartrecruiters.com/BoschGroup/744000165970869
 - Location: Pittsburgh Pennsylvania us
 - Posted: Dec 08 07:30 ET
@@ -92,7 +185,7 @@ The Physical AI & Reasoning group at the Bosch Research and Technology Center in
 
 ---
 
-## 6. [MAYBE] City of New York | CRM & Power Platform Data Engineer
+## 9. [MAYBE] City of New York | CRM & Power Platform Data Engineer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756
 - Location: New York City NY us
 - Posted: Dec 08 06:30 ET
@@ -107,7 +200,22 @@ IMPORTANT NOTE: CANDIDATES MUST BE PERMANENT IN THE COMPUTER SYSTEMS MANAGER CIV
 
 ---
 
-## 7. [MAYBE] Clera | Founding Applied AI Engineer
+## 10. [MAYBE] AbbVie | Statistical Analyst - Programming (Hybrid)
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017294536
+- Location: North Chicago IL us
+- Posted: Dec 07 16:59 ET
+- Scanner fit: ~47 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, statistic, quantitative, reporting, research, validation | Lacks: sas
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Statistical Analyst is an integral role in the research and development of new pharmaceutical products. The primary responsibilities for this role include the analysis and reporting of clinical trial data without supervision for routine activities and with supervision for more complex activities. The Statistical Analyst interfaces with Statistics, Clinical Data Strategy & Operations and Development Operations. Responsibilities: Leads the statistical programming activities for routine studies. Create documentation for regulatory filings including reviewers guides and data definition documents Participate in the development of standard SAS Macros, as well as, presenting information on existing Macros Perform exploratory data analyses and visualizations in interaction with the clinical pharmacologist or pharmacometrician. Produce dynamic and static data visualizations to communicate quantitative analyses. Statistics Only: Develop SAS programs for the creation of ADaM data sets following CDISC standards. Develop SAS programs for the creation of Tables, Listings and Figures. Validation of ADaM data sets. Validation of Tables, Listings and Figures. Create specifications for the structure of ADaM data sets for individual studies and integrated data Minimum Qualifications: MS in Statistics, Computer Science or a related field with 2+ years of relevant experience. OR BS in Statistics, Computer Science or a related field with 4+ years of relevant experience. Experience with SAS programming in pharma related industry Preferred Qualifications: Oncology Experience Experience utilizing AI in statistical programming activities Other Required Skills: Demonstrated practical understanding of SAS programming or NONMEM concepts and techniques related to drug development. Basic understanding of CDISC Standards. Basic understanding of the drug development process. Ability to communicate clearly both oral and written. AbbVie
+
+---
+
+## 11. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53
 - Location: San Francisco United States
 - Posted: Dec 08 07:42 ET
@@ -162,7 +270,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 8. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 12. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -177,7 +285,7 @@ About the Role Uber is launching AV Labs to accelerate the autonomous technology
 
 ---
 
-## 9. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
+## 13. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007
 - Location: New York
 - Posted: Dec 08 09:13 ET
@@ -192,7 +300,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 10. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
+## 14. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007
 - Location: Bellevue
 - Posted: Dec 08 09:12 ET
