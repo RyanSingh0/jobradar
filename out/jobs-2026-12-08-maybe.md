@@ -23,14 +23,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 17 | AbbVie | Statistical Analyst - Programming (Hybrid) | 47 | 96 in data/analytics/finance occupations | Dec 07 16:59 ET |
 | 18 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
 | 19 | Coinbase | Data Analytics Engineer | 45 | 30 in data/analytics/finance occupations | Dec 08 15:58 ET |
-| 20 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 21 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
-| 22 | JeffreyM Consulting | Research Scientist | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 23 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
-| 24 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 25 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
-| 26 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
-| 27 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 20 | Mayo Clinic | Research Fellow - Neurosurgery | 45 | 26 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 21 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 22 | City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | 40 | none found (check myvisajobs) | Dec 08 13:31 ET |
+| 23 | JeffreyM Consulting | Research Scientist | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 24 | GRAIL | Senior Biostatistician #5044 | 77 | 1 in data/analytics/finance occupations | Dec 08 15:05 ET |
+| 25 | Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) | 74 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 26 | The Trade Desk |  Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:13 ET |
+| 27 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
+| 28 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 29 | Chewy | Business Intelligence Analyst II | 70 | 107 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 30 | Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis | 55 | 1 in data/analytics/finance occupations | Dec 08 17:50 ET |
 
 ---
 
@@ -426,7 +429,22 @@ Ready to do the most impactful work of your career? Coinbase is building the fut
 
 ---
 
-## 20. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 20. [MAYBE] Mayo Clinic | Research Fellow - Neurosurgery
+- Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397439
+- Location: Rochester, MN, United States US
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 26 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: statistic, publication, quantitative, research | Lacks: -  | Note: early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Our research group at Mayo Clinic studies how cells exchange nutrients and how metabolic interactions influence brain function and brain cancer. The laboratory uses neural and patient-derived glioma culture models with metabolomics, stable isotope tracing, and molecular biology approaches to investigate metabolic relationships between cells and their consequences for normal cellular function and tumor biology. The Research Fellow will develop and lead a mechanistic research project within this program, with the specific direction shaped by their scientific interests and expertise. Research opportunities include understanding how neural cells establish and adapt their metabolic relationships, how the brain’s metabolic environment influences glioma biology, and how these interactions change in response to treatment or altered cellular states. Depending on the project, approaches may include primary and human stem-cell-derived cultures, brain organoids, patient-derived glioma models, metabolic analyses, genetic perturbation, and complementary mouse studies. The fellow will take a leading role in experimental design, data analysis and interpretation, manuscript preparation, and development of fellowship and grant applications. The fellow will have opportunities to collaborate with clinicians and laboratory investigators and link mechanistic studies of intercellular metabolism to questions relevant to brain cancer in patients. The position offers direct mentorship and opportunities to develop a distinctive research direction and advance toward an independent scientific career.  Must have a Ph.D., M.D., or equivalent doctoral degree in a field deemed relevant by the program. Research Fellow is appropriate for individuals who have completed no more than one prior postdoctoral fellowship, at Mayo Clinic or elsewhere. Preferred qualifications A strong research background in neuroscience, metabolism, cancer biology, biochemistry, cell biology, or a related field. Substantial hands-on experience establishing, maintaining, characterizing, and troubleshooting neural culture systems is particularly desirable. Relevant experience may include primary neurons or astrocytes, human induced pluripotent stem-cell-derived neural cells, neural co-cultures, or brain organoids. Expertise in cellular metabolism, metabolomics, or stable isotope tracing is also highly desirable. Experience integrating metabolic measurements with functional or mechanistic experiments is especially valuable. Demonstrated ability to formulate scientific questions, design rigorous experiments, troubleshoot independently, and critically interpret results. Experience with molecular and genetic approaches to investigate cellular mechanisms. Experience with quantitative data analysis, visualization, and management of complex datasets. Familiarity with computational or statistical approaches to biological data is desirable. Effective scientific writing and verbal communication skills, including the ability to communicate findings to audiences with different disciplinary backgrounds. The ability to work independently while collaborating effectively with researchers and clinicians across laboratories and specialties. Interest in interdisciplinary research, learning complementary approaches, and developing an independent scientific perspective. A record of scientific productivity, including at least one first-author peer-reviewed research publication. Experience developing and writing fellowship or research grant applications. Prior success obtaining competitive research funding, particularly an individual fellowship or other applicant-led award, is especially desirable. Ability to collaborate effectively across disciplines and communicate scientific findings to both laboratory and clinical audiences. Prior experience working with clinicians or on multidisciplinary research teams is desirable. Applicants are not expected to have experience with every listed approach. Candidates with strong expertise in neural culture systems or cellular metabolism and an interest in developing complementary expertise are encouraged to apply. Why Mayo Clinic Mayo Clinic is top-ranked in more specialties than any other care provider according to U.S. News & World Report. As we work together to put the needs of the patient first, we are also dedicated to our employees, investing in competitive compensation and comprehensive benefit plans – to take care of you and your family, now and in the future. And with continuing education and advancement opportunities at every turn, you can build a long, successful career with Mayo Clinic. Benefits Highlights Medical: Multiple plan options. Dental: Delta Dental or reimbursement account for flexible coverage. Vision: Affordable plan with national network. Pre-Tax Savings: HSA and FSAs for eligible expenses. Retirement: Competitive retirement package to secure your future.
+
+---
+
+## 21. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
@@ -441,7 +459,7 @@ About the Role Uber is launching AV Labs to accelerate the autonomous technology
 
 ---
 
-## 21. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
+## 22. [MAYBE] City and County of San Francisco | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator
 - Link: https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017317326
 - Location: San Francisco CA us
 - Posted: Dec 08 13:31 ET
@@ -456,7 +474,7 @@ The Data Engineer will be part of our data enablement practice, the portion of t
 
 ---
 
-## 22. [MAYBE] JeffreyM Consulting | Research Scientist
+## 23. [MAYBE] JeffreyM Consulting | Research Scientist
 - Link: https://apply.workable.com/j/760B75BDAF
 - Location: San Francisco California United States
 - Posted: Dec 08 (board gives the date only)
@@ -471,7 +489,7 @@ The Data Engineer will be part of our data enablement practice, the portion of t
 
 ---
 
-## 23. [MAYBE] GRAIL | Senior Biostatistician #5044
+## 24. [MAYBE] GRAIL | Senior Biostatistician #5044
 - Link: https://jobs.lever.co/grailbio/41e7f35a-01a2-46c0-b898-37bb3a8c6e46
 - Location: Sunnyvale, CA Sunnyvale, CA US
 - Posted: Dec 08 15:05 ET
@@ -504,7 +522,7 @@ GRAIL
 
 ---
 
-## 24. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
+## 25. [MAYBE] Capital One | Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist--Gen-AI--Business-Cards---Payments-_R1006118
 - Location: New York, NY ; New York, NY (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -519,7 +537,7 @@ Senior Associate, Data Scientist -Gen AI (Business Cards & Payments) Data is at 
 
 ---
 
-## 25. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
+## 26. [MAYBE] The Trade Desk |  Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007
 - Location: New York
 - Posted: Dec 08 09:13 ET
@@ -534,7 +552,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 26. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
+## 27. [MAYBE] The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting
 - Link: https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007
 - Location: Bellevue
 - Posted: Dec 08 09:12 ET
@@ -549,7 +567,7 @@ The Trade Desk is a global technology company and the world’s leading independ
 
 ---
 
-## 27. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
+## 28. [MAYBE] Capital One | Senior Data Analyst - Commercial Banking
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -561,4 +579,34 @@ The Trade Desk is a global technology company and the world’s leading independ
 ### Job description
 
 Senior Data Analyst - Commercial Banking At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged on three types of work – Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within AWS services Basic Qualifications Currently has, or is in the process of obtaining a Bachelor’s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master’s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master’s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies – Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $111,200 - $126,900 for Sr. Data Analyst Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan. Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level. This role is expected to accept applications for a minimum of 5 business days. No agencies please. Capital One
+
+---
+
+## 29. [MAYBE] Chewy | Business Intelligence Analyst II
+- Link: https://chewy.wd5.myworkdayjobs.com/External/job/Clayton-IN/Business-Intelligence-Analyst-II_R31112
+- Location: Clayton, IN ; Clayton, IN (United States of America)
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 107 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, forecast, hypothesis test, llm, power bi, python, r, regression, sql, statistic, tableau, data quality, git | Lacks: dbt, snowflake  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description: Our Opportunity Chew y Operations Teams relies on trusted metrics, reporting, and analysis to manage performance across a large and complex fulfillment network. We are looking for a Business Intelligence Analyst II to independently own operational reporting and analytics that help leaders and operators understand results, investigate issues, and improve the customer experience. This role combines advanced SQL analysis, dashboard and data-product development, recurring reporting, data quality leadership, and operational deep dives. The BIA II will own analytical workstreams within defined fulfillment domains, navigate questions whose requirements are not always clear, and translate operational needs into trusted metrics, actionable insights, and practical recommendations. What You'll Do I ndependently own operational metrics, dashboards, recurring reports, and analytical workstreams for defined Core Fulfillment domains from requirements through delivery, adoption, and ongoing maintenance. Develop advanced SQL queries, analysis-ready datasets, and repeatable analytical workflows that combine multiple sources and support operational reviews, investigations, and improvement initiatives. Monitor and reconcile reporting data across systems, investigate anomalies, and lead quality control and testing for important metrics, dashboards, and analytical deliverables. Perform deep-dive analysis using large and complex datasets, apply appropriate statistical methods, identify root causes and performance drivers, quantify opportunities, and recommend actions. Partner with Operations, Operations Support, Analytics, Data Science, and Technology teams to resolve ambiguous requirements, document business logic, and design analytical solutions that address the intended decision. Translate findings into clear data stories, visualizations, and recommendations, then work with stakeholders to apply the analytical approach and measure results. Create reusable frameworks and team practices, review analytical work, and mentor less experienced analysts in SQL, visualization, validation, documentation, and stakeholder communication. What You'll Need Ba chelor's degree in Analytics, Business, Economics, Engineering, Information Systems, Mathematics, Statistics, Supply Chain, or a related field, or equivalent practical experience. 2 to 4 years of relevant full-time experience in business intelligence, data analytics, operations analytics, or a related role supporting a business or operations team. Advanced SQL proficiency, including complex joins, common table expressions, window functions, data transformation logic, troubleshooting, and performance-conscious query design. Solid understanding of data modeling and experience working with large, multi-source datasets in Snowflake or a comparable data warehouse. Demonstrated experience building and maintaining dashboards or reporting products in Tableau, Power BI, or a comparable business intelligence platform. Working knowledge of ETL or ELT techniques and experience monitoring analytical data processes for accuracy, completeness, and unexpected change. Experience applying statistical techniques such as hypothesis testing, correlation, regression, or time-series analysis to operational or business questions. Demonstrated ability to turn unclear operational questions into documented requirements, analytical plans, quality-controlled deliverables, and decision-ready recommendations with limited direction. Experience using version control and work-management tools such as Git, Jira, and Confluence, or comparable tools, to document and manage analytical development Strong written and verbal communication, project ownership, and peer-development skills, including the ability to review work constructively and mentor others. Bonus Experience with fulfillment, supply chain, logistics, retail operations, or another large process-driven network. Familiarity with dbt or another governed SQL transformation framework. Python or R experience for analysis, automation, statistical modeling, or data validation. Experience supporting operational experiments, forecasting, capacity planning, labor planning, or continuous improvement initiatives. Chewy
+
+---
+
+## 30. [MAYBE] Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis
+- Link: https://job-boards.greenhouse.io/lilasciences/jobs/4535355009
+- Location: Cambridge, MA USA
+- Posted: Dec 08 17:50 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, pipeline, research | Lacks: -  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Your Impact at LILA Lila Sciences is seeking a thoughtful and dynamic Senior Research Associate / Associate Scientist to join our Vacuum Synthesis team. The successful candidate will be responsible for running thin film synthesis, ensuring high-quality datasets, and supporting commercial and internal programs. They will own vacuum deposition processes and work with multidisciplinary teams to deliver thin film materials to spec and on schedule. This role provides a unique opportunity to engage in innovative research and development activities across multiple disciplines. What You'll Be Building Operate and maintain vacuum deposition systems, including routine checks and preventive maintenance. Synthesize, characterize, and evaluate thin film materials. Develop, optimize, and troubleshoot deposition recipes across diverse applications. Collaborate with cross-functional teams, including experimental and machine learning scientists, to scope synthesis and design workflows. Analyze process and characterization data in Python to find trends, generate hypotheses. Maintain accurate and detailed laboratory records in internal databases and ensure compliance with safety and regulatory standards. Participate in troubleshooting and problem-solving activities to keep tools running and on schedule. What You'll Need to Succeed Bachelor's degree in Materials Science, Physics, Chemistry, or a related field 3+ years of hands on experience in physical vapor deposition (sputtering, evaporation, MBE, etc.) Proficiency in materials characterization methods (e.g., XRD/XRR, profilometry, SEM, electrical transport). Proficiency in Python for data pipelines. Excellent organizational skills with deep attention to detail. Effective communication skills, both written and verbal. Bonus Points For Familiarity with production vacuum deposition processes and applications. Experience with tool control software or automation. Experience with combinatorial or high-throughput deposition and ML driven closed loop experiments. Familiarity with CVD/ALD. Compensation We offer competitive base compensation with bonus potential and generous early-stage equity. Your final offer will reflect your background, expertise, and expected impact. U.S. Benefits. Full-time U.S. employees receive a comprehensive benefits program including medical, dental, and vision coverage; employer-paid life and disability insurance; flexible time off with generous company wide holidays; paid parental leave; an educational assistance program; commuter benefits, including bike share memberships for office based employees; and a company subsidized lunch program. International Benefits. Full-time employees outside the U.S. receive a comprehensive benefits program tailored to their region. USD salary ranges apply only to U.S.-based positions; international salaries are set to local market. Expected Base Salary Range $80,000 &mdash; $118,000 USD About LILA Lila Sciences is building Scientific Superintelligence™ to solve humankind's greatest challenges. We believe science is the most inspiring frontier for AI. Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves. LILA combines advanced AI models with proprietary AI Science Factory™ instruments into an operating system for science that executes the entire scientific method autonomously, accelerating discovery at unprecedented speed, scale, and impact across medicine, materials, and energy. Learn more at www.lila.ai. Guided by our core values of truth, trust, curiosity, grit, and velocity, we move with startup speed while tackling problems of historic importance. If this sounds like an environment you'd love to work in, even if you don't meet every qualification listed above, we encourage you to apply. We’re All In Lila Sciences is&nbsp;committed to equal employment opportunity&nbsp;regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. Information you provide during your application process will be handled in accordance with our Candidate Privacy Policy . A Note to Agencies Lila Sciences does not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to Lila Sciences or its employees is strictly prohibited unless contacted directly by Lila Science’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of Lila Sciences, and Lila Sciences will not owe any referral or other fees with respect thereto.
 
