@@ -5,8 +5,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | OptiTrack | Machine Learning Engineer | 57 | none found (check myvisajobs) | Dec 07 (board gives the date only) |
-| 2 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
-| 3 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 2 | Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer | 55 | none found (check myvisajobs) | Dec 08 07:30 ET |
+| 3 | City of New York | CRM & Power Platform Data Engineer | 50 | none found (check myvisajobs) | Dec 08 06:30 ET |
+| 4 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 08 07:42 ET |
+| 5 | Uber | Machine Learning Engineer I - Semantics, AV Labs | 40 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
 
 ---
 
@@ -25,7 +27,22 @@ We are seeking a Machine Learning Engineer with 2+ years of experience in comput
 
 ---
 
-## 2. [MAYBE] City of New York | CRM & Power Platform Data Engineer
+## 2. [MAYBE] Robert Bosch Venture Capital | Robot Learning Research Scientist / Engineer
+- Link: https://jobs.smartrecruiters.com/BoschGroup/744000165970869
+- Location: Pittsburgh Pennsylvania us
+- Posted: Dec 08 07:30 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, pytorch, git, pipeline, publication, research, validation | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Physical AI & Reasoning group at the Bosch Research and Technology Center in Pittsburgh invites talented researchers to help build robot methods that acquire transferable skills, adapt to unfamiliar situations, and improve through real-world experience. Working at the intersection of robot learning, multimodal machine learning, embodied AI, and generative AI, we turn challenging robotics and automation problems into fundamental scientific investigations with industrial impact. Our goal is to develop reliable robotic systems that augment human capabilities and collaborate with people and other agents. Research opportunities include : Robot foundation models: Vision–language–action (VLA) and world–action models (WAMs), generative policies, and methods for post-training, distillation, and efficient adaptation to new tasks and embodiments. Agentic robot systems: coding agents and multi-agent frameworks for skill discovery, composition, long-horizon planning, and robot control. Dexterous and contact-rich manipulation (with robot hands): integrating vision, touch, and proprioception for precise interaction with rigid and deformable objects. Robot learning at deployment: test-time adaptation, policy steering, failure detection and recovery, and agentic frameworks for reasoning, skill composition, and continued improvement. Transferable skills and data: Cross-embodiment learning, human-to-robot transfer, retrievalbased generalization, and methods for collecting and curating human, robot, and synthetic data. Simulation and world modeling: generative digital twins, predictive world models, and Real2Sim2Real pipelines for training, evaluating, and improving robot behavior. You will have the opportunity to shape research questions, build and test systems on physical robots, and carry promising ideas toward industrial deployment. Research Scientists emphasize methodological innovation and scientific contributions; Research Engineers emphasize experimental platforms, scalable learning pipelines, and reliable implementation. Both contribute to research and real-world validation. Responsibilities Own research and development projects: Translate robotics and automation needs into focused scientific questions, measurable objectives, and executable plans. Assess relevant literature, select appropriate methods, and revise hypotheses as evidence emerges. Develop robot learning methods: Implement and evaluate policies, representations, and foundation-model adaptations that improve generalization, data efficiency, dexterity, or reliability. Investigate learning from demonstrations, simulation, and deployment experience as appropriate to the project. Build and instrument robot systems: Integrate manipulators, hands, sensors, and compute with data-collection and control software. Develop interfaces for teleoperation, synchronized multimodal logging, policy inference, and closed-loop execution. Develop reproducible learning pipelines: Curate and version datasets, implement training and fine-tuning workflows, manage experiments and checkpoints, and connect models to simulation and hardware evaluation. Profile data throughput, training efficiency, and inference latency. Use coding agents effectively: Incorporate coding agents into implementation, debugging, testing, and documentation workflows, with careful review and validation of generated code and experimental results. Evaluate beyond benchmark averages: Design informative baselines and ablations; assess performance on held-out tasks, objects, environments, and embodiments; and diagnose failure modes, data biases, and distribution shifts. Measure deployment-relevant properties such as task success, recovery, latency, throughput, and intervention frequency. Advance systems toward industrial use: Work with research and business partners to move prototypes into pilot and production environments, addressing integration, reliability, operational constraints, and safe robot operation. Communicate and contribute: We value work that connects a clear technical contribution to convincing evidence. Share research findings and engineering decisions, collaborate with academic and industrial partners, and contribute to publications at leading venues (e.g., CoRL, RSS, ICLR, NeurIPS, ICML, ICRA, IROS, Science Robotics, IJRR, T-RO, T-RL, CVPR, ICCV, ECCV, etc.), technical reports, invention disclosures, and patent applications. Mentor interns and junior colleagues as appropriate to experience and project needs. Required Qualifications Ph.D. in Robotics, Machine Learning, Computer Science, Computer Engineering, Electrical Engineering, or a closely related field; or an M.S. degree with 3–5 years of post-degree professional experience in a relevant area. Strong foundations in machine learning and robotics, including representation learning, policy learning, optimization, and experimental design. Hands-on experience training or adapting modern robot policies or foundation models, such as autoregressive VLA transformers, diffusion or flow-matching policies that generate action chunks, or WAMs that jointly predict future observations and actions. Relevant experience includes pretraining or supervised fine-tuning with action-token cross-entropy, diffusion denoising, conditional flow-matching, or joint video–action prediction objectives; or reinforcement learning post-training using actor–critic or policy-gradient methods. Strong Python programming skills and experience implementing, debugging, and evaluating neural models using PyTorch or a comparable framework. Hands-on experience using coding agents to develop, test, and maintain robotics or machine learning software, including reviewing and validating agent-generated code. Practical experience with physical robots, including hardware integration, data collection, policy deployment, and closed-loop experimentation. Ability to conduct rigorous evaluations, interpret experimental results, and diagnose model, data, and system failures. Demonstrated ownership of substantial research or engineering projects, supported by publications, research software, experimental systems, or deployed solutions; clear technical communication and effective collaboration Preferred Qualifications Experience combining human demonstrations, robot trajectories, and synthetic data, including data curation, multimodal alignment, cross-embodiment transfer, or human-to-robot learning. Experience with test-time adaptation, policy steering, reinforcement learning from deployment feedback, embodied memory, or agentic frameworks for planning, skill composition, and failure recovery. Experience in dexterous or contact-rich manipulation, tactile and force sensing, deformable object manipulation, or coordinated mobile and whole-body manipulation. Experience with simulation, generative world models, digital twins, or Real2Sim2Real transfer, including assessing how simulation fidelity affects policy performance. Experience with distributed GPU trai [...]
+
+---
+
+## 3. [MAYBE] City of New York | CRM & Power Platform Data Engineer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017301756
 - Location: New York City NY us
 - Posted: Dec 08 06:30 ET
@@ -40,7 +57,62 @@ IMPORTANT NOTE: CANDIDATES MUST BE PERMANENT IN THE COMPUTER SYSTEMS MANAGER CIV
 
 ---
 
-## 3. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
+## 4. [MAYBE] Clera | Founding Applied AI Engineer
+- Link: https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53
+- Location: San Francisco United States
+- Posted: Dec 08 07:42 ET
+- Scanner fit: ~45 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, python, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: OK | Visa sponsorship is available.
+
+### Job description
+
+ABOUT THE ROLE
+
+As the first senior AI hire at an early-stage AI startup, you will own the quality and intelligence of multi-channel marketing agents. You will shape the agent architecture, evaluation systems, and learning loops, and help build the AI team.
+
+
+WHAT YOU'LL DO
+
+ - Improve agent output and content quality across social platforms and article writing, making quality measurable through evaluation systems.
+
+ - Improve search engine optimization and generative engine optimization performance.
+
+ - Build feedback loops that help agents learn from real-world results and performance signals at scale.
+
+ - Own and improve AI infrastructure, agent architecture, model strategy, and supporting data pipelines.
+
+ - Help hire and lead the AI team as it grows.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - At least 3 years building production ML or AI systems, including recent hands-on experience shipping LLM products or agents.
+
+ - Experience designing evaluations and learning from outcome signals at scale, particularly in search, ranking, or recommendations.
+
+ - Strong TypeScript, including Next.js, and Python skills for data analysis, evaluations, and model work, with the ability to ship end to end.
+
+ - Experience building feedback loops and improving production AI infrastructure, agent architecture, or model strategy.
+
+ - Ownership experience in a startup or small team, and familiarity with search, ranking, or AI answer engines.
+
+ - Marketing or go-to-market experience is a plus; recommendation systems, algorithms, or reinforcement learning experience is also relevant.
+
+
+COMPENSATION & BENEFITS
+
+Target annual compensation is $180,000 to $230,000 USD. Visa sponsorship is available.
+
+
+LOCATION
+
+On-site in San Francisco, California.
+
+---
+
+## 5. [MAYBE] Uber | Machine Learning Engineer I - Semantics, AV Labs
 - Link: https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884
 - Location: Sunnyvale, CA, United States US
 - Posted: Dec 08 (board gives the date only)
