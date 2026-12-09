@@ -4,24 +4,58 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
-| 2 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 3 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 4 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 5 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 6 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 7 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 8 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 9 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 10 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 11 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 12 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 13 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 14 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 1 | DaVita | Analyst, Business (ROPS) | 71 | 9 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 2 | Persona AI | Intern, Machine Learning Engineer | 67 | none found (check myvisajobs) | Dec 09 10:47 ET |
+| 3 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
+| 4 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 5 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 6 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 7 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 8 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 9 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
+| 10 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 11 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 12 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 13 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 14 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 15 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 16 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 17 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 18 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
+## 1. [MAYBE] DaVita | Analyst, Business (ROPS)
+- Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0475962
+- Location: 09528 - Georgia Remote ; 09528 - Georgia Remote (United States of America)
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~71 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 9 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, llm, python, sql, statistic, tableau, healthcare, quantitative, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Posting Date 12/09/2026&#xa;1150 Lake Hearn Dr NeSte 100, Atlanta, Georgia, 30342-1566, United States of America&#xa; ROPS’ supports the DaVita Village through arranging dialysis placements, verifying coverage, generating and submitting claims and coordinating with payors. This position will lead analyses, solve complex problems, improve processes and understand the intricacies of the Revenue Cycle in order to affect the bottom line of the organization and take ROPS to World Class. As an Analyst within ROPS you will join a team of highly motivated individuals and will be a key player in enhancing business outcomes for various operational teams that impact DaVita’s revenue cycle. Primary responsibilities of this role: Analysis & Technical Skills: Perform complex analysis including analytical modeling Assess and quantify business impact of various efforts Develop automated reporting around key business drivers Utilize analytical tools such as SQL, Excel, Tableau, VBA, Python, Access, etc. Problem Solving: Break down complex problems into digestible pieces; develop robust approach to solve Synthesize analytical findings to recommend, facilitate and drive strategic and/or process improvements within the revenue cycle Challenge status quo operations to identify transformative change Project & Stakeholder Management: Influence change and drive results through effective written and oral communication Interface and partner with leaders across multiple teams and/or external vendors and insurance companies Create and maintain project plans; prepare and lead project updates to key stakeholders Manage own resources and time in a way that aligns to priority & value of work What Skills Do You Bring to the Role? Bachelor's degree in related field of study (STEM, Mathematics, Statistics, Economics, Business) 1-2 years’ experience OR applicable work experience; Master’s degree preferred Strong Excel and PowerPoint skills required; experience using other analytical tools such as SQL, Tableau, VBA, Python, Access, etc. preferred Strong quantitative & problem solving skills including analytical modeling and insight generation Ability to communicate complex ideas in a simple, easily digestible manner to a range of audiences including senior leaders Commitment to DaVita's values of Service Excellence, Integrity, Team, Continuous Improvement, Accountability, Fulfillment and Fun Experience in healthcare and/or revenue cycle preferred What We’ll Provide: More than just pay, our DaVita Rewards package connects teammates to what matters most. Teammates are eligible to begin receiving benefits on the first day of the month following or coinciding with one month of continuous employment. Below are some of our benefit offerings. Comprehensive benefits: Medical, dental, vision, 401(k) match, paid time off, PTO cash out Support for you and your family: Family resources, EAP counseling sessions, access Headspace ® , backup child and elder care, maternity/paternity leave and more Professional development programs: DaVita offers a variety of programs to help strong performers grow within their career and also offers on-demand virtual leadership and development courses through DaVita’s online training platform StarLearning. #LI-JH4 &#xa; At DaVita, we strive to be a community first and a company second. We want all teammates to experience DaVita as "a place where I belong." Our goal is to embed belonging into everything we do in our Village, so that it becomes part of who we are. We are proud to be an equal opportunity workplace and comply with state and federal affirmative action requirements. Individuals are recruited, hired, assigned and promoted without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, protected veteran status, or any other protected characteristic. &#xa; This position will be open for a minimum of three days. &#xa;The Salary Range for the role is $57,784.00 - $85,000.00 per year.&#xa;&#xa; &#xa;&#xa;If a candidate is hired, they will be paid at least the minimum wage according to their geographical jurisdiction and the exemption status for the position.&#xa;&#xa;New York Exempt: New York City and Long Island: $66,300.00/year, Nassau, Suffolk, and Westchester counties: $66,300.00/year, Remainder of New York state: $62,353.20/year New York Non-exempt: New York City and Long Island: $17.00/hour, Nassau, Suffolk, and Westchester counties: $17.00/hour, Remainder of New York state: $16.00/hour&#xa;Washington Exempt: $80,168.40/year Washington Non-exempt: Bellingham: $19.13/hour, Burien: $21.78/hour, Everette: $20.77/hour, Unincorporated King County: $20.82/hour, Renton: $21.57/hour, Seattle: $21.30/hour, Tukwila: $21.65/hour, Remainder of Washington state: $17.13/hour For location-specific minimum wage details, see the following link: DaVita.jobs/WageRates &#xa; Compensation for the role will depend on a number of factors, including a candidate’s qualifications, skills, competencies and experience. DaVita offers a competitive total rewards package, which includes a 401k match, healthcare coverage and a broad range of other benefits. Learn more at https://careers.davita.com/benefits &#xa;&#xa;&#xa; Colorado Residents: Please do not respond to any questions in this initial application that may seek age-identifying information such as age, date of birth, or dates of school attendance or graduation. You may also redact this information from any materials you submit during the application process. You will not be penalized for redacting or removing this information.
+
+---
+
+## 2. [MAYBE] Persona AI | Intern, Machine Learning Engineer
+- Link: https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630
+- Location: Houston, TX United States
+- Posted: Dec 09 10:47 ET
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: aws, gcp, llm, machine learning, pytorch, tensorflow, cohort, deep learning, fx, git, healthcare, research | Lacks: azure  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | [data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABaAAAAEsCAYAAAA1nRR4AAAQAElEQVR4AezdW3bTSvb48V2mT+JzzkP7vJFw1mozgoYRdDKChhGQjIBkBIQREEZAGAH0CJIeAfQIUK/1J8lb5/dwwA4H1b+2hMmF2FHJupRKXy07F1uXqk/JsrS1VRoIAwIIIIAAAggggAACCCCAA
+
+### Job description
+
+[data:image/png;base64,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 [...]
+
+---
+
+## 3. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017331721
 - Location: New York City NY us
 - Posted: Dec 09 06:11 ET
@@ -36,7 +70,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 2. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 4. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333446
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -51,7 +85,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 3. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 5. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333426
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -66,7 +100,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 4. [MAYBE] Peraton | Data Scientist
+## 6. [MAYBE] Peraton | Data Scientist
 - Link: https://careers-peraton.icims.com/jobs/183085/data-scientist/job
 - Location: Herndon, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -81,7 +115,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 5. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
+## 7. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332936
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -96,7 +130,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 6. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
+## 8. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332926
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -111,7 +145,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 7. [MAYBE] City of New York | Data Scientist
+## 9. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332236
 - Location: Brooklyn NY us
 - Posted: Dec 09 06:10 ET
@@ -126,7 +160,37 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 8. [MAYBE] Snowflake | Analytics Engineer
+## 10. [MAYBE] Group 1001 | Analytics Engineer
+- Link: https://group1001wd.wd5.myworkdayjobs.com/careers/job/Remote-Location/Analytics-Engineer_R26_0612-1
+- Location: Remote Location ; Remote Location (United States of America)
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, llm, python, sql, statistic, data quality, git, pipeline, quantitative, reporting, risk, validation | Lacks: airflow, dbt, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Group 1001 is a consumer-centric, technology-driven family of insurance companies on a mission to deliver outstanding value and operational performance by combining financial strength and stability with deep insurance expertise and a can-do culture. Group1001’s culture emphasizes the importance of collaboration, communication, core business focus, risk management, and striving for outcomes. This goal extends to how we hire and onboard our most valuable assets – our employees. Company Overview: Gainbridge, a part of the Group 1001 enterprise, is a self-managed, innovative, digital platform providing its clients with direct access to trusted financial products to smartly grow their savings over time. Gainbridge strives to offer products through its platform that are simple, intuitive, and backed by smart technology with no complexity or hidden fees. Gainbridge empowers clients to take control of the financial future with simple solutions that are accessible to everyone no matter their budget. Why This Role Matters: The Insights & Enablement team turns raw data into answers the business can act on. As an Analytics Engineer, you'll work on both sides of that job: building and maintaining the pipelines and models that make data trustworthy and using that data to build dashboards and dig into the questions that matter across our operations. This is a hands-on role for someone who likes variety. In a given week, you might connect a new data source, refine a data model, build a dashboard for a stakeholder, or investigate why a number doesn't look right. The level of this role and the compensation offered will be determined by your experience and skills. How You'll Contribute: · Build and maintain ELT pipelines that bring data from source systems into Snowflake, using Fivetran and related tooling · Develop clean, well-tested, documented data models using a data build tool (dbt, Coalesce, or similar) · Design and build dashboards and self-service reporting that stakeholders partners rely on to make decisions · Investigate data discrepancies, business trends, and ad hoc questions · Partner with stakeholders to understand what they need and translate it into reliable reporting · Apply data quality checks and validation so the data we deliver is accurate · Move between engineering and analysis work as priorities shift What We're Looking For: Technical Skills: · Strong SQL skills · Experience with a cloud data warehouse, ideally Snowflake · Experience with ELT tools such as Fivetran · Experience with a data transformation tool, ideally Coalesce · Analytical skills, including building dashboards and investigating data · Familiarity with version control and modern analytics engineering practices Experience: · Relevant experience in analytics engineering, data engineering, data analysis, or a related field. We're open to a range of experience levels and will determine level and compensation based on your skills · Ability to clarify loosely defined requests and deliver finished, high-quality work. · Comfort working in a fast-paced environment with shifting priorities · Clear communication skills, including explaining technical concepts and findings to non-technical audiences Education: · Bachelor's degree in a quantitative or technical field (Computer Science, Data Science, Engineering, Statistics, Economics, or similar) or equivalent practical experience Nice to Have: · Background in fintech, insurance, annuities, or financial services · Experience working with marketing platform data, such as Google Ads or Meta Ads · Experience with Sigma Computing, or a comparable BI tool · Experience with Coalesce · Python experience · Experience with orchestration tools (e.g., Airflow, Dagster) Competencies and Soft Skills: · Curiosity toward understanding the "why" behind the data · Ability to context-switch without losing momentum · Takes responsibility for the work and sees it through to completion · Collaborative approach to working with stakeholders across the business · Great communication skills and the ability to make complex data solutions easy to understand for non-technical stakeholders Benefits Highlights: Employees who meet benefit eligibility guidelines and work 30 hours or more weekly, have the ability to enroll in Group 1001’s benefits package. Employees (and their families) are eligible to participate in the Company’s comprehensive health, dental, and vision insurance plan options. Employees are also eligible for Basic and Supplemental Life Insurance, Short and Long-Term Disability. All employees (regardless of hours worked) have immediate access to the Company’s Employee Assistance Program and wellness programs—no enrollment is required. Employees may also participate in the Company’s 401K plan, with matching contributions by the Company. Group 1001 , and its affiliated companies, is strongly committed to providing a supportive work environment where employee differences are valued. Diversity is an essential ingredient in making Group 1001 a welcoming place to work and is fundamental in building a high-performance team. Diversity embodies all the differences that make us unique individuals. All employees share the responsibility for maintaining a workplace culture of dignity, respect, understanding and appreciation of individual and group differences. #LI-AS1 #LI-REMOTE
+
+---
+
+## 11. [MAYBE] UTHealth Houston | Research Scientist
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8508
+- Location: San Antonio, TX, United States US
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, statistic, publication, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Responsible for planning, designing, monitoring, coordinating, analyzing and producing scientific content for clinical and regulatory documents. Manages and reviews medical writing of study protocols, statistical analysis and study reports. Develops, designs, and executes large and complex research projects, reviews progress, analyses data and evaluates results. Formulates research methods and suggests options for improving quality; identifies potential problems and recommends and implements solutions. Consults with users to refine or adapt methodologies to fit research requirements; collaborates in development of new techniques and instruments. Organizes, maintains the laboratory, researches and recommends equipment and maintains documentation and storage of biomaterials. Co-authors/authors scientific publications; presents at meetings and conferences; participates in acquiring research funding including writing grant proposals. Manages and reviews medical writing of study protocols, statistical analysis and study reports. Performs all other duties as assigned. Demonstrated ability to organize and coordinate work within schedule constraints and handle emergent requirements in a timely manner. Demonstrated ability to monitor important and complex projects concurrently. Knowledge of Microsoft Word, Excel, PowerPoint, and Lotus Notes/other email software. Demonstrated ability to effectively communicate verbally and in writing, to include writing and preparing memorandums, letters, and other official correspondence. Education: Master's degree in related field is required. Experience: Two (2) years of related experience is required.
+
+---
+
+## 12. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -173,7 +237,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 9. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 13. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -188,7 +252,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 10. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 14. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -203,7 +267,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 11. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 15. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -218,7 +282,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 12. [MAYBE] Centene | Machine Learning Engineer II
+## 16. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -233,7 +297,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 13. [MAYBE] GAP | Data Scientist 2
+## 17. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -248,7 +312,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 14. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 18. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
