@@ -13,9 +13,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 7 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
 | 8 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
 | 9 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 10 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 11 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 12 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 10 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 11 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 12 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 13 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 14 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -186,7 +188,22 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 10. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 10. [MAYBE] Rockefeller Capital Management | Data Engineer
+- Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
+- Location: Hamilton, NJ, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~44 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, python, spark, sql, git, pipeline, reporting, risk | Lacks: azure, databricks, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Rockefeller Capital Management Rockefeller Capital Management was established in 2018 as a leading independent financial advisory services firm. Originally founded in 1882 as the family office of John D. Rockefeller, the Firm has evolved to offer strategic advice to ultra- and high-net-worth individuals and families, institutions, and corporations from offices in 37 markets throughout the United States, as well as an office in London. The Firm oversees $236 billion in client assets as of September 30, 2026. Position As a member of the Technology team, the Cloud Databricks Engineer will lead the engineering, modernization, and operational reliability of Rockefeller Capital Management’s enterprise data platform, with Azure Databricks at its core. The position combines hands-on data engineering with technical leadership to build secure, governed, observable, and cost-effective data products for analytics, reporting, operational processing, and AI-enabled use cases. The successful candidate will design and implement, support batch and streaming pipelines, establish reusable engineering patterns, improve delivery through automation and CI/CD, and partner with platform, security, architecture, data governance, and business teams. This is a hands-on role requiring the ability to move from architecture and standards to production code, deployment of pipelines, monitoring, troubleshooting, and continuous optimization. Responsibilities Design, develop, deploy, and support production-grade batch and streaming pipelines using Azure Databricks, Apache Spark, Python, SQL, Delta Lake, and Databricks Workflows. Implement scalable Lakehouse architecture, including bronze, silver, and gold data layers, reusable transformations, clear data contracts, and fit-for-purpose data models. Establish data governance through Unity Catalog, including access controls, lineage, ownership, auditability, and controlled data sharing. Integrate Databricks with Azure Data Factory, Azure Data Lake Storage, Azure SQL, Key Vault, Microsoft Entra ID, and enterprise monitoring services. Automate testing, deployment, and environment promotion through Git, CI/CD, Databricks Asset Bundles, Terraform, and related engineering practices. Improve platform reliability through monitoring, alerting, data-quality controls, reconciliation, runbooks, and root-cause remediation. Optimize Spark workloads, compute policies, storage design, and job schedules to improve performance, resilience, and cost efficiency. Modernize legacy pipelines and manual recovery processes into repeatable, maintainable, and well-documented solutions. Partner with engineering, cybersecurity, architecture, governance, analytics, operations, and business stakeholders to translate requirements into secure solutions. Provide technical leadership through design reviews, code reviews, engineering standards, documentation, and mentoring. Qualifications Bachelor’s degree in Computer Science, Data Engineering, Information Systems, Engineering, or a related discipline, or equivalent practical experience. 5+ years of data engineering or data-platform experience, including 3+ years of hands-on work with Azure Databricks or a comparable Spark-based Lakehouse platform. Advanced proficiency in Python, SQL, Apache Spark, Delta Lake, distributed data processing, and production-grade pipeline development. Hands-on experience with Azure Data Factory, Azure Data Lake Storage, Azure SQL, Key Vault, Microsoft Entra ID, and Azure monitoring tools. Experience with Unity Catalog, data access controls, lineage, auditability, and governed data sharing. Experience with Git-based development, automated testing, CI/CD, and infrastructure-as-code using Terraform or a similar tool. Strong knowledge of data modeling, metadata-driven processing, schema evolution, observability, recovery patterns, and production support. Ability to communicate technical decisions, risks, and trade-offs clearly to engineering, business, and senior stakeholders. Experience working with sensitive or regulated data; financial-services experience is preferred. Skills Strong technical leadership, problem-solving, and cross-functional collaboration skills. Experience with Databricks Asset Bundles, Auto Loader, Lakeflow, Databricks SQL, serverless compute, or similar Databricks capabilities is preferred. Knowledge of Azure networking, compute governance, cost optimization, event-driven integration, and Microsoft Purview is valued. Databricks or Microsoft Azure data-engineering certification is preferred. Excellent written and verbal communication skills, with strong judgment, organization, and attention to detail. Compensation Range The anticipated base salary range for this role is $125,000 to $150,000. Base salary for the role will depend on several factors, including a candidate’s qualifications, skills, competencies, and experience, and may fall outside of the range shown. In addition, this role may be eligible for a discretionary bonus. Rockefeller Capital Management offers a comprehensive benefit package including health coverage, vacation time, paid leave, retirement plan, and more. Visit careers.rockco.com to learn more about additional opportunities and benefits offerings. ​ Disclosure Rockefeller & Co. LLC, Rockefeller Financial LLC, Rockefeller Trust Company, N.A., The Rockefeller Trust Company (Delaware), Rockefeller Financial Services, Inc. and all other subsidiaries of Rockefeller Capital Management L.P. (individually and collectively, “Rockefeller”)
+
+---
+
+## 11. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -201,7 +218,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 11. [MAYBE] Centene | Machine Learning Engineer II
+## 12. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -216,7 +233,22 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 12. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 13. [MAYBE] GAP | Data Scientist 2
+- Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
+- Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
+- Posted: Dec 08 (board gives the date only)
+- Scanner fit: ~59 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 23 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, gcp, python, r, regression, sql, statistic, tableau, pipeline | Lacks: azure, databricks  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About the Role Understand the ecommerce dynamic of a multi-brand fashion and retail business and apply that knowledge to uncover opportunities through data that would accelerate the business and acquire new customers. Story tell using data and make data-driven recommendations. Manipulate large amounts of data across a diverse set of subject areas, collaborating with other data scientists and data engineers to prepare data pipelines for various modeling protocols. Develop statistical models and analysis for ad hoc business focused analysis. Manage stakeholder relationships by gathering requests, aligning on scope, and executing results from beginning to end. Mentor more junior team members and contribute to team health by building out processes and documentations that would enhance job and collaboration efficiency. Salary Range: $172,994 - $201,200 Employee pay will vary based on factors such as qualifications, experience, skill level, competencies and work location. We will meet minimum wage or minimum of the pay range (whichever is higher) based on city, county and state requirements. What You'll Do 1. Understanding of a multi-brand fashion and retail business, similar to Gap Inc. and be able to apply that business acumen to technical solutions; 2. R or Python; 3. Using SQL for efficient manipulation of large datasets in on prem and cloud distributed computing environments, such as Azure environments; 4. Experience with ML and classical predictive techniques such as logistic regression, decision trees, nonlinear regressions, visualization packages, and a track record for creating business impact with these methods; 5. Leveraging data visualization tools (i.e. Databricks, GCP, Python libraries, PowerBI, or Tableau) to monitor and provide real-time analysis; 6. SQL skills for querying relational databases and extracting relevant data for analysis and model building; and 7. Ability to manage stakeholders, scope projects, and drive results independently. Who You Are Bachelor’s degree or foreign degree equivalent in Math, Data Science, Statistics, Engineering, Computer Science, Finance, Economics, Marketing, or a related field and five (5) years of progressive, postbaccalaureate experience the job offered or related role. Alternatively, employer will accept a Master’s degree or foreign degree equivalent in Math, Data Science, Statistics, Engineering, Computer Science, Finance, Economics, Marketing or a related field and three (3) years of experience in in the job offered or related role. Any suitable combination of education, experience, or training acceptable.
+
+---
+
+## 14. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
