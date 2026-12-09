@@ -4,35 +4,55 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | DaVita | Analyst, Business (ROPS) | 71 | 9 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 2 | Persona AI | Intern, Machine Learning Engineer | 67 | none found (check myvisajobs) | Dec 09 10:47 ET |
-| 3 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
-| 4 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 5 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 6 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 7 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 09 15:03 ET |
-| 8 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 9 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 10 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 11 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
-| 12 | Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics | 54 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 13 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 14 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 15 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
-| 16 | UTHealth Houston | Research Assistant (Periodontics - Part-Time) | 45 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 17 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 18 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 19 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 20 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 21 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
-| 22 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 23 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 24 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 25 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 1 | GSK | AI/ML Engineer - World Models | 79 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 2 | DaVita | Analyst, Business (ROPS) | 71 | 9 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 3 | Persona AI | Intern, Machine Learning Engineer | 67 | none found (check myvisajobs) | Dec 09 10:47 ET |
+| 4 | Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 5 | Northwestern Medicine | Machine Learning Engineer  | 62 | none found (check myvisajobs) | Dec 09 17:43 ET |
+| 6 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
+| 7 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 8 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 9 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 10 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 09 15:03 ET |
+| 11 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 12 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 13 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
+| 14 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
+| 15 | Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics | 54 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 16 | Cencora | Pricing Analyst, Generics | 54 | 1 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 17 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 18 | Highmark Health | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 19 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 20 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
+| 21 | UTHealth Houston | Research Assistant (Periodontics - Part-Time) | 45 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 22 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 23 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 24 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 25 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 26 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 27 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 28 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 29 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 30 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] DaVita | Analyst, Business (ROPS)
+## 1. [MAYBE] GSK | AI/ML Engineer - World Models
+- Link: https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/South-San-Francisco-611-Gateway-Blvd/AI-ML-Engineer---World-Models_452813
+- Location: 2 Locations ; South San Francisco 611 Gateway Blvd ; Cambridge Binney Street (United States of America)
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~79 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, probability, python, pytorch, statistic, classification, cohort, deep learning, git, healthcare, model validation, publication, quantitative | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Business Introduction At GSK, we have bold ambitions for patients, aiming to positively impact the health of 2.5 billion people by the end of the decade. Our R&D focuses on discovering and delivering vaccines and medicines, combining our understanding of the immune system with cutting-edge technology to transform people’s lives. GSK fosters a culture ambitious for patients, accountable for impact, and committed to doing the right thing, making sure that we focus our efforts on accelerating significant assets that meet patients’ needs and have the highest probability of success. We’re uniting science, technology, and talent to get ahead of disease together. Find out more: Our approach to R&D Position Summary At GSK AI/ML we build machine learning and statistical models to understand human disease and design better medicines. Within this group, the World Models Team is building a unified model of human disease to have direct impact on clinical trials and patients. We aim to learn a latent representation of patient state that captures underlying biology, disease progression, and treatment response. This work integrates molecular and single-cell profiles, tissue pathology, and longitudinal clinical outcomes across noisy, partially observed cohorts. Responsibilities We are looking for an AI/ML Engineer to help research, prototype, and validate the core modeling foundations behind this effort. The role requires strong problem-solving skills and breadth across statistical and machine learning methods. You will implement and train models, build baselines and benchmarks to test them rigorously, and collaborate directly across research, engineering, and disease-area teams. The AI/ML team is built on the principles of ownership, accountability, continuous development, and collaboration. We hire for the long term, and we're motivated to make this a great place to work. We are committed to your career and development from day one. We welcome applicants from a wide range of quantitative and scientific backgrounds, and if this work excites you, we encourage you to apply. Basic Qualifications · Master's degree in a relevant quantitative or scientific field (e.g., physics, mathematics, computer science, or biology). · Experience in probability, statistics, linear algebra, and mathematical modeling. · Proficiency with standard machine learning and deep learning algorithms and model architectures. · Experience with Python and PyTorch (or equivalents), software engineering, and agentic development best practices. · Experience with core biology, disease mechanisms, and real-world biological data. Preferred Qualifications · PhD in a relevant quantitative or scientific field. · Experience with causal ML, representation learning, or other advanced ML topics. · Experience with biological data modalities (e.g., omics or imaging) or biological foundation models. · Experience within biological or disease area (e.g., systems biology, immunology, oncology, or biophysics). · Record of peer-reviewed publications or preprints. · Experience building reusable codebases or contributing to open-source software. Work Arrangements The role is hybrid, requiring on-site work 3 days per week. Remote or fully home-working arrangements are not available for this role Skills Artificial Intelligence (AI), Artificial Intelligence Ethics, Classification Models, Deep Learning, Intelligent Automation (IA), Machine Learning (ML), Model Evaluation, Model Validation, Predictive Modeling, Probabilistic Modeling, Python (Programming Language), Test Documentation • If you are based in Cambridge, MA; Waltham, MA; Rockville, MD; or San Francisco, CA, the annual base salary for new hires in this position ranges $136,125 to $226,875. The US salary ranges take into account a number of factors including work location within the US market, the candidate’s skills, experience, education level and the market rate for the role. In addition, this position offers an annual bonus and eligibility to participate in our share based long term incentive program which is dependent on the level of the role. Available benefits include health care and other insurance benefits (for employee and family), retirement benefits, paid holidays, vacation, and paid caregiver/parental and medical leave. If salary ranges are not displayed in the job posting for a specific country, the relevant compensation will be discussed during the recruitment process. Please visit GSK US Benefits Summary to learn more about the comprehensive benefits program GSK offers US employees. Why GSK? Uniting science, technology and talent to get ahead of disease together. GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale. People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people. If you require an accommodation or other assistance to apply for a job at GSK, please contact the appropriate Recruitment Staff by emailing us at - usrecruitment.adjustments@gsk.com GSK
+
+---
+
+## 2. [MAYBE] DaVita | Analyst, Business (ROPS)
 - Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0475962
 - Location: 09528 - Georgia Remote ; 09528 - Georgia Remote (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -47,7 +67,7 @@ Posting Date 12/09/2026&#xa;1150 Lake Hearn Dr NeSte 100, Atlanta, Georgia, 3034
 
 ---
 
-## 2. [MAYBE] Persona AI | Intern, Machine Learning Engineer
+## 3. [MAYBE] Persona AI | Intern, Machine Learning Engineer
 - Link: https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630
 - Location: Houston, TX United States
 - Posted: Dec 09 10:47 ET
@@ -62,7 +82,37 @@ Posting Date 12/09/2026&#xa;1150 Lake Hearn Dr NeSte 100, Atlanta, Georgia, 3034
 
 ---
 
-## 3. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
+## 4. [MAYBE] Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid
+- Link: https://bcbsaz.wd1.myworkdayjobs.com/bcbsazcareers/job/AZ-Blue-Phoenix-AZ-85021/Business-Intelligence-Developer---Hybrid_R6372
+- Location: AZ Blue Phoenix, AZ 85021 ; AZ Blue Phoenix, AZ 85021 (United States of America)
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time (40 h/week stated)
+- Title scope: core | Has: dashboard, data visualization, etl, power bi, sql, statistic, tableau, classification, healthcare, quantitative, reporting | Lacks: snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Awarded a Healthiest Employer, Blue Cross Blue Shield of Arizona aims to fulfill its mission to inspire health and make it easy. AZ Blue offers a variety of health insurance products and services to meet the diverse needs of individuals, families, and small and large businesses as well as providing information and tools to help individuals make better health decisions. At AZ Blue, we have a hybrid workforce strategy, called Workability, that offers flexibility with how and where employees work. Our positions are classified as hybrid, onsite or remote. While the majority of our employees are hybrid, the following classifications drive our current minimum onsite requirements: Hybrid People Leaders: must reside in AZ, required to be onsite at least twice per week Hybrid Individual Contributors: must reside in AZ, unless otherwise cited within this posting, required to be onsite at least once per week Hybrid 2 (Operational Roles such as but not limited to: Customer Service, Claims Processors, and Correspondence positions): must reside in AZ, unless otherwise cited within this posting, required to be onsite at least once per month Onsite: daily onsite requirement based on the essential functions of the job Remote: not held to onsite requirements, however, leadership can request presence onsite for business reasons including but not limited to staff meetings, one-on-ones, training, and team building Please note that onsite requirements may change in the future, based on business need, and job responsibilities. Most employees should expect onsite requirements and at a minimum of once per week. This position is hybrid within the state of AZ only. This hybrid work opportunity requires residency, and work to be performed, within the State of Arizona. PURPOSE OF THE JOB The Business Intelligence (BI) Developer is responsible for the design, creation, and maintenance of sustainable reporting solutions to support data-driven decisions. Drives significant analytic initiatives in support of business strategies. Develops an understanding of business processes and operational tools in order to create meaningful reporting designs. Responsible for the analysis of business data needs and develops the required data modeling. Designs and develops creative and interactive data visualizations. Partners with business leaders across the organization to support and implement high-quality, data-driven solutions. Assists IT with collecting and storing operational data from source systems. Stays current on all processes, techniques, tools, and industry best practices to ensure BlueCross BlueShield of Arizona is at the forefront of Business Intelligence solutions. REQUIRED QUALIFICATIONS Required Work Experience 2 years of Business Intelligence experience 3 years of Data Analytics, Dashboarding, Reporting, or Analysis experience Required Education High-School Diploma or GED in general field of study Required Licenses N/A Required Certifications N/A PREFERRED QUALIFICATIONS Preferred Work Experience 5 years of Business Intelligence experience 5 years of Data Analytics, Dashboarding, Reporting, or Analysis experience 2 years Operational experience Preferred Education Bachelor’s Degree in Data Science, Business, or related field Preferred Licenses N/A Preferred Certifications N/A ESSENTIAL JOB FUNCTIONS AND RESPONSIBILITIES Partner with business leaders and SMEs to understand reporting and analytics needs within their functions. Gather, document, and analyze business reporting requirements. Map business requirements to source data structures and develop data models from data located within multiple data stores utilizing data solutions such as SQL or Snowflake. Design, build, and maintain dashboards visualizations using BI applications such as Tableau or Domo. Ensure dashboards are creatively designed and tell a story behind the data. Analyze report data for accuracy and report on potential quality errors. Participate in peer review process to ensure all reports are accurate prior to distribution. Partner with business owners to prioritize projects to ensure the most important items are being successfully addressed. Partner with IT to identify and store required data sets. Partner with stakeholders to plan, communicate and deliver data visualizations successfully and on time. Provide regular communications on the status of assigned items, both currently being worked and those in the backlog. Provide ongoing analytics expertise and insights into data trends across the operational segments. Lead and facilitate dashboard demonstration and educational sessions Provide ad-hoc data analysis and support to business functions. Perform all other duties as assigned. The position requires a full-time work schedule. Full-time is defined as working at least 40 hours per week, plus any additional hours as requested or as needed to meet business requirements. REQUIRED COMPETENCIES Required Job Skills Advanced skills in data applications such as Tableau, SQL, Power BI, ETL Ability to display complex quantitative data in a simple, intuitive format to present findings in a clear manner Creativity in designing data visualizations Strong understanding of data structures that ease the generation of reliable data Strong analytical skills. Proficient Data mining and normalization skills Ability to multitask, prioritize, and manage time efficiently Adaptability / ability to manage change Must be articulate and able to communicate with employees at all levels across the organization, from front-line worker to executives Proficiency in spreadsheet, database and word processing software Required Professional Competencies Results focused with successful record of accomplishments Ability to manage multiple priorities Maintain confidentiality and privacy Ability to maintain positive work relationships Ability to complete tasks with limited supervision Ability to think about customer and employee needs when evaluating possible solutions Required Leadership Experience and Competencies N/A PREFERRED COMPETENCIES Preferred Job Skills Advanced skills in data applications such as Domo and Snowflake Moderate planning and project management skills Knowledge of statistical concepts and capabilities. Data collection and warehousing knowledge Knowledge of healthcare industry. Advanced PC proficiency Preferred Professional Competencies Thorough knowledge of the company’s needs, policies and culture Handle multiple and frequently changing priorities Think analytically and problem solve independently Preferred Leadership Experience and Competencies N/A Our Commitment AZ Blue does not discriminate in hiring or employment on the basis of race, ethnicity, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, protected veteran status or any other protected group. Thank you for your interest in Blue Cross Blue Shield of Arizona. For more information on our company, see azblue.com. If interested in this position, [...]
+
+---
+
+## 5. [MAYBE] Northwestern Medicine | Machine Learning Engineer 
+- Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166321329
+- Location: Chicago IL us
+- Posted: Dec 09 17:43 ET
+- Scanner fit: ~62 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, gcp, machine learning, python, pytorch, spark, sql, tensorflow, classification, credit, deep learning, docker, git | Lacks: azure, c++, databricks  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Machine Learning Engineer , reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards. Northwestern Medicine Information Services drives innovative, high-value solutions to transform health care. We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly. Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by: Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies Implementing advanced technologies in clinical and administrative areas Furthering development of the end user support model to help enhance modern infrastructure Responsibilities: As a member of the Machine Learning Engineering team, you will work with technical and nontechnical stakeholders to design, build, and manage the infrastructure, platforms, and tools that power AI applications across our health system. Required Bachelor’s degree or equivalent experience in Computer Science, Engineering, Mathematics, or a related field At least 3 years of experience developing, scaling, or deploying machine learning models Professional experience with AWS, Azure, or GCP Proficiency in SQL, Python, and a deep learning framework (e.g. TensorFlow, PyTorch) Hands-on experience with containerization (Docker preferred) Demonstrable experience with version control in a team environment Deep understanding of fundamental computer science concepts, including data structures, algorithms, automated testing, and object-oriented programming A commitment to writing clean, readable, tested, and well-documented code Demonstrable professional experience with CI/CD and RESTful APIs Motivated by a curiosity for understanding how complex systems work Comfortable communicating clearly and succinctly with audiences of varying technical backgrounds Preferred Master’s or PhD in Computer Science, Engineering, Mathematics, or a related field Production experience with Databricks, Spark, and/or Kubernetes Familiarity with Large Language Models, Generative AI, and RAG systems Knowledge of computer vision workflows and models Familiarity with asynchronous programming patterns Familiarity with GitHub or Azure DevOps Hands-on experience with Terraform Experience with C, C++, C#, or Go Healthcare experience Epic experience Northwestern Medicine
+
+---
+
+## 6. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017331721
 - Location: New York City NY us
 - Posted: Dec 09 06:11 ET
@@ -77,7 +127,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 4. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 7. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333446
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -92,7 +142,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 5. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 8. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333426
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -107,7 +157,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 6. [MAYBE] Peraton | Data Scientist
+## 9. [MAYBE] Peraton | Data Scientist
 - Link: https://careers-peraton.icims.com/jobs/183085/data-scientist/job
 - Location: Herndon, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -122,7 +172,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 7. [MAYBE] Clera | Data Scientist
+## 10. [MAYBE] Clera | Data Scientist
 - Link: https://jobs.ashbyhq.com/Clera/2aeab81e-0ed8-418b-be39-03d423628f73
 - Location: San Francisco United States
 - Posted: Dec 09 15:03 ET
@@ -176,7 +226,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 8. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
+## 11. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332936
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -191,7 +241,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 9. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
+## 12. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332926
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -206,7 +256,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 10. [MAYBE] City of New York | Data Scientist
+## 13. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332236
 - Location: Brooklyn NY us
 - Posted: Dec 09 06:10 ET
@@ -221,7 +271,7 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 11. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
+## 14. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
 - Link: https://austincc.wd1.myworkdayjobs.com/external/job/Austin-Community-College/CE-Hourly-Instructor---AI-Engineering_R-10005
 - Location: Austin Community College ; Austin Community College (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -236,7 +286,7 @@ Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.
 
 ---
 
-## 12. [MAYBE] Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics
+## 15. [MAYBE] Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics
 - Link: https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job
 - Location: Winston Salem, NC, US
 - Posted: new since the previous sweep (board shows no date)
@@ -251,7 +301,22 @@ Overview This intern will support the analytics team with ad hoc data analysis a
 
 ---
 
-## 13. [MAYBE] Group 1001 | Analytics Engineer
+## 16. [MAYBE] Cencora | Pricing Analyst, Generics
+- Link: https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Pricing-Analyst--Generics_R2619392
+- Location: Conshohocken, PA ; Conshohocken, PA (United States of America)
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, forecast, futures, portfolio, reporting | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Our team members are at the heart of everything we do. At Cencora, we are united in our responsibility to create healthier futures, and every person here is essential to us being able to deliver on that purpose. If you want to make a difference at the center of health, come join our innovative company and help us improve the lives of people and animals everywhere. Apply today! Job Details The Pricing Analyst is responsible for managing a portfolio of generic pharmaceutical products. Responsible for analyzing generic market trends to provide information to support company strategy related to Cencora’s formulary generics business. Managing market and customer segment responsibilities including conducting margin analysis, analyzing competitive data, and providing insights and interpretation as to best course of action. Segment support is focused on assigned customer portfolio. Technical skills needed to send reporting to Senior Leadership within Corporate Partnerships, Strategic Global Sourcing, and Cencora Finance. Responsibilities Conducts in depth analysis on item level pricing for formulary generics contracts. Analyzes monthly trends in industry to make recommendations on pricing action at a customer and product level Reports on plan and finance goals as it relates to Cencora formulary generics and assess impact on profitability. Conducts and analyzes price comparisons for current customers via standardized reporting tool; ensures accuracy of information being reported. Ability to put together presentations utilizing multi-data sources Responsible for generating reports such as month end, ad hoc, rebate, and administration reports; requires the utilization of multiple systems and the consolidation of data from various sources. Excellent understanding of the Cencora formulary generics solution and messaging Documents processes and procedures related to primary duties and responsibilities. Conducts in depth Leakage Analysis, interpretation, and reporting to customer/chain/channel level The position further supports Finance and Commercial teams through prospective customer evaluations and other strategic pricing analyses that inform growth and customer acquisition opportunities. Performs related duties as assigned Education and Work Experience Bachelor's degree in finance, accounting, economics, business administration, or a related field, or equivalent experience required. 2+ years of experience in budgeting, forecasting, financial analysis, financial modeling, management reporting, or a related field required. Preferred previous internship or co-op experience in Finance, Business, or Pricing. Skills and Knowledge Excellent oral and written communication skills. Working knowledge of general accounting principles. Strong attention to detail, with a high standard for accuracy. Excellent organizational and analytical skills. Proven ability to meet deadlines and manage priorities effectively. Ability to handle confidential information with discretion and professionalism. Proficiency in Microsoft Word, PowerPoint, and Excel. What Cencora offers We provide compensation, benefits, and resources that enable a highly inclusive culture and support our team members’ ability to live with purpose every day. In addition to traditional offerings like medical, dental, and vision care, we also provide a comprehensive suite of benefits that focus on the physical, emotional, financial, and social aspects of wellness. This encompasses support for working families, which may include backup dependent care, adoption assistance, infertility coverage, family building support, behavioral health solutions, paid parental leave, and paid caregiver leave. To encourage your personal growth, we also offer a variety of training programs, professional development resources, and opportunities to participate in mentorship programs, employee resource groups, volunteer activities, and much more. For details, visit https://www.virtualfairhub.com/cencora Full time Equal Employment Opportunity Cencora is committed to providing equal employment opportunity without regard to race, color, religion, sex, sexual orientation, gender identity, genetic information, national origin, age, disability, veteran status or membership in any other class protected by federal, state or local law. The company’s continued success depends on the full and effective utilization of qualified individuals. Therefore, harassment is prohibited and all matters related to recruiting, training, compensation, benefits, promotions and transfers comply with equal opportunity principles and are non-discriminatory. Cencora is committed to providing
+
+---
+
+## 17. [MAYBE] Group 1001 | Analytics Engineer
 - Link: https://group1001wd.wd5.myworkdayjobs.com/careers/job/Remote-Location/Analytics-Engineer_R26_0612-1
 - Location: Remote Location ; Remote Location (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -266,7 +331,22 @@ Group 1001 is a consumer-centric, technology-driven family of insurance companie
 
 ---
 
-## 14. [MAYBE] UTHealth Houston | Research Scientist
+## 18. [MAYBE] Highmark Health | Reporting Analyst
+- Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Reporting-Analyst_J291245-1
+- Location: 51 Locations ; PA, Working at Home - Pennsylvania ; MD, Working at Home - Maryland ; WA, Working at Home - Washington ; NC, Working at Home - N Carolina ; LA, Working at Home - Louisiana ; KY, Working at Home - Kentucky ; KS, Working at Home - Kansas ; IN, Working at Home - Indiana ; IL, Working at Home - Illinois ; GA, Working at Home - Georgia ; IA, Working at Home - Iowa ; FL, Working at Home - Florida ; CO, Working at Home - Colorado ; CA, Working at Home - California ; DE, Working at Home - Delaware ; CT, Working at Home - Conneticut ; AR, Working at Home - Arkansas ; AZ, Working at Home - Arizona ; AL, Working at Home - Alabama ; AK, Working at Home - Alaska ; NV, Working at Home - Nevada ; VT, Working at Home - Vermont ; TN, Working at Home -Tennessee ; ID, Working at Home - Idaho ; OK, Working at Home - Oklahoma ; HI, Working at Home - Hawaii ; MS, Working at Home - Mississippi ; UT, Working at Home - Utah ; NH, Working at Home - New Hampshire ; NM, Working at Home - New Mexico ; WY, Working at Home - Wyoming ; ND, Working at Home - North Dakota ; SD, Working at Home-South Dakota ; RI, Working at Home - Rhode Island ; WV, Working at Home - W Virginia ; MO, Working at Home - Montana ; TX, Working at Home - Texas ; DC, Working at Home - Dist of Col ; OH, Working at Home - Ohio ; NJ, Working at Home - New Jersey ; OR, Working at Home - Oregon ; SC, Working at Home-South Carolina ; MO, Working at Home - Missouri ; VA, Working at Home - Virginia ; MA, Working at Home -Massachusetts ; NE, Working at Home - Nebraska ; MN, Working at Home - Minnesota ; MI, Working at Home - Michigan ; WI, Working at Home - Wisconsin ; NY, Working at Home - New York ; ME, Working at Home - Maine (United States of America)
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, sql, statistic, quantitative, reporting | Lacks: sas
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Company : United Concordia Dental Job Description : JOB SUMMARY Collect, validate, organize, and analyze data to deliver accurate, meaningful reports that meet business and customer needs. Use available reporting tools and established or newly developed applications/programs; plan work and communicate delivery status; investigate reporting issues and recommend solutions; and maintain reporting documentation, quality reviews, and data integrity controls. Collaborate with internal teams and external vendors/partners to communicate findings clearly and support data-driven decisions. ESSENTIAL RESPONSIBILITIES Generate accurate reports using available reporting tools and established applications/programs, or develop new applications/programs as needed to meet business requirements. Develop work plans, accurately estimate completion dates, meet reporting deadlines, and communicate progress and status to stakeholders. Collect, organize, analyze, and communicate significant amounts of information with attention to detail and accuracy; investigate root causes of reporting or business issues and recommend solutions. Apply established quality review processes to reporting deliverables and changes, maintaining data integrity controls. Contribute to documenting changes to reporting, processes, and procedures, and maintain consistent practices across the team. Collaborate effectively with internal teams and external vendors/partners; maintain cross-functional relationships and present complex subjects clearly and meaningfully. Perform other duties as assigned or requested. EDUCATION Minimum High school diploma / GED Preferred Bachelor’s degree in Data Analytics, Business Analytics, Statistics, Mathematics, Computer Science, Information Systems, Quantitative Business Analysis, or a related field EXPERIENCE Minimum 3 years of relevant, progressive experience in the area of specialization (exempted experience requirements effective August 2016) Experience with end-user reporting tools Preferred Experience with SAS, Excel and databases PREFERRED SKILLS Proficient analytical skills, including the ability to collect, organize, analyze, and disseminate significant amounts of information accurately and with attention to detail. Critical-thinking and problem-solving skills, including the ability to investigate root causes and recommend solutions. Competent-to-proficient skills in Microsoft Office tools. Basic understanding of SQL and querying capabilities. Experience with end-user reporting tools. Strong written, verbal, interpersonal, and presentation skills; ability to explain complex information clearly and establish, develop, and maintain cross-functional business relationships. Ability to participate effectively in team-based work, adjust to changing priorities, understand business needs, and learn new skills and technologies quickly. A proactive, positive approach to finding solutions and delivering results in a fast-changing, technology-driven environment; enthusiasm for technology and a data-driven focus on achieving business goals with available resources. Language (Other than English): None Travel Requirement: 0% - 25% PHYSICAL, MENTAL DEMANDS and WORKING CONDITIONS Position Type Office-based Teaches / trains others regularly Occasionally Travel regularly from the office to various work sites or from site-to-site Rarely Works primarily out-of-the office selling products/services (sales employees) Never Physical work site required Yes Lifting: up to 10 pounds Constantly Lifting: 10 to 25 pounds Occasionally Lifting: 25 to 50 pounds Never Disclaimer: The job description has been designed to indicate the general nature and essential duties and responsibilities of work performed by employees within this job title. It may not contain a comprehensive inventory of all duties, responsibilities, and qualifications required of employees to do this job. Compliance Requirement : This job adheres to the ethical and legal standards and behavioral expectations as set forth in the code of business conduct and company policies. As a component of job responsibilities, employees may have access to covered information, cardholder data, or other confidential customer information that must be protected at all times. In connection with this, all employees must comply with both the Health Insurance Portability Accountability Act of 1996 (HIPAA) as described in the Notice of Privacy Practices and Privacy Policies and Procedures as well as all data security guidelines established within the Company’s Handbook of Privacy Policies and Practices and Information Security Policy. Furthermore, it is every employee’s responsibility to comply with the company’s Code of Business Conduct. This includes but is not limited to adherence to applicable federal and state laws, rules, and regulations as well as company policies and training requirements. Pay Range Minimum: $25.02 Pay Range Maximum: $41.30 Base pay is determined by a variety of factors including a candidate’s qualifications, experience, and expected contributions, as well as internal peer equity, market, and business considerations. The displayed salary range does not reflect any geographic differential Highmark may apply for certain locations based upon comparative markets. Highmark Health and its affiliates prohibit discrimination against qualified individuals based on their status as protected veterans or individuals with disabilities and prohibit discrimination against all individuals based on any category protected by applicable federal, state, or local law. California Consumer Privacy Act Employees, Contractors, and Applicants Notice
+
+---
+
+## 19. [MAYBE] UTHealth Houston | Research Scientist
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8508
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -281,7 +361,7 @@ Responsible for planning, designing, monitoring, coordinating, analyzing and pro
 
 ---
 
-## 15. [MAYBE] Cerebras | Power Validation Engineer New Grad
+## 20. [MAYBE] Cerebras | Power Validation Engineer New Grad
 - Link: https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
 - Location: Sunnyvale, CA United States remote
 - Posted: Dec 09 11:57 ET
@@ -373,7 +453,7 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 16. [MAYBE] UTHealth Houston | Research Assistant (Periodontics - Part-Time)
+## 21. [MAYBE] UTHealth Houston | Research Assistant (Periodontics - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8667
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -388,7 +468,7 @@ The Department of Periodontics is seeking a part-time Research Assistant to supp
 
 ---
 
-## 17. [MAYBE] Snowflake | Analytics Engineer
+## 22. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -435,7 +515,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 18. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 23. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -450,7 +530,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 19. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 24. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -465,7 +545,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 20. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 25. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -480,7 +560,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 21. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+## 26. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
 - Location: New York, NY, United States
 - Posted: Dec 09 11:54 ET
@@ -495,7 +575,7 @@ Be Part of What's Next The Good Housekeeping Institute is seeking a curious, tec
 
 ---
 
-## 22. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
+## 27. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
 - Link: https://careers-americas.icims.com/jobs/31200/machine-learning-system-engineer-%e2%80%93-central-ai/job
 - Location: San Francisco, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -510,7 +590,7 @@ Overview Working at Atlassian Atlassians can choose where they work – whether 
 
 ---
 
-## 23. [MAYBE] Centene | Machine Learning Engineer II
+## 28. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -525,7 +605,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 24. [MAYBE] GAP | Data Scientist 2
+## 29. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -540,7 +620,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 25. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 30. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
