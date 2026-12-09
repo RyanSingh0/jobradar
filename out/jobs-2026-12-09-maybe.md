@@ -19,15 +19,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 13 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
 | 14 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 15 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
-| 16 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 17 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 18 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 19 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 20 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
-| 21 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 22 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 23 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 24 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 16 | UTHealth Houston | Research Assistant (Periodontics - Part-Time) | 45 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 17 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 18 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 19 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 20 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 21 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 22 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 23 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 24 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 25 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -372,7 +373,22 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 16. [MAYBE] Snowflake | Analytics Engineer
+## 16. [MAYBE] UTHealth Houston | Research Assistant (Periodontics - Part-Time)
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8667
+- Location: San Antonio, TX, United States US
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: part-time
+- Title scope: core | Has: excel, llm, research | Lacks: -  | Note: no H-1B filings found for this employer part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Department of Periodontics is seeking a part-time Research Assistant to support federally funded practice-based and translational research activities, with primary responsibility for the National Dental Practice Training Center (NDP-TC) and related National Dental Practice-Based Research Network (National Dental PBRN) activities. Under the supervision of the Principal Investigator and research team, the Research Assistant will provide day-to-day research and administrative support for studies involving community-based dental practitioners. The position will assist with practitioner recruitment and follow-up, study tracking, REDCap data collection, preparation and organization of study materials, meeting coordination, documentation, and monitoring completion of study activities. This is an entry-level research position appropriate for an individual with a bachelor’s degree who will receive project-specific training and supervision. Assist with recruitment, enrollment, and follow-up of dental practitioners participating in research studies. Maintain practitioner recruitment, enrollment, participation, and follow-up tracking systems. Assist with REDCap-based data collection, data entry, quality checks, and identification of incomplete or missing study information. Prepare study correspondence, recruitment materials, training materials, meeting documents, and other research-related communications. Communicate with participating practitioners and study personnel regarding routine study activities, deadlines, materials, and follow-up needs under supervision of the research team. Assist with scheduling and coordination of study meetings, training sessions, webinars, and Project ECHO activities. Support distribution and tracking of study and training materials. Maintain organized study files and documentation in accordance with approved protocols and institutional requirements. Assist with monitoring study progress and preparing routine recruitment, retention, and study-status reports for the investigative team. Support literature reviews, preparation of presentations, reports, manuscripts, and other research products. Participate in research team meetings and assist investigators and senior research personnel with other assigned research activities. The successful candidate should demonstrate strong attention to detail, organizational ability, written and oral communication skills, ability to manage multiple assignments and deadlines, and proficiency with Microsoft Word, Excel, PowerPoint, and electronic communication platforms. Familiarity with REDCap, clinical research, practice-based research, or community-engaged research is desirable but may be developed through training. EDUCATION: Bachelor's Degree in a basic science is required. PREFERRED: Previous experience working with an academic research internship. Clinical Research activities Practice research workflows Research involving community clinicians
+
+---
+
+## 17. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -419,7 +435,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 17. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 18. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -434,7 +450,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 18. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 19. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -449,7 +465,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 19. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 20. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -464,7 +480,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 20. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+## 21. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
 - Location: New York, NY, United States
 - Posted: Dec 09 11:54 ET
@@ -479,7 +495,7 @@ Be Part of What's Next The Good Housekeeping Institute is seeking a curious, tec
 
 ---
 
-## 21. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
+## 22. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
 - Link: https://careers-americas.icims.com/jobs/31200/machine-learning-system-engineer-%e2%80%93-central-ai/job
 - Location: San Francisco, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -494,7 +510,7 @@ Overview Working at Atlassian Atlassians can choose where they work – whether 
 
 ---
 
-## 22. [MAYBE] Centene | Machine Learning Engineer II
+## 23. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -509,7 +525,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 23. [MAYBE] GAP | Data Scientist 2
+## 24. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -524,7 +540,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 24. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 25. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
