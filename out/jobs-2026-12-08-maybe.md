@@ -33,7 +33,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 27 | The Trade Desk | Copy of Applied Scientist II, Deep Learning Forecasting | 71 | 18 in data/analytics/finance occupations | Dec 08 09:12 ET |
 | 28 | Capital One | Senior Data Analyst - Commercial Banking | 70 | 458 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 | 29 | Chewy | Business Intelligence Analyst II | 70 | 107 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 30 | Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis | 55 | 1 in data/analytics/finance occupations | Dec 08 17:50 ET |
+| 30 | Uber Freight | Strategic Pricing Analyst II | 57 | 20 in data/analytics/finance occupations | Dec 08 18:24 ET |
+| 31 | Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis | 55 | 1 in data/analytics/finance occupations | Dec 08 17:50 ET |
 
 ---
 
@@ -597,7 +598,22 @@ Job Description: Our Opportunity Chew y Operations Teams relies on trusted metri
 
 ---
 
-## 30. [MAYBE] Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis
+## 30. [MAYBE] Uber Freight | Strategic Pricing Analyst II
+- Link: https://job-boards.greenhouse.io/uberfreight/jobs/5483088008
+- Location: Chicago, IL 60607, United States
+- Posted: Dec 08 18:24 ET
+- Scanner fit: ~57 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 20 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, forecast, sql | Lacks: -  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Schedule: Full Time Job Type: Hybrid Salary Type: Salary Req #: 3760&nbsp; About the Role As a Strategic Pricing Analyst you will be responsible for providing contract (RFP) pricing and network analyses for Uber Freight’s strategic shippers. The ideal candidate will be a strong collaborator, working cross-functionally with sales, account management, product and data science teams to develop a cohesive pricing solution for our shippers. We’re looking for a passionate analytical mindset who can draw insights from a wealth of market and historical data, and translate these insights into actionable plans, and own our pricing strategy for our shippers.&nbsp; What the Candidate Will Do Provide data-driven pricing proposals to internal stakeholders based on account profitability goals, industry trends and competitive landscape. Demonstrate the ability to provide analytical insights and partner with appropriate stakeholders to pursue growth opportunities and address areas of improvement. Develop executive-level presentations that gain alignment on pricing analysis and display strategic rationale behind potential financial impact. Deliver customized pricing strategies to shippers during negotiation processes. Perform ongoing assessment of financial impact of pricing forecast versus the actual results. Provide insights to the business through analysis of competitive pricing, packaging or bundling strategies and customer buying patterns. Develop, maintain and ensure accuracy of pricing data inventory used for analysis and contract execution.&nbsp; Basic Qualifications Bachelor’s Degree in business/economics/stats/mathematics/related field or equivalent experience&nbsp; Exceptional Excel (or Google Sheets) and Data Management Skills Strong written and verbal communication Minimum 2 years of pricing, analytics, consulting, data science, business intelligence, Supply Chain or related experience Experience working closely and communicating effectively with internal and external stakeholders Preferred Qualifications SQL expertise&nbsp; Supply Chain or 3PL /&nbsp; 4PL experience Exceptional critical thinking skills with the ability to use data to quickly root cause issues Benefits &amp; Compensation for U.S. Employees Employees working more than 30 hours in the US at Uber Freight are eligible for benefits like a company sponsored health plan, dental and vision benefits, 401k match, financial and mental wellness benefits, parental leave, short- and long-term disability coverage, life insurance and more.&nbsp; US based employees may also be eligible for a performance or sales incentive bonus program, participation in Uber Freight equity awards, and other types of compensation depending upon the role. Illinois: The target salary for the position is between $75,000-90,000 &nbsp; About Uber Freight &nbsp; Uber Freight helps companies move goods more reliably and efficiently. We bring together the technology, people, and transportation capacity they need, using real‑time data from millions of shipments to guide smarter decisions. That helps customers spot issues early, avoid costly surprises, and deliver on time. Uber Freight works with 1 in 3 Fortune 500 shippers across North America and manages over $17B in freight. Learn more at www.uberfreight.com . Candidate Privacy Notice Uber Freight is committed to protecting the privacy of our candidates. We collect and process personal data in accordance with applicable data protection laws. For detailed information on how we handle candidate data, please review our Candidate Privacy Notice . EEOC Uber Freight is proud to be an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regards to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. &nbsp; &nbsp;
+
+---
+
+## 31. [MAYBE] Lila Sciences | Senior Research Associate/ Associate Scientist, Vacuum Synthesis
 - Link: https://job-boards.greenhouse.io/lilasciences/jobs/4535355009
 - Location: Cambridge, MA USA
 - Posted: Dec 08 17:50 ET
