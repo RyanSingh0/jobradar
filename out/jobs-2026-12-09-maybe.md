@@ -7,14 +7,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
 | 2 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
 | 3 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 4 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 5 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 6 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 7 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 8 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 9 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 10 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 11 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 4 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 5 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 6 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 7 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
+| 8 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 9 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 10 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 11 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 12 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -63,7 +64,22 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 4. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
+## 4. [MAYBE] Peraton | Data Scientist
+- Link: https://careers-peraton.icims.com/jobs/183085/data-scientist/job
+- Location: Herndon, VA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, etl, forecast, llm, power bi, python, r, sql, statistic, tableau, athena, classification, data cleaning | Lacks: databricks, qlik, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | in Computer Science, Statistics, Mathematics, Engineering, Operations Research, Information Systems, Analytics, or a related technical discipline Experience analyzing complex structured, semi-structured, operational, pro
+
+### Job description
+
+Peraton Overview Peraton is a next-generation national security company that drives missions of consequence spanning the globe and extending to the farthest reaches of the galaxy. As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. Peraton operates at the critical nexus between traditional and nontraditional threats across all domains: land, sea, space, air, and cyberspace. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. armed forces. Each day, our employees do the can’t be done by solving the most daunting challenges facing our customers. Visit peraton.com to learn how we’re keeping people around the world safe and secure. Responsibilities Peraton Labs is seeking a Data Scientist to support the BNATCS CTO Advanced Analytics and Digital Command Center teams by transforming complex workstream, program, schedule, requirements, and operational data into trusted metrics, analytical insights, and decision-support products. This role will support the analytics foundation behind the Digital Command Center (DCC) by helping interpret, model, visualize, and operationalize complex workstream data. You will work closely with CTO leadership and mission stakeholders to transform raw and evolving program data into actionable insights, dashboards, metrics, and analytics products that support FAA modernization objectives. The ideal candidate for this role brings strong analytical judgment, cognitive flexibility, hands-on comfort with data, and the ability to understand both the technical structure of data and the operational meaning behind it. Candidates for this role should be able to analyze, reason, and communicate well enough to contribute to analytics workflows, dashboard logic, data validation, and integration activities supporting the consolidated data environment that feeds the program’s agentic AI engine. Experience with FAA, NAS, Aviation, air traffic operations, transportation, safety-critical systems, or large-scale modernization data is highly relevant to this position. Key responsibilities may include, but are not limited to: Analyze workstream, requirements, IMS, schedule, risk, operational, and program data to identify trends, dependencies, gaps, anomalies, and decision-relevant insights Define operational metrics, KPIs, analytical logic, thresholds, and decision-support views for Digital Command Center dashboards and advanced analytics products Assess the quality, completeness, consistency, and usability of data made available through enterprise data repositories Partner with data architects and data engineers to identify data gaps, transformation needs, metadata requirements, and analytics-readiness issues Support ai-enabled analytics workflows by helping define trusted data inputs, context, validation criteria, and human-in-the-loop review considerations Develop notebooks, scripts, SQL queries, statistical analyses, models, and reusable analytical artifacts to support data exploration and decision-making Translate ambiguous operational questions into structured analysis, measurable metrics, and clear recommendations Communicate assumptions, limitations, findings, and implications to technical teams, program leadership, and mission stakeholders Qualifications Required Qualifications 8+ years of experience with a BS/BA, 6+ years with a MS/MA, or 3+ years with a Ph.D. in Computer Science, Statistics, Mathematics, Engineering, Operations Research, Information Systems, Analytics, or a related technical discipline Experience analyzing complex structured, semi-structured, operational, program, or business datasets to support decision-making Experience leading small teams Proficiency with Python, R, SQL, or similar analytical tools, with the ability to develop notebooks, scripts, queries, and reusable analysis artifacts Experience with exploratory data analysis, data cleaning, statistical analysis, trend analysis, anomaly detection, forecasting, classification, clustering, or predictive modeling Familiarity with LLMs, agentic AI systems, retrieval-augmented generation (RAG), prompt/context engineering, AI-enabled workflows, or model/output evaluation Experience defining or supporting metrics, KPIs, dashboards, reports, or decision-support products Ability to assess data quality, completeness, consistency, and analytical usefulness Ability to translate ambiguous operational and stakeholder questions into structured analyses and measurable outputs US Citizenship and the ability to obtain an FAA Public Trust clearance Desired Additional Qualifications Experience supporting FAA, aviation, NAS, air traffic management, transportation, defense, logistics, infrastructure, command center, risk, or other complex operational environments Experience with cloud-based data environments, especially AWS, Glue, Athena, Redshift, SageMaker, Databricks, Snowflake, or similar Experience working with data lakes, data warehouses, lakehouse environments, or multi-source data integration environments Experience with dashboarding or visualization tools such as Tableau, Power BI, Grafana, Plotly, Dash, Streamlit, Superset, Qlik, or similar platforms Experience supporting human-in-the-loop analytics, AI output validation, data quality frameworks, or decision-support governance Experience working with requirements data, schedule data, risk data, dependency data, operational performance data, or program execution data Familiarity with APIs, JSON, Parquet, data pipelines, ETL/ELT concepts, metadata, lineage, or data governance concepts Experience contributing lightweight code to dashboards, data workflows, APIs, or analytics applications Target Salary Range $104,000 - $166,000. This represents the typical salary range for this position. Salary is determined by various factors, including but not limited to, the scope and responsibilities of the position, the individual’s experience, education, knowledge, skills, and competencies, as well as geographic location and business and contract considerations. Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Benefits Statement Peraton offers eligible employees a variety of benefits including medical, dental, vision, life, health savings account, short/long term disability, EAP, parental leave, 401(k), paid time off (PTO) for vacation, and company paid holidays. A full listing of available benefits can be viewed at https://www.careers.peraton.com/benefits. Application Statements The application period for the job is estimated to be 30 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. By applying to this job, you are expressing interest in the role and the Company. D [...]
+
+---
+
+## 5. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332936
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -78,7 +94,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 5. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
+## 6. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332926
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -93,7 +109,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 6. [MAYBE] City of New York | Data Scientist
+## 7. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332236
 - Location: Brooklyn NY us
 - Posted: Dec 09 06:10 ET
@@ -108,7 +124,7 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 7. [MAYBE] Snowflake | Analytics Engineer
+## 8. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -155,7 +171,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 8. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 9. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -170,7 +186,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 9. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 10. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -185,7 +201,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 10. [MAYBE] Centene | Machine Learning Engineer II
+## 11. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -200,7 +216,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 11. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 12. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
