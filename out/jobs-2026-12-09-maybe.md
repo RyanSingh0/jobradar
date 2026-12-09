@@ -13,17 +13,18 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 7 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
 | 8 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
 | 9 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 10 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 11 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 12 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
-| 13 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 14 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 15 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 16 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 17 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
-| 18 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 19 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 20 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 10 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
+| 11 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 12 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 13 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
+| 14 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 15 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 16 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 17 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 18 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 19 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 20 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 21 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -162,7 +163,22 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 10. [MAYBE] Group 1001 | Analytics Engineer
+## 10. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
+- Link: https://austincc.wd1.myworkdayjobs.com/external/job/Austin-Community-College/CE-Hourly-Instructor---AI-Engineering_R-10005
+- Location: Austin Community College ; Austin Community College (United States of America)
+- Posted: Dec 09 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, credit, reporting, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.M. on the closing date e.g., at midnight on the day before the closing date. Austin Community College employees are required to maintain a domicile in the State of Texas while working for the college and throughout the duration of employment. – AR 4.0300.01 If you are a current Austin Community College employee, please click this link to apply through your Workday account . Austin Community College is a public two-year institution that serves a multicultural population of approximately 41,000 credit students each Fall and Spring semester. We embrace our identity as a community college, as reflected in our mission statement. We promote student success and community development by providing affordable access, through traditional and distance learning modes, to higher education and workforce training, including appropriate applied baccalaureate degrees, in our service area. As a community college committed to our mission, we seek to recruit and retain a workforce that: Values intellectual curiosity and innovative teaching Is attracted by the college's mission to promote equitable access to educational opportunities Cares about student success and collaborates on strategies to facilitate success for populations including; first generation college students, low-income students, and students from underserved communities. Focused on student academic achievement and postgraduate outcomes Welcomes difference and models respectful interaction with others Engages with the community both within and outside of ACC Job Posting Title: CE Hourly Instructor - AI Engineering Department-Specific Recruitment Details: Job Description Summary: Implements and teaches educational programs, courses, experiences, and services that will directly aid students in achieving educational objectives; maintain regular office hours and assists in curriculum development and planning. Job Description: Description of Duties and Tasks Teaches courses as assigned which correlate with the catalog descriptions and course outlines and in a manner designed to assist the student to achieve the specific objectives of the course. Advises students of requirements established by the instructor for meeting course objectives. Periodically examines and informs each student of their progress toward achieving course objectives. Prepares and administers examinations by-program established for the subject area of assignment. Researches and recommends the revision, deletion, or addition of programs and courses to reflect the developmental changes occurring with the subject area. Participates in evaluations of curriculum and instruction. Participates in the evaluation of instructional materials. Knowledge Accepted principles, practices, and trends of program served. Applicable sections of the State Education Code. Curricula. Knowledge of policies, regulations, educational master plan. Labor market conditions and demographic composition of community's population. Principles and techniques of teaching. Requirements for academic subjects. Skills Communicate both orally and in writing. Establish effective relationships with students, faculty, staff, and the business community. Interpret, apply, and explain regulations, policies, and procedures. Plan and organize the programs and activities assigned. Excellent verbal and written communication skills. Maintaining confidentiality of work-related information and materials. Effectively using interpersonal and written communications skills. Technology Use a variety of spreadsheet, word processing, database, and presentation software. Required Work Experience Applied AI Engineer, AI Solutions Engineer skills. Special Requirements Licenses/Certifications; Other Valid Texas Driver's License and reliable transportation for local Austin area travel. Physical Requirements Work is performed in a standard office or similar environment. Subject to standing, walking, sitting, bending, reaching, pushing, and pulling. Occasional lifting of objects up to 10 pounds. Safety Work safely and follow safety rules. Report unsafe working conditions and behavior. Take reasonable and prudent actions to prevent others from engaging in unsafe practices. Pay Rate This hourly rate varies depending on assignment. Teaching experience is preferred in the areas of Applied AI Engineer, or AI Solutions Engineer. Number of Openings: 1 Job Posting Close Date: December 23, 2026 Clery Act As required by the US Department of Education, employees are required to report violations under Title IX and, under the Jeanne Clery Campus Safety Act (Clery Act), select individuals are required to report crimes. If this position is identified as a Campus Security Authority (Clery Act), you will be notified, trained, and provided resources for reporting. Austin Community College produces an Annual Security Report as required by the Clery Act. This report includes statistics from the previous three years concerning reported crime that occurred on campus; public property adjacent to and accessible from campus; and in certain non-campus buildings/property owned or controlled by ACC. The report includes institutional policies concerning campus security and other safety information. For direct access to the current Annual Security Report, visit www.austincc.edu/asr . You may obtain a hard copy by contacting the Clery Compliance Officer ( CleryComplianceOfficer@austincc.edu ). For an overview, see ACC's Clery Act website. Disclaimer The above description is an overview of the job. It is not intended to be an all-inclusive list of duties and responsibilities of the job, nor is it an all-inclusive list of the skills and abilities required to do the job. Duties and responsibilities may change with business needs. ACC reserves the right to add, change, amend, or delete portions of this job description at any time, with or without notice. Employees may be required to perform other duties as requested, directed, or assigned. In addition,
+
+---
+
+## 11. [MAYBE] Group 1001 | Analytics Engineer
 - Link: https://group1001wd.wd5.myworkdayjobs.com/careers/job/Remote-Location/Analytics-Engineer_R26_0612-1
 - Location: Remote Location ; Remote Location (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -177,7 +193,7 @@ Group 1001 is a consumer-centric, technology-driven family of insurance companie
 
 ---
 
-## 11. [MAYBE] UTHealth Houston | Research Scientist
+## 12. [MAYBE] UTHealth Houston | Research Scientist
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8508
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -192,7 +208,7 @@ Responsible for planning, designing, monitoring, coordinating, analyzing and pro
 
 ---
 
-## 12. [MAYBE] Cerebras | Power Validation Engineer New Grad
+## 13. [MAYBE] Cerebras | Power Validation Engineer New Grad
 - Link: https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
 - Location: Sunnyvale, CA United States remote
 - Posted: Dec 09 11:57 ET
@@ -284,7 +300,7 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 13. [MAYBE] Snowflake | Analytics Engineer
+## 14. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -331,7 +347,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 14. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 15. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -346,7 +362,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 15. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 16. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -361,7 +377,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 16. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 17. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -376,7 +392,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 17. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+## 18. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
 - Location: New York, NY, United States
 - Posted: Dec 09 11:54 ET
@@ -391,7 +407,7 @@ Be Part of What's Next The Good Housekeeping Institute is seeking a curious, tec
 
 ---
 
-## 18. [MAYBE] Centene | Machine Learning Engineer II
+## 19. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -406,7 +422,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 19. [MAYBE] GAP | Data Scientist 2
+## 20. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -421,7 +437,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 20. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 21. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
