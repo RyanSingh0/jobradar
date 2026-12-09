@@ -15,13 +15,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 9 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
 | 10 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
 | 11 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 12 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 13 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 14 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 15 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 16 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 17 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 18 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 12 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
+| 13 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 14 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 15 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 16 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 17 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 18 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 19 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 20 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -190,7 +192,99 @@ Responsible for planning, designing, monitoring, coordinating, analyzing and pro
 
 ---
 
-## 12. [MAYBE] Snowflake | Analytics Engineer
+## 12. [MAYBE] Cerebras | Power Validation Engineer New Grad
+- Link: https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
+- Location: Sunnyvale, CA United States remote
+- Posted: Dec 09 11:57 ET
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: python, git, research, validation | Lacks: -  | Note: no H-1B filings found for this employer early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
+
+This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.
+
+About the Role
+
+Cerebras Systems is seeking motivated New College Graduates to join our System Hardware team.
+
+You will work alongside experienced engineers on real engineering problems involving power delivery circuits and system, system integration, validation, and testing. The role is designed for someone early in their engineering career who has strong fundamentals, enjoys working directly with hardware, and wants to learn how complex power delivery systems and computing systems are designed, built, tested, and improved.
+
+What You'll Do
+
+ - Work on system power validation, characterization, bring-up, and debugging
+
+ - Develop and execute comprehensive system power validation plans, test procedures, and pass/fail criteria for prototype and production hardware.
+
+ - Investigate power delivery circuits and system failures and unexpected system power behavior.
+
+ - Develop or improve repeatable test setups with oscilloscopes, power supplies, data acquisition systems, electronic loads, thermal measurement equipment, and other tools.
+
+ - Perform thorough validation and data analysis and work with cross-functional team (design, firmware, software, manufacturing, and reliability teams) to root cause and resolve issues.
+
+ - Document test conditions, configurations, results, failure reproduction steps, and technical conclusions and insights clearly.
+
+What We're Looking For
+
+ - BS or preferred MS in Electrical Engineering, Computer Engineering, or a related technical field.
+
+ - A solid foundation in power electronics and circuit fundamentals, including DC-DC conversion, switching devices, passive components, control loop analysis, and power loss.
+
+ - Hands-on experience developing, testing or debugging power delivery circuits through coursework, lab research, internships, personal projects, robotics, or similar activities.
+   Comfort using oscilloscopes, digital multimeters, power supplies, and electronic loads to troubleshoot hardware safely and systematically.
+
+ - Good proficiency in programming, preferably with Python or a similar language.
+
+ - Ability to analyze data and approach technical problems systematically.
+
+ - Strong written and verbal communication skills.
+
+ - Curiosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers.
+
+ - Ability to work collaboratively in a multidisciplinary engineering environment.
+
+Nice to Have
+
+Experience in one or more of the following is helpful but not required:
+
+ - Experience with high-current, low-voltage power delivery, multiphase converters, digital power controllers, or GaN power stages.
+
+ - System architecture, PCB design, bring-up, or debugging
+
+ - Familiarity with I2C/PMBus and high-speed interfaces
+
+ - Embedded systems, microcontrollers, or Linux-based test environments
+
+ - Thermal characterization, environmental testing, reliability testing, or hardware failure analysis.
+
+ - Experience with server, datacenter, or high-performance computing power systems.
+
+Why Join Cerebras
+
+People who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:
+
+ 1. Build a breakthrough AI platform beyond the constraints of the GPU.
+
+ 2. Publish and open source their cutting-edge AI research.
+
+ 3. Work on one of the fastest AI supercomputers in the world.
+
+ 4. Enjoy job stability with startup vitality.
+
+ 5. Our simple, non-corporate work culture that respects individual beliefs.
+
+Find out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! 
+
+Apply today and become part of the forefront of groundbreaking advancements in AI!
+
+Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an
+
+---
+
+## 13. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -237,7 +331,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 13. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 14. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -252,7 +346,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 14. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 15. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -267,7 +361,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 15. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 16. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -282,7 +376,22 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 16. [MAYBE] Centene | Machine Learning Engineer II
+## 17. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+- Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
+- Location: New York, NY, United States
+- Posted: Dec 09 11:54 ET
+- Scanner fit: ~40 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: git, portfolio, quantitative, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Be Part of What's Next The Good Housekeeping Institute is seeking a curious, technically minded and detail-oriented individual to join its Home Care &amp; Cleaning Lab as a Product Analyst. This role conducts hands-on product testing across household cleaning and garment care categories, including vacuums, washing machines, dishwashers, detergents, cleaning sprays, tools and related products. The ideal candidate has a strong interest in the science and mechanics behind cleaning products and systems and is excited to build expertise across a wide range of categories. This individual will contribute to every stage of the product testing process, from researching products and preparing samples to conducting lab and consumer testing, analyzing results and translating findings into useful consumer guidance. The Product Analyst will also contribute to Good Housekeeping Institute initiatives, including GH Award programs and the Good Housekeeping Seal, and serve as a public-facing representative of the Institute across editorial, social, video and other opportunities. This is a highly collaborative and hands-on role for someone who is excited to develop into a trusted expert in home care and cleaning and engage audiences through clear, compelling consumer guidance. About Hearst Magazines (Why Us?) Hearst Magazines’ portfolio of more than 30 powerful brands in the U.S.—including Cosmopolitan, ELLE, Esquire, Good Housekeeping, Harper’s BAZAAR, and Popular Mechanics—inspires, entertains, and builds new and bold experiences for an engaged and growing audience across digital, video, social, and print, reaching nearly 139 million readers and site visitors each month. With sophisticated content creation, cutting-edge technology, and industry-leading data capabilities, we make media and products that move people across all platforms. We are a global media company that publishes nearly 260 magazine editions and 200 websites around the world and, together, we are reinventing publishing for the 21st century. Key Responsibilities (What You Are Doing) Conduct hands-on product testing across cleaning, home care and appliance categories, following established methodologies and maintaining accurate documentation of procedures and results. Contribute to the development and refinement of testing protocols using industry standards, proprietary methods and real-world consumer use. Research product categories, market offerings, performance claims and relevant industry standards to inform testing. Support the full testing lifecycle, including product research and sample procurement, test setup and preparation, in-lab testing, consumer testing, data collection and analysis, and post-test organization and cleanup. Analyze test data and consumer feedback to identify meaningful findings and help translate results into clear product recommendations and consumer guidance. Coordinate consumer testing, including preparing and distributing products, developing surveys, communicating with testers and organizing and analyzing results. Contribute to annual Good Housekeeping Award programs, including the Good Housekeeping Cleaning Awards, through application review, product evaluation, lab and consumer testing, data analysis and documentation. Evaluate products and claims submitted for the Good Housekeeping Seal, including reviewing product information and substantiation and conducting testing as needed. Serve as an authoritative resource for Good Housekeeping cleaning and home care content, contributing testing insights, product knowledge and practical cleaning guidance. Contribute to digital, print, social and video content, including product demonstrations, cleaning tips, explainers and trend-driven opportunities. Stay current on cleaning trends, product launches, consumer behaviors, safety developments and conversations across social media, news, retail and the broader industry. Identify timely opportunities for the Lab to test trending products, investigate viral cleaning claims or contribute expert guidance to the news cycle. Collaborate with colleagues across the GH Institute and editorial, social, video, sales, licensing, membership and other teams to meet testing, content and business needs. Build relationships with manufacturers, industry experts and PR contacts to stay informed about new products and developments in the home care and cleaning market. Attend relevant press events, industry meetings and trade shows as appropriate. Represent Good Housekeeping in video, social media, brand-facing meetings and other external opportunities, confidently communicating product testing, cleaning advice and consumer guidance to a range of audiences. Support the day-to-day needs of the Home Care &amp; Cleaning Lab and broader GH Institute, including assisting with equipment and supply needs as well as pitching in across projects as priorities and deadlines shift. Qualifications (What We’re Looking For) Bachelor’s degree in chemistry, chemical engineering, mechanical engineering, materials science, family and consumer sciences, or another relevant scientific or technical field. 1–3 years of relevant experience in product testing, laboratory research, product development or a related field. Strong presentation and verbal communication skills, with confidence and enthusiasm representing Good Housekeeping across video, social, industry meetings and other public-facing opportunities. Hands-on laboratory, research or product testing experience strongly preferred. Strong analytical skills and comfort working with quantitative and qualitative data. Interest in home care, cleaning products, appliances and consumer products, with enthusiasm for developing deep category expertise. Strong written communication skills, with the ability to translate technical information and testing findings into clear, engaging consumer guidance. Strong attention to detail and commitment to accuracy, safety and testing integrity. Ability to manage multiple projects and deadlines and adapt as priorities change. Collaborative, proactive and highly organized, with a willingness to contribute to both highly visible projects and the hands-on work required to execute them. Comfortable learning new testing methods, equipment, digital tools and content formats. Interest in emerging consumer trends, social media, product innovation and the evolving media landscape. Benefits (What We Offer) Work with the Best: Collaborate with top-tier professionals across media, advertising, tech, fashion, lifestyle and publishing, shaping the future of these dynamic industries. Grow Your Skills: Unlock your potential with access to innovative training programs, immersive workshops and exclusive industry events. Work-Life Harmony: Enjoy the flexibility of hybrid work, empowering you to balance professional success with personal priorities. Foster Connection &amp; Belonging: Join our Employee Resource Groups and help create a welcoming workplace where everyone feels  [...]
+
+---
+
+## 18. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -297,7 +406,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 17. [MAYBE] GAP | Data Scientist 2
+## 19. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -312,7 +421,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 18. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 20. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
