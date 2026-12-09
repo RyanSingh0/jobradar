@@ -10,21 +10,24 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 4 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
 | 5 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
 | 6 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 7 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 8 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 9 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 10 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
-| 11 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 12 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 13 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
-| 14 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 15 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 16 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 17 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 18 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
-| 19 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 20 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 21 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 7 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 09 15:03 ET |
+| 8 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 9 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 10 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
+| 11 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
+| 12 | Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics | 54 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 13 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 14 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 15 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
+| 16 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 17 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 18 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 19 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 20 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 21 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 22 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 23 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 24 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -118,7 +121,61 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 7. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
+## 7. [MAYBE] Clera | Data Scientist
+- Link: https://jobs.ashbyhq.com/Clera/2aeab81e-0ed8-418b-be39-03d423628f73
+- Location: San Francisco United States
+- Posted: Dec 09 15:03 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, pandas, python, pytorch, sql, statistic, ai agent, data quality, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+As an early Data Scientist at a data and AI infrastructure company, you will turn human response data into reliable signals and training datasets for behavioral analytics models and AI agents. You will work across data, machine learning, and product, owning the pipeline from data quality through modeling and evaluation.
+
+
+WHAT YOU'LL DO
+
+ - Build pipelines that transform video, audio, and behavioral response data into clean, labeled datasets and feedback streams for model training.
+
+ - Define labeling taxonomies, annotation guidelines, and quality controls to improve data consistency and reliability.
+
+ - Create evaluation frameworks and metrics to measure models and agents against human judgment.
+
+ - Develop models to interpret non-verbal reactions such as attention, emotion, and engagement, including measures of uncertainty.
+
+ - Work with enterprise customers to turn their questions into experiments and analyses.
+
+ - Partner with engineering to productionize data and modeling workflows.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - At least 3 years of industry experience as a Data Scientist or ML Scientist.
+
+ - Hands-on experience generating training data, human-in-the-loop labeling, RLHF or preference data, or model evaluation.
+
+ - Strong Python and SQL skills, experience with pandas and NumPy, and experience with PyTorch or a similar ML framework.
+
+ - A solid foundation in statistics and experimental design.
+
+ - Comfort working with messy, multimodal real-world data and taking ownership in an ambiguous startup environment.
+
+ - Experience with computer vision, affective computing, behavioral or biometric signals, LLM or agent evaluations, or enterprise customers is a plus.
+
+ - German language skills are a plus.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 8. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332936
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -133,7 +190,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 8. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
+## 9. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332926
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -148,7 +205,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 9. [MAYBE] City of New York | Data Scientist
+## 10. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332236
 - Location: Brooklyn NY us
 - Posted: Dec 09 06:10 ET
@@ -163,7 +220,7 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 10. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
+## 11. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
 - Link: https://austincc.wd1.myworkdayjobs.com/external/job/Austin-Community-College/CE-Hourly-Instructor---AI-Engineering_R-10005
 - Location: Austin Community College ; Austin Community College (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -178,7 +235,22 @@ Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.
 
 ---
 
-## 11. [MAYBE] Group 1001 | Analytics Engineer
+## 12. [MAYBE] Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics
+- Link: https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job
+- Location: Winston Salem, NC, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: dashboard, excel, power bi, reporting | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview This intern will support the analytics team with ad hoc data analysis and Power BI report development. Responsibilities Candidate will learn to use multiple reporting platforms Develop new and enhance existing Power BI reports/dashboards Assemble data to support category reviews Perform analysis to help answer business questions Learn how analytical insights help inform strategic decision-making. Gain insight into Lowes Foods business, culture, and the role data plays in the retail grocery industry PROJECT(S) DESCRIPTION Partner with other team members and stakeholders to analyze key business initiatives. The intern will gather information, analyze data, and report key insights. Prior to the conclusion of the internship, the candidate will present final results of the project to the leadership team. Qualifications Microsoft Excel and/or Power BI experience preferred Candidate should have sharp critical thinking skills, attention to detail, and the ability to operate in a team environment Someone with a natural curiosity about data and insights will have the most success in this role #LI-RM2
+
+---
+
+## 13. [MAYBE] Group 1001 | Analytics Engineer
 - Link: https://group1001wd.wd5.myworkdayjobs.com/careers/job/Remote-Location/Analytics-Engineer_R26_0612-1
 - Location: Remote Location ; Remote Location (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -193,7 +265,7 @@ Group 1001 is a consumer-centric, technology-driven family of insurance companie
 
 ---
 
-## 12. [MAYBE] UTHealth Houston | Research Scientist
+## 14. [MAYBE] UTHealth Houston | Research Scientist
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8508
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -208,7 +280,7 @@ Responsible for planning, designing, monitoring, coordinating, analyzing and pro
 
 ---
 
-## 13. [MAYBE] Cerebras | Power Validation Engineer New Grad
+## 15. [MAYBE] Cerebras | Power Validation Engineer New Grad
 - Link: https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
 - Location: Sunnyvale, CA United States remote
 - Posted: Dec 09 11:57 ET
@@ -300,7 +372,7 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 14. [MAYBE] Snowflake | Analytics Engineer
+## 16. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -347,7 +419,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 15. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 17. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -362,7 +434,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 16. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 18. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -377,7 +449,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 17. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 19. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -392,7 +464,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 18. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+## 20. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
 - Location: New York, NY, United States
 - Posted: Dec 09 11:54 ET
@@ -407,7 +479,22 @@ Be Part of What's Next The Good Housekeeping Institute is seeking a curious, tec
 
 ---
 
-## 19. [MAYBE] Centene | Machine Learning Engineer II
+## 21. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
+- Link: https://careers-americas.icims.com/jobs/31200/machine-learning-system-engineer-%e2%80%93-central-ai/job
+- Location: San Francisco, CA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 98 in data/analytics/finance occupations
+- Type: full-time (40 h/week stated)
+- Title scope: core | Has: machine learning, python, spark, fraud, pipeline | Lacks: databricks, java
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview Working at Atlassian Atlassians can choose where they work – whether in an office, from home, or a combination of the two. That way, Atlassians have more control over supporting their family, personal goals, and other priorities. We can hire people in any country where we have a legal entity. Responsibilities Build and maintain the core infrastructure to allow machine learning engineers and data scientists to develop, train, evaluate, deploy, and operate Machine Learning models and pipelines. Leverage software development principles to tackle complex infrastructure and architecture challenges. Drive projects from technical design to launch. Collaborate with other teams and internal customers to set expectations, gather input, and communicate results. 40 hrs/week, Mon-Fri, 8:30 a.m. - 5:30 p.m.Salary: $192,200 to $232,650/yr Standard company benefits. MINIMUM REQUIREMENTS: Bachelor's degree or foreign equivalent degree in Computer Science, Information Systems, Information Technology, Engineering (any), or a related field and three (3) years of related work experience. In the alternative, the employer will accept a Master's degree or foreign equivalent degree in Computer Science, Information Systems, Information Technology, Engineering (any), or related field and one (1) year of related work experience. Must have one (1) year of experience with/in: Modern object-oriented programming language (such as Java, Kotlin, or Python); Continuous delivery and continuous integration; Building and operating large scale distributed systems using Amazon Web Services; Distributed large-scale data processing (such as Apache Spark); Scaling and deploying Machine Learning models; and, Databricks. Employer will accept any suitable combination of education, training, or experience. 100% Telecommuting permitted. Please email resume to: mailto:postings@atlassian.com and must reference Job code: "CA044" to be considered. Qualifications At Atlassian, we strive to design equitable, explainable, and competitive compensation programs. We follow consistent hiring practices and account for each candidate's skills, knowledge, and experience when setting base pay within the range. Please visit go.atlassian.com/payzones for more information on which locations are included in each of our geographic pay zones. However, please confirm the zone for your specific location with your recruiter. This role may also be eligible for benefits, bonuses, commissions, and equity. Benefits & Perks Atlassian offers a wide range of perks and benefits designed to support you, your family and to help you engage with your local community. Our offerings include health and wellbeing resources, paid volunteer days, and so much more. To learn more, visit go.atlassian.com/perksandbenefits . About Atlassian At Atlassian, we're motivated by a common goal: to unleash the potential of every team. Our software products help teams all over the planet and our solutions are designed for all types of work. Team collaboration through our tools makes what may be impossible alone, possible together. We believe that the unique contributions of all Atlassians create our success. To ensure that our products and culture continue to incorporate everyone's perspectives and experience, we never discriminate based on race, religion, national origin, gender identity or expression, sexual orientation, age, or marital, veteran, or disability status. All your information will be kept confidential according to
+
+---
+
+## 22. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -422,7 +509,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 20. [MAYBE] GAP | Data Scientist 2
+## 23. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -437,7 +524,7 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 21. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 24. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
