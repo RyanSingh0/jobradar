@@ -10,10 +10,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 4 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
 | 5 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 | 6 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 7 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 8 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 9 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 10 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 7 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
+| 8 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 9 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 10 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 11 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -205,7 +206,113 @@ We are recruiting for a mission-driven Business Intelligence Specialty Analyst -
 
 ---
 
-## 7. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 7. [MAYBE] DatologyAI | Research Scientist
+- Link: https://jobs.ashbyhq.com/DatologyAI/3116aec0-de4f-415b-81dc-946499c48056
+- Location: New York remote
+- Posted: Dec 10 11:15 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, pytorch, spark, deep learning, publication, research | Lacks: snowflake
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE COMPANY
+
+Models are what they eat. But a large portion of training compute is wasted training on data that are already learned, irrelevant, or even harmful, leading to worse models that cost more to train and deploy.
+
+
+
+At DatologyAI, we’ve built a state of the art data curation suite to automatically curate and optimize petabytes of data to create the best possible training data for your models. Training on curated data can dramatically reduce training time and cost (7-40x faster training depending on the use case), dramatically increase model performance as if you had trained on >10x more raw data without increasing the cost of training, and allow smaller models with fewer than half the parameters to outperform larger models despite using far less compute at inference time, substantially reducing the cost of deployment. For more details, check out our recent research on synthetic data scaling (BeyondWeb https://www.datologyai.com/blog/beyondweb) and pretraining with domain-specific data (The Finetuner’s Fallacy https://www.datologyai.com/blog/finetuners-fallacy).
+
+
+
+We raised a total of $57.5M in two rounds, a Seed and Series A. Our investors include Felicis Ventures, Radical Ventures, Amplify Partners, Microsoft, Amazon, and AI visionaries like Geoff Hinton, Yann LeCun, Jeff Dean, and many others who deeply understand the importance and difficulty of identifying and optimizing the best possible training data for models. Our team has pioneered this frontier research area and has the deep expertise on both data research and data engineering necessary to solve this incredibly challenging problem and make data curation easy for anyone who wants to train their own model on their own data.
+
+
+
+This role is based in New York. We are in the office 4 days a week.
+
+
+
+
+ABOUT THE ROLE
+
+We're looking for Research Scientists to investigate how intervening on training data can improve the quality and shape the behavior of deep learning models. You'll source and implement ideas from the literature, conduct research grounded in real customer needs, and collaborate closely with engineers and product teams to turn findings into tangible impact. This role requires strong scientific judgment, fluency with the deep learning literature, and the drive to work autonomously in a fast-moving startup environment.
+
+
+
+
+WHAT YOU'LL WORK ON
+
+ - The research literature is vast, rife with ambiguity, and constantly evolving. You'll source, vet, implement, and improve promising ideas from the literature and your own thinking.
+
+ - Our research is guided by concrete customer needs and product outcomes, not conference benchmarks. You'll have clear context on why your work matters and who it serves.
+
+
+
+
+HOW YOU'LL WORK 
+
+ - We believe researchers do their best work with autonomy. You'll have the freedom to pursue problems in the way that works best for you, with the resources and context to back it up.
+
+ - We expect Research Scientists to collaborate closely with engineers, talk to customers, and shape the product vision.
+
+
+
+
+ABOUT YOU
+
+ - 3+ years of deep learning research experience
+
+ - Strong fundamentals in deep learning
+
+ - Practical experience and/or publications in one or more of the following areas:
+   
+   - Data pruning and curation
+   
+   - Curriculum learning
+   
+   - Synthetic data generation
+   
+   - Dataset distillation
+   
+   - Effects of training data on model behavior
+   
+   - Embedding models and semantic search
+   
+   - Training large vision (including video), language, or multimodal models
+   
+   - Efficient ML
+
+ - Enough software engineering and PyTorch experience (or willingness to learn) to run large-scale experiments and build production prototypes
+
+ - A demonstrated track record in deep learning research, whether through papers, tools, or other artifacts
+
+
+
+Nice to have:
+
+ - Experience with distributed data processing tools like Spark or Snowflake
+
+ - Experience building and shipping ML products
+
+
+
+Candidates do not need a PhD or extensive publications. Some of the best researchers we've worked with have no formal training in machine learning, and obtained all of their experience working in industry and building products. We believe adaptability, combined with exceptional communication and collaboration skills, are the most important ingredients for successful research in a startup environment.
+
+
+
+
+COMPENSATION
+
+At DatologyAI, we are dedicated to rewarding talent with competitive salary and meaningful equity. The salary for this position ranges from $180,000 to $300,000.
+
+ - Starting pay is based on job-related skills, experience, qualifications, and interview performance.
+
+---
+
+## 8. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -220,7 +327,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 8. [MAYBE] Exponent | Research Assistant
+## 9. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -235,7 +342,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 9. [MAYBE] bet365 | Product Analyst
+## 10. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -250,7 +357,7 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 10. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 11. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
