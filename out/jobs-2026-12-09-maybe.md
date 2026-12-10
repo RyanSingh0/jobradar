@@ -5,35 +5,40 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | GSK | AI/ML Engineer - World Models | 79 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 2 | DaVita | Analyst, Business (ROPS) | 71 | 9 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 3 | Persona AI | Intern, Machine Learning Engineer | 67 | none found (check myvisajobs) | Dec 09 10:47 ET |
-| 4 | Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 5 | Northwestern Medicine | Machine Learning Engineer  | 62 | none found (check myvisajobs) | Dec 09 17:43 ET |
-| 6 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
-| 7 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 8 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
-| 9 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 10 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 09 15:03 ET |
-| 11 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 12 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 13 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
-| 14 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
-| 15 | Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics | 54 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 16 | Cencora | Pricing Analyst, Generics | 54 | 1 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 17 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
-| 18 | Highmark Health | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 19 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 20 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
-| 21 | UTHealth Houston | Research Assistant (Periodontics - Part-Time) | 45 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 22 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
-| 23 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
-| 24 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 25 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
-| 26 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
-| 27 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 28 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 29 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
-| 30 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 2 | Clera | Clinical Data Engineer | 73 | none found (check myvisajobs) | Dec 09 19:02 ET |
+| 3 | DaVita | Analyst, Business (ROPS) | 71 | 9 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 4 | FanDuel | Data Scientist (All Levels) | 70 | none found (check myvisajobs) | Dec 09 20:46 ET |
+| 5 | Persona AI | Intern, Machine Learning Engineer | 67 | none found (check myvisajobs) | Dec 09 10:47 ET |
+| 6 | Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 7 | Northwestern Medicine | Machine Learning Engineer  | 62 | none found (check myvisajobs) | Dec 09 17:43 ET |
+| 8 | Atomic Machines | AI Applications Engineer, Finance & Business Intelligence | 59 | none found (check myvisajobs) | Dec 09 19:44 ET |
+| 9 | City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention | 57 | none found (check myvisajobs) | Dec 09 06:11 ET |
+| 10 | City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 11 | City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry | 55 | none found (check myvisajobs) | Dec 09 06:34 ET |
+| 12 | Peraton | Data Scientist | 55 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 13 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 09 15:03 ET |
+| 14 | City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 15 | City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention | 54 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 16 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 09 06:10 ET |
+| 17 | Austin Community College District | CE Hourly Instructor - AI Engineering | 54 | cap-exempt employer | Dec 09 (board gives the date only) |
+| 18 | Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics | 54 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 19 | Cencora | Pricing Analyst, Generics | 54 | 1 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 20 | Bank of China USA | Credit Risk Management Department - Risk Analytics Model Intern | 54 | 28 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 21 | Group 1001 | Analytics Engineer | 53 | none found (check myvisajobs) | Dec 08 (board gives the date only) |
+| 22 | Highmark Health | Reporting Analyst | 53 | 11 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 23 | UTHealth Houston | Research Scientist | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 24 | Cerebras | Power Validation Engineer New Grad | 45 | none found (check myvisajobs) | Dec 09 11:57 ET |
+| 25 | UTHealth Houston | Research Assistant (Periodontics - Part-Time) | 45 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 26 | Snowflake | Analytics Engineer | 44 | 64 in data/analytics/finance occupations | Dec 08 19:59 ET |
+| 27 | City of New York | Data Engineer, Bureau of Data Technology & Strategy | 44 | none found (check myvisajobs) | Dec 09 06:22 ET |
+| 28 | Rockefeller Capital Management | Data Engineer | 44 | 3 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 29 | City of New York | Legislative Research Analyst, Bureau of Government Affairs | 40 | none found (check myvisajobs) | Dec 09 06:23 ET |
+| 30 | Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute | 40 | 3 in data/analytics/finance occupations | Dec 09 11:54 ET |
+| 31 | Atlassian | Machine Learning System Engineer – Central AI | 40 | 98 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 32 | Centene | Machine Learning Engineer II | 61 | 18 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 33 | GAP | Data Scientist 2 | 59 | 23 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
+| 34 | JP Morgan Chase | Trust & Safety - Fraud Strategy Analyst- Senior Associate | 57 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 35 | Cushman & Wakefield | Sr. BI & Analytics Analyst | 55 | 2 in data/analytics/finance occupations | Dec 08 (board gives the date only) |
 
 ---
 
@@ -52,7 +57,63 @@ Business Introduction At GSK, we have bold ambitions for patients, aiming to pos
 
 ---
 
-## 2. [MAYBE] DaVita | Analyst, Business (ROPS)
+## 2. [MAYBE] Clera | Clinical Data Engineer
+- Link: https://jobs.ashbyhq.com/Clera/040aa508-cf64-4de2-b609-abb114a62e5a
+- Location: San Francisco United States
+- Posted: Dec 09 19:02 ET
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, machine learning, postgres, python, sql, cohort, pipeline, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Build the clinical data layer for an AI platform, transforming patient-level information from hospitals, biobanks, registries, and clinical trials into a consistent, usable format. You will work closely with bioinformaticians, machine learning engineers, and data partners to prepare reliable, well-governed data for model training.
+
+
+WHAT YOU'LL DO
+
+ - Design and maintain clinical data schemas, migrations, constraints, and tests that protect data integrity.
+
+ - Build pipelines that map varied clinical data formats to a unified model using controlled vocabularies.
+
+ - Ingest partner data with tested, repeatable loaders, quality reports, versioned snapshots, and lineage to source files.
+
+ - Maintain links between clinical records and molecular data across disease areas.
+
+ - Build dashboards and data explorers for browsing cohorts and clinical variables.
+
+ - Implement access controls that respect data-use agreements, and write clean, tested, documented code.
+
+ - Review incoming data with partners and identify issues before they affect downstream work.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Two to five years building data pipelines or databases for clinical, health, or other sensitive data, with production experience in a relevant organization or a strong clinical-data research background.
+
+ - Hands-on Python and SQL skills, plus experience with Postgres or a similar relational database, schema design, migrations, and testing.
+
+ - Familiarity with EHR and registry data, diagnoses, treatments, outcomes, and standards such as OMOP, FHIR, ICD, and LOINC.
+
+ - Experience with modern AI tools in data engineering, including agentic pipelines, and sound judgment around validation, human review, and patient-data safety.
+
+ - Exposure to HIPAA or GDPR requirements, and experience with a major cloud provider such as AWS.
+
+ - Familiarity with workflow orchestration and enough machine learning literacy to understand training data needs.
+
+ - Careful data-quality habits, clear documentation, and an interest in medicine and life sciences.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 3. [MAYBE] DaVita | Analyst, Business (ROPS)
 - Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0475962
 - Location: 09528 - Georgia Remote ; 09528 - Georgia Remote (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -67,7 +128,22 @@ Posting Date 12/09/2026&#xa;1150 Lake Hearn Dr NeSte 100, Atlanta, Georgia, 3034
 
 ---
 
-## 3. [MAYBE] Persona AI | Intern, Machine Learning Engineer
+## 4. [MAYBE] FanDuel | Data Scientist (All Levels)
+- Link: https://www.fanduel.careers/open-positions?gh_jid=8471896
+- Location: Jersey City, New Jersey, United States
+- Posted: Dec 09 20:46 ET
+- Scanner fit: ~70 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, machine learning, python, r, sql, statistic, git, portfolio, quantitative, risk, trading | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+THE POSITION Our roster has an opening with your name on it We're always looking for exceptional Data Scientists for our Sports Modeling &amp; Innovation team to tackle our most challenging sports modeling problems. Through our evergreen hiring approach, we're continually connecting with outstanding data science talent across multiple levels as opportunities arise across our growing business. Our Data Scientists operate at the intersection of sports, technology, and advanced statistical modeling, tackling some of the most complex and exciting challenges in sports gaming. Throughout the lifecycle of a model, from data collection through results, you will create predictive models of sports to build tools and dashboards, price markets, and drive actionable insights across FanDuel Group. You will be working closely with the product and risk and trading teams, modeling player performance, team performance, and game outcomes among other challenges You will promote effective communication of model outputs and contribute to a collaborative code environment. You'll partner closely with Trading, Product, Engineering, and other cross-functional teams to turn complex data into actionable insights, build scalable predictive models, and bring innovative products and solutions to life. As we get to know you, we'll explore where your technical expertise, interests, and experience align with the biggest opportunities across our teams. Because we're considering candidates across multiple levels, we'll determine the appropriate level and compensation based on the depth of your technical expertise, scope of ownership, impact, and leadership experience. We'll be transparent about the level we're considering you for early in the process. Not sure which level is right for you? We'd still love to hear from you. &nbsp; THE GAME PLAN Everyone on our team has a part to play Develop, iterate, and take to production machine learning models to predict sports outcomes and solve problems Iterate and improve on betting product range to ensure market leading offering Continuous improvement in pricing techniques - both at an individual level and working with trading teams to optimize predictive and derivative model pricing Construct models, analyzes and solutions in response to a question or problem posed by a stakeholder or colleague Manage the data preparation process from collection through cleaning Build robust predictive models, showing capabilities of feature and model selection Contribute to a production code environment Work with decision-makers across the company to understand their goals, identify opportunities to use data to develop new insights and improve business results Create dashboards and data visualizations for analysis and communication &nbsp; THE STATS What we’re looking for in our next teammate A minimum of 1 year of Industry Experience in data science, analytics or engineering preferred Bachelor's Degree in a highly numerate major (Math, Stats, Econ, etc.) or relevant experience in data science preferred Strong analytical and quantitative skills, with high proficiency in Python or R, and SQL Understanding and application of Bayesian statistics Experience building and using models to help create production level products and tools Comfortable with command line tools and GitHub Object-oriented design and coding skills Strong verbal and written communication skills Ability to work across teams, locations and time zones Interest or experience in Sports Gaming and/or Fantasy Sports Whether you've built your career in sports analytics or developed your technical expertise in another industry and are excited to apply it to the world of sports, we'd love to hear from you. &nbsp; ABOUT FANDUEL FanDuel Group is the premier mobile gaming company in the United States and Canada. FanDuel Group consists of a portfolio of leading brands across mobile wagering including: America’s #1 Sportsbook, FanDuel Sportsbook; its leading iGaming platform, FanDuel Casino; the industry’s unquestioned leader in horse racing and advance-deposit wagering, FanDuel Racing; and its daily fantasy sports product. &nbsp; In addition, FanDuel Group operates FanDuel TV, its broadly distributed linear cable television network and FanDuel TV+, its leading direct-to-consumer OTT platform. FanDuel Group has a presence across all 50 states, Canada, and Puerto Rico. The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. The company’s affiliates have offices worldwide, including in Ireland, Portugal, Romania, and Australia. FanDuel Group is a subsidiary of Flutter Entertainment, the world's largest sports betting and gaming operator with a portfolio of globally recognized brands and traded on the New York Stock Exchange (NYSE: FLUT). &nbsp; PLAYER BENEFITS We treat our team right We offer amazing benefits above and beyond the basics. We have an array of health plans to choose from (some as low as $0 per paycheck) that include programs for fertility and family planning, mental health support, and fitness benefits. We offer generous paid time off (PTO &amp; sick leave), annual bonus and long-term incentive opportunities (based on performance), 401k with up to a 5% match, commuter benefits, pet insurance, and more - check out all our benefits here: FanDuel Total Rewards . *Benefits differ across location, role, and level. FanDuel is an equal opportunities employer and we believe, as one of our principles states, “We are One Team!”. As such, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, creed, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or any other characteristic protected by state, local or federal law. We believe FanDuel is strongest and best able to compete if all employees feel valued, respected, and included. FanDuel is committed to providing
+
+---
+
+## 5. [MAYBE] Persona AI | Intern, Machine Learning Engineer
 - Link: https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630
 - Location: Houston, TX United States
 - Posted: Dec 09 10:47 ET
@@ -82,7 +158,7 @@ Posting Date 12/09/2026&#xa;1150 Lake Hearn Dr NeSte 100, Atlanta, Georgia, 3034
 
 ---
 
-## 4. [MAYBE] Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid
+## 6. [MAYBE] Blue Cross Blue Shield of Arizona | Business Intelligence Developer - Hybrid
 - Link: https://bcbsaz.wd1.myworkdayjobs.com/bcbsazcareers/job/AZ-Blue-Phoenix-AZ-85021/Business-Intelligence-Developer---Hybrid_R6372
 - Location: AZ Blue Phoenix, AZ 85021 ; AZ Blue Phoenix, AZ 85021 (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -97,7 +173,7 @@ Awarded a Healthiest Employer, Blue Cross Blue Shield of Arizona aims to fulfill
 
 ---
 
-## 5. [MAYBE] Northwestern Medicine | Machine Learning Engineer 
+## 7. [MAYBE] Northwestern Medicine | Machine Learning Engineer 
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166321329
 - Location: Chicago IL us
 - Posted: Dec 09 17:43 ET
@@ -112,7 +188,22 @@ The Machine Learning Engineer , reflects the mission, vision, and values of NM, 
 
 ---
 
-## 6. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
+## 8. [MAYBE] Atomic Machines | AI Applications Engineer, Finance & Business Intelligence
+- Link: https://job-boards.greenhouse.io/atomicmachines/jobs/4545855009
+- Location: Emeryville, California
+- Posted: Dec 09 19:44 ET
+- Scanner fit: ~59 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, forecast, python, sql, tableau, git, kpi, pipeline | Lacks: looker  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Atomic Machines is building the Matter Compiler™, the first in a new class of AI-native, all-digital manufacturing systems that build working machines directly from code. The Matter Compiler&nbsp; (MC) is aimed at micro-machines: motors and gears the size of a grain of sand, robots small enough to work inside the body, cooling built directly into the chips that run AI, and the many devices like them that have been waiting on a way to build them. Its first product is PrimeSwitch™, an electromechanical power relay the size of a button battery that carries 150 amps continuous current and opens in 50 microseconds, about a thousand times faster than a conventional contactor. Founded by Jeff Holden — serial entrepreneur, ex-Amazon SVP and Uber’s first Chief Product Officer — the company has raised $250 million to date. Atomic Machines is based in the San Francisco Bay Area, with offices in Emeryville and Santa Clara. About The Role: Atomic Machines is seeking an experienced applications engineer to build and scale the internal applications, data infrastructure, and AI-enabled workflows that power our Finance function. You will partner directly with Finance and company leadership to develop solutions across financial operations, integrated business planning, financial modeling, business intelligence, and strategic decision-making, taking applications from concept through production and adoption. Finance at Atomic Machines is an AI-native function. We are building a lean, high-leverage Finance organization that combines financial expertise, integrated data infrastructure, purpose-built applications, and AI-enabled workflows. Our approach is to scale our capabilities and organizational impact without a proportional increase in headcount, allowing our team to focus on analysis, judgment, and strategic decision-making. We have established the technical foundation for this operating model, including a centralized finance data warehouse, automated data pipelines, internal applications, business intelligence dashboards, and agent-accessible financial data infrastructure. You will build on this foundation, expanding our capabilities and accelerating the development of new applications. This role reports to the Head of Strategic Growth and partners with Finance and company leadership. While Finance will be your primary focus, the applications, infrastructure, and engineering patterns you develop will help inform the broader adoption of AI-native workflows across Atomic Machines. What You’ll Do: Build and scale finance applications. Design, develop, and deploy internal applications, intelligent agents, and automations that improve financial operations, forecasting, and business decision making.&nbsp; Extend our finance data infrastructure. Expand integrations across procurement, engineering, operations, and enterprise systems. Develop reliable data pipelines, data models and shared business metrics that establish a consistent source of truth.&nbsp; Advance business intelligence and decision support. Deliver dashboards and self-serve tools for budget vs. actuals, burn and runway, headcount against the hiring plan, program spend and operational KPIs. Build trustworthy AI capabilities. Develop AI enabled applications that source authoritative data, maintain traceability, reconcile to financial records, and enable appropriate human oversight.&nbsp; Set the engineering bar. Establish patterns for testing, evaluation, access control, monitoring and documentation that the rest of our AI Applications team can reuse, and mentor junior engineers. Increase organizational leverage. Help Finance and business teams develop the tools, skills and workflows to independently leverage AI and data infrastructure in their day to day work. Protect sensitive data. Handle confidential business data, including compensation, financial, employee and customer data with access controls, governance and security. What You Bring: A bachelor’s degree in Computer Science, Data Science, Engineering, Finance or a related field, or equivalent hands-on experience. 5+ years of professional experience, including 2–3 years of heavy, hands-on AI work building applications and agents for business intelligence that scale across an organization. Experience building and deploying end-to-end applications for finance, accounting, FP&amp;A or business intelligence teams, and working knowledge of the general ledger, accruals, budget vs. actuals and unit economics. Strong proficiency in Python and SQL, with experience in relational databases, modern data warehousing, data modeling, data pipeline development and orchestration, and API-based system integrations. Demonstrated proficiency in AI-assisted software development, with hands-on experience building AI-enabled applications, integrating large language models, and developing agent-based workflows. A track record of shipping BI that people rely on, with clear metric definitions and numbers that reconcile. Experience designing automated tests, AI evaluations, and guardrails to ensure accuracy, reliability, and auditability of AI-enabled applications. The ability to work directly with finance leaders and executives, turn their questions into systems, and explain technical tradeoffs in plain language. Sound judgment with confidential financial and employee data. Nice to Have:&nbsp; Experience with finance and spend tools such as NetSuite, QuickBooks, Ramp, Brex or Bill.com, and BI platforms such as Looker, Hex, Metabase, Sigma or Tableau. Experience at a hardware, manufacturing or deep-tech company, including inventory, BOM costing or capital equipment spend. Familiarity with audit readiness, internal controls or SOX-style processes. Why Join: You’ll own the systems a fast-growing deep-tech company runs its finances and decisions on, with real ownership from day one. Your work will put trusted numbers in front of leadership at every stage of our growth. You’ll help set the engineering standards for our AI Applications team while working with the newest AI tools. The compensation for this position also includes equity and benefits. Salary Range $160,000 &mdash; $220,000 USD Atomic Machines
+
+---
+
+## 9. [MAYBE] City of New York | OEI Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017331721
 - Location: New York City NY us
 - Posted: Dec 09 06:11 ET
@@ -127,7 +218,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 7. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
+## 10. [MAYBE] City of New York | Research Scientist for Disaster Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333446
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -142,7 +233,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 8. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
+## 11. [MAYBE] City of New York | Research Scientist for Life Course Epidemiology, World Trade Center Health Registry
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017333426
 - Location: Long Island City NY us
 - Posted: Dec 09 06:34 ET
@@ -157,7 +248,7 @@ The World Trade Center Health Registry (WTCHR) was created in 2002 to monitor an
 
 ---
 
-## 9. [MAYBE] Peraton | Data Scientist
+## 12. [MAYBE] Peraton | Data Scientist
 - Link: https://careers-peraton.icims.com/jobs/183085/data-scientist/job
 - Location: Herndon, VA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -172,7 +263,7 @@ Peraton Overview Peraton is a next-generation national security company that dri
 
 ---
 
-## 10. [MAYBE] Clera | Data Scientist
+## 13. [MAYBE] Clera | Data Scientist
 - Link: https://jobs.ashbyhq.com/Clera/2aeab81e-0ed8-418b-be39-03d423628f73
 - Location: San Francisco United States
 - Posted: Dec 09 15:03 ET
@@ -226,7 +317,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 11. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
+## 14. [MAYBE] City of New York | Bureau Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332936
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -241,7 +332,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 12. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
+## 15. [MAYBE] City of New York | FSU Research Assistant, Bureau of Environmental Disease Prevention
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332926
 - Location: New York City NY us
 - Posted: Dec 09 06:22 ET
@@ -256,7 +347,7 @@ The mission of the Bureau of Environmental Disease Prevention is to prevent envi
 
 ---
 
-## 13. [MAYBE] City of New York | Data Scientist
+## 16. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332236
 - Location: Brooklyn NY us
 - Posted: Dec 09 06:10 ET
@@ -271,7 +362,7 @@ The Office of Technology and Innovation (OTI) leverages technology to drive oppo
 
 ---
 
-## 14. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
+## 17. [MAYBE] Austin Community College District | CE Hourly Instructor - AI Engineering
 - Link: https://austincc.wd1.myworkdayjobs.com/external/job/Austin-Community-College/CE-Hourly-Instructor---AI-Engineering_R-10005
 - Location: Austin Community College ; Austin Community College (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -286,7 +377,7 @@ Job Posting Closing Times: Job postings are removed from advertising at 12:00 A.
 
 ---
 
-## 15. [MAYBE] Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics
+## 18. [MAYBE] Lowes Foods Grocery Stores | Internship - Data Analytics & Analytics
 - Link: https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job
 - Location: Winston Salem, NC, US
 - Posted: new since the previous sweep (board shows no date)
@@ -301,7 +392,7 @@ Overview This intern will support the analytics team with ad hoc data analysis a
 
 ---
 
-## 16. [MAYBE] Cencora | Pricing Analyst, Generics
+## 19. [MAYBE] Cencora | Pricing Analyst, Generics
 - Link: https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Pricing-Analyst--Generics_R2619392
 - Location: Conshohocken, PA ; Conshohocken, PA (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -316,7 +407,22 @@ Our team members are at the heart of everything we do. At Cencora, we are united
 
 ---
 
-## 17. [MAYBE] Group 1001 | Analytics Engineer
+## 20. [MAYBE] Bank of China USA | Credit Risk Management Department - Risk Analytics Model Intern
+- Link: https://careers-bocusa.icims.com/jobs/4081/credit-risk-management-department---risk-analytics-model-intern/job
+- Location: New York, NY, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 28 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: python, statistic, credit, model risk, risk | Lacks: -  | Note: internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Introduction Established in 1912, Bank of China is one of the largest banks in the world, with over $3 trillion in assets and a footprint that spans more than 60 countries and regions. Our long-term outlook, institutional weight and global breadth provide our clients with a stable and reliable financial partner, whether in Corporate or Personal Banking or our Trade Services, Commodities, Financial Institutions and Global Markets lines of business. Overview The intern will assist senior members in the model team to conduct all business as usual activities. She/he will help collect business/development data, run credit risk ratings/CECL/Stress Test, aggregate model output, conduct data analysis, and also help document models for model risk management purpose (internal model review and audit). She/he will participate in model lifecycle and provide assistance for any finding/regulatory issue (e.g. MRA) remediation. Responsibilities Credit Risk Rating Coordinate the requests from FLUs and CRM CA teams, be familiar with the model setup and requirements, and generate the rating reports as required. Stress Test Run the quarterly stress tests, aggregate the results, perform in-depth analysis, and prepare the reports. Model Risk Governance Update the model docs for ERM reviews, assist the finding remediation, track the finding/issue status. Admin duties Help the team lead on various team admin work such as invoice processing, meeting organization and minutes, meeting deck preparation, etc. Qualifications Bachelor's degree in Math, Statistics, Physics, Computer Science, Financial Engineering, etc. is required. Be familiar with the programming languages such as VBA and Python. Pay Range Actual salary is commensurate with candidate’s relevant years of experience, skillset, education and other qualifications. USD $19.00 - USD $19.00 /Hr.
+
+---
+
+## 21. [MAYBE] Group 1001 | Analytics Engineer
 - Link: https://group1001wd.wd5.myworkdayjobs.com/careers/job/Remote-Location/Analytics-Engineer_R26_0612-1
 - Location: Remote Location ; Remote Location (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -331,7 +437,7 @@ Group 1001 is a consumer-centric, technology-driven family of insurance companie
 
 ---
 
-## 18. [MAYBE] Highmark Health | Reporting Analyst
+## 22. [MAYBE] Highmark Health | Reporting Analyst
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Reporting-Analyst_J291245-1
 - Location: 51 Locations ; PA, Working at Home - Pennsylvania ; MD, Working at Home - Maryland ; WA, Working at Home - Washington ; NC, Working at Home - N Carolina ; LA, Working at Home - Louisiana ; KY, Working at Home - Kentucky ; KS, Working at Home - Kansas ; IN, Working at Home - Indiana ; IL, Working at Home - Illinois ; GA, Working at Home - Georgia ; IA, Working at Home - Iowa ; FL, Working at Home - Florida ; CO, Working at Home - Colorado ; CA, Working at Home - California ; DE, Working at Home - Delaware ; CT, Working at Home - Conneticut ; AR, Working at Home - Arkansas ; AZ, Working at Home - Arizona ; AL, Working at Home - Alabama ; AK, Working at Home - Alaska ; NV, Working at Home - Nevada ; VT, Working at Home - Vermont ; TN, Working at Home -Tennessee ; ID, Working at Home - Idaho ; OK, Working at Home - Oklahoma ; HI, Working at Home - Hawaii ; MS, Working at Home - Mississippi ; UT, Working at Home - Utah ; NH, Working at Home - New Hampshire ; NM, Working at Home - New Mexico ; WY, Working at Home - Wyoming ; ND, Working at Home - North Dakota ; SD, Working at Home-South Dakota ; RI, Working at Home - Rhode Island ; WV, Working at Home - W Virginia ; MO, Working at Home - Montana ; TX, Working at Home - Texas ; DC, Working at Home - Dist of Col ; OH, Working at Home - Ohio ; NJ, Working at Home - New Jersey ; OR, Working at Home - Oregon ; SC, Working at Home-South Carolina ; MO, Working at Home - Missouri ; VA, Working at Home - Virginia ; MA, Working at Home -Massachusetts ; NE, Working at Home - Nebraska ; MN, Working at Home - Minnesota ; MI, Working at Home - Michigan ; WI, Working at Home - Wisconsin ; NY, Working at Home - New York ; ME, Working at Home - Maine (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -346,7 +452,7 @@ Company : United Concordia Dental Job Description : JOB SUMMARY Collect, validat
 
 ---
 
-## 19. [MAYBE] UTHealth Houston | Research Scientist
+## 23. [MAYBE] UTHealth Houston | Research Scientist
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8508
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -361,7 +467,7 @@ Responsible for planning, designing, monitoring, coordinating, analyzing and pro
 
 ---
 
-## 20. [MAYBE] Cerebras | Power Validation Engineer New Grad
+## 24. [MAYBE] Cerebras | Power Validation Engineer New Grad
 - Link: https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490
 - Location: Sunnyvale, CA United States remote
 - Posted: Dec 09 11:57 ET
@@ -453,7 +559,7 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 21. [MAYBE] UTHealth Houston | Research Assistant (Periodontics - Part-Time)
+## 25. [MAYBE] UTHealth Houston | Research Assistant (Periodontics - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8667
 - Location: San Antonio, TX, United States US
 - Posted: Dec 09 (board gives the date only)
@@ -468,7 +574,7 @@ The Department of Periodontics is seeking a part-time Research Assistant to supp
 
 ---
 
-## 22. [MAYBE] Snowflake | Analytics Engineer
+## 26. [MAYBE] Snowflake | Analytics Engineer
 - Link: https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a
 - Location: US-CA-Dublin United States
 - Posted: Dec 08 19:59 ET
@@ -515,7 +621,7 @@ For jobs located in the United States, please visit the job posting on the Snowf
 
 ---
 
-## 23. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
+## 27. [MAYBE] City of New York | Data Engineer, Bureau of Data Technology & Strategy
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332916
 - Location: Long Island City NY us
 - Posted: Dec 09 06:22 ET
@@ -530,7 +636,7 @@ The Center for Population Health Data Science (CPHDS)- launched in October of 20
 
 ---
 
-## 24. [MAYBE] Rockefeller Capital Management | Data Engineer
+## 28. [MAYBE] Rockefeller Capital Management | Data Engineer
 - Link: https://careers-rcm.icims.com/jobs/6974/data-engineer/job
 - Location: Hamilton, NJ, US
 - Posted: new since the previous sweep (board shows no date)
@@ -545,7 +651,7 @@ About Rockefeller Capital Management Rockefeller Capital Management was establis
 
 ---
 
-## 25. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
+## 29. [MAYBE] City of New York | Legislative Research Analyst, Bureau of Government Affairs
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017332996
 - Location: Long Island City NY us
 - Posted: Dec 09 06:23 ET
@@ -560,7 +666,7 @@ The New York City Department of Health and Mental Hygiene (The Health Department
 
 ---
 
-## 26. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
+## 30. [MAYBE] Hearst | Home Care & Cleaning Lab Product Analyst, Good Housekeeping Institute
 - Link: https://job-boards.greenhouse.io/hearst/jobs/4477276009
 - Location: New York, NY, United States
 - Posted: Dec 09 11:54 ET
@@ -575,7 +681,7 @@ Be Part of What's Next The Good Housekeeping Institute is seeking a curious, tec
 
 ---
 
-## 27. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
+## 31. [MAYBE] Atlassian | Machine Learning System Engineer – Central AI
 - Link: https://careers-americas.icims.com/jobs/31200/machine-learning-system-engineer-%e2%80%93-central-ai/job
 - Location: San Francisco, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -590,7 +696,7 @@ Overview Working at Atlassian Atlassians can choose where they work – whether 
 
 ---
 
-## 28. [MAYBE] Centene | Machine Learning Engineer II
+## 32. [MAYBE] Centene | Machine Learning Engineer II
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Machine-Learning-Engineer-II_1679007-2
 - Location: Remote-MO ; Remote-MO (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -605,7 +711,7 @@ Position Purpose: Designs and develops scalable solutions using AI tools and mac
 
 ---
 
-## 29. [MAYBE] GAP | Data Scientist 2
+## 33. [MAYBE] GAP | Data Scientist 2
 - Link: https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/NY-55-Thomas-St/Data-Scientist-2_R225700
 - Location: NY 55 Thomas St ; NY 55 Thomas St (United States of America)
 - Posted: Dec 08 (board gives the date only)
@@ -620,7 +726,22 @@ About the Role Understand the ecommerce dynamic of a multi-brand fashion and ret
 
 ---
 
-## 30. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
+## 34. [MAYBE] JP Morgan Chase | Trust & Safety - Fraud Strategy Analyst- Senior Associate
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815053
+- Location: Palo Alto, CA, United States US Plano, TX, United States
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: econometric, excel, sql, statistic, fraud, portfolio, quantitative, risk | Lacks: sas  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Trust & Safety (T&S) Fraud Risk Management organization protects Merchant Services (MS) from fraud and compliance-related losses by providing detection tooling and operating strategy. The Fraud Strategy team serves as the end-to-end operating partner for the MS business: managing fraud rules and loss prevention with business growth, and owning the full fraud lifecycle — onboarding strategy, monitoring, loss analysis, controls, and product launch governance — while embedding fraud considerations early in product design and execution. As a Trust & Safety -Fraud Strategy Analyst-Senior Associate within the Fraud Strategy team, you will play a critical role in identifying and mitigating fraud risks, leveraging your analytical expertise to promote impactful strategies and deliver end-to-end solutions . Job Responsibilities Develop and maintain analytics to provide management with comprehensive insight into emerging fraud trends and account quality. Analyze key performance metrics and profitability drivers to deliver insights across the full account lifecycle. Gain a deep understanding of operational processes (e.g., manual underwriting, portfolio management, collections) to inform performance drivers. Conduct ad hoc analytics and participate in strategic projects representing the Embedded Finance and Solution organization. Collaborate with cross-functional teams to support solution development and implementation. Present findings and recommendations to stakeholders to inform business decisions. Required Qualifications, Capabilities, and Skills Bachelor’s degree in finance, economics, or a quantitative field. Minimum 2 years of quantitative experience required in strategy, analytics, or related areas. Background in statistics, econometrics, or other quantitative disciplines. Advanced proficiency in SAS, SQL, and spreadsheet tools. Ability to query large datasets and transform raw data into actionable management information. Familiarity with analytic techniques relevant to embedded finance and solutions. Strong analytical and problem-solving abilities. Excellent written and oral communication skills. Experience delivering recommendations to management. FEDERAL DEPOSIT INSURANCE ACT: This position is subject to Section 19 of the Federal Deposit Insurance Act. As such, an employment offer for this position is contingent on JPMorganChase’s review of criminal conviction history, including pretrial diversions or program entries.   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 35. [MAYBE] Cushman & Wakefield | Sr. BI & Analytics Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Remote-CW-Site---USA---Flexible-United-States/Sr-BI---Analytics-Analyst_R345831
 - Location: Remote CW Site - USA - Flexible United States ; Remote CW Site - USA - Flexible United States (United States of America)
 - Posted: Dec 08 (board gives the date only)
