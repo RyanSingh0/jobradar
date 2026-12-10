@@ -17,14 +17,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 11 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 | 12 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 13 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
-| 14 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 15 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 16 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 17 | Brown University Health | Research Assistant 19 | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 18 | Brown University Health | Research Assistant | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 19 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 20 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 21 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 14 | Commure | Forward Deployed Engineer | 47 | 17 in data/analytics/finance occupations | Dec 10 17:32 ET |
+| 15 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 16 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 17 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 18 | Brown University Health | Research Assistant 19 | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 19 | Brown University Health | Research Assistant | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 20 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 21 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 22 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 23 | Amplitude | Senior AI Engineer, Headless | 62 | 8 in data/analytics/finance occupations | Dec 10 17:27 ET |
 
 ---
 
@@ -412,7 +414,91 @@ At DatologyAI, we are dedicated to rewarding talent with competitive salary and 
 
 ---
 
-## 14. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 14. [MAYBE] Commure | Forward Deployed Engineer
+- Link: https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0
+- Location: Mountain View, CA USA Phoenix, AZ Austin, TX Los Angeles, CA Boston, MA New York City, NY San Francisco, CA remote
+- Posted: Dec 10 17:32 ET
+- Scanner fit: ~47 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 17 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: builder | Has: nlp, python, sql, healthcare, risk | Lacks: java  | Note: builder role: Python and SQL asked, 0-2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs.
+
+
+
+Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations nationwide trust Commure to handle $25B+ in annual claims and support over 200 million patient interactions. Our latest $70M raise at a $7B valuation reflects the confidence the market has placed in this mission. We've also been named to the Fortune Future 50 list and the 2026 AI Breakthrough Awards for “Overall NLP Company of the Year.”
+
+
+
+Our team works directly alongside clinicians, not through layers of process, which means the gap between what you build and its impact on patient care is immediate. We move fast, deploy daily, and take full ownership from early thinking to production. If you're energized by hard problems, high stakes, and a team that holds itself to a high bar, you'll find your people here.
+
+
+
+The future of healthcare is being built right now. Come deliver this transformation.
+
+
+
+About the Role
+
+As a Forward Deployed Engineer at Commure, you'll play a crucial role in collaborating directly with healthcare clients, understanding their needs, and actively participating in the design and implementation of customized solutions. This immersive experience offers you the chance to be at the heart of healthcare technology, contributing to projects that enhance patient access, affordability, and care quality. 
+
+In this highly visible position, you'll provide essential technical support, tackle various challenges, and maintain vital documentation. Additionally, by keeping pace with evolving healthcare technology trends, you'll contribute innovative ideas and solutions. Your contributions will be instrumental in advancing our mission to revolutionize healthcare through technology.
+
+
+
+What You’ll Do
+
+ - Be willing to travel up to 20% of the time to client site, build on site, and demo. 
+
+ - Participate in the implementation process, aiding in the integration of our solutions into client settings.
+
+ - Provide technical assistance and contribute to problem-solving during deployment and integration phases.
+
+ - Work collaboratively with healthcare clients to understand their technology needs, compliance requirements, and patient care goals.
+
+ - Support our development and engineering teams in crafting tailored solutions for the healthcare industry.
+
+ - Help identify and address technical challenges encountered during project implementation.
+
+ - Assist in creating and updating technical documentation to streamline client onboarding and system maintenance.
+
+ - Keep informed about the latest trends in healthcare technology and regulations to help propose relevant solutions.
+
+ - Visit new places and meet interesting people in the heart of healthcare
+
+
+
+What You Have
+
+ - Bachelor’s degree in Computer Science, Engineering, or a related field
+
+ - 1+ years of professional experience in software engineering or a similar role
+
+ - Foundational knowledge of full-stack engineering principles and system design.
+
+ - Experience with programming languages such as Python, Javascript, React, and SQL.
+
+ - Experience building 0-1 products
+
+ - Demonstrated strong problem-solving skills and effective communication abilities.
+
+ - Eagerness to collaborate and ability to engage confidently with clients.
+
+ - Adaptability and enthusiasm for working in a fast-paced, client-focused healthcare environment.
+
+
+
+Please be aware that all official communication from us will come exclusively from email addresses ending in @commure.com http://commure.com. Any emails from other domains are not affiliated with our organization.
+
+
+Employees will act in accordance with the organization’s information security policies, to include but not limited to protecting assets from unauthorized access, disclosure, modification, destruction or interference nor execute particular security processes or activities. Employees will report to the information security office any confirmed or potential events or other risks to the organization. Employees will be required to attest to these requirements upon hire and on an annual basis.
+
+---
+
+## 15. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -427,7 +513,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 15. [MAYBE] Exponent | Research Assistant
+## 16. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -442,7 +528,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 16. [MAYBE] bet365 | Product Analyst
+## 17. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -457,7 +543,7 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 17. [MAYBE] Brown University Health | Research Assistant 19
+## 18. [MAYBE] Brown University Health | Research Assistant 19
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant-19_JR-117092
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -472,7 +558,7 @@ SUMMARY: Under supervision and following established policies and procedures,per
 
 ---
 
-## 18. [MAYBE] Brown University Health | Research Assistant
+## 19. [MAYBE] Brown University Health | Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant_JR-115969
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -487,7 +573,7 @@ SUMMARY: Under supervision and following established policies and procedures,per
 
 ---
 
-## 19. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
+## 20. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -502,7 +588,7 @@ Senior Associate, Data Scientist - Credit Line Increase Program Data is at the c
 
 ---
 
-## 20. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
+## 21. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
 - Link: https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404
 - Location: New Albany, OH ; New Albany, OH (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -517,7 +603,7 @@ Job Posting End Date 12-22-2026 Please note the job posting will close on the da
 
 ---
 
-## 21. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 22. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -529,4 +615,139 @@ Job Posting End Date 12-22-2026 Please note the job posting will close on the da
 ### Job description
 
 Who We Are FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations. At FTI Consulting, you’ll work side-by side with leaders who have shaped history, helping solve the biggest challenges making headlines today. From day one, you’ll be an integral part of a focused team where you can make a real impact. You’ll be surrounded by an open, collaborative culture that embraces diversity, recognition, professional development and, most importantly, you. Are you ready to make your impact? About The Role The Data & Analytics (D&A) practice helps clients solve complex business challenges by harnessing the power of data, advanced analytics, and artificial intelligence. Our team works across corporate advisory and transformation engagements, private equity, litigation, investigations, and disputes, applying technical expertise to help clients make strategic decisions, improve performance, manage risk, lead business transformation, and navigate critical situations. Our work spans corporate strategy, private equity value creation, operational improvement, financial crime and regulatory compliance, litigation and investigations, remediation and settlement administration, cyber breach analytics, and AI-enabled business transformation. We combine expertise in data engineering, data science, advanced analytics, and technology development to deliver practical, innovative, and defensible solutions to our clients. Our AI specialists focus on designing, building and deploying applied AI and machine learning solutions for complex, high-value client problems. As a Senior Consultant, you will be a hands-on technical contributor focused on applied AI and engineering. You will help design, develop, test and deploy AI and machine learning solutions, working with clients, domain experts and technical colleagues to translate business needs into practical implementations. You will independently own defined technical tasks and solution components while collaborating with more senior technical leads on architecture and complex engineering decisions. You will work as part of multidisciplinary project teams, staying close to the code and taking responsibility for the quality and timely delivery of your work. You will contribute to reusable tools and engineering practices, share technical knowledge with colleagues and explore emerging AI technologies for their practical application to client problems. What You'll Do Design, build and test components of applied AI and machine learning solutions, contributing from problem definition and prototyping through development, deployment and ongoing improvement. Collaborate with clients, domain experts and technology teams to clarify business needs, translate them into technical requirements and communicate progress and results. Write, review and debug production-quality code for AI/ML models, data pipelines, APIs and supporting application components. Develop and implement AI and machine learning approaches suited to the problem, including generative AI, retrieval-augmented generation, agentic workflows, NLP, forecasting, optimization and traditional machine learning. Apply established engineering patterns and identify trade-offs across model quality, reliability, security, scalability, maintainability, cost and speed to delivery, seeking guidance on complex design decisions. Develop evaluation datasets, tests and quality checks; measure AI/ML outputs against technical and business requirements; and support monitoring, troubleshooting and improvement after deployment. Build and maintain data processing, transformation, validation and retrieval workflows that integrate structured and unstructured data from multiple sources. Manage assigned technical work independently, document implementation decisions, coordinate deliverables, raise risks early and deliver well-tested work under client deadlines. Participate in code and design reviews, troubleshoot implementation challenges, share knowledge with teammates and provide guidance to junior colleagues as appropriate. Contribute reusable components, tools and engineering practices that improve delivery quality and efficiency, while evaluating new models, frameworks and technologies for practical use. How You’ll Grow We are committed to investing in your professional development and providing the tools, resources and support you need to grow throughout your career. We offer a range of programs designed to foster leadership, continuous learning and individual skill development through on-the-job learning, self-guided professional development courses and certifications. You’ll also have access to proprietary and third-party AI tools that empower you to deliver for your clients while developing the deep expertise, judgment and industry knowledge that define a successful career. You’ll be assigned a dedicated coach who will provide mentorship, guidance and support through regular coaching sessions and advocate for your professional growth. As you progress in your career at FTI Consulting, we offer tailored programs at key professional milestones to ensure you’re prepared and empowered to take on your next role. In this role, you will deepen your expertise across applied AI, machine learning, and client delivery while tackling increasingly complex technical challenges. You will learn from experienced technical leaders, collaborate with client stakeholders and develop your ability to own larger workstreams, guide junior colleagues and contribute to the technical quality of our AI work. What You Will Need to Succeed Basic Qualifications 2–4 years of professional experience in applied AI/ML, data science, software engineering, data engineering or a related technical field. Strong proficiency in Python and SQL, with experience writing, debugging and maintaining high-quality code. Hands-on experience developing AI, machine learning or data-driven software solutions, including implementing and testing working prototypes or applications. Practical experience with generative AI techniques, such as large language models, prompting, retrieval-augmented generation or agentic workflows. Experience developing predictive models that are measured against value creation metrics. Profeciency in statistical tests such as, but not limited to, Regressions, ANOVA, and Chi-Squared. Familiarity with software engineering practices including version control, code reviews, automated testing and CI/CD fundamentals. Experience building data pipelines and preparing structured or unstructured data from multiple sources. Ability to test and evaluate AI/ML systems, identify quality issues an [...]
+
+---
+
+## 23. [MAYBE] Amplitude | Senior AI Engineer, Headless
+- Link: https://jobs.ashbyhq.com/amplitude/598357ed-786e-4bde-80c2-8b815470487f
+- Location: San Francisco United States
+- Posted: Dec 10 17:27 ET
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 8 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, llm, ai agent, git, trading, validation | Lacks: -  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-class solution for product, data, and marketing teams. Learn more at amplitude.com http://amplitude.com.
+
+
+
+As an organization, we deliver for our customers by living our values. We operate from a place of humility, take ownership of problems and successes, approach challenges with a growth mindset, and put our customers at the center of everything we do.
+
+
+ABOUT THE ROLE
+
+The Headless team expands how customers, developers, and AI agents discover, access, and get value from Amplitude. As agents increasingly shape how software is discovered and used, we're positioning Amplitude to succeed. Our scope spans MCP, APIs, developer tooling, and integrations, along with how Amplitude gets discovered through our website, search and answer engines (SEO/AEO), and AI agents.
+
+
+We're looking for a hands-on Senior AI Engineer with strong technical leadership, product intuition, and an entrepreneurial mindset. Your main focus will be the technical direction of Amplitude's Model Context Protocol (MCP) server and CLI, but you'll have the range to work on anything across the team. In your first 6–12 months, you'll own the MCP and CLI roadmap and ship measurable improvements in how developers and AI agents discover and use Amplitude.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Drive the strategy and architecture of Amplitude's MCP server and CLI
+
+ - Track how the MCP spec, agent frameworks, and AI clients are evolving, and turn what you learn into roadmap bets for the team
+
+ - Build reliable, intuitive APIs, developer tools, integrations, and agent-facing experiences
+
+ - Lead zero-to-one initiatives that improve how humans and AI agents discover and adopt Amplitude
+
+ - Use Amplitude to measure how agents and developers adopt Amplitude, and act on the insights
+
+ - Mentor engineers and drive alignment across teams
+
+
+WHO YOU ARE
+
+You're motivated by solving customer and business problems, not by any particular technology, and you're comfortable improving existing systems or building new ones. You bring deep technical instincts, strong product sense, and a forward-thinking view of where AI is heading.
+
+Experience & Skills
+
+ - Proven technical leadership with hands-on software development
+
+ - Experience with LLMs, AI agents, MCP, or agentic systems
+
+ - Experience designing evals for LLM or agent systems
+
+ - Strong system design and architectural judgment
+
+ - Experience building and operating production services or APIs
+
+ - Ability to influence technical decisions without formal authority
+
+How You Think & Work
+
+ - Leverage mindset: You see AI as a way to reshape how teams and customers think, plan, and execute, not just a feature to bolt on
+
+ - Context is key: You understand that AI is most powerful when grounded in real data, workflows, and decisions
+
+ - Vision leads utility: You listen closely to users and customers, but you also anticipate their needs and lead with creative, forward-looking solutions
+
+ - Build to learn: You favor fast iteration, usage-based validation, and continuous improvement over upfront perfection
+
+ - Stay ahead of the curve: You follow the AI and developer tooling ecosystem closely, try new models, clients, and protocols as they ship, and bring those learnings back to the team
+
+What Sets You Apart
+
+ - Contributions to the MCP or open-source agent community, or a track record of sharing what you learn through writing or talks
+
+ - Developer platforms, SDKs, CLIs, or third-party integrations
+
+ - Search, information retrieval, SEO, or AEO
+
+ - Growth engineering, experimentation, or developer adoption
+
+ - AI evaluation and observability systems
+
+
+EQUAL EMPLOYMENT OPPORTUNITY AND DIVERSITY STATEMENT
+
+We are committed to equal employment opportunity in both principle and as a matter of policy. We will recruit, hire, train, promote, compensate and provide benefits to all applicants and employees without regard to ancestry, sex, race, color, ethnicity, national origin, gender, age, religion, religious creed, mental and/or physical disability, medical condition, military and/or veteran’s status, genetic information, marital status, sexual orientation, gender identity and/or expression, or any other basis protected by applicable federal, state and local laws. This policy applies to all recruiting, hiring, promotions, upgrades, layoffs, compensation, benefits, terminations and all other privileges, terms and conditions of employment. The firm complies fully with all federal, state and local equal employment opportunity laws.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+
+OUR VALUES:
+
+At Amplitude, our values guide how we show up for one another and for our customers:
+
+ - Humility: We operate from a place of empathy and openness, seeking to understand many points of view.
+
+ - Ownership: We take the initiative to solve problems that drive our shared company success.
+
+ - Growth Mindset: We’re tenacious in the face of challenges and seek feedback in order to grow ourselves and others.
+
+ - Customer Centricity: We put the customer at the center of everything we do and are deeply committed to their success.
+
+
+
+We care about the well-being of our team: We offer competitive pay and benefits packages that reflect our commitment to the health and well-being of our Ampliteers.
+
+Some of our benefit programs include:
+
+ - Excellent  M edical,  D ental and  V ision insurance coverages, with 100% employer-paid premiums for employee Medical,  Dental,   Vision on select plans
+
+ - 401(k) retirement plan with an employer match of up to 1% of your eligible pay each pay period up to $2,000 annually
+
+ - Flexible time off,  p aid holidays, and more
+
+ - Generous stipends to spend on what matters most to you, whether that’s wellness (monthly), commuter transit/parking (monthly), learning and development (quarterly), new hire home office equipment, and much more
+
+ - Excellent Parental benefits including :  12 weeks of Paid Parental Leave, Carrot Fertility Benefits/Adoption/Surrogacy support, Back-up Child Care support
+
+ - Mental health and wellness benefits including no cost employee access to Modern Health coaching & therapy sessions
+
+ - Employee Stock Purchase Program  (ESPP)
+
+
+
+Other fun facts about Amplitude:
+
+ - Our customers love us! They've said we're the #1 product analytics solution https://www.g2.com/categories/product-analytics/enterprise for 23 quarters in a row on G2.
+
+ - We care a lot about product innovation. We've made significant investments in talent and infrastructure to build the most powerful AI analytics platform on [...]
 
