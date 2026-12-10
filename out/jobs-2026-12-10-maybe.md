@@ -7,14 +7,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Intermountain Healthcare | AI/ML Engineer 1 | 80 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 2 | Carter's | AI Developer | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 3 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
-| 4 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 5 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 6 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 7 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
-| 8 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 9 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 10 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 11 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 4 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 5 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 6 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 7 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 8 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 9 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
+| 10 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 11 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 12 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 13 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -161,7 +163,22 @@ Why Hatch
 
 ---
 
-## 4. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
+## 4. [MAYBE] AQR | Quantitative Researcher
+- Link: https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646
+- Location: Greenwich, CT
+- Posted: Dec 10 12:21 ET
+- Scanner fit: ~62 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: econometric, probability, statistic, data quality, pipeline, quantitative, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About AQR Capital Management&nbsp; Founded in 1998, AQR is a global systematic investment management firm. As quantitative investors, research is the foundation of everything we do. We manage a range of alternative and long-only strategies designed to meet the needs of institutional and wealth investors around the world. AQR’s culture reflects the firm’s academic roots and entrepreneurial spirit. Our collaborative environment fuels innovation and encourages employees to ask thoughtful questions, think creatively and bring new ideas forward. Continuous learning is an important part of the employee experience, helping our people build skills and grow throughout their careers. Employees at every level have opportunities to contribute, regardless of title or tenure. The firm has 800 employees with headquarters in Greenwich, Connecticut and offices in London, Frankfurt, Dubai, Hong Kong, Sydney and Bengaluru. Your Role: AQR Capital Management is seeking a talented quantitative researcher to join our team and support quantitative research, data and analytics across systematic investment strategies. The role will involve hands-on research and collaboration with investment professionals across AQR. Your responsibilities may include, but are not limited to: Conducting quantitative research and analysis on new strategy ideas Working with firm-approved AI tools to support the development, testing and evaluation of quantitative research and investment strategies Validating research results and ensuring statistical and analytical rigor Sourcing, onboarding and maintaining high-quality data Designing and maintaining research infrastructure and data pipelines to production standards Supporting implementation and production analytics What You’ll Bring: Bachelor's degree, with a preferred concentration in computer science, financial engineering or other related fields 2+ years of experience in a data driven research environment at a systematic asset manager Solid technical foundation, writing production-quality code with sound engineering practices such as test-driven development, version control, code review and continuous integration Experience with agentic frameworks applied to quantitative research and data analysis Strong, robust technical acumen; validates, tests and takes ownership of every result Solid foundation in statistics, econometrics and quantitative methods Strong written and verbal communication skills Highly organized and process driven, with a strong interest in data quality Ability to manipulate large financial data sets for empirical research and handle complex Strong quantitative skills with demonstrated understanding of mathematics, probability, statistics and linear algebra &nbsp; AQR
+
+---
+
+## 5. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
 - Link: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232177
 - Location: McLean, VA, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -176,7 +193,22 @@ Exceptional Hospitality Starts with You This role is based at our corporate offi
 
 ---
 
-## 5. [MAYBE] Integrity | Data Analyst
+## 6. [MAYBE] Event Source | Business Intelligence & AI Analyst 
+- Link: https://job-boards.greenhouse.io/eventsource/jobs/4546716009
+- Location: Valley View, Ohio
+- Posted: Dec 10 12:21 ET
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, sql, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We’re seeking a positive, motivated individual who embodies our Core Values of Consistency, Adaptability, Reliability, and Teamwork (CART) to join our team! You’ll play a pivotal role in supporting data-driven decision-making, improving business processes, and identifying opportunities to leverage artificial intelligence across the company. You’ll work directly with leaders in Sales, Finance, Operations, Logistics, and Procurement while developing a comprehensive understanding of our systems, equipment, and operations. &nbsp; Essential Duties and Responsibilities &nbsp; &nbsp; Manage company-wide analytics requests from intake through delivery, establish priorities with leadership, and keep stakeholders informed. &nbsp; Collaborate with department leaders to identify business needs, analyze trends, and provide actionable insights and recommendations. &nbsp; Extract, clean, reconcile, and analyze data from ERP systems, spreadsheets, and other operational systems, ensuring accuracy and reliability. &nbsp; Develop and maintain recurring reports, dashboards, and self-service reporting tools to support business decisions. &nbsp; Research, test, and evaluate approved AI platforms to support data analysis, query development, reporting, and process automation. &nbsp; Build, roll out, and maintain AI-driven automations across the company, including recurring reports, data checks, and dashboards. &nbsp; Train team members on AI-driven tools and automations and maintain these solutions as business processes and systems evolve. &nbsp; Validate AI-assisted results against source records and document analytical processes, calculations, assumptions, and data limitations. &nbsp; Collaborate with the company's ERP consultant to resolve data and system issues, identify root causes, document findings, and follow through with enhancements and implementation. &nbsp; Identify opportunities to improve data integrity, reporting capabilities, business processes, and operational efficiency. &nbsp; Perform other duties as assigned. &nbsp; Qualifications: &nbsp; Three to six years of experience in analytics, reporting, finance, operations, business systems, or equivalent practical experience. &nbsp; Proficient in English (written and verbal). &nbsp; Strong Excel skills and experience with SQL or comparable analytical tools. &nbsp; Experience evaluating and utilizing AI platforms and validating results against source data. &nbsp; Experience with ERP reporting, business intelligence dashboards, workflow automation, or multi-location businesses preferred. &nbsp; Strong communication, analytical, organizational, and problem-solving skills; detail-oriented, proactive, and able to prioritize, meet deadlines, and work independently and as part of a team. &nbsp; Must complete Predictive Index Behavioral Assessment. &nbsp; Work Conditions &nbsp; &nbsp; Office-based with some exposure to warehouse environments (some areas may not be heated or air-conditioned).&nbsp; &nbsp;
+
+---
+
+## 7. [MAYBE] Integrity | Data Analyst
 - Link: https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058
 - Location: 3 Locations ; WAP - Scottsdale, AZ ; Gilbert, AZ ; Phoenix, AZ (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -191,7 +223,7 @@ About Western Asset Protection Western Asset Protection is a leading field marke
 
 ---
 
-## 6. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
+## 8. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
 - Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Denver-Health-Medical-Plan---601-Broadway-Denver-CO-80203/Business-Intelligence-Specialty-Analyst---Denver-Health-Medical-Plan--Must-Live-in-Colorado--Weekly-On-Site-Requirement-_R20095-1
 - Location: Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 ; Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -206,7 +238,7 @@ We are recruiting for a mission-driven Business Intelligence Specialty Analyst -
 
 ---
 
-## 7. [MAYBE] DatologyAI | Research Scientist
+## 9. [MAYBE] DatologyAI | Research Scientist
 - Link: https://jobs.ashbyhq.com/DatologyAI/3116aec0-de4f-415b-81dc-946499c48056
 - Location: New York remote
 - Posted: Dec 10 11:15 ET
@@ -312,7 +344,7 @@ At DatologyAI, we are dedicated to rewarding talent with competitive salary and 
 
 ---
 
-## 8. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 10. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -327,7 +359,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 9. [MAYBE] Exponent | Research Assistant
+## 11. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -342,7 +374,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 10. [MAYBE] bet365 | Product Analyst
+## 12. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -357,7 +389,7 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 11. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 13. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
