@@ -8,15 +8,18 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | Carter's | AI Developer | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 3 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
 | 4 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 5 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 6 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 7 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 8 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 9 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
-| 10 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 11 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 12 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 13 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 5 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 6 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 7 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 8 | International Rescue Committee (IRC) | Nutrition Data Analyst | 55 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 9 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 10 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 11 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
+| 12 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 13 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 14 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 15 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 16 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -178,7 +181,22 @@ About AQR Capital Management&nbsp; Founded in 1998, AQR is a global systematic i
 
 ---
 
-## 5. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
+## 5. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+- Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_282108
+- Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 6 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, forecast, sql, statistic, reporting, risk | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Yonkers, New York The SHOW comes alive at MGM Resorts International Have you ever wondered what it would be like to work in a place full of excitement, diversity, and entertainment? Are you enthusiastic about being a team player in one of the most fascinating industries in the world? At MGM Resorts, we seek individuals like YOU to create unique and show-stopping experiences for our guests. THE JOB: The Financial Analyst will provide ad‐hoc reporting and analysis to support the Manager FP&A in the property‐level budgeting process in collaboration with the Corporate FP&A team. The Analyst is located on‐property, and therefore his or her work spans across its functional areas. The Analyst will be expected to support a team that works across functional areas, collaborates well with key property‐ and corporate‐level counterparts, and presents clear analyses and recommendations to senior corporate‐ and property‐level executives. THE DAY-TO-DAY: Collaborates with Manager Planning & Analysis in identifying and executing on analysis opportunities within the property Assists in planning and budgeting activities at the property, fostering strong partnership with Corporate Finance Leverages emerging technologies, including Artificial Intelligence (AI), to enhance analytical capabilities, improve forecasting accuracy, and drive efficiency in financial reporting. Works extensively in Excel (pivot tables/charts, Power Query, Power Pivot, VBA) and Oracle to manage and analyze large datasets Writes, reads, modifies, and enhances SQL queries, tapping into multiple databases to improve efficiency and insight Contributes to financial management of Property by providing insights and recommendations on cash flow, cost identification and allocation, and risk management Collaborates in data and analytics innovation Partners with Enterprise Analytics to assist Property team in action planning on insights, tracking of progress and achievement of goals Creates ad‐hoc reporting, analyzes, and makes recommendations regarding analysis to senior Planning and Analysis team members THE IDEAL CANDIDATE: Must be 18 years or older and able to obtain proper licensure as required by the New York State Gaming Commission Must possess a bachelor’s degree in finance, accounting, business, or a data/analytics-focused discipline Must possess 1+ year of relevant experience in finance, analytics, database marketing, banking, or aligned finance operational internships, preferably within the hospitality industry such as a hotel, resort, or casino setting Must be available to work onsite, Monday through Friday, 9 am-6 pm Must have strong interpersonal skills, sound judgment, project management and problem-solving skills, and excellent oral and written communication to work with internal and external contacts effectively Strong ability to analyze and work with statistical data Must be proficient in Microsoft Excel, Word, PowerPoint, databases, and analytical and financial systems THE PERKS & BENEFITS: Opportunities for professional development and career advancement, including networking opportunities, and community volunteer programs A supportive and collaborative work environment Wellness incentive programs to help you stay healthy physically and mentally Companywide discounts on hotel, entertainment, shopping, and food & beverage Exclusive discounts with our corporate partners on travel, electronics, online shopping, and beyond Complimentary meal in our employee dining room, where you can savor a variety of delicious and healthy options throughout the day Free on-site parking, making your commute hassle-free and convenient VIEW JOB DESCRIPTION: https://mgmresorts.marketpayjobs.com/ShowJob.aspx?EntityID=2&jobcode=19746 Pay Range: The pay range for this role is: $68,200.00 - $113,700.00 This range represents a good faith estimate of the salary range that MGM reasonably expects to pay for the position upon hire. The actual salary offer will take into account a wide range of factors, including location. This position is eligible to participate in the Company’s incentive plan. Employees in this position are eligible to participate in medical, dental, vision, life insurance, 401(k) plans, and time off plans. Specific program offerings vary by eligibility factors such as geographic location, employment status, and union membership. Are you ready to JOIN THE SHOW ? Apply today!
+
+---
+
+## 6. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
 - Link: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232177
 - Location: McLean, VA, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -193,7 +211,7 @@ Exceptional Hospitality Starts with You This role is based at our corporate offi
 
 ---
 
-## 6. [MAYBE] Event Source | Business Intelligence & AI Analyst 
+## 7. [MAYBE] Event Source | Business Intelligence & AI Analyst 
 - Link: https://job-boards.greenhouse.io/eventsource/jobs/4546716009
 - Location: Valley View, Ohio
 - Posted: Dec 10 12:21 ET
@@ -208,7 +226,22 @@ We’re seeking a positive, motivated individual who embodies our Core Values of
 
 ---
 
-## 7. [MAYBE] Integrity | Data Analyst
+## 8. [MAYBE] International Rescue Committee (IRC) | Nutrition Data Analyst
+- Link: https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Nutrition-Data-Analyst_JR00006432
+- Location: New York, NY HQ USA ; New York, NY HQ USA (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, power bi, r, statistic, git, healthcare, publication, quantitative, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | This position is open to candidates with existing work authorization in the location where the position is advertised.
+
+### Job description
+
+The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen their communities. A force for humanity, IRC employees deliver lasting impact by restoring safety, dignity and hope to millions. If you're a solutions-driven, passionate change-maker, come join us in positively impacting the lives of millions of people world-wide for a better future. Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Position Overview: The International Rescue Committee (IRC) is leveraging the power of cutting-edge research, data, and artificial intelligence to transform how we prevent and treat malnutrition in some of the world's most challenging humanitarian settings. Malnutrition remains one of the greatest threats to children's survival, yet the systems used to identify, monitor, and treat children suffering from acute malnutrition are often inefficient and resource intensive. Advances in research, data, and AI create an extraordinary opportunity to change this: generating new evidence about what works, equipping frontline health workers with better tools, and ultimately enabling more children to receive life-saving treatment. The IRC is at the forefront of this effort . Our teams are conducting rigorous research on more cost-effective ways to treat malnutrition, strengthening underlying data systems through tools such as the Community-based Management of Acute Malnutrition (CMAM) Toolkit, and pioneering the use of AI to streamline nutrition data collection, improve the quality and accessibility of information, and unlock new possibilities for real-time analysis and decision-making. We are seeking a Nutrition Data Analyst to help accelerate this ambitious work . This is an exciting opportunity to join a multidisciplinary team of nutrition experts, researchers, software developers, and innovators working at the intersection of humanitarian action, research, data science, and frontier technology. The successful candidate will analyze complex data to generate new insights, strengthen and scale digital nutrition tools, and help to shape, develop, and test AI-powered solutions, and translate research and innovation into practical improvements in frontline nutrition programming. This role offers a unique opportunity to help advance scientific understanding, shape cutting-edge innovation, and translate evidence and technology into practical improvements in children's health and survival. Position Summary: The Nutrition Data Analyst will work within the IRC's global Nutrition team in our international programs department, contributing across three interconnected areas: Research and data analysis (50%): Conduct rigorous analysis of nutrition program and research data to inform programming and contribute to peer-reviewed publications. AI-supported innovation (40%): Help develop, test, and advance AI-assisted nutrition data tools, working with technical experts and external frontier AI lab partners. Digital nutrition systems (10%): Support the rollout and continued improvement of the CMAM Toolkit and related digital tools across IRC country programs. The role will collaborate closely with nutrition specialists, researchers, software developers, and country teams to translate research, data, and technological innovation into practical improvements in nutrition programming. Major Responsibilities: Advance AI-enabled innovation in malnutrition programming (approximately 40%) Shape the development of innovative AI solutions: Bring nutrition expertise to the design and development of tools that address real-world challenges faced by frontline health workers and nutrition programs, translating programmatic needs into practical technical solutions. Unlock new possibilities for data-driven decision-making: Explore opportunities to make nutrition data more accessible and actionable, including through AI-powered analysis, visualization, and tools that allow staff to interrogate data using natural language. Test, learn, and improve: Collaborate with country teams, researchers, and developers to test new tools, assess their accuracy, usability, and impact, and translate lessons into improvements that support wider adoption. Support responsible innovation: Help ensure that new technologies are technically sound, appropriate for humanitarian settings, and designed with strong safeguards for data protection, accuracy, and human oversight. Contribute to scaling successful innovations: Support efforts to adapt and expand promising tools beyond initial pilots, with the ambition of creating solutions that can be deployed across the IRC's global nutrition programs and adopted more widely across the humanitarian sector. Generate new insights through nutrition research data analysis (approximately 50%) Lead high-quality data analysis: Conduct primary and secondary analyses of nutrition program and research data to answer critical questions about malnutrition treatment, program cost-effectiveness, and opportunities for improvement. Apply rigorous analytical methods: Develop analysis plans, and clean, manage, and analyze complex datasets using statistical software including Stata or R, ensuring analytical quality, reproducibility, and robust documentation Contribute to influential research: Prepare tables, figures, and written contributions for peer-reviewed publications and conference presentations and other products that advance learning across the humanitarian and global health sectors. Uphold research standards: Support effective data management, ethical review, and data-sharing requirements, ensuring research is conducted responsibly and to the highest standards. Turn data into actionable insights: Collaborate with Research & Innovation colleagues and nutrition technical advisors to respond to analytical needs, generate insights that inform research priorities, strengthen programs, and support evidence-based decision-making. Strengthen nutrition data systems and their use across programs (approximately 10%) Support the adoption of nutrition tools : Help to roll out the CMAM Toolkit across IRC country programs, gathering user feedback and identifying opportunities to improve its functionality and usability Strengthen and refine digital solutions : Contribute to the ongoing improvement and expansion of the CMAM Toolkit and related nutrition supervision, qual [...]
+
+---
+
+## 9. [MAYBE] Integrity | Data Analyst
 - Link: https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058
 - Location: 3 Locations ; WAP - Scottsdale, AZ ; Gilbert, AZ ; Phoenix, AZ (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -223,7 +256,7 @@ About Western Asset Protection Western Asset Protection is a leading field marke
 
 ---
 
-## 8. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
+## 10. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
 - Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Denver-Health-Medical-Plan---601-Broadway-Denver-CO-80203/Business-Intelligence-Specialty-Analyst---Denver-Health-Medical-Plan--Must-Live-in-Colorado--Weekly-On-Site-Requirement-_R20095-1
 - Location: Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 ; Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -238,7 +271,7 @@ We are recruiting for a mission-driven Business Intelligence Specialty Analyst -
 
 ---
 
-## 9. [MAYBE] DatologyAI | Research Scientist
+## 11. [MAYBE] DatologyAI | Research Scientist
 - Link: https://jobs.ashbyhq.com/DatologyAI/3116aec0-de4f-415b-81dc-946499c48056
 - Location: New York remote
 - Posted: Dec 10 11:15 ET
@@ -344,7 +377,7 @@ At DatologyAI, we are dedicated to rewarding talent with competitive salary and 
 
 ---
 
-## 10. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 12. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -359,7 +392,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 11. [MAYBE] Exponent | Research Assistant
+## 13. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -374,7 +407,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 12. [MAYBE] bet365 | Product Analyst
+## 14. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -389,7 +422,22 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 13. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 15. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
+- Link: https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404
+- Location: New Albany, OH ; New Albany, OH (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~64 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, hypothesis test, python, r, sql, statistic, tableau, reporting, research, validation | Lacks: hadoop, sas  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Posting End Date 12-22-2026 Please note the job posting will close on the day before the posting end date. Job Summary Responsible for conducting intermediate analysis on various data types to uncover hidden patterns and unknown correlations to support business and management decisions. This includes data mining, data auditing, aggregation, validation, and reconciliation. Build reports for management as well as conducts basic hypothesis tests (contextualize basic levels of complexity). Utilizes analytics and statistical software such as SQL, R, Python, Excel, Hadoop, Tableau, SAS, SPSS, and others to perform analysis and interpret data. Create visual dashboards. Job Description What You’ll Do: Develop moderately complex analytical tools to solve high-value business problems across AEP. Proficiently utilize analytical tools and data management skills to provide actionable business intelligence. Continue building and acquiring business knowledge across the organization and utilize knowledge to perform meaningful analyses. Identify and acquire data pertinent to solving business problems. Develop components of predictive and prescriptive systems to optimize operations and support strategic initiatives. Apply data visualization tools to large data sets to enhance data understanding. Perform research to keep abreast of industry practices. Utilize inquiry skills to obtain a clear understanding of business processes and needs. Work with stakeholders to determine value that additional information derived from proper analysis could provide. Collaborate with technology partners to develop data acquisition and data management practices. Develop concise, meaningful written reports and provide oral presentation. Develop reporting dashboards that meet business needs for status, trends, and variances. Collaborate with technology and business units to operationalize meaningful reports and dashboards of industry practices. Consult with business unit partners to identify, prioritize, and develop actionable insights, providing analyses across a variety of core business areas. Note: This position is posted at multiple grade levels and offers a range of opportunities for advancement. The minimum qualifications outlined below apply to the Data Scientist level, with increased educational, skill or experience requirements for higher level Data Scientist Sr's. What We're Looking For: Education requirements are listed below: Bachelors degree in mathematics, operations research, statistics, economics, data science, computer science or related technical field is required. Work Experience requirement listed below: 2 years of relevant work experience is required. An equivalent combination of education and related experience may be considered. Other: Experience with analytics packages, such as SAS, R, SPSS What You’ll Get: In addition to a competitive compensation, AEP offers a unique comprehensive benefits package that aims to support and enhance the overall well-being of our employees. Where Putting the Customer First Powers Everything We Do! At AEP, we’re more than just an energy company — we’re a team of dedicated professionals committed to delivering safe, reliable, and innovative energy solutions. Guided by our mission to put the customer first, we strive to exceed expectations by listening, responding, and continuously improving the way we serve our communities. If you're passionate about making a meaningful impact and being part of a forward-thinking organization, this is the company for you! Compensation Data Compensation Grade: SP20-007 Compensation Range: $74,551.00 - $128,688.00 The Physical Demand Level for this job is: S – Sedentary Work: Exerting up to 10 pounds of force occasionally (Occasionally: activity or condition exists up to 1/3 of the time) and/or a negligible amount of force frequently. (Frequently: activity or condition exists from 1/3 to 2/3 of the time) to lift, carry, push, pull or otherwise move objects, including the human body. Sedentary work involves sitting most of the time but may involve walking or standing for brief periods of time. Jobs are sedentary if walking and standing are required only occasionally, and all other sedentary criteria are met. Hear about it first! Get job alerts by email. Log in to your Candidate Home Account today! If you don't have an account, you can create one. It is hereby reaffirmed that it is the policy of American Electric Power (AEP) to provide Equal Employment Opportunity in all respects of the employer-employee relationship including recruiting, hiring, upgrading and promotion, conditions and privileges of employment, company sponsored training programs, educational assistance, social and recreational programs, compensation, benefits, transfers, discipline, layoffs and termination of employment to all employees and applicants without discrimination because of race, color, religion, sex (including pregnancy, gender identity, and sexual orientation), national origin, age, veteran or military status, disability, genetic information, or any other basis prohibited by applicable law. When required by law, we might record certain information or applicants for employment may be invited to voluntarily disclose protected characteristics.
+
+---
+
+## 16. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
