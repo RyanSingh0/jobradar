@@ -5,25 +5,26 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Intermountain Healthcare | AI/ML Engineer 1 | 80 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 2 | Carter's | AI Developer | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 3 | Legend Biotech | Data Science, Omics Intern | 67 | 4 in data/analytics/finance occupations | Dec 10 14:57 ET |
-| 4 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
-| 5 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 6 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 7 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 8 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 9 | International Rescue Committee (IRC) | Nutrition Data Analyst | 55 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 10 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 11 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 12 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
-| 13 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 14 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 15 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 16 | Brown University Health | Research Assistant 19 | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 17 | Brown University Health | Research Assistant | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 18 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 19 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 20 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 2 | Standard Aero | Pricing Data Analyst | 68 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 3 | Carter's | AI Developer | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 4 | Legend Biotech | Data Science, Omics Intern | 67 | 4 in data/analytics/finance occupations | Dec 10 14:57 ET |
+| 5 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
+| 6 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 7 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 8 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 9 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 10 | International Rescue Committee (IRC) | Nutrition Data Analyst | 55 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 11 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 12 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 13 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
+| 14 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 15 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 16 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 17 | Brown University Health | Research Assistant 19 | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 18 | Brown University Health | Research Assistant | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 19 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 20 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 21 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -42,7 +43,22 @@ Job Description: An AI & ML Engineer designs, develops, and tests AI and Machine
 
 ---
 
-## 2. [MAYBE] Carter's | AI Developer
+## 2. [MAYBE] Standard Aero | Pricing Data Analyst
+- Link: https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10836
+- Location: San Antonio, TX, United States US
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, excel, power bi, sql, credit, healthcare, kpi, reporting, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Pricing Data Analyst San Antonio, TX Build an Aviation Career You’re Proud Of At StandardAero, we use our ingenuity and know-how to find solutions for the simple to the most complex challenges in aviation. Together, we get the job done and done well. Our stability, resources, and respectful culture supports you in building a solid career with a great team you can count on day in and day out for the long term. As a Pricing Data Analyst , you will act as the primary administrator of commercial program terms as it relates to credits, fees, and other contractual or commercial requirements across sectors within StandardAero. You will also work with Customer Programs, Finance, Supply Chain and any other related parties to generate, submit, and validate required reports and ensure that the required financial steps are followed internally. What you’ll do: Maintain pricing catalogs and maintain/validate relevant data to ensure accurate estimating, invoicing, and price book integrity Apply strong attention to detail to ensure accuracy, precision, compliance with contracts, and any additional requirements Ensure compliance, accuracy, and reliability through consistent processes and standard work Collect and validate required data for credits, warranties, and related adjustments, and route to Customer Account Leader for validation and approval Support program teams with data collection and preparation of customer cost estimates and invoices Partner with Finance to ensure transactions are accurately recorded, accounted for, and any accounting issues are resolved Submit reports in a timely manner and follow up to ensure payments are remitted and/or applied correctly Work with Finance/Credit and corporate functions to ensure payments are properly allocated to the correct sector/business unit Collaborate with Operations and Engineering to resolve data issues impacting estimates, invoices, credits, or royalties’ accuracy Perform data analysis, maintain datasets/databases, support administrative program tasks, monitor standard work for improvements, ensure SMS compliance reporting, track KPIs, drive continuous improvement, and complete additional assigned projects Basic Qualifications This position is open to new graduates, early career professionals, and experienced candidates. Post-secondary education or formal training in Finance, Accounting, Data Analytics, Business Administration, or a related field, or equivalent combination of education and experience. Proficiency in Microsoft Office, including Excel (e.g., data entry, sorting/filtering, and use of basic formulas such as SUM and AVERAGE). Demonstrated experience maintaining a high level of accuracy and attention to detail in data entry, analysis, or transactional work. Strong written and verbal communication skills, with the ability to clearly document and communicate findings, issues, and recommendations. Strong organizational and time management skills with the ability to manage multiple priorities and meet deadlines in a structured environment. Demonstrated analytical and problem-solving skills, including the ability to identify issues, evaluate options, and support data-driven decision-making. Self-motivated with demonstrated ability to learn new systems and processes and contribute to continuous improvement initiatives. Desired Skills Experience with business intelligence, reporting, or data visualization tools such as Power BI. Experience with SQL, ERP systems, and CRM platforms. Experience in the aerospace industry or a similarly regulated manufacturing environment preferred. Benefits that make life better Comprehensive Healthcare 401(k) with 100% company match; up to 5% vested Paid Time Off starting on day one Bonus opportunities Health- & Dependent Care Flexible Spending Accounts Short- & Long-Term Disability Life & AD&D Insurance Learning & Training opportunities
+
+---
+
+## 3. [MAYBE] Carter's | AI Developer
 - Link: https://carters.wd1.myworkdayjobs.com/CartersCareers/job/Atlanta-GA/AI-Developer_JR63439
 - Location: Atlanta, GA ; Atlanta, GA (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -57,7 +73,7 @@ Serving the needs of all families with young children, Carter’s Inc. is the la
 
 ---
 
-## 3. [MAYBE] Legend Biotech | Data Science, Omics Intern
+## 4. [MAYBE] Legend Biotech | Data Science, Omics Intern
 - Link: https://job-boards.greenhouse.io/legendcareers/jobs/4762567005
 - Location: Somerset, New Jersey, United States
 - Posted: Dec 10 14:57 ET
@@ -72,7 +88,7 @@ Legend Biotech is a global biotechnology company dedicated to treating and, one 
 
 ---
 
-## 4. [MAYBE] Hatch | Forward Deployed Engineer 
+## 5. [MAYBE] Hatch | Forward Deployed Engineer 
 - Link: https://jobs.ashbyhq.com/Hatch/5eba42b8-4e8f-4554-90dd-b2df33963fc8
 - Location: United States United States remote
 - Posted: Dec 10 06:27 ET
@@ -185,7 +201,7 @@ Why Hatch
 
 ---
 
-## 5. [MAYBE] AQR | Quantitative Researcher
+## 6. [MAYBE] AQR | Quantitative Researcher
 - Link: https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646
 - Location: Greenwich, CT
 - Posted: Dec 10 12:21 ET
@@ -200,7 +216,7 @@ About AQR Capital Management&nbsp; Founded in 1998, AQR is a global systematic i
 
 ---
 
-## 6. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 7. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_282108
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -215,7 +231,7 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 7. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
+## 8. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
 - Link: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232177
 - Location: McLean, VA, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -230,7 +246,7 @@ Exceptional Hospitality Starts with You This role is based at our corporate offi
 
 ---
 
-## 8. [MAYBE] Event Source | Business Intelligence & AI Analyst 
+## 9. [MAYBE] Event Source | Business Intelligence & AI Analyst 
 - Link: https://job-boards.greenhouse.io/eventsource/jobs/4546716009
 - Location: Valley View, Ohio
 - Posted: Dec 10 12:21 ET
@@ -245,7 +261,7 @@ We’re seeking a positive, motivated individual who embodies our Core Values of
 
 ---
 
-## 9. [MAYBE] International Rescue Committee (IRC) | Nutrition Data Analyst
+## 10. [MAYBE] International Rescue Committee (IRC) | Nutrition Data Analyst
 - Link: https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Nutrition-Data-Analyst_JR00006432
 - Location: New York, NY HQ USA ; New York, NY HQ USA (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -260,7 +276,7 @@ The International Rescue Committee (IRC) responds to the world's worst humanitar
 
 ---
 
-## 10. [MAYBE] Integrity | Data Analyst
+## 11. [MAYBE] Integrity | Data Analyst
 - Link: https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058
 - Location: 3 Locations ; WAP - Scottsdale, AZ ; Gilbert, AZ ; Phoenix, AZ (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -275,7 +291,7 @@ About Western Asset Protection Western Asset Protection is a leading field marke
 
 ---
 
-## 11. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
+## 12. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
 - Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Denver-Health-Medical-Plan---601-Broadway-Denver-CO-80203/Business-Intelligence-Specialty-Analyst---Denver-Health-Medical-Plan--Must-Live-in-Colorado--Weekly-On-Site-Requirement-_R20095-1
 - Location: Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 ; Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -290,7 +306,7 @@ We are recruiting for a mission-driven Business Intelligence Specialty Analyst -
 
 ---
 
-## 12. [MAYBE] DatologyAI | Research Scientist
+## 13. [MAYBE] DatologyAI | Research Scientist
 - Link: https://jobs.ashbyhq.com/DatologyAI/3116aec0-de4f-415b-81dc-946499c48056
 - Location: New York remote
 - Posted: Dec 10 11:15 ET
@@ -396,7 +412,7 @@ At DatologyAI, we are dedicated to rewarding talent with competitive salary and 
 
 ---
 
-## 13. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 14. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -411,7 +427,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 14. [MAYBE] Exponent | Research Assistant
+## 15. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -426,7 +442,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 15. [MAYBE] bet365 | Product Analyst
+## 16. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -441,7 +457,7 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 16. [MAYBE] Brown University Health | Research Assistant 19
+## 17. [MAYBE] Brown University Health | Research Assistant 19
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant-19_JR-117092
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -456,7 +472,7 @@ SUMMARY: Under supervision and following established policies and procedures,per
 
 ---
 
-## 17. [MAYBE] Brown University Health | Research Assistant
+## 18. [MAYBE] Brown University Health | Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant_JR-115969
 - Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -471,7 +487,7 @@ SUMMARY: Under supervision and following established policies and procedures,per
 
 ---
 
-## 18. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
+## 19. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -486,7 +502,7 @@ Senior Associate, Data Scientist - Credit Line Increase Program Data is at the c
 
 ---
 
-## 19. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
+## 20. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
 - Link: https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404
 - Location: New Albany, OH ; New Albany, OH (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -501,7 +517,7 @@ Job Posting End Date 12-22-2026 Please note the job posting will close on the da
 
 ---
 
-## 20. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 21. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
