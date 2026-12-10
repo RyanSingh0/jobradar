@@ -6,20 +6,22 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | Intermountain Healthcare | AI/ML Engineer 1 | 80 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
 | 2 | Carter's | AI Developer | 67 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 3 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
-| 4 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 5 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 6 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 7 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
-| 8 | International Rescue Committee (IRC) | Nutrition Data Analyst | 55 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 9 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
-| 10 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
-| 11 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
-| 12 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
-| 13 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 14 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 15 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 16 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 3 | Legend Biotech | Data Science, Omics Intern | 67 | 4 in data/analytics/finance occupations | Dec 10 14:57 ET |
+| 4 | Hatch | Forward Deployed Engineer  | 62 | 2 in data/analytics/finance occupations | Dec 10 06:27 ET |
+| 5 | AQR | Quantitative Researcher | 62 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 6 | MGM Resorts International | Financial Analyst - MGM Yonkers | 62 | 6 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 7 | Hilton Worldwide | Analyst, Workforce Insights & Analytics | 59 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 8 | Event Source | Business Intelligence & AI Analyst  | 57 | none found (check myvisajobs) | Dec 10 12:21 ET |
+| 9 | International Rescue Committee (IRC) | Nutrition Data Analyst | 55 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 10 | Integrity | Data Analyst | 50 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 11 | Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement) | 50 | none found (check myvisajobs) | Dec 09 (board gives the date only) |
+| 12 | DatologyAI | Research Scientist | 50 | 2 in data/analytics/finance occupations | Dec 10 11:15 ET |
+| 13 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
+| 14 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 15 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
+| 16 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 17 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 18 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -53,7 +55,22 @@ Serving the needs of all families with young children, Carter’s Inc. is the la
 
 ---
 
-## 3. [MAYBE] Hatch | Forward Deployed Engineer 
+## 3. [MAYBE] Legend Biotech | Data Science, Omics Intern
+- Link: https://job-boards.greenhouse.io/legendcareers/jobs/4762567005
+- Location: Somerset, New Jersey, United States
+- Posted: Dec 10 14:57 ET
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 4 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: aws, python, r, statistic, git, portfolio, quantitative, research | Lacks: -  | Note: internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | Work Authorization &amp; / Employment Eligibility Applicants must be authorized to work in the United States.
+
+### Job description
+
+Legend Biotech is a global biotechnology company dedicated to treating and, one day, curing life-threatening diseases. Headquartered in Bridgewater, New Jersey, we are advancing the next generation of cell therapy through a portfolio of innovative technologies, including autologous, allogeneic, and in vivo cell therapy approaches. Our research spans chimeric antigen receptor T-cell (CAR-T), T-cell receptor (TCR-T), natural killer (NK) cell-based therapies, and other emerging platforms designed to transform the treatment of serious diseases. From our global network of research and development sites, we are committed to discovering and developing safe, effective, and cutting-edge therapies for patients worldwide. Legend Biotech entered into a global collaboration agreement with Johnson &amp; Johnson to jointly develop and commercialize CARVYKTI® (ciltacabtagene autoleucel; cilta-cel). Through this strategic partnership, we combine complementary expertise and capabilities to advance innovative immunotherapies for patients living with multiple myeloma. Legend Biotech is seeking a Data Science, Omics Intern &nbsp;as part of the Early Drug Development team based in Somerset, NJ . &nbsp; Role Overview We are seeking a motivated undergraduate intern to join a translational data science and biomarker team. The intern will gain hands-on experience working with clinical and multi-omics datasets to help understand disease biology, therapeutic mechanisms, biomarkers, and patient responses. Working closely with scientists and data scientists, the intern will contribute to data organization, quality assessment, visualization, and exploratory analysis of datasets such as flow cytometry, cytokines, genomics, transcriptomics, single-cell RNA-seq, and/or proteomics. &nbsp; Key Responsibilities Support preprocessing, QC, and exploratory analysis of clinical biomarker and omics datasets.&nbsp; Use&nbsp;R and/or Python to analyze and visualize biological data. Generate clear figures and summaries showing longitudinal changes, treatment effects, and relationships between biomarkers and clinical variables.&nbsp; Assist with analysis of high-dimensional datasets, including transcriptomic or single-cell data.&nbsp; Perform basic statistical analyses such as group comparisons, correlations, and exploratory biomarker assessments.&nbsp; Help organize analysis outputs and develop reproducible workflows.&nbsp; Conduct focused literature reviews to provide biological context for analytical findings.&nbsp; Present results and key learnings to the project team. Obtain public datasets. Conducting analysis based on the data to support internal projects. &nbsp; Requirements Exceptional Junior level undergraduate. Computer science, data science background. Experience with Biology is a plus. Basic experience with R and/or Python. Coursework or experience in statistics, data analysis, molecular biology, genetics, or immunology. Interest in applying quantitative methods to biological and clinical questions. Strong attention to detail and willingness to learn. &nbsp; #Li-RG1 #Li-Contract Please note: These benefits are offered exclusively to permanent full-time employees. Contractors are not eligible for benefits through Legend Biotech. Work Authorization &amp; Employment Eligibility Applicants must be authorized to work in the United States. As part of our commitment to maintaining a lawful workforce and ensuring compliance with federal employment regulations, we participate in the
+
+---
+
+## 4. [MAYBE] Hatch | Forward Deployed Engineer 
 - Link: https://jobs.ashbyhq.com/Hatch/5eba42b8-4e8f-4554-90dd-b2df33963fc8
 - Location: United States United States remote
 - Posted: Dec 10 06:27 ET
@@ -166,7 +183,7 @@ Why Hatch
 
 ---
 
-## 4. [MAYBE] AQR | Quantitative Researcher
+## 5. [MAYBE] AQR | Quantitative Researcher
 - Link: https://careers.aqr.com/jobs?gh_jid=8373646&gh_jid=8373646
 - Location: Greenwich, CT
 - Posted: Dec 10 12:21 ET
@@ -181,7 +198,7 @@ About AQR Capital Management&nbsp; Founded in 1998, AQR is a global systematic i
 
 ---
 
-## 5. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
+## 6. [MAYBE] MGM Resorts International | Financial Analyst - MGM Yonkers
 - Link: https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Property---MGM-Yonkers/Financial-Analyst---MGM-Yonkers_282108
 - Location: Property - MGM Yonkers ; Property - MGM Yonkers (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -196,7 +213,7 @@ Yonkers, New York The SHOW comes alive at MGM Resorts International Have you eve
 
 ---
 
-## 6. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
+## 7. [MAYBE] Hilton Worldwide | Analyst, Workforce Insights & Analytics
 - Link: https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/232177
 - Location: McLean, VA, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -211,7 +228,7 @@ Exceptional Hospitality Starts with You This role is based at our corporate offi
 
 ---
 
-## 7. [MAYBE] Event Source | Business Intelligence & AI Analyst 
+## 8. [MAYBE] Event Source | Business Intelligence & AI Analyst 
 - Link: https://job-boards.greenhouse.io/eventsource/jobs/4546716009
 - Location: Valley View, Ohio
 - Posted: Dec 10 12:21 ET
@@ -226,7 +243,7 @@ We’re seeking a positive, motivated individual who embodies our Core Values of
 
 ---
 
-## 8. [MAYBE] International Rescue Committee (IRC) | Nutrition Data Analyst
+## 9. [MAYBE] International Rescue Committee (IRC) | Nutrition Data Analyst
 - Link: https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Nutrition-Data-Analyst_JR00006432
 - Location: New York, NY HQ USA ; New York, NY HQ USA (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -241,7 +258,7 @@ The International Rescue Committee (IRC) responds to the world's worst humanitar
 
 ---
 
-## 9. [MAYBE] Integrity | Data Analyst
+## 10. [MAYBE] Integrity | Data Analyst
 - Link: https://integritymarketing.wd1.myworkdayjobs.com/Integrity/job/WAP---Scottsdale-AZ/Data-Analyst_JR5058
 - Location: 3 Locations ; WAP - Scottsdale, AZ ; Gilbert, AZ ; Phoenix, AZ (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -256,7 +273,7 @@ About Western Asset Protection Western Asset Protection is a leading field marke
 
 ---
 
-## 10. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
+## 11. [MAYBE] Denver Health | Business Intelligence Specialty Analyst - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)
 - Link: https://denverhealth.wd1.myworkdayjobs.com/DHHA-Main/job/Denver-Health-Medical-Plan---601-Broadway-Denver-CO-80203/Business-Intelligence-Specialty-Analyst---Denver-Health-Medical-Plan--Must-Live-in-Colorado--Weekly-On-Site-Requirement-_R20095-1
 - Location: Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 ; Denver Health Medical Plan - 601 Broadway, Denver, CO 80203 (United States of America)
 - Posted: Dec 09 (board gives the date only)
@@ -271,7 +288,7 @@ We are recruiting for a mission-driven Business Intelligence Specialty Analyst -
 
 ---
 
-## 11. [MAYBE] DatologyAI | Research Scientist
+## 12. [MAYBE] DatologyAI | Research Scientist
 - Link: https://jobs.ashbyhq.com/DatologyAI/3116aec0-de4f-415b-81dc-946499c48056
 - Location: New York remote
 - Posted: Dec 10 11:15 ET
@@ -377,7 +394,7 @@ At DatologyAI, we are dedicated to rewarding talent with competitive salary and 
 
 ---
 
-## 12. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 13. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017361751
 - Location: Long Island City NY us
 - Posted: Dec 10 06:15 ET
@@ -392,7 +409,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 13. [MAYBE] Exponent | Research Assistant
+## 14. [MAYBE] Exponent | Research Assistant
 - Link: https://careers-exponent.icims.com/jobs/2605/research-assistant/job
 - Location: Los Angeles, CA, US
 - Posted: new since the previous sweep (board shows no date)
@@ -407,7 +424,7 @@ About Exponent Exponent is the only premium engineering and scientific consultin
 
 ---
 
-## 14. [MAYBE] bet365 | Product Analyst
+## 15. [MAYBE] bet365 | Product Analyst
 - Link: https://jobs.smartrecruiters.com/Bet3651/744000166478426
 - Location: Denver Colorado us
 - Posted: Dec 10 10:49 ET
@@ -422,7 +439,22 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 15. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
+## 16. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
+- Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1
+- Location: McLean, VA ; McLean, VA (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~72 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 458 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, r, spark, sql, statistic, time series, backtest, classification, credit, deep learning, quantitative, research | Lacks: scala  | Note: title says Senior/II: asks 2 years
+- Eligibility: OK | Basic Qualifications: Currently has, or is in the process of obtaining one of the following with an expectation that the required degree will be obtained on or before the scheduled start date: A Bachelor's Degree in a qu
+
+### Job description
+
+Senior Associate, Data Scientist - Credit Line Increase Program Data is at the center of everything we do. As a startup, we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Scientist at Capital One, you’ll be part of a team that’s leading the next wave of disruption at a whole new scale, using the latest in computing and machine learning technologies and operating across billions of customer records to unlock the big opportunities that help everyday people save money, time and agony in their financial lives. Team Description: This role is part of a team of model developers focused on building valuations models for Discover Customer Management programs. The near-term focus is to support Discover integration by fully owning valuations including model development, deployment, and governance. The longer-term scope of the team will be developing more advanced model capabilities and methodologies, monitoring performance, and ongoing stakeholder management. The Model Development team will also partner with the credit program to design the model for destination usage and enable business policies backed by valuations. Role Description In this role, you will: Partner with a cross-functional team of data scientists, software engineers, and product managers to deliver a product customers love Leverage a broad stack of technologies — Python, Conda, AWS, H2O, Spark, and more — to reveal the insights hidden within huge volumes of numeric and textual data Build machine learning models through all phases of development, from design through training, evaluation, validation, and implementation Flex your interpersonal skills to translate the complexity of your work into tangible business goals The Ideal Candidate is: Innovative. You continually research and evaluate emerging technologies. You stay current on published state-of-the-art methods, technologies, and applications and seek out opportunities to apply them. Creative. You thrive on bringing definition to big, undefined problems. You love asking questions and pushing hard to find answers. You’re not afraid to share a new idea. Technical. You’re comfortable with open-source languages and are passionate about developing further. You have hands-on experience developing data science solutions using open-source tools and cloud computing platforms. Statistically-minded. You’ve built models, validated them, and backtested them. You know how to interpret a confusion matrix or a ROC curve. You have experience with clustering, classification, sentiment analysis, time series, and deep learning. A data guru. “Big data” doesn’t faze you. You have the skills to retrieve, combine, and analyze data from a variety of sources and structures. You know understanding the data is often the key to great data science. Basic Qualifications: Currently has, or is in the process of obtaining one of the following with an expectation that the required degree will be obtained on or before the scheduled start date: A Bachelor's Degree in a quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, or a related quantitative field) plus 2 years of experience performing data analytics A Master's Degree in a quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science, or a related quantitative field) or an MBA with a quantitative concentration Preferred Qualifications: Master’s Degree in “STEM” field (Science, Technology, Engineering, or Mathematics), or PhD in “STEM” field (Science, Technology, Engineering, or Mathematics) Experience working with AWS At least 2 years’ experience in Python, Scala, or R At least 2 years’ experience with machine learning At least 2 years’ experience with SQL Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $135,600 - $154,800 for Sr Assoc, Data Science Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan. Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level. This role is expected to accept applications for a minimum of 5 business days. No agencies please. Capital One
+
+---
+
+## 17. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
 - Link: https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404
 - Location: New Albany, OH ; New Albany, OH (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -437,7 +469,7 @@ Job Posting End Date 12-22-2026 Please note the job posting will close on the da
 
 ---
 
-## 16. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 18. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
