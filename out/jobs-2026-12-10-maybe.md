@@ -19,9 +19,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 13 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 10 06:15 ET |
 | 14 | Exponent | Research Assistant | 45 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 15 | bet365 | Product Analyst | 45 | none found (check myvisajobs) | Dec 10 10:49 ET |
-| 16 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 17 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 18 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
+| 16 | Brown University Health | Research Assistant 19 | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 17 | Brown University Health | Research Assistant | 45 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 18 | Capital One | Senior Associate, Data Scientist - Credit Line Increase Program | 72 | 458 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 19 | American Electric Power | Data Scientist (Assc - Sr) | 64 | 7 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 20 | FTI Consulting | Senior Consultant | Data & Analytics – Applied AI | 62 | 5 in data/analytics/finance occupations | Dec 09 (board gives the date only) |
 
 ---
 
@@ -439,7 +441,37 @@ As a Product Analyst, you’ll turn insight from sport and customer behavior int
 
 ---
 
-## 16. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
+## 16. [MAYBE] Brown University Health | Research Assistant 19
+- Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant-19_JR-117092
+- Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+SUMMARY: Under supervision and following established policies and procedures,perform experiments using in vivo and in vitro approaches following established protocols. Review literature in the relevant research field for informational purposes. Administer drugs and other agents, perform minor surgery on animals, and collect and analyze data using statistical methodology. Maintain transgenic mouse colonies and record, and conduct genotyping. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus and Collaborate RESPONSIBILITIES: Calibrates and sets up equipment to be used in monitoring animal response and collecting data during the experiment. Performs minor surgery on research animals as inserting monitoring catheters, or isolating, suturing and electronically stimulating nerves.Conducts experiments according to established protocols and research methodology using in vivo techniques such as stimulating various nerves and administering drugs and hormones. Uses in vitro techniques following standard procedures, such as conducting clinical assays on blood granulocytes.Operates monitoring equipment to gather data such as the effect of various drugs on nerves and sophisticated equipment to analyze serum, tissue samples, etc.Gathers, tabulates, graphs, develops explanatory charts and analyzes data using statistical methodology. May use computer programming to assist in data analysis.Reviews literature pertaining to research being conducted in the scientific area of interest for information in order to better understand the research conducted and to gather data. Performs routine laboratory cleaning and maintenance functions as required.Prepares reagents and/or drugs for use in conducting experiments. Participates in planning research protocols, developing research methodologies on providing input for the interpretation of data. MINIMUM QUALIFICATIONS: BASIC KNOWLEDGE:Completion of a Bachelor of Science Degree in the scientific field off the research being conducted.Completing a Master of Science Degree in the biomedical science field is required. Previous research experience on transgenic mice is preferred.Requires a professional level of knowledge of the scientific field germane to the research being conducted.EXPERIENCE:Three to six months related experience.Works in a laboratory environment with possible exposure to human and animal serum, chemical reagents, animal subjects and radioactive materials. Hazards are minimized with adherence to established safety protocols. Pay Range: $41,537.60-$68,556.80
+
+---
+
+## 17. [MAYBE] Brown University Health | Research Assistant
+- Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Research-Assistant_JR-115969
+- Location: Rhode Island Hospital ; Rhode Island Hospital (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+SUMMARY: Under supervision and following established policies and procedures,perform experiments using in vivo and in vitro approaches following established protocols. Review literature in the relevant research field for informational purposes. Administer drugs and other agents, perform minor surgery on animals, and collect and analyze data using statistical methodology. Maintain transgenic mouse colonies and record, and conduct genotyping. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus and Collaborate RESPONSIBILITIES: Calibrates and sets up equipment to be used in monitoring animal response and collecting data during the experiment. Performs minor surgery on research animals as inserting monitoring catheters, or isolating, suturing and electronically stimulating nerves.Conducts experiments according to established protocols and research methodology using in vivo techniques such as stimulating various nerves and administering drugs and hormones. Uses in vitro techniques following standard procedures, such as conducting clinical assays on blood granulocytes.Operates monitoring equipment to gather data such as the effect of various drugs on nerves and sophisticated equipment to analyze serum, tissue samples, etc.Gathers, tabulates, graphs, develops explanatory charts and analyzes data using statistical methodology. May use computer programming to assist in data analysis.Reviews literature pertaining to research being conducted in the scientific area of interest for information in order to better understand the research conducted and to gather data. Performs routine laboratory cleaning and maintenance functions as required.Prepares reagents and/or drugs for use in conducting experiments. Participates in planning research protocols, developing research methodologies on providing input for the interpretation of data. MINIMUM QUALIFICATIONS: BASIC KNOWLEDGE:Completion of a Bachelor of Science Degree in the scientific field off the research being conducted.Completing a Master of Science Degree in the biomedical science field is required. Previous research experience on transgenic mice is preferred.Requires a professional level of knowledge of the scientific field germane to the research being conducted.EXPERIENCE:Three to six months related experience.Works in a laboratory environment with possible exposure to human and animal serum, chemical reagents, animal subjects and radioactive materials. Hazards are minimized with adherence to established safety protocols. Pay Range: $41,537.60-$68,556.80
+
+---
+
+## 18. [MAYBE] Capital One | Senior Associate, Data Scientist - Credit Line Increase Program
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -454,7 +486,7 @@ Senior Associate, Data Scientist - Credit Line Increase Program Data is at the c
 
 ---
 
-## 17. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
+## 19. [MAYBE] American Electric Power | Data Scientist (Assc - Sr)
 - Link: https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/Data-Scientist_R21404
 - Location: New Albany, OH ; New Albany, OH (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -469,7 +501,7 @@ Job Posting End Date 12-22-2026 Please note the job posting will close on the da
 
 ---
 
-## 18. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
+## 20. [MAYBE] FTI Consulting | Senior Consultant | Data & Analytics – Applied AI
 - Link: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/New-York-NY/Senior-Consultant---Data---Analytics---Applied-AI_JR262164
 - Location: 4 Locations ; New York, NY ; Washington, DC ; Boston, MA ; Chicago, IL (United States of America)
 - Posted: Dec 09 (board gives the date only)
