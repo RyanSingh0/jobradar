@@ -4,15 +4,31 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
-| 2 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 3 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 4 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 5 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 1 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
+| 2 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
+| 3 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 4 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 5 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 6 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] City of New York | Data Analyst
+## 1. [MAYBE] Jobs for Humanity | Data Analyst
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166668720
+- Location: Columbus OH us remote
+- Posted: Dec 11 09:28 ET
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, power bi, sql, statistic, tableau, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Key Responsibilities Collect, organize, clean, and analyze data from various organizational sources. Prepare reports, spreadsheets, and presentations to support management decisions. Monitor program performance and identify trends and areas for improvement. Maintain accurate databases and ensure data consistency. Use Excel and other data analysis tools to organize and interpret information. Create charts, dashboards, and visual reports to communicate findings. Identify discrepancies, investigate data issues, and recommend corrections. Assist with tracking organizational activities, program outcomes, and service delivery. Collaborate with different departments to understand reporting requirements. Maintain confidentiality and follow appropriate data protection procedures. Qualifications & Requirements Strong analytical, critical-thinking, and problem-solving skills. Good written and verbal communication skills in English. Proficiency in Microsoft Excel or Google Sheets. Familiarity with data collection, reporting, and visualization tools. Basic knowledge of statistical analysis and data management. Strong attention to detail and organizational abilities. Ability to interpret data and communicate findings effectively. Familiarity with SQL, Power BI, or Tableau is an advantage. Bachelor's degree in Data Analytics, Statistics, Information Technology, Business, or a related field preferred. Previous data analysis or reporting experience is an advantage but not essential. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 2. [MAYBE] City of New York | Data Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017389931
 - Location: East Elmhurst NY us
 - Posted: Dec 11 06:42 ET
@@ -27,7 +43,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 2. [MAYBE] Fullbay | Customer Success Associate
+## 3. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -42,7 +58,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 3. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 4. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -57,7 +73,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 4. [MAYBE] American Express | Senior Analyst-Data Science
+## 5. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -72,7 +88,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 5. [MAYBE] Oracle | Senior Data Engineer
+## 6. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
