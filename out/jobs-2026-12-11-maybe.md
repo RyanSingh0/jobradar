@@ -9,20 +9,24 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
 | 4 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
 | 5 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
-| 6 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 7 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 8 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 9 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 10 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 11 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
-| 12 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
-| 13 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 14 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 15 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 16 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 17 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 18 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 19 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
+| 6 | Creative Artists Agency | AI Data Engineer | 55 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 7 | Wingstop Restaurants | AI Engineer | 52 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 8 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 9 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 10 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 11 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 12 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 13 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
+| 14 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
+| 15 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 16 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 17 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 18 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
+| 19 | Centene | Sr. Actuarial Analyst - Medicare Analytics | 65 | 18 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 20 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 21 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 22 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 23 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
 
 ---
 
@@ -101,7 +105,37 @@ Key Responsibilities Design, develop, and maintain data models for reporting and
 
 ---
 
-## 6. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
+## 6. [MAYBE] Creative Artists Agency | AI Data Engineer
+- Link: https://caa.wd1.myworkdayjobs.com/Careers/job/Nashville-TN/AI-Data-Engineer_JR9606
+- Location: Nashville, TN ; Nashville, TN (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, llm, machine learning, nlp, python, data quality, git, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Job Description Who We Are Creative Artists Agency (CAA) is the leading entertainment and sports agency, with global expertise in filmed and live entertainment, digital media, publishing, sponsorship sales and endorsemen / Named Most Valuable Sports Agency by Forbes for eight consecutive years, CAA represents more than 2,000 of the world’s top athletes in football, baseball, basketball, hockey, soccer, in addition to coaches, on-air broadc
+
+### Job description
+
+Job Description Who We Are Creative Artists Agency (CAA) is the leading entertainment and sports agency, with global expertise in filmed and live entertainment, digital media, publishing, sponsorship sales and endorsements, media finance, consumer investing, fashion, trademark licensing, and philanthropy. Distinguished by its culture of collaboration and exceptional client service, CAA’s diverse workforce identifies, innovates, and amplifies opportunities for the people and organizations that shape culture and inspire the world. The trailblazer of the agency business, CAA was the first to build a sports business, create an investment bank, launch a venture fund, found technology start-up companies, establish a philanthropic arm, build a business in China, and form a brand marketing services division, among other innovations. Named Most Valuable Sports Agency by Forbes for eight consecutive years, CAA represents more than 2,000 of the world’s top athletes in football, baseball, basketball, hockey, soccer, in addition to coaches, on-air broadcasters, and sports personalities and works in the areas of broadcast rights, corporate marketing initiatives, social impact, and sports properties for sales and sponsorship opportunities. Founded in 1975, CAA is headquartered in Los Angeles, and has offices in New York, Nashville, Memphis, Chicago, Miami, London, Munich, Geneva, Stockholm, Shanghai, and Beijing, among other locations globally. The Role The AI Engineer is a member of a highly motivated CAA Tech team responsible for accelerating the creation of opportunity through the strategic use of data. In this role, you will design and build intelligent systems that transform complex information into structured knowledge and actionable insights using modern AI, machine learning, and generative approaches to solve complex business problems. You will operate across the full lifecycle, from experimentation and evaluation to deployment and optimization, developing solutions that ingest, interpret, and reason over large volumes of data. The ideal candidate combines strong software engineering fundamentals with hands on experience building applied AI systems that operate reliably in production environments and deliver measurable business impact. Responsibilities Development of AI Solutions Design and implement end to end AI workflows for complex data interpretation, knowledge extraction, and reasoning Build systems that convert unstructured content into structured representations Develop and optimize retrieval approaches that combine semantic and lexical search techniques Prototype, evaluate approaches, test feasibility, and productionize generative AI solutions for real world use cases Partner with engineering teams to develop technology infrastructure Optimize systems for latency, cost, and throughput Evaluation, Reliability, and Quality Design and implement evaluation approaches to assess performance, relevance, and effectiveness of AI solutions Apply techniques to improve consistency, accuracy, and trustworthiness of outputs Implement methods for scoring, explainability, and ongoing quality assurance Monitor deployed solutions and data pipelines for performance, stability, and data quality over time Data Wrangling: Identify data sources that can be useful to answer business questions Perform experiments on ingested data to evaluate quality and integrity Build data pipelines for ongoing data extraction Collaboration and Communication Work closely with cross functional team to align data science initiatives with business priorities Partner with leadership to identify and prioritize high impact opportunities for data science applications Present insights and recommendations through clear visualizations tailored for audiences across different roles and expertise levels Qualifications Minimum of 6 years building AI, Machine Learning and NLP solutions Minimum 3 years building applied AI/LLM and generative systems in production environments Bachelor’s degree in a relevant field such Mathematics, Science, Engineering, or Computer Science. Master’s Degree in relevant discipline preferred Strong programming skills in Python and experience building data and AI pipelines Experience with information retrieval, semantic search, or knowledge driven systems Experience with relational, non relational and semantic data stores Strong software engineering fundamentals (APIs, system design, testing, version control) Experience with Natural Language Processing methods and applications preferred Excellent analytical and problem solving skills Demonstrated initiative and ownership of tasks and projects Ability to prioritize, coordinate, and complete tasks to meet deadlines Ability to work effectively both independently and in team environments Ability to present complex problems in simple terms Location This role is hybrid, based in our Nashville office. Compensation The annual base salary range for this position is as follows: Nashville, TN - $129,000 - $170,000 This position is also eligible for benefits and a discretionary bonus. Ultimately, wages may vary based upon factors including, but not limited to, relevant experience, time in role, business sector, and geographic location, among other criteria. Please talk with a CAA Recruiter to learn more. Benefits At CAA, we offer a competitive compensation and benefits* package for all regular full-time employees: Benefits where the company pays 80%-100% of the cost include: Medical, Basic Life and AD&D Insurance Telemedicine Employee assistance and mental health counseling in person, virtually or through text Paid Vacation / Holidays Paid Sick Time Paid Parental Leave and Other Paid Leaves of Absence NICU leave Bereavement resources Adoption Benefits Educational Assistance Mental Health Resources Employee Assistance Plan Employees may also elect to participate in voluntary benefits: Dental, Vision Insurance 401K Plan Flexible Spending Accounts (Health Care and Dependent Care) Health Savings Account Voluntary Life and AD&D Insurance Employee Perks: Commuter Benefits *Benefits offered also include other statutory mandated benefits Creative Artists Agency, LLC (the “Company”) is committed to a policy of Equal Employment Opportunity and will not discriminate on the basis of race (inclusive of traits historically associated with race, including hair texture and protective hairstyles), color, religion, creed, gender or sex (including pregnancy, childbirth, breastfeeding or related medical conditions), national origin, ancestry, age, physical disability, mental disability, medical condition, genetic information, family and medical care leave status, military or veteran status, marital status, family status, sexual orientation, gender identity, gender expression, political affiliation, an employee’s or their dependent’s reproductive health decision making (e.g., the decision to use or access a particular drug, device or medical service), or any other characterist [...]
+
+---
+
+## 7. [MAYBE] Wingstop Restaurants | AI Engineer
+- Link: https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop/job/1175
+- Location: Dallas, TX, United States US
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~52 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, llm, machine learning, python, sql, statistic, ai agent, kpi, pipeline, quantitative | Lacks: databricks, scala, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+WHO WE ARE We’re not in the wing business. We’re in the flavor business. It’s been our mission to Serve the World Flavor since we first opened in 1994, and we’re just getting started. 1997 saw the opening of our first brand partner operated Wingstop location, and by 2002 we had served the world one billion wings. It’s flavor that defines us and has made Wingstop one of the fastest growing brands in the restaurant industry. Above all else – our success is largely due to our people and our core values, or what we call The Wingstop Way of being entrepreneurial, service-minded, fun, and authentic. We believe having a strong people foundation centered on these collective values creates a crave-worthy culture and talented team, as well as ensures our brand is poised for accelerated growth. We all win together. WHAT WE’LL NEED The AI Engineer is responsible for collaborating with multiple departments to support data driven business decisions through building models that optimize, predict, and generate insight by translating business questions into usable decision support products, visualizations & self-service tools that democratizes data across the entire Wingstop enterprise. Work closely with product management and internal stakeholders to define requirements and scope initiatives Collaborate with other data scientists, analysts, and team members to drive AI initiatives. Develop and maintain different AI models tuned for specific business use cases Develop tools to monitor data integrity, KPIs and successful model execution for applications in production. Design and deploy contingency plans to protect against model failures. Contribute to improve scalability and reliability of solutions deployed in production. Other duties as assigned WHAT YOU’LL NEED Bachelors or Masters with concentration in quantitative discipline - Stats, Math, Comp Sci, Engineering, Econ, Quantitative Social Science or similar discipline Certifications Minimum of 2+ years of practical work experience applying data science techniques and toolsets to solve practical problems Preferred experience building Streamlit apps / dashboards. Preferred experience in the restaurant, retail, or hospitality industry applying data science to improve operations and customer experience. Preferred certification in data science or analytics (e.g., Certified Analytics Professional, SnowPro Certified Advanced Data Scientist) Proficient in Python and SQL, with experience applying machine learning and statistical modeling to solve complex business problems. Hands-on experience developing and tuning AI agents mathematical and statistical expertise, along with natural curiosity and a creative mind Experience with LLMs/LangGraph and similar frameworks Strong programming skills in Python, with the ability to automate ML pipelines and data workflows. Hands on experience working in cloud data-lakes such as Snowflake and/or Databricks for scalable analytics and model building. Experience with data modeling (conceptual, logical, physical) to enable robust analytical and predictive solutions. Experience building and tuning Generative AI solutions. Experience evaluating and maintaining agent/solution quality. WHO YOU ARE No job is too small. You recognize that the real work happens in the restaurants, and everything we do should support their success. You stay humble, roll up your sleeves, and always look for ways to help. You learn from others and contribute wherever you can. You care deeply about doing great work and driving results. You’re curious, ask questions, and seek out opportunities to improve. You don’t just point out problems—you bring solutions, ideas, and perspectives that move the team forward. You take full responsibility for your work and see things through to completion. You aren’t afraid to fail because you know that failure is a part of learning and growth. You take action, move fast, and keep pushing forward. You lead with empathy, respect, and emotional intelligence. You collaborate effectively, fostering a culture of trust and constructive feedback. You understand the importance of teamwork and ensure that your actions build others up rather than break them down. You push yourself and others to be better. You embrace healthy conflict, knowing that great ideas and strong teams emerge from honest, constructive conversations. You believe that leaders create leaders and are committed to fostering a culture of growth, challenge, and continuous improvement. BENEFITS FLAVOR PERKS Unlimited paid time off for exempt employees One paid volunteer day of your choice Competitive bonus structure for eligible roles Team member stock purchase plan Health savings or flexible spending account options 401k – (dollar for dollar on the first 3% and then 50 cents on the dollar for the next 2% for team member contributions up to 5% of eligible compensation) Comprehensive medical, dental, and vision benefits Basic life and AD&D insurance provided Pet insurance Education Assistance Wellness reimbursement program Paid maternity and paternity leave FUN IS THE BEST FLAVOR Lunch provided every Tuesday and Thursday in office Discount on Wingstop gift cards Onsite game room Wingstop provides equal opportunities for everyone that works for us and everyone that applies to join our team, without regard to sex or gender, gender identity, gender expression, age, race, religious creed, color, national origin, ancestry, pregnancy, physical or mental disability, medical condition, genetic information, marital status, sexual orientation, any service, past, present, or future, in the uniformed services of the United States (military or veteran status), or any other consideration protected by federal, state, or local law.
+
+---
+
+## 8. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
 - Link: https://jobs-childrensmercykc.icims.com/jobs/40636/research-scientist-phd/job
 - Location: Kansas City, MO, US
 - Posted: new since the previous sweep (board shows no date)
@@ -116,7 +150,7 @@ Thanks for your interest in Children's Mercy! Do you envision finding a meaningf
 
 ---
 
-## 7. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+## 9. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -131,7 +165,7 @@ What We Do At Goldman Sachs, quantitative strategists are the cutting edge of ou
 
 ---
 
-## 8. [MAYBE] Fullbay | Customer Success Associate
+## 10. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -146,7 +180,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 9. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 11. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -161,7 +195,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 10. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+## 12. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
 - Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
 - Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -176,7 +210,7 @@ Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analy
 
 ---
 
-## 11. [MAYBE] True Platform | TrueBridge Research Associate
+## 13. [MAYBE] True Platform | TrueBridge Research Associate
 - Link: https://jobs.lever.co/trueplatform/ad6fe005-333a-4f57-8322-f52ed80e0693
 - Location: Multiple Locations (US) Multiple Locations (US) Boston, MA Philadelphia, Pennsylvania San Francisco, CA Chicago, IL US
 - Posted: Dec 11 12:21 ET
@@ -224,7 +258,7 @@ We will ensure that individuals with disabilities are provided
 
 ---
 
-## 12. [MAYBE] Jobs for Humanity | Remote Data Analyst
+## 14. [MAYBE] Jobs for Humanity | Remote Data Analyst
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480
 - Location: California City CA us remote
 - Posted: Dec 11 12:16 ET
@@ -239,7 +273,7 @@ In this role, primary responsibilities include: Analyzing complex scientific dat
 
 ---
 
-## 13. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 15. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -254,7 +288,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 14. [MAYBE] American Express | Senior Analyst-Data Science
+## 16. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -269,7 +303,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 15. [MAYBE] Mayo Clinic | Senior Biostatistician
+## 17. [MAYBE] Mayo Clinic | Senior Biostatistician
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397011
 - Location: Scottsdale, AZ, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -284,7 +318,37 @@ The Senior Biostatistician functions as a statistical consultant/project manager
 
 ---
 
-## 16. [MAYBE] Oracle | Senior Data Engineer
+## 18. [MAYBE] Zeta Global | Senior Data Scientist
+- Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6290551004
+- Location: Remote - United States
+- Posted: Dec 11 14:52 ET
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, sql, statistic, calibration, git, healthcare, pipeline, quantitative, reporting, research, risk, segmentation | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision is to make sophisticated marketing simple by unifying identity, intelligence, and omnichannel activation into a single platform – powered by one of the industry’s largest proprietary databases and AI. Our enterprise customers across multiple verticals are empowered to personalize experiences with consumers at an individual level across every channel, delivering better results for marketing programs. Zeta was founded in 2007 by David A. Steinberg and John Sculley and is headquartered in New York City with offices around the world. To learn more, go to&nbsp; www.zetaglobal.com . Role Overview The Machine Learning team is at the heart of Zeta Global’s technology, applying advanced data science to make marketing more relevant, measurable, and effective. As a Senior Data Scientist, you will develop and operationalize models, measurement frameworks, and decision systems that turn large-scale data into better outcomes for clients and their customers. You will partner closely with engineering, product, analytics, and business teams to take work from problem definition through production deployment and ongoing evaluation. What you'll do Zeta Global’s technology platform supports a real-time bidding system handling more than 100 billion events daily, real-time reporting across terabytes of data, and machine learning systems operating on more than 40 petabytes of data. Together, these systems help deliver the right message to the right person at the right time. You will help build the intelligence behind these systems, including: Develop additive script and patient-outcome measurement approaches, with rigorous treatment of bias, confounding, incrementality, uncertainty, and causal validity. Build HCP and patient persona, psychographic, behavioral-segmentation, propensity, prioritization, and journey-state models. Design Next Best Action methods that connect DSP, ZX, real-world data, claims/Rx data, and Experience Builder touchpoints. Analyze HCP influence, engagement, message exposure, and prescribing behavior to identify meaningful opportunities for action. Create experimentation and evaluation frameworks for model quality, lift, calibration, drift, fairness, safety, and customer impact. Develop and productionize machine learning models for prediction, ranking, optimization, and decisioning. Partner with engineers to design reliable, scalable, observable ML systems and data products. Communicate findings, tradeoffs, and recommendations clearly to both technical and non-technical partners. Establish best practices for reproducible research, testing, documentation, monitoring, and responsible AI. Problems you may work on Propensity modeling: Use rich behavioral and contextual data to predict outcomes, including rare conversion events and cold-start scenarios.&nbsp; Measurement and causal inference: Determine whether campaigns, content, or interventions created incremental impact—not merely correlation.&nbsp; Bidding and optimization: Translate predicted value into bidding and pacing strategies across auction types, dynamic floors, seasonality, and budget constraints. Experimentation: Design fair, statistically sound experiments and interpret results across many campaigns, audiences, and outcomes. CLTV and churn: Define meaningful outcomes and develop features that represent customer journeys, engagement, and retention risk. Healthcare marketing intelligence: Develop privacy-conscious, scientifically rigorous models and measurement methods for HCP and patient engagement. What you'll bring Strong proficiency in Python and SQL. Experience building, deploying, and maintaining practical machine learning models in production. A solid foundation in statistics, experimentation, causal inference, and model evaluation. Experience working with large-scale data and enterprise machine learning or data platforms. Ability to write clean, modular, testable, and well-documented code. Strong problem-solving skills and the ability to independently own projects from concept through implementation and measurement. Excellent written and verbal communication skills in English, with the ability to explain complex technical work clearly. A collaborative mindset and interest in helping other engineers and partners understand and use data products effectively. A Master’s degree or equivalent practical experience in computer science, mathematics, statistics, physics, engineering, or a related quantitative field. Nice to have Experience with healthcare, life sciences, claims/Rx data, real-world data, or regulated data environments. Experience with digital advertising, e-commerce, marketing technology, or marketplace optimization. Familiarity with GitLab CI or other build and deployment automation. Familiarity with MLOps practices, including model monitoring, feature pipelines, experiment tracking, and governance. Experience working in Agile, remote, and asynchronous teams. We are looking for intellectually curious, motivated people who enjoy tackling challenging, high-impact problems. We hire across experience levels; title, scope, and compensation are aligned to experience. BENEFITS &amp; PERKS Unlimited PTO Excellent medical, dental, and vision coverage Employee Equity Employee Discounts, Virtual Wellness Classes, and Pet Insurance and more!! SALARY RANGE The salary range for this role is $150,000 - $160,000, depending on location and experience.&nbsp; PEOPLE &amp; CULTURE AT ZETA Zeta considers applicants for employment without regard to, and does not discriminate on the basis of an individual’s sex, race, color, religion, age, disability, status as a veteran, or national or ethnic origin; nor does Zeta discriminate on the basis of sexual orientation, gender identity or expression.&nbsp;&nbsp; We’re committed to building a workplace culture of trust and belonging, so everyone feels invited to bring their whole selves to work. We provide a forum for employees to celebrate, support and advocate for one another. Learn more about our commitment to diversity, equity and inclusion here:&nbsp;&nbsp; https://zetaglobal.com/blog/a-look-into-zetas-ergs/ &nbsp; ZETA IN THE NEWS! https://zetaglobal.com/press/?cat=press-releases &nbsp; &nbsp; #LI-TS1 &nbsp; &nbsp; &nbsp; &nbsp;
+
+---
+
+## 19. [MAYBE] Centene | Sr. Actuarial Analyst - Medicare Analytics
+- Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-CT/Sr-Actuarial-Analyst---Medicare-Analytics_1679167
+- Location: 47 Locations ; Remote-CT ; Remote-TN ; Remote-NE ; Remote-KS ; Remote-AZ ; Remote-SD ; Remote-ND ; Remote-IN ; Remote-SC ; Remote-NC ; Remote-IL ; Remote-RI ; Remote-MT ; Remote-ID ; Remote-PA ; Remote-MS ; Remote-IA ; Remote-WY ; Remote-OR ; Remote-MO ; Remote-WV ; Remote-OK ; Remote-MN ; Remote-GA ; Remote-WI ; Remote-OH ; Remote-MI ; Remote-FL ; Remote-WA State ; Remote-NY ; Remote-ME ; Remote-DE ; Remote-VT ; Remote-NV ; Remote-MD ; Remote-DC ; Remote-VA ; Remote-NM ; Remote-MA ; Remote-UT ; Remote-NJ ; Remote-LA ; Remote-CO ; Remote-TX ; Remote-NH ; Remote-KY ; Remote-CA (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~65 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 18 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, forecast, probability, python, sql, statistic, healthcare, quantitative, reporting, risk, validation | Lacks: actuar  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Position Purpose: Own and support key Medicare Advantage actuarial forecasting processes, including financial projections, risk assessment, and analytical studies. Apply strong quantitative reasoning, creative problem-solving, and independent judgment to improve forecasting accuracy, identify financial risks and opportunities, and support business decisions. Key Details: We are seeking a highly analytical, intellectually curious, and motivated individual who enjoys solving complex problems and developing new skills. The ideal candidate demonstrates exceptional quantitative reasoning, creative problem-solving, and the ability to quickly learn new concepts and apply prior experience to unfamiliar challenges. Strong initiative, ownership, accountability, and a willingness to challenge assumptions and develop independent insights are essential, along with effective organizational and communication skills. The position offers significant exposure to Medicare Advantage financial forecasting, risk adjustment, claims, revenue, and other actuarial topics, with opportunities to own key forecasting processes and contribute to diverse analytical projects. Preferred technical skills include advanced Excel, SQL, Python or other analytical programming tools. This fully remote position (continental U.S.) is part of Centene's Actuarial Development Program, offering exam support and professional development opportunities. Own and coordinate recurring Medicare Advantage financial forecasting processes, including consolidation of component models, validation of results, and preparation of financial reporting deliverables Maintain and enhance actuarial forecasting and risk score projection models, identifying opportunities to improve accuracy, efficiency, and analytical capabilities Independently develop and execute actuarial analyses to investigate financial trends, evaluate business risks and opportunities, and communicate actionable insights to leadership Apply knowledge of mathematics, probability, statistics, principles of finance and business to calculate financial outcomes Assist with developing probability tables based on analysis of statistical data and other pertinent information Analyze and evaluate required premium rates Assess cash reserves and liabilities to enable payment of future benefits Analyze various data reports, identify trends and gaps, and recommend actionable solutions to support business decisions. Assist with determining the equitable basis for distributing money for insurance benefits Participate in merger and acquisition analysis Performs other duties as assigned Complies with all policies and standards Education/Experience (not allowed to edit this section): Bachelor’s degree in related field or equivalent experience. Combination of years of experience and number of actuarial exams passed equals or exceeds 5 (Rule of 5). For example, 2 years of actuarial experience and 3 passed actuarial exams. License/Certification: Combination of years of experience and number of actuarial exams passed equals or exceeds 5 (Rule of 5). For example, 2 years of actuarial experience and 3 passed actuarial exams. Pay Range: $70,100.00 - $126,200.00 per year At Centene, we connect people to the care they need to live healthier lives — and the work you do here makes that impact real every day. You’ll take on meaningful challenges that directly support individuals, families, and communities, building your skills while making healthcare more accessible and effective. It’s work with a purpose you can see, backed by a team committed to improving lives well beyond the workday. Centene offers a comprehensive benefits package including: competitive pay, health insurance, 401K and stock purchase plans, tuition reimbursement, paid time off plus holidays, and a flexible approach to work with remote, hybrid, field or office work schedules. Actual pay will be adjusted based on an individual's skills, experience, education, and other job-related factors permitted by law , including full-time or part-time status. Total compensation may also include additional forms of incentives. Benefits may be subject to program eligibility. Centene
+
+---
+
+## 20. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -299,7 +363,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 17. [MAYBE] Brown University Health | Sr. Research Assistant
+## 21. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -314,7 +378,7 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 
 ---
 
-## 18. [MAYBE] Elsevier | Senior ML Ops Engineer
+## 22. [MAYBE] Elsevier | Senior ML Ops Engineer
 - Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
 - Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -329,7 +393,7 @@ Are you a collaborative Machine Learning Ops Engineer looking to work for a miss
 
 ---
 
-## 19. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
+## 23. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017403526
 - Location: Cambridge MA us
 - Posted: Dec 11 14:00 ET
