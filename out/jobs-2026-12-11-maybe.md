@@ -8,36 +8,45 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | Becton Dickinson | Global Trade Analyst - FSFE | 71 | 5 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
 | 3 | Becton Dickinson | Global Trade Analyst - USMCA | 70 | 5 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
 | 4 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
-| 5 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
-| 6 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
-| 7 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
-| 8 | Creative Artists Agency | AI Data Engineer | 55 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
-| 9 | Wingstop Restaurants | AI Engineer | 52 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
-| 10 | Atoms | AI Researcher - New Grad (PhD) | 52 | none found (check myvisajobs) | Dec 11 17:03 ET |
-| 11 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 12 | Applied Information Sciences | Data Engineer | 50 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
-| 13 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 14 | Applied Information Sciences | AI Engineer | 45 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
-| 15 | Samsung | Product Marketing Analyst  | 45 | 33 in data/analytics/finance occupations | Dec 11 16:17 ET |
-| 16 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 17 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 18 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 19 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
-| 20 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
-| 21 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 22 | Horizon media | Senior Analyst, Advanced Analytics | 70 | 12 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 23 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 24 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 25 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
-| 26 | General Motors | Senior/AI/ML Engineer | 66 | 22 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 27 | Centene | Sr. Actuarial Analyst - Medicare Analytics | 65 | 18 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 28 | Etsy | Senior Data Scientist, Seller Assistant | 65 | 19 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 29 | Sundt | AI Engineer II | 64 | 1 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 30 | Zeta Global | Senior QA Engineer, Data Analytics   | 61 | 19 in data/analytics/finance occupations | Dec 11 16:20 ET |
-| 31 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 32 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 33 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 34 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
+| 5 | Jobs for Humanity | Copy of Data Analyst | 68 | none found (check myvisajobs) | Dec 11 18:06 ET |
+| 6 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
+| 7 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 8 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
+| 9 | Jobs for Humanity | Copy of Copy of Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 17:52 ET |
+| 10 | Jobs for Humanity | Copy of Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 17:51 ET |
+| 11 | Creative Artists Agency | AI Data Engineer | 55 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 12 | Fifth Third Bank | Fraud Analyst I - 2027 (Cincinnati, OH) | 54 | 32 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 13 | Wingstop Restaurants | AI Engineer | 52 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 14 | Atoms | AI Researcher - New Grad (PhD) | 52 | none found (check myvisajobs) | Dec 11 17:03 ET |
+| 15 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 16 | Applied Information Sciences | Data Engineer | 50 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 17 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 18 | Applied Information Sciences | AI Engineer | 45 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 19 | Samsung | Product Marketing Analyst  | 45 | 33 in data/analytics/finance occupations | Dec 11 16:17 ET |
+| 20 | Atoms | AI Researcher - New Grad (BS/MS) | 45 | none found (check myvisajobs) | Dec 11 17:09 ET |
+| 21 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 22 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 23 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 24 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
+| 25 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
+| 26 | Jobs for Humanity | Copy of Copy of Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 18:03 ET |
+| 27 | Jobs for Humanity | Copy of Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 18:02 ET |
+| 28 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 29 | Horizon media | Senior Analyst, Advanced Analytics | 70 | 12 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 30 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 31 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 32 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
+| 33 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
+| 34 | General Motors | Senior/AI/ML Engineer | 66 | 22 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 35 | Centene | Sr. Actuarial Analyst - Medicare Analytics | 65 | 18 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 36 | Etsy | Senior Data Scientist, Seller Assistant | 65 | 19 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 37 | Sundt | AI Engineer II | 64 | 1 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 38 | Zeta Global | Senior QA Engineer, Data Analytics   | 61 | 19 in data/analytics/finance occupations | Dec 11 16:20 ET |
+| 39 | Zeta Global | Senior QA Engineer, Data Analytics   | 61 | 19 in data/analytics/finance occupations | Dec 11 16:20 ET |
+| 40 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 41 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 42 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 43 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
 
 ---
 
@@ -101,7 +110,22 @@ Key Responsibilities Collect, organize, clean, and analyze data from various org
 
 ---
 
-## 5. [MAYBE] City of New York | Data Analyst
+## 5. [MAYBE] Jobs for Humanity | Copy of Data Analyst
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166752240
+- Location: Los Angeles CA us remote
+- Posted: Dec 11 18:06 ET
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, power bi, sql, statistic, tableau, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Key Responsibilities Collect, organize, clean, and analyze data from various organizational sources. Prepare reports, spreadsheets, and presentations to support management decisions. Monitor program performance and identify trends and areas for improvement. Maintain accurate databases and ensure data consistency. Use Excel and other data analysis tools to organize and interpret information. Create charts, dashboards, and visual reports to communicate findings. Identify discrepancies, investigate data issues, and recommend corrections. Assist with tracking organizational activities, program outcomes, and service delivery. Collaborate with different departments to understand reporting requirements. Maintain confidentiality and follow appropriate data protection procedures. Qualifications & Requirements Strong analytical, critical-thinking, and problem-solving skills. Good written and verbal communication skills in English. Proficiency in Microsoft Excel or Google Sheets. Familiarity with data collection, reporting, and visualization tools. Basic knowledge of statistical analysis and data management. Strong attention to detail and organizational abilities. Ability to interpret data and communicate findings effectively. Familiarity with SQL, Power BI, or Tableau is an advantage. Bachelor's degree in Data Analytics, Statistics, Information Technology, Business, or a related field preferred. Previous data analysis or reporting experience is an advantage but not essential. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 6. [MAYBE] City of New York | Data Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017389931
 - Location: East Elmhurst NY us
 - Posted: Dec 11 06:42 ET
@@ -116,7 +140,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 6. [MAYBE] CareBridge | AI Engineer
+## 7. [MAYBE] CareBridge | AI Engineer
 - Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR213049
 - Location: 3 Locations ; GA-ATLANTA, 740 W PEACHTREE ST NW ; VA-RICHMOND, 2015 STAPLES MILL RD, ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -131,7 +155,7 @@ Anticipated End Date: 2026-12-18 Position Title: AI Engineer Job Description: AI
 
 ---
 
-## 7. [MAYBE] Jobs for Humanity | Analytics Engineer
+## 8. [MAYBE] Jobs for Humanity | Analytics Engineer
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166679027
 - Location: Dallas TX us remote
 - Posted: Dec 11 10:20 ET
@@ -146,7 +170,37 @@ Key Responsibilities Design, develop, and maintain data models for reporting and
 
 ---
 
-## 8. [MAYBE] Creative Artists Agency | AI Data Engineer
+## 9. [MAYBE] Jobs for Humanity | Copy of Copy of Analytics Engineer
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166751039
+- Location: New York NY us remote
+- Posted: Dec 11 17:52 ET
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: bigquery, dashboard, data visualization, etl, power bi, python, sql, tableau, data quality, pipeline, reporting | Lacks: dbt, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Key Responsibilities Design, develop, and maintain data models for reporting and analytical purposes. Build and maintain reliable data pipelines to collect and organize information from different sources. Transform raw data into structured datasets suitable for analysis and reporting. Develop and maintain dashboards, reports, and data visualization tools. Use SQL to extract, manipulate, and analyze organizational data. Monitor data quality, identify inconsistencies, and implement improvements. Collaborate with data analysts and other departments to understand reporting needs. Automate recurring data preparation and reporting processes. Maintain documentation for data models, workflows, and transformation processes. Support data governance, accuracy, security, and confidentiality requirements. Qualifications & Requirements Strong analytical, critical-thinking, and problem-solving skills. Proficiency in SQL and experience working with relational databases. Familiarity with Python or other programming languages used for data processing. Understanding of data modeling, ETL/ELT processes, and data transformation. Experience with tools such as dbt, Snowflake, BigQuery, or similar platforms is an advantage. Familiarity with Power BI, Tableau, or other data visualization tools. Strong attention to detail and commitment to data accuracy. Ability to communicate technical information clearly. Good written and verbal communication skills in English. Bachelor's degree in Computer Science, Data Analytics, Information Systems, or a related field preferred. Previous analytics engineering, data engineering, or business intelligence experience is an advantage. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 10. [MAYBE] Jobs for Humanity | Copy of Analytics Engineer
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166750949
+- Location: Los Angeles CA us remote
+- Posted: Dec 11 17:51 ET
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: bigquery, dashboard, data visualization, etl, power bi, python, sql, tableau, data quality, pipeline, reporting | Lacks: dbt, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Key Responsibilities Design, develop, and maintain data models for reporting and analytical purposes. Build and maintain reliable data pipelines to collect and organize information from different sources. Transform raw data into structured datasets suitable for analysis and reporting. Develop and maintain dashboards, reports, and data visualization tools. Use SQL to extract, manipulate, and analyze organizational data. Monitor data quality, identify inconsistencies, and implement improvements. Collaborate with data analysts and other departments to understand reporting needs. Automate recurring data preparation and reporting processes. Maintain documentation for data models, workflows, and transformation processes. Support data governance, accuracy, security, and confidentiality requirements. Qualifications & Requirements Strong analytical, critical-thinking, and problem-solving skills. Proficiency in SQL and experience working with relational databases. Familiarity with Python or other programming languages used for data processing. Understanding of data modeling, ETL/ELT processes, and data transformation. Experience with tools such as dbt, Snowflake, BigQuery, or similar platforms is an advantage. Familiarity with Power BI, Tableau, or other data visualization tools. Strong attention to detail and commitment to data accuracy. Ability to communicate technical information clearly. Good written and verbal communication skills in English. Bachelor's degree in Computer Science, Data Analytics, Information Systems, or a related field preferred. Previous analytics engineering, data engineering, or business intelligence experience is an advantage. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 11. [MAYBE] Creative Artists Agency | AI Data Engineer
 - Link: https://caa.wd1.myworkdayjobs.com/Careers/job/Nashville-TN/AI-Data-Engineer_JR9606
 - Location: Nashville, TN ; Nashville, TN (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -161,7 +215,22 @@ Job Description Who We Are Creative Artists Agency (CAA) is the leading entertai
 
 ---
 
-## 9. [MAYBE] Wingstop Restaurants | AI Engineer
+## 12. [MAYBE] Fifth Third Bank | Fraud Analyst I - 2027 (Cincinnati, OH)
+- Link: https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Fraud-Analyst-I_R71860
+- Location: Cincinnati, OH ; Cincinnati, OH (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 32 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, fraud, reporting, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Make banking a Fifth Third better® We connect great people to great opportunities. Are you ready to take the next step? Discover a career in banking at Fifth Third Bank. GENERAL FUNCTION: The Fraud Analyst I is a cross functional position within Fraud Operations. Fraud Analyst Is can support the Fraud Detection, Fraud Communication, and Domestic Collections teams based on staffing and business needs. Fraud Detection - Responsible for analyzing and decisioning alerts on fraud detection systems to determine what actions need to be taken (e.g., placing holds, opening cases, etc.). Fraud Detection responsibilities includes both verbal and written communication to internal and external customers. Fraud Communication – Responsible for handling direct communications with bank customers, bank employees, and offshore fraud call service partners. Communications are handled via phone calls (customer, bank employees, offshore partner) and chat (Retail bank employees and offshore partner). Domestic Collections – Responsible for processing and decisioning fraud check dispute claims . Includes working alerts, dispute cases and inbound call inquiries supporting the customer, retail partner and bank transfers. Fraud Detection, Fraud Communication, and Domestic Collections functions require attention to detail, multi-tasking, communication, and critical thinking skills. Fraud Analyst Is also assist Fraud Operations leadership in developing policies and procedures to enhance processes and reduce fraud risk. Responsible and accountable for risk by openly exchanging ideas and opinions, elevating concerns, and personally following policies and procedures as defined. Accountable for always doing the right thing for customers and colleagues and ensures that actions and behaviors drive a positive customer experience. While operating within the Banks risk appetite, achieves results by consistently identifying, assessing, managing, monitoring, and reporting risks of all types. ESSENTIAL DUTIES & RESPONSIBILITIES: Review, analyze, and decision fraud detection system alerts in accordance with the Fraud Department’s policies, processes, and procedures. Communicate directly with customers and bank personnel to address fraud risk and concerns, educating on fraud topics as needed. Open and prep fraud cases. Appropriately escalate matters associated with fraud activity that warrant engagement to supervisory staff. Provide fraud-related support and work with the first line of defense for the Bank. Work with various business units to understand the alerted activity and ensure compliance with laws. Meet scheduling and time tracking expectations to support performance tracking. Meet performance, quality, and customer service standards. Perform other duties as required. SUPERVISORY RESPONSIBILITIES: None. MINIMUM KNOWLEDGE, SKILLS & ABILITIES REQUIRED: Bachelor's degree in Criminal Justice, Cybersecurity, or related field. Must be a Fall 2026 or Spring 2027 graduate. Minimum GPA of 3.0 required. One to three years of experience in fraud, banking, investigative work, or a related field preferred. Associate's degree or equivalent work experience. Strong analytical, problem-solving, multi-tasking, and conflict resolution skills. Strong oral and written communication skills; ability to communicate effectively verbally and in writing with internal and external customers on fraud related matters. Functional understanding of federal and state laws and regulations related to fraud as well as functional understanding of bank fraud industry trends. Proactive in identifying potential concerns and following-up to resolve such issues. Excellent teamwork, interpersonal, and relationship building skills. Ability to make decisions or know when to escalate matters to management. Ability to collaborate with others, initiate action, adapt to change, and accept challenging assignments. Ability to communicate effectively with management. Ability to work independently and complete assigned work in a timely and accurate manner. Proficiency with Microsoft Office Suite. #LI-GM1 WORKING CONDITIONS: Position is on-site. Normal office environment with little exposure to dust, noise, temperature, and the like. Extended viewing of a LED/LCD computer monitor. #EarlyCareers #Fraud Fraud Analyst I - 2027 (Cincinnati, OH) At Fifth Third, we understand the importance of recognizing our employees for the role they play in improving the lives of our customers, communities and each other. Our Total Rewards include comprehensive benefits and differentiated compensation offerings to give each employee the opportunity to be their best every day. The base salary for this position is reflective of the range of salary levels for all roles within this pay grade across the U.S. Individual salaries within this range will vary based on factors such as role, relevant skillset, relevant experience, education and geographic location. Our extensive benefits programs are designed to support the individual needs of our employees and their families, encompassing physical, financial, emotional and social well-being. You can learn more about those programs on our 53.com Careers page at: https://www.53.com/content/fifth-third/en/careers/benefits.html or by consulting with your talent acquisition partner. LOCATION -- Cincinnati, Ohio 45227 Attention search firms and staffing agencies: do not submit unsolicited resumes for this posting. Fifth Third does not accept resumes from any agency that does not have an active agreement with Fifth Third. Any unsolicited resumes – no matter how they are submitted – will be considered the property of Fifth Third and Fifth Third will not be responsible for any associated fee. Fifth Third Bank, National Association is proud to have an engaged and inclusive culture and to promote and ensure equal employment opportunity in all employment decisions regardless of race, color, gender, national origin, religion, age, disability, sexual orientation, gender identity, military status, veteran status or any other legally protected status.
+
+---
+
+## 13. [MAYBE] Wingstop Restaurants | AI Engineer
 - Link: https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop/job/1175
 - Location: Dallas, TX, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -176,7 +245,7 @@ WHO WE ARE We’re not in the wing business. We’re in the flavor business. It�
 
 ---
 
-## 10. [MAYBE] Atoms | AI Researcher - New Grad (PhD)
+## 14. [MAYBE] Atoms | AI Researcher - New Grad (PhD)
 - Link: https://job-boards.greenhouse.io/cssmerge/jobs/8980501002
 - Location: San Francisco, CA
 - Posted: Dec 11 17:03 ET
@@ -191,7 +260,7 @@ Who we are Atoms is building the machines that power the next era of progress. O
 
 ---
 
-## 11. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
+## 15. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
 - Link: https://jobs-childrensmercykc.icims.com/jobs/40636/research-scientist-phd/job
 - Location: Kansas City, MO, US
 - Posted: new since the previous sweep (board shows no date)
@@ -206,7 +275,7 @@ Thanks for your interest in Children's Mercy! Do you envision finding a meaningf
 
 ---
 
-## 12. [MAYBE] Applied Information Sciences | Data Engineer
+## 16. [MAYBE] Applied Information Sciences | Data Engineer
 - Link: https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/Data-Engineer_JR2026001502
 - Location: Remote - VA ; Remote - VA (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -221,7 +290,7 @@ Why AIS? When you join AIS, you’re joining a mission-driven team that’s pass
 
 ---
 
-## 13. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+## 17. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -236,7 +305,7 @@ What We Do At Goldman Sachs, quantitative strategists are the cutting edge of ou
 
 ---
 
-## 14. [MAYBE] Applied Information Sciences | AI Engineer
+## 18. [MAYBE] Applied Information Sciences | AI Engineer
 - Link: https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/AI-Engineer_JR2026001501
 - Location: Remote - VA ; Remote - VA (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -251,7 +320,7 @@ Why AIS? When you join AIS, you’re joining a mission-driven team that’s pass
 
 ---
 
-## 15. [MAYBE] Samsung | Product Marketing Analyst 
+## 19. [MAYBE] Samsung | Product Marketing Analyst 
 - Link: https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8229040003
 - Location: San Jose, California, United States
 - Posted: Dec 11 16:17 ET
@@ -266,7 +335,22 @@ Please Note: To provide the best candidate experience amidst our high applicatio
 
 ---
 
-## 16. [MAYBE] Fullbay | Customer Success Associate
+## 20. [MAYBE] Atoms | AI Researcher - New Grad (BS/MS)
+- Link: https://job-boards.greenhouse.io/cssmerge/jobs/8980549002
+- Location: San Francisco, CA
+- Posted: Dec 11 17:09 ET
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: python, pytorch, git, healthcare, pipeline, quantitative, research, validation | Lacks: c++, scala  | Note: no H-1B filings found for this employer early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Who we are Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more scalable, and more productive. This work requires more than robotics. It requires deep integration across AI, hardware, software, operations, manufacturing, and real estate. We don’t just build machines in a lab. We deploy them into real environments, operate them, learn from them, and improve them until they work at scale. We are researchers, roboticists, engineers, and builders. We believe the next great technology companies will not only transform information, but the physical systems that shape everyday life. If you want to work on hard problems with real-world impact, join us. &nbsp; About the role We are seeking a full-time AI Researcher (New Grad) to join our founding team and bridge the gap between high-level AI research and real-world physical actuation for our next-generation autonomous transport platforms. In this role, you will contribute directly to core research initiatives on Perception, World Models, and Action models. You will help translate cutting-edge theoretical breakthroughs into scalable, real-world deployment on physical autonomous systems, driving how our platforms perceive, simulate, and navigate complex environments. &nbsp; What you’ll do Train, evaluate, and fine-tune multimodal models that map real-time sensor inputs and behavioral goals to vehicle actuation. Experiment with generative world model architectures using multi-sensor log data to improve simulation fidelity and trajectory querying. Prototype, benchmark, and scale reinforcement learning (RL), trajectory planning, and model distillation algorithms based on state-of-the-art literature. Integrate emerging AI research models into internal training and deployment pipelines, optimizing for latency and physical vehicle constraints. Systematically analyze edge cases and failure modes in novel, unstructured operating environments to iterate on model performance and stability. Design and run rigorous closed-loop simulation benchmarks alongside engineering and validation teams to identify bottlenecks and guide model improvements. Collaborate with cross-functional teams across hardware, systems, and robotics software to test and validate models on physical fleets. &nbsp; What we're looking for Education: Recent graduate or completing a Bachelor’s or Master’s degree in Computer Science, EECS, Robotics, AI, or a closely related quantitative field. Core Expertise: Coursework, substantial project experience, or research background focused on at least one of the following domains: Generative World Models / Video Generation / Diffusion Models Vision-Language-Action (VLA) models or embodied AI Reinforcement Learning (RL), trajectory optimization, or decision-making systems Large-scale multimodal Transformer architectures applied to robotics or spatio-temporal data Framework Fluency: Advanced hands-on proficiency with PyTorch or JAX for training, fine-tuning, and evaluating neural network architectures. Programming: Strong programming skills in Python and working knowledge of C++ (C++14 or newer). Preferred qualifications Prior internship, co-op, or published academic research experience in autonomous driving, mobile robotics, computer vision, or spatial AI. Experience working with simulation environments (e.g., Isaac Sim, CARLA) or robotic hardware platforms. Familiarity with model optimization techniques (e.g., quantization, TensorRT, ONNX) for edge compute deployment. &nbsp; Why join us At Atoms, you’ll work on one of the defining challenges of our time bringing automation into the physical world to drive real, lasting impact. We exist to uncover valuable unknown truths and turn them into progress, which means constantly pushing beyond what’s known and building what doesn’t yet exist. The work is ambitious and often challenging, but it’s grounded in a shared sense of purpose and a team committed to seeing it through together. Our work only matters if it serves others, and we know that meaningful progress depends on the trust of the people we serve and the strength of our team so we invest in both, creating an environment where you can do your best work and grow. &nbsp; What else you need to know This role is based in our Mountain View or San Francisco office. Atoms is a company driven by invention and continuous change, we are constantly reimagining our industries, building new products, and refining how we operate. We do our best work together. That’s why all of our office-based teams work onsite, five days a week. The base salary range for this role is $170,000 per year. Actual compensation will be determined on an individual basis and may vary depending on experience, skills, and qualifications. Base salary is just one part of your total rewards package. You may also be eligible for equity awards and an annual performance-based bonus. Benefits Summary (USA Full-Time Exempt Employees): Medical, dental, and vision insurance (multiple plans, incl. HSA options). Company-paid life and disability insurance (short- and long-term). Voluntary insurance: accident, critical illness, hospital indemnity. Optional supplemental life insurance for self, spouse, and children. Pet insurance discount. 401(k). Health Savings Account (HSA) Flexible Spending Accounts (Healthcare, Dependent Care, Commuter) Time Off policies: Discretionary vacation days 8 paid holidays per year Paid sick time Paid Bereavement leave Paid Parental Leave Benefits are subject to change at the company's discretion. Atoms accepts applications on an ongoing basis. &nbsp; Ready to join us as we serve those who serve others?&nbsp; #LI-Onsite
+
+---
+
+## 21. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -281,7 +365,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 17. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 22. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -296,7 +380,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 18. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+## 23. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
 - Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
 - Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -311,7 +395,7 @@ Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analy
 
 ---
 
-## 19. [MAYBE] True Platform | TrueBridge Research Associate
+## 24. [MAYBE] True Platform | TrueBridge Research Associate
 - Link: https://jobs.lever.co/trueplatform/ad6fe005-333a-4f57-8322-f52ed80e0693
 - Location: Multiple Locations (US) Multiple Locations (US) Boston, MA Philadelphia, Pennsylvania San Francisco, CA Chicago, IL US
 - Posted: Dec 11 12:21 ET
@@ -359,7 +443,7 @@ We will ensure that individuals with disabilities are provided
 
 ---
 
-## 20. [MAYBE] Jobs for Humanity | Remote Data Analyst
+## 25. [MAYBE] Jobs for Humanity | Remote Data Analyst
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480
 - Location: California City CA us remote
 - Posted: Dec 11 12:16 ET
@@ -374,7 +458,37 @@ In this role, primary responsibilities include: Analyzing complex scientific dat
 
 ---
 
-## 21. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 26. [MAYBE] Jobs for Humanity | Copy of Copy of Remote Data Analyst
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166751919
+- Location: Chicago IL us remote
+- Posted: Dec 11 18:03 ET
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, kpi, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+In this role, primary responsibilities include: Analyzing complex scientific datasets to uncover meaningful insights and support strategic initiatives. Mapping key business process rules to ensure data solutions align with operational realities. Creating insight-driven solutions that bring visibility into critical KPIs and performance metrics. Conducting deep-dive analyses to solve challenging problems and support evidence-based recommendations. Engage Business Stakeholders at all levels to identify requirements for current and future products through ongoing interaction. Lead requirements workshops and User Acceptance Testing for new data, products and analytics solutions. Analyze business processes and develop business flow diagrams and data flow diagrams to support system design and optimization. Work cross-functionally with engineering, product, and business teams to ensure alignment and successful delivery. Data Profiling, mining, and data validation/testing to ensure data is fit for use by the business. Perform ad-hoc analysis and present results in a clear and user-friendly manner. Build strong business relationships that foster a collaborative and trusting approach and partnership. We are looking for the following minimum qualifications for this role: Excellent analytical and problem-solving skills with the ability to approach challenges creatively. Ability to understand and make sense of complex datasets with a strong attention to detail Ability to translate requirements to well-written user stories to bridge the gap between business and technology. Strong business mindset with ability to collaborate with business partners to identify needs and opportunities for improved data management and delivery. Ability to see big picture and then identify key areas for deep analysis to support sound solutions. Self-driven and capable of working both independently and collaboratively within a team setting. Experience in life science or Biotechnology industry is a plus. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 27. [MAYBE] Jobs for Humanity | Copy of Remote Data Analyst
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166751839
+- Location: Philadelphia PA us remote
+- Posted: Dec 11 18:02 ET
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, kpi, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+In this role, primary responsibilities include: Analyzing complex scientific datasets to uncover meaningful insights and support strategic initiatives. Mapping key business process rules to ensure data solutions align with operational realities. Creating insight-driven solutions that bring visibility into critical KPIs and performance metrics. Conducting deep-dive analyses to solve challenging problems and support evidence-based recommendations. Engage Business Stakeholders at all levels to identify requirements for current and future products through ongoing interaction. Lead requirements workshops and User Acceptance Testing for new data, products and analytics solutions. Analyze business processes and develop business flow diagrams and data flow diagrams to support system design and optimization. Work cross-functionally with engineering, product, and business teams to ensure alignment and successful delivery. Data Profiling, mining, and data validation/testing to ensure data is fit for use by the business. Perform ad-hoc analysis and present results in a clear and user-friendly manner. Build strong business relationships that foster a collaborative and trusting approach and partnership. We are looking for the following minimum qualifications for this role: Excellent analytical and problem-solving skills with the ability to approach challenges creatively. Ability to understand and make sense of complex datasets with a strong attention to detail Ability to translate requirements to well-written user stories to bridge the gap between business and technology. Strong business mindset with ability to collaborate with business partners to identify needs and opportunities for improved data management and delivery. Ability to see big picture and then identify key areas for deep analysis to support sound solutions. Self-driven and capable of working both independently and collaboratively within a team setting. Experience in life science or Biotechnology industry is a plus. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 28. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -389,7 +503,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 22. [MAYBE] Horizon media | Senior Analyst, Advanced Analytics
+## 29. [MAYBE] Horizon media | Senior Analyst, Advanced Analytics
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Advanced-Analytics_R0017881
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -404,7 +518,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 23. [MAYBE] American Express | Senior Analyst-Data Science
+## 30. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -419,7 +533,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 24. [MAYBE] Mayo Clinic | Senior Biostatistician
+## 31. [MAYBE] Mayo Clinic | Senior Biostatistician
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397011
 - Location: Scottsdale, AZ, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -434,7 +548,7 @@ The Senior Biostatistician functions as a statistical consultant/project manager
 
 ---
 
-## 25. [MAYBE] Zeta Global | Senior Data Scientist
+## 32. [MAYBE] Zeta Global | Senior Data Scientist
 - Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6290551004
 - Location: Remote - United States
 - Posted: Dec 11 14:52 ET
@@ -449,7 +563,22 @@ WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that
 
 ---
 
-## 26. [MAYBE] General Motors | Senior/AI/ML Engineer
+## 33. [MAYBE] Zeta Global | Senior Data Scientist
+- Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6281755004
+- Location: San Francisco, CA
+- Posted: Dec 11 14:52 ET
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, python, sql, statistic, calibration, git, healthcare, pipeline, quantitative, reporting, research, risk, segmentation | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision is to make sophisticated marketing simple by unifying identity, intelligence, and omnichannel activation into a single platform – powered by one of the industry’s largest proprietary databases and AI. Our enterprise customers across multiple verticals are empowered to personalize experiences with consumers at an individual level across every channel, delivering better results for marketing programs. Zeta was founded in 2007 by David A. Steinberg and John Sculley and is headquartered in New York City with offices around the world. To learn more, go to&nbsp; www.zetaglobal.com . Role Overview The Machine Learning team is at the heart of Zeta Global’s technology, applying advanced data science to make marketing more relevant, measurable, and effective. As a Senior Data Scientist, you will develop and operationalize models, measurement frameworks, and decision systems that turn large-scale data into better outcomes for clients and their customers. You will partner closely with engineering, product, analytics, and business teams to take work from problem definition through production deployment and ongoing evaluation. What you'll do Zeta Global’s technology platform supports a real-time bidding system handling more than 100 billion events daily, real-time reporting across terabytes of data, and machine learning systems operating on more than 40 petabytes of data. Together, these systems help deliver the right message to the right person at the right time. You will help build the intelligence behind these systems, including: Develop additive script and patient-outcome measurement approaches, with rigorous treatment of bias, confounding, incrementality, uncertainty, and causal validity. Build HCP and patient persona, psychographic, behavioral-segmentation, propensity, prioritization, and journey-state models. Design Next Best Action methods that connect DSP, ZX, real-world data, claims/Rx data, and Experience Builder touchpoints. Analyze HCP influence, engagement, message exposure, and prescribing behavior to identify meaningful opportunities for action. Create experimentation and evaluation frameworks for model quality, lift, calibration, drift, fairness, safety, and customer impact. Develop and productionize machine learning models for prediction, ranking, optimization, and decisioning. Partner with engineers to design reliable, scalable, observable ML systems and data products. Communicate findings, tradeoffs, and recommendations clearly to both technical and non-technical partners. Establish best practices for reproducible research, testing, documentation, monitoring, and responsible AI. Problems you may work on Propensity modeling: Use rich behavioral and contextual data to predict outcomes, including rare conversion events and cold-start scenarios.&nbsp; Measurement and causal inference: Determine whether campaigns, content, or interventions created incremental impact—not merely correlation.&nbsp; Bidding and optimization: Translate predicted value into bidding and pacing strategies across auction types, dynamic floors, seasonality, and budget constraints. Experimentation: Design fair, statistically sound experiments and interpret results across many campaigns, audiences, and outcomes. CLTV and churn: Define meaningful outcomes and develop features that represent customer journeys, engagement, and retention risk. Healthcare marketing intelligence: Develop privacy-conscious, scientifically rigorous models and measurement methods for HCP and patient engagement. What you'll bring Strong proficiency in Python and SQL. Experience building, deploying, and maintaining practical machine learning models in production. A solid foundation in statistics, experimentation, causal inference, and model evaluation. Experience working with large-scale data and enterprise machine learning or data platforms. Ability to write clean, modular, testable, and well-documented code. Strong problem-solving skills and the ability to independently own projects from concept through implementation and measurement. Excellent written and verbal communication skills in English, with the ability to explain complex technical work clearly. A collaborative mindset and interest in helping other engineers and partners understand and use data products effectively. A Master’s degree or equivalent practical experience in computer science, mathematics, statistics, physics, engineering, or a related quantitative field. Nice to have Experience with healthcare, life sciences, claims/Rx data, real-world data, or regulated data environments. Experience with digital advertising, e-commerce, marketing technology, or marketplace optimization. Familiarity with GitLab CI or other build and deployment automation. Familiarity with MLOps practices, including model monitoring, feature pipelines, experiment tracking, and governance. Experience working in Agile, remote, and asynchronous teams. We are looking for intellectually curious, motivated people who enjoy tackling challenging, high-impact problems. We hire across experience levels; title, scope, and compensation are aligned to experience. BENEFITS &amp; PERKS Unlimited PTO Excellent medical, dental, and vision coverage Employee Equity Employee Discounts, Virtual Wellness Classes, and Pet Insurance and more!! SALARY RANGE The salary range for this role is $150,000 - $160,000, depending on location and experience.&nbsp; PEOPLE &amp; CULTURE AT ZETA Zeta considers applicants for employment without regard to, and does not discriminate on the basis of an individual’s sex, race, color, religion, age, disability, status as a veteran, or national or ethnic origin; nor does Zeta discriminate on the basis of sexual orientation, gender identity or expression.&nbsp;&nbsp; We’re committed to building a workplace culture of trust and belonging, so everyone feels invited to bring their whole selves to work. We provide a forum for employees to celebrate, support and advocate for one another. Learn more about our commitment to diversity, equity and inclusion here:&nbsp;&nbsp; https://zetaglobal.com/blog/a-look-into-zetas-ergs/ &nbsp; ZETA IN THE NEWS! https://zetaglobal.com/press/?cat=press-releases &nbsp; &nbsp; #LI-TS1 &nbsp; &nbsp; &nbsp; &nbsp;
+
+---
+
+## 34. [MAYBE] General Motors | Senior/AI/ML Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote---United-States/Senior-AI-ML-Engineer_JR-202625776-1
 - Location: 2 Locations ; Remote - United States ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -464,7 +593,7 @@ Job Description At General Motors, our product teams are redefining mobility. Th
 
 ---
 
-## 27. [MAYBE] Centene | Sr. Actuarial Analyst - Medicare Analytics
+## 35. [MAYBE] Centene | Sr. Actuarial Analyst - Medicare Analytics
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-CT/Sr-Actuarial-Analyst---Medicare-Analytics_1679167
 - Location: 47 Locations ; Remote-CT ; Remote-TN ; Remote-NE ; Remote-KS ; Remote-AZ ; Remote-SD ; Remote-ND ; Remote-IN ; Remote-SC ; Remote-NC ; Remote-IL ; Remote-RI ; Remote-MT ; Remote-ID ; Remote-PA ; Remote-MS ; Remote-IA ; Remote-WY ; Remote-OR ; Remote-MO ; Remote-WV ; Remote-OK ; Remote-MN ; Remote-GA ; Remote-WI ; Remote-OH ; Remote-MI ; Remote-FL ; Remote-WA State ; Remote-NY ; Remote-ME ; Remote-DE ; Remote-VT ; Remote-NV ; Remote-MD ; Remote-DC ; Remote-VA ; Remote-NM ; Remote-MA ; Remote-UT ; Remote-NJ ; Remote-LA ; Remote-CO ; Remote-TX ; Remote-NH ; Remote-KY ; Remote-CA (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -479,7 +608,7 @@ Position Purpose: Own and support key Medicare Advantage actuarial forecasting p
 
 ---
 
-## 28. [MAYBE] Etsy | Senior Data Scientist, Seller Assistant
+## 36. [MAYBE] Etsy | Senior Data Scientist, Seller Assistant
 - Link: https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Senior-Data-Scientist--Seller-Assistant_JR6174
 - Location: Brooklyn, New York ; Brooklyn, New York (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -494,7 +623,7 @@ Company Description Etsy is the global marketplace for unique and creative goods
 
 ---
 
-## 29. [MAYBE] Sundt | AI Engineer II
+## 37. [MAYBE] Sundt | AI Engineer II
 - Link: https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12093
 - Location: Tempe, AZ, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -509,7 +638,7 @@ As a 100% employee-owned contractor, when you work at Sundt, you’re not just h
 
 ---
 
-## 30. [MAYBE] Zeta Global | Senior QA Engineer, Data Analytics  
+## 38. [MAYBE] Zeta Global | Senior QA Engineer, Data Analytics  
 - Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6281763004
 - Location: San Francisco, CA
 - Posted: Dec 11 16:20 ET
@@ -524,7 +653,22 @@ WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that
 
 ---
 
-## 31. [MAYBE] Oracle | Senior Data Engineer
+## 39. [MAYBE] Zeta Global | Senior QA Engineer, Data Analytics  
+- Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6290630004
+- Location: Remote - United States
+- Posted: Dec 11 16:20 ET
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, excel, python, regression, sql, cohort, data quality, healthcare, pipeline, reporting, risk, validation | Lacks: java, snowflake  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision is to make sophisticated marketing simple by unifying identity, intelligence, and omnichannel activation into a single platform – powered by one of the industry’s largest proprietary databases and AI. Our enterprise customers across multiple verticals are empowered to personalize experiences with consumers at an individual level across every channel, delivering better results for marketing programs. Zeta was founded in 2007 by David A. Steinberg and John Sculley and is headquartered in New York City with offices around the world. To learn more, go to&nbsp; www.zetaglobal.com . Role Overview Zeta Global is seeking a Senior QA Engineer, Data Analytics to support the Healthcare pod across UI, API, ETL/data pipeline, and analytics testing. The role involves validating web workflows, backend integrations, data pipelines, analytical datasets, and client deliverables, while contributing to test automation, end-to-end quality, and reliable releases. Essential Responsibilities Work across Product, Engineering, and Data Science to turn business and technical requirements into practical QA coverage, clear acceptance checks, and actionable test plans. Own functional validation of key web experiences, checking complete user journeys, field behavior, navigation, failure handling, and interactions with APIs and underlying data; cover Healthcare workflows such as cohort selection and journey configuration as applicable. Build thorough API and service-level coverage for expected and unexpected requests, boundary conditions, access controls, integration behavior, and consistency of information exchanged between systems. Assess data quality throughout ingestion and ETL/ELT processing by verifying mapping rules, transformation logic, schema and freshness expectations, completeness, duplicate handling, joins, and referential integrity. Use SQL and source-to-target reconciliation to confirm that curated datasets, business calculations, dashboards, and customer-facing analytical results are accurate, traceable, and aligned with defined expectations. Evaluate analytics and model-processing workflows from a QA perspective, confirming reliable execution, appropriate treatment of incomplete or unexpected inputs, and availability of agreed validation evidence and release checks. Connect UI, API, and data validations into meaningful integration and end-to-end scenarios that reflect how users and downstream consumers rely on the full solution. Create, enhance, and maintain automated UI, API, and ETL/data tests, including regression and integration coverage; make automation repeatable and suitable for execution through CI/CD pipelines. Develop reusable data-validation utilities and automated checks using SQL, Python, and appropriate frameworks, with maintainable test inputs, configurations, reporting, and evidence. Investigate failures across interfaces, services, and data flows; document reproducible defects, confirm corrections, add regression safeguards, and communicate remaining risks and readiness for release or deployment. Coordinate with specialist teams when accessibility, performance, or security checks are needed, and support targeted smoke validation after deployment. Apply appropriate AI-assisted techniques to improve test design, coverage reviews, or automation efficiency while retaining QA ownership of validation and results. Desired Characteristics Proven experience in UI testing and automation of web-based workflows using tools such as Selenium, Cypress, or Playwright. Proven experience in API testing and automation, including service integration and validation using tools such as Postman, RestAssured, or equivalent. Proven expertise in ETL/ELT, data warehouse, and analytics testing, with SQL proficiency in joins, transformations, source-to-target reconciliation, data quality investigation, and dataset comparisons. Experience developing automated tests using Python, Java, TypeScript, or similar languages and integrating them with CI/CD pipelines. Experience designing and executing functional, regression, integration, and end-toend tests, including positive, negative, and boundary cases, across UI, APIs, data pipelines, and analytical outputs. Experience preparing test plans, acceptance criteria, reusable test cases, defect reports, and clear release-readiness evidence using shared QA processes and tools. Excellent troubleshooting, analytical problem-solving, communication, and crossfunctional collaboration skills. Familiarity with Snowflake, healthcare claims data, BI reporting, analytical/model pipeline testing, and healthcare workflows is beneficial. Familiarity with Jira, TestRail, Postman, Robot Framework, YAML configuration, CI/CD pipelines, and automated test reporting is beneficial. Experience using AI-assisted tools in QA is preferred. Role Expectations Success in this role includes independently validated priority product workflows and services, documented test coverage, repeatable automated regression checks, reconciled priority datasets, reusable test evidence, and clear reporting of defects, quality risks, and release readiness. QA independently verifies agreed acceptance criteria, analytical outputs, and supporting documentation; product and engineering teams retain ownership of requirements and implementation, while data scientists retain responsibility for the scientific validity of their methods. BENEFITS &amp; PERKS Unlimited PTO Excellent medical, dental, and vision coverage Employee Equity Employee Discounts, Virtual Wellness Classes, and Pet Insurance and more!! SALARY RANGE The salary range for this role is $160,000 - $180,000, depending on location and experience.&nbsp; PEOPLE &amp; CULTURE AT ZETA Zeta considers applicants for employment without regard to, and does not discriminate on the basis of an individual’s sex, race, color, religion, age, disability, status as a veteran, or national or ethnic origin; nor does Zeta discriminate on the basis of sexual orientation, gender identity or expression.&nbsp;&nbsp; We’re committed to building a workplace culture of trust and belonging, so everyone feels invited to bring their whole selves to work. We provide a forum for employees to celebrate, support and advocate for one another. Learn more about our commitment to diversity, equity and inclusion here:&nbsp;&nbsp; https://zetaglobal.com/blog/a-look-into-zetas-ergs/ &nbsp; ZETA IN THE NEWS! https://zetaglobal.com/press/?cat=press-releases &nbsp; &nbsp; #LI-TS1 &nbsp;
+
+---
+
+## 40. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -539,7 +683,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 32. [MAYBE] Brown University Health | Sr. Research Assistant
+## 41. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -554,7 +698,7 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 
 ---
 
-## 33. [MAYBE] Elsevier | Senior ML Ops Engineer
+## 42. [MAYBE] Elsevier | Senior ML Ops Engineer
 - Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
 - Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -569,7 +713,7 @@ Are you a collaborative Machine Learning Ops Engineer looking to work for a miss
 
 ---
 
-## 34. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
+## 43. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017403526
 - Location: Cambridge MA us
 - Posted: Dec 11 14:00 ET
