@@ -12,21 +12,23 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 6 | Creative Artists Agency | AI Data Engineer | 55 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
 | 7 | Wingstop Restaurants | AI Engineer | 52 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
 | 8 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 9 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 10 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 11 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 12 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 13 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
-| 14 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
-| 15 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 16 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 17 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 18 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
-| 19 | Centene | Sr. Actuarial Analyst - Medicare Analytics | 65 | 18 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 20 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 21 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 22 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 23 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
+| 9 | Applied Information Sciences | Data Engineer | 50 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 10 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 11 | Applied Information Sciences | AI Engineer | 45 | none found (check myvisajobs) | Dec 11 (board gives the date only) |
+| 12 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 13 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 14 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 15 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
+| 16 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
+| 17 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 18 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 19 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 20 | Zeta Global | Senior Data Scientist | 68 | 19 in data/analytics/finance occupations | Dec 11 14:52 ET |
+| 21 | Centene | Sr. Actuarial Analyst - Medicare Analytics | 65 | 18 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 22 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 23 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 24 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 25 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
 
 ---
 
@@ -150,7 +152,22 @@ Thanks for your interest in Children's Mercy! Do you envision finding a meaningf
 
 ---
 
-## 9. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+## 9. [MAYBE] Applied Information Sciences | Data Engineer
+- Link: https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/Data-Engineer_JR2026001502
+- Location: Remote - VA ; Remote - VA (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, machine learning, power bi, python, spark, sql, statistic, classification, data quality, dimensional model, git, pipeline, reporting | Lacks: airflow, azure, databricks, dbt, kafka, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Why AIS? When you join AIS, you’re joining a mission-driven team that’s passionate about making a difference. You’ll work on projects that matter, alongside industry-leading experts, in an environment that fosters innovation, driving client success, and empowering our team to make a lasting impact. As an employee-owned company, we value collaboration, inclusivity, continuous growth, and shared success. Employee Ownership : Your contributions directly impact the company’s success, and you share in its achievements. Continuous Learning : Access to resources, training, and mentorship to support your professional growth. Inclusive Culture : A workplace where diversity is celebrated, and everyone’s voice is valued. Mission-Driven Work : Engage in projects that make a meaningful difference for our clients and communities. What are we looking for? At AIS, we're looking for more than just skills - we're looking for driven individuals who are passionate about making a difference, eager to grow, and aligned with our core principles. Working@AIS At AIS, we are dedicated to providing our employees with diverse opportunities to grow their careers while supporting a variety of impactful projects. For this position, we are seeking a talented individual to join AIS as a Data Analytics Engineer.&#xa; Core Knowledge & Skills: Writes complex SQL; models data; builds and maintains ETL/ELT pipelines; applies Python/R and BI tools; works with data warehouses and introductory cloud services; conducts intermediate statistical and ML analyses. Work & Complexity: Designs pipelines and optimizes performance; addresses moderate data quality and integration issues; directly improves project efficiency and reliability. Quality & Independence: Produces high-quality analyses and reproducible results; operates independently within defined parameters; suggests process enhancements. Teamwork & Communication: Partners with cross-functional teams; presents findings to stakeholders; establishes feedback loops; begins mentoring juniors. Consulting & Engagement: Consults on analytics projects, elicits needs, proposes solutions, and documents outcomes. &#xa;As your initial project assignment, you will support the unique needs of our client as a Data Engineer.&#xa;&#xa; Project Summary The role contributes to our clients central, enterprise-wide data engineering capability by building, testing, documenting, and supporting moderately complex components of shared data platforms, reusable pipelines, and reference implementations. Working with senior engineers, Architecture, Information Security, lines of business, and business users, you will apply broad data engineering knowledge to help teams develop data solutions safely, consistently, and at scale. We are seeking a motivated Data Engineer with practical hands-on experience developing data pipelines, models, and analytics solutions across modern cloud data platforms. The role is expected to contribute to standard technical projects, address routine technical challenges using established practices, escalate more complex issues appropriately, and collaborate effectively across related teams. Relevant experience may include Microsoft Fabric, Databricks, Azure Data Factory, Azure Synapse, or similar technologies. We are open to candidates working in a 'remote' or 'hybrid' pattern located in Great Britain, with occasional travel as required. Key Responsibilities Build, test, document, and support moderately complex components of WTW's central data engineering frameworks, contributing to reusable foundations used by lines of business. Develop and maintain data pipelines, notebooks, datasets, and data models across modern cloud data platforms, including but not limited to: Microsoft Fabric, including Lakehouses, Eventhouses, pipelines, notebooks, and Power BI Databricks, including Delta Lake, notebooks, workflows, and Unity Catalog Azure data services such as Data Factory, Synapse, and related storage and compute Apply shared patterns, reference implementations, and reusable components including ingestion frameworks, transformation libraries, and data quality checks, escalating design questions or exceptions to senior engineers and architects. Work with lines of business and business stakeholders to understand defined use cases, support requirements assessment, prototype solution components, and validate outcomes against agreed requirements. Build and help optimise data models for reporting, analytics, and data-driven projects, with attention to performance, scalability, and cost efficiency. Support the preparation and delivery of data for analytics, machine learning, and generative AI use cases, including feature pipelines and downstream consumption such as embeddings and vector stores. Contribute to well-documented Power BI semantic models and Fabric Data Agents that support trusted self-service analytics and AI-driven data experiences. Develop and maintain Power BI reports and dashboards as required, supporting business reporting needs alongside core data engineering deliverables. Integrate data from a variety of sources, both on-premises and cloud-based, through approved secure connectors and established integration patterns. Implement governance, data protection, and security controls under established standards, including identity, access management, data quality, and auditability. Support data governance, cataloguing, and data lineage using Microsoft Purview (or comparable tooling), including data classification and sensitivity labelling, to help keep data discoverable, trusted, and compliant. Apply DevOps and DataOps practices such as version control, CI/CD, automation, testing, monitoring, and observability to support quality, reliability, and cost awareness in production. Leverage AI-assisted development tools such as Claude Code and GitHub Copilot across the engineering lifecycle to accelerate pipeline development, code review, testing, and documentation, applying sound engineering judgement to validate AI-generated output. Assist with technical support for data services by investigating routine incidents, applying established troubleshooting practices, documenting findings, and escalating complex production issues as appropriate. Create and maintain practical technical documentation, including design notes, runbooks, implementation guidance, and support information for consuming the central data frameworks. Share knowledge with peers and colleagues, support a collaborative engineering environment, and follow established engineering practices and standards. Contribute to evaluation of emerging data technologies, tools, and platforms by researching options, testing defined scenarios, and summarising findings for senior review. Maintain a strong information security and data governance posture by following data protection, data quality, and applicable regulatory requirements. Develop effective working relationships with team members, related teams, and stak [...]
+
+---
+
+## 10. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -165,7 +182,22 @@ What We Do At Goldman Sachs, quantitative strategists are the cutting edge of ou
 
 ---
 
-## 10. [MAYBE] Fullbay | Customer Success Associate
+## 11. [MAYBE] Applied Information Sciences | AI Engineer
+- Link: https://appliedis.wd5.myworkdayjobs.com/ais_careers/job/Remote---VA/AI-Engineer_JR2026001501
+- Location: Remote - VA ; Remote - VA (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, python, ai agent, model risk, pipeline, research, risk, validation | Lacks: azure, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Why AIS? When you join AIS, you’re joining a mission-driven team that’s passionate about making a difference. You’ll work on projects that matter, alongside industry-leading experts, in an environment that fosters innovation, driving client success, and empowering our team to make a lasting impact. As an employee-owned company, we value collaboration, inclusivity, continuous growth, and shared success. Employee Ownership : Your contributions directly impact the company’s success, and you share in its achievements. Continuous Learning : Access to resources, training, and mentorship to support your professional growth. Inclusive Culture : A workplace where diversity is celebrated, and everyone’s voice is valued. Mission-Driven Work : Engage in projects that make a meaningful difference for our clients and communities. What are we looking for? At AIS, we're looking for more than just skills - we're looking for driven individuals who are passionate about making a difference, eager to grow, and aligned with our core principles. Working@AIS At AIS, we are dedicated to providing our employees with diverse opportunities to grow their careers while supporting a variety of impactful projects. For this position, we are seeking a talented individual to join AIS as a Senior Software Engineer.&#xa; Core Knowledge & Skills: Works across multiple languages and platforms, designs and implements architectural decisions, applies design patterns, cloud-native services, IAAS/PAAS/SAAS basics, and secure coding practices (e.g., OWASP Top 10). Work & Complexity: Performs complex tasks under limited guidance, integrates and troubleshoots distributed or cloud services, and optimizes performance and scalability. Quality & Independence: Sets a high bar for code quality, multitasks effectively, owns and corrects errors quickly, and drives continuous improvement. Teamwork & Communication: Leads code reviews, mentors teammates, and translates technical concepts for non-technical stakeholders. Consulting & Engagement: Works directly with clients without oversight, writes technical RFP content when needed, nurtures client relationships, and manages routine client concerns. &#xa;As your initial project assignment, you will support the unique needs of our client as a AI Engineer.&#xa;&#xa; Project Summary The role contributes to WTW's central, enterprise-wide AI engineering capability by building, testing, documenting, and supporting moderately complex components of shared AI frameworks, reusable patterns, and reference implementations. Working with senior engineers, Architecture, Information Security, lines of business, and business users, you will apply broad AI engineering knowledge to help teams develop AI solutions safely, consistently, and at scale. We are seeking a motivated AI Engineer with practical hands-on experience developing generative AI and agentic solution components across enterprise AI platforms, model providers, and orchestration frameworks. The role is expected to contribute to standard technical projects, address routine technical challenges using established practices, escalate more complex issues appropriately, and collaborate effectively across related teams. Relevant experience may include Microsoft Foundry, Copilot Studio, Lyzr, Anthropic Claude, Moveworks, or similar technologies. We are open to candidates working in a 'remote' or 'hybrid' pattern located in the US or Great Britain, with occasional domestic or international travel as required. Key Responsibilities Build, test, document, and support moderately complex components of WTW's central AI engineering frameworks, contributing to reusable foundations used by lines of business. Develop generative AI and agentic solution components across enterprise AI platforms, model providers, and orchestration frameworks, including but not limited to: Enterprise AI development and orchestration platforms, including agent frameworks, declarative and custom-engine agents, plugins, skills, connectors, and extensions Large language models and model-provider APIs, including tool use, governed integration patterns, and protocols such as the Model Context Protocol Moveworks and other agentic automation and employee-support platforms Apply shared patterns, reference implementations, SDKs, and reusable components including prompt libraries, retrieval pipelines, and tool/connector catalogues, escalating design questions or exceptions to senior engineers and architects. Work with lines of business and business stakeholders to understand defined use cases, support workflow assessment, prototype solution components, and validate outcomes against agreed requirements. Implement governance, responsible-AI, and security controls under established standards, including identity, data protection, content safety, and auditability. Build and support context engineering, retrieval-augmented generation (RAG), and agent orchestration components, integrating enterprise data sources through approved secure connectors. Apply LLMOps practices such as evaluation, testing, prompt and configuration versioning, monitoring, and observability to support quality, reliability, and cost awareness in production. Assist with technical support for AI services by investigating routine incidents, applying established troubleshooting practices, documenting findings, and escalating complex production issues as appropriate. Coordinate defined changes for AI capabilities, keeping relevant teams informed of progress, impacts, and implementation details. Create and maintain practical technical documentation, including design notes, runbooks, implementation guidance, and support information for consuming the central AI frameworks. Identify incremental opportunities for engineering and operational improvement, contribute recommendations, and support implementation of agreed improvements. Share knowledge with peers and junior colleagues, support a collaborative engineering environment, and follow established engineering practices and standards. Contribute to evaluation of emerging AI technologies, tools, and platforms by researching options, testing defined scenarios, and summarising findings for senior review. Maintain a strong information security and responsible-AI posture by following data protection, model governance, and applicable regulatory requirements. Develop effective working relationships with team members, related teams, and stakeholders, using clear communication to support collaboration and task completion. Required For This Opportunity 3–5 years of software or AI engineering experience, including hands-on experience building or supporting generative AI solution components. Broad working knowledge of AI engineering concepts, systems, and practices, with the ability to perform moderately complex technical project activities. Practical experience building or deploying AI agents using enterprise AI platforms, orchestration frameworks, or comparable technologies, includi [...]
+
+---
+
+## 12. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -180,7 +212,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 11. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 13. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -195,7 +227,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 12. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+## 14. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
 - Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
 - Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -210,7 +242,7 @@ Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analy
 
 ---
 
-## 13. [MAYBE] True Platform | TrueBridge Research Associate
+## 15. [MAYBE] True Platform | TrueBridge Research Associate
 - Link: https://jobs.lever.co/trueplatform/ad6fe005-333a-4f57-8322-f52ed80e0693
 - Location: Multiple Locations (US) Multiple Locations (US) Boston, MA Philadelphia, Pennsylvania San Francisco, CA Chicago, IL US
 - Posted: Dec 11 12:21 ET
@@ -258,7 +290,7 @@ We will ensure that individuals with disabilities are provided
 
 ---
 
-## 14. [MAYBE] Jobs for Humanity | Remote Data Analyst
+## 16. [MAYBE] Jobs for Humanity | Remote Data Analyst
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480
 - Location: California City CA us remote
 - Posted: Dec 11 12:16 ET
@@ -273,7 +305,7 @@ In this role, primary responsibilities include: Analyzing complex scientific dat
 
 ---
 
-## 15. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 17. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -288,7 +320,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 16. [MAYBE] American Express | Senior Analyst-Data Science
+## 18. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -303,7 +335,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 17. [MAYBE] Mayo Clinic | Senior Biostatistician
+## 19. [MAYBE] Mayo Clinic | Senior Biostatistician
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397011
 - Location: Scottsdale, AZ, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -318,7 +350,7 @@ The Senior Biostatistician functions as a statistical consultant/project manager
 
 ---
 
-## 18. [MAYBE] Zeta Global | Senior Data Scientist
+## 20. [MAYBE] Zeta Global | Senior Data Scientist
 - Link: https://job-boards.greenhouse.io/zetaglobal/jobs/6290551004
 - Location: Remote - United States
 - Posted: Dec 11 14:52 ET
@@ -333,7 +365,7 @@ WHO WE ARE&nbsp; Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that
 
 ---
 
-## 19. [MAYBE] Centene | Sr. Actuarial Analyst - Medicare Analytics
+## 21. [MAYBE] Centene | Sr. Actuarial Analyst - Medicare Analytics
 - Link: https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-CT/Sr-Actuarial-Analyst---Medicare-Analytics_1679167
 - Location: 47 Locations ; Remote-CT ; Remote-TN ; Remote-NE ; Remote-KS ; Remote-AZ ; Remote-SD ; Remote-ND ; Remote-IN ; Remote-SC ; Remote-NC ; Remote-IL ; Remote-RI ; Remote-MT ; Remote-ID ; Remote-PA ; Remote-MS ; Remote-IA ; Remote-WY ; Remote-OR ; Remote-MO ; Remote-WV ; Remote-OK ; Remote-MN ; Remote-GA ; Remote-WI ; Remote-OH ; Remote-MI ; Remote-FL ; Remote-WA State ; Remote-NY ; Remote-ME ; Remote-DE ; Remote-VT ; Remote-NV ; Remote-MD ; Remote-DC ; Remote-VA ; Remote-NM ; Remote-MA ; Remote-UT ; Remote-NJ ; Remote-LA ; Remote-CO ; Remote-TX ; Remote-NH ; Remote-KY ; Remote-CA (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -348,7 +380,7 @@ Position Purpose: Own and support key Medicare Advantage actuarial forecasting p
 
 ---
 
-## 20. [MAYBE] Oracle | Senior Data Engineer
+## 22. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -363,7 +395,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 21. [MAYBE] Brown University Health | Sr. Research Assistant
+## 23. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -378,7 +410,7 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 
 ---
 
-## 22. [MAYBE] Elsevier | Senior ML Ops Engineer
+## 24. [MAYBE] Elsevier | Senior ML Ops Engineer
 - Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
 - Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -393,7 +425,7 @@ Are you a collaborative Machine Learning Ops Engineer looking to work for a miss
 
 ---
 
-## 23. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
+## 25. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
 - Link: https://jobs.smartrecruiters.com/AbbVie/3743990017403526
 - Location: Cambridge MA us
 - Posted: Dec 11 14:00 ET
