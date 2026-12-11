@@ -4,13 +4,29 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 2 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 3 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 1 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
+| 2 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 3 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 4 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Fullbay | Customer Success Associate
+## 1. [MAYBE] City of New York | Data Analyst
+- Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017389931
+- Location: East Elmhurst NY us
+- Posted: Dec 11 06:42 ET
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, power bi, sql, statistic, credit, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The New York City Department of Correction (DOC) is an integral part of the City’s evolving criminal justice system, participating in reform initiatives and strategies aimed at moving the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. The New York City Department of Correction (DOC) is an integral part of the City’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. DOC seeks to recruit a Data Analyst who will be reporting to the Director of Data Management. The Data Analyst is ultimately responsible for performing routine analysis using various techniques, e.g. statistical analysis, explanatory and predictive modeling, data mining. The ability to recognize and understand trends, collaborate with cross-functional teams, and solve complex problems are key to success within this role. The Data Analyst is ultimately responsible for processing data, developing reports, and extracting actionable intelligence. Research best practices and supports developing the solutions and recommendations for the current operations: - Assisting with managing programs’ performance measurement systems, data entry and data reconciliation processes for various data collection systems. - Preparing daily, weekly, and monthly reports on program attendance and completions. Reviewing source documentation and ensuring accuracy. - Data Management using SQL, Power BI, Excel, and Asana. - Consistently review internal and external programs staff data entry sheets. - Providing support in the development of reports and creation of PowerPoint presentations. - Evaluating the integrity of the Division of Programs and Community Partnerships through site visits and internal audits. - Assisting with the development of short- and long-term plans for programming. Carrying out special projects to support the Division. - Interpreting data and analyzing results using statistical techniques. - Proficient in using Microsoft Excel and its functionalities. For City employees: Go to Employee Self-Service (ESS) - www.nyc.gov/ess and search for Job ID# 815316 For all other applicants: Go to https://a127-jobs.nyc.gov and search for Job ID# 815316 Submission of a resume is not a guarantee that you will receive an interview. Only those candidates under consideration will be contacted. COMMUNITY COORDINATOR - 56058 1. A baccalaureate degree from an accredited college and two years of experience in community work or community centered activities in an area related to the duties described above; or 2. High school graduation or equivalent and six years of experience in community work or community centered activities in an area related to the duties as described above; or 3. Education and/or experience which is equivalent to "1" or "2" above. However, all candidates must have at least one year of experience as described in "1" above. The City of New York is an inclusive
+
+---
+
+## 2. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -25,7 +41,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 2. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 3. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -40,7 +56,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 3. [MAYBE] Oracle | Senior Data Engineer
+## 4. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
