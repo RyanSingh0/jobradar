@@ -1,372 +1,366 @@
-# Sweep 2026-12-11 11:08 ET: 4651 boards, 66 new matches, 26 kept, 1395 board errors, 1097s
+# Sweep 2026-12-11 12:08 ET: 4651 boards, 60 new matches, 26 kept, 1359 board errors, 1099s
 
 Alert inbox: no new relevant alert postings
-Internships this sweep: 2 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [HOT] Northwell Health | Data Scientist, Cancer Informatics and AI/ML, Remote, Grant Funded | fit~77 | https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/181308
-- [CHECK] Becton Dickinson | Automation Maintenance Tech - Nights | fit~0 | https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-UT---Sandy/Automation-Maintenance-Tech---Nights_R-561799-1 | description not readable by the scanner; open the link
-- [CHECK] Booz Allen | Technical Targeting Analyst | fit~0 | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Technical-Targeting-Analyst_R0255148 | description not readable by the scanner; open the link
-- [CHECK] Booz Allen | Unmanned Ground Vehicle Intelligence Analyst | fit~0 | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Charlottesville-VA/Unmanned-Ground-Vehicle-Intelligence-Analyst_R0255149 | description not readable by the scanner; open the link
-- [CHECK] Booz Allen | Observability and AI Operations & Site Reliability Engineer | fit~0 | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Observability-and-AI-Operations---Site-Reliability-Engineer_R0255044 | description not readable by the scanner; open the link
-- [CHECK] CHEP | Senior Analyst, Strategic Planning | fit~0 | https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Orlando-Florida-USA---Greenbriar-Parkway/Senior-Analyst--Strategic-Planning_JR25729 | description not readable by the scanner; open the link
-- [CHECK] Cigna Group | Graduate Associate, Product Development - Cigna Healthcare | fit~0 | https://cigna.wd5.myworkdayjobs.com/cignacareers/job/HKGN-348-Kwun-Tong-Road/Job-Description--Graduate-Associate--Product-Development_26014949 | description not readable by the scanner; open the link
-- [CHECK] City of Austin | Crime Intelligence Analyst Senior - Austin Police Department | fit~0 | https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Rutherford-Lane-Campus/Crime-Intelligence-Analyst-Senior---Austin-Police-Department_JR106112 | description not readable by the scanner; open the link
-- [CHECK] Detroit Tigers | Analyst, Performance Science | fit~0 | https://ilitch.wd5.myworkdayjobs.com/detroit-tigers/job/Lakeland/Analyst--Performance-Science_R9908 | description not readable by the scanner; open the link
-- [CHECK] Eversource Energy | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | fit~0 | https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Intern--Financial-Analyst---Transmission-Rates--Spring---Summer-_R-032896 | description not readable by the scanner; open the link
-- [CHECK] Fidelity Investments | Associate Analyst Custody Operations | fit~0 | https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Boston-MA/Associate-Analyst-Custody-Operations_2136634 | description not readable by the scanner; open the link
-- [CHECK] Gartner | Client Success Associate - Bilingual Speakers (2026 & 2027 University Graduates) | fit~0 | https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Client-Success-Associate---Bilingual-Speakers--2026---2027-University-Graduates-_116750 | description not readable by the scanner; open the link
-- [CHECK] Gartner | Client Success Associate - German Speaker | fit~0 | https://gartner.wd5.myworkdayjobs.com/EXT/job/London/Client-Success-Associate_110634 | description not readable by the scanner; open the link
-- [CHECK] Guidehouse | APS Reporting Agent | fit~0 | https://guidehouse.wd1.myworkdayjobs.com/external/job/US---TX-San-Antonio/APS-Reporting-Agent_47448-1 | description not readable by the scanner; open the link
-- [CHECK] Hancock Whitney | Senior Accounting Analyst | fit~0 | https://hancockwhitney.wd5.myworkdayjobs.com/Careers/job/Hancock-Whitney-Center---New-Orleans-LA/Senior-Credit-Loss-Accounting-Analyst_R017311 | description not readable by the scanner; open the link
-- [CHECK] HD Supply | Brand Advocate Analyst | fit~0 | https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Brand-Advocate-Analyst_R26006441 | description not readable by the scanner; open the link
-- [CHECK] HD Supply | Data Analytics Specialist | fit~0 | https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Data-Analytics-Specialist_R26006030 | description not readable by the scanner; open the link
-- [CHECK] Hewlett Packard (HP) | Data Scientist | fit~0 | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Vancouver-Washington-United-States-of-America/Data-Scientist_3166863 | description not readable by the scanner; open the link
-- [CHECK] Hyve Solutions | Senior Financial Analyst | fit~0 | https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Senior-Financial-Analyst_R57219-1 | description not readable by the scanner; open the link
-- [CHECK] Jabil | Inventory Analyst I | fit~0 | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Inventory-Analyst-I_J2474253 | description not readable by the scanner; open the link
-- [CHECK] KeyBank | Quant Analytics Associate - Market Risk | fit~0 | https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Cleveland-OH/Quant-Analytics-Associate_R-42718 | description not readable by the scanner; open the link
-- [CHECK] MassMutual Ascend | Security Operations Center (SOC) analyst | fit~0 | https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/Information-Security-Analyst_R21272-1 | description not readable by the scanner; open the link
-- [CHECK] AES | Analyst, Regulatory Affairs | fit~0 | https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Indianapolis-IN/Analyst--Regulatory-Affairs_R1065666 | description not readable by the scanner; open the link
-- [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI | fit~70 | https://job-boards.greenhouse.io/mercury/jobs/6289483004 | title says Senior/II: asks 1 years
-- [MAYBE] Jobs for Humanity | Analytics Engineer | fit~61 | https://jobs.smartrecruiters.com/JobsForHumanity/744000166679027 | no H-1B filings found for this employer
-- [MAYBE] Brown University Health | Sr. Research Assistant | fit~57 | https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740 | title says Senior/II: asks 1 years
-- [LOW] Assurant | Sr Pricing Analyst | fit~55 | https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/United-States-Virtual/Sr-Pricing-Analyst_R-115595-3 | senior title below the bar
-- [LOW] Northwestern Medicine |  Tech Support Analyst Associate  | fit~54 | https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166687491
-- [LOW] International Monetary Fund | Economist/Senior Economist (Contractual) - RESSI | fit~50 | https://imf.wd5.myworkdayjobs.com/IMF/job/USA-Washington-DC/Economist-Senior-Economist--Contractual----RESSI_26-R10107 | senior title below the bar
-- [LOW] INTEGRIS Health | Sr. IT Portfolio Management Analyst | fit~40 | https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118981 | senior title below the bar
-- [LOW] Cencora | IT Business Analyst | fit~40 | https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/IT-Business-Analyst_R2620509
-- [LOW] eClerx | Voting Support Analyst | fit~33 | https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86113
-- [LOW] Mayo Clinic | Radiologic Technologist (BI) | fit~33 | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397692
-- [LOW] Becton Dickinson | Automation Maintenance Tech - Days | fit~33 | https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-UT---Sandy/Automation-Maintenance-Tech---Days_R-561808-1
-- [LOW] Burlington Stores | Track and Trace Analyst | fit~33 | https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/99000---Kingsbury-Corporate-Office/Track-and-Trace-Analyst_R102077
-- [LOW] Louisiana State University (LSU) | Research Associate Part-Time | fit~33 | https://lsu.wd1.myworkdayjobs.com/LSU/job/A0345-Life-Sciences-Annex/Research-Associate-Part-Time_R00122703
-- [LOW] Dow Jones | Revenue Systems Analyst | fit~31 | https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Princeton/Revenue-Systems-Analyst_Job_Req_56976
-- [LOW] Staples | Technical Analyst I | fit~25 | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78585
-- [LOW] Syncreon Consulting | Solution Business Analyst - Audio visual - IT asset management | fit~25 | https://jobs.smartrecruiters.com/SyncreonConsulting/744000166683259
-- [LOW] American Fidelity | Analyst, Facilities Coordinator | fit~25 | https://americanfidelity.wd5.myworkdayjobs.com/External/job/Oklahoma-City-Oklahoma/Analyst--Facilities-Coordinator_JR1218
-- [SKIP] Cohere | Revenue Operations Analyst, Reporting & Insights | fit~- | https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29 | asks 4+ years
-- [SKIP] SpaceX | Operations Engineer II, Applied AI (Starlink Regulatory)  | fit~- | https://boards.greenhouse.io/spacex/jobs/8981935002?gh_jid=8981935002 | eligibility: "Remote and/or hybrid work will not be considered ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] Peraton | Identity Intelligence Analyst | fit~- | https://careers-peraton.icims.com/jobs/168584/identity-intelligence-analyst/job | eligibility: "...ssionIntel Qualifications Required Qualifications Current TS/SCI clearance with polygraph; Bachelor’s de..."
-- [SKIP] Sargent & Lundy | Operations Specialist – Data Analytics/Power Platform Developer | fit~- | https://careers-sargentlundy.icims.com/jobs/31328/operations-specialist-%e2%80%93-data-analytics-power-platform-developer/job | eligibility: "Qualifications We do not sponsor employees for work authorization in the U.S."
-- [SKIP] Toyota Research Institute | Human-Centered AI Research Intern, Human Computer Interaction | fit~- | https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e | needs current enrollment: "...n in an academic journal or conference. Currently enrolled in a PhD program. Track record of imple..."
-- [SKIP] GM financial | Global NOC Analyst II | fit~- | https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261328 | eligibility: "Please note: We are unable to provide any type of sponsorship for this position at this time."
-- [SKIP] Southern Company | Specialist, IT Business Analyst | fit~- | https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23183 | asks 5+ years
-- [SKIP] Syncreon Consulting | Business analyst with - (OMS/EMS) | fit~- | https://jobs.smartrecruiters.com/SyncreonConsulting/744000166683519 | asks 15+ years
-- [SKIP] Allstate Insurance Company | Product Engineer - Data & Reporting | fit~- | https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Ind--Pune-Sez-2-9Th-And-10Th-Floor/Product-Engineer---Data---Reporting_R37732-1 | outside US
-- [SKIP] Amentum | Early Career Controls and Instrumentation Engineer | fit~- | https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Early-Career-Controls-and-Instrumentation-Engineer_R0177990 | eligibility: "Required Qualifications: US citizenship is required to comply with government customer requirements and/or applicable government regulations."
-- [SKIP] Booz Allen | All-Source Analyst | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/All-Source-Analyst_R0255162 | eligibility: "TS/SCI clearance is required."
-- [SKIP] Booz Allen | Order of Battle Analyst | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Order-of-Battle-Analyst_R0255146 | eligibility: "TS/SCI clearance is required."
-- [SKIP] Booz Allen | Forward Deployed Systems Engineer | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Wainwright-AK/Forward-Deployed-Systems-Engineer_R0255124-1 | eligibility: "Secret clearance is required."
-- [SKIP] Booz Allen | AI Enablement Engineer, Mid | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/AI-Enablement-Engineer--Mid_R0255118 | asks 6+ years
-- [SKIP] Booz Allen | Data Engineer | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Camp-Lejeune-NC/Data-Engineer_R0255097 | eligibility: "Secret clearance is required."
-- [SKIP] Booz Allen | Financial Management Data Engineer | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Financial-Management-Data-Engineer_R0255112 | eligibility: "Secret clearance is required."
-- [SKIP] Booz Allen | Data Scientist and Automation Engineer, Senior | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/PowerShell-Developer--Senior_R0247742-1 | eligibility: "Secret clearance is required."
-- [SKIP] Booz Allen | Project Control Analyst | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/Project-Control-Analyst_R0249378 | eligibility: "citizenship is required."
-- [SKIP] Capital One | Senior Financial Analyst | fit~- | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Financial-Analyst_R247500-1 | eligibility: "Articulate outcomes of analysis and relevant insights Partner with business leadership to assess the financial implications of ongoing efforts to grow the organization Develop presentations to communicate business and an"
-- [SKIP] Farm Credit Canada | Senior Loans Analyst | fit~- | https://fccfac.wd3.myworkdayjobs.com/careers-carrieres/job/Blainville-Quebec/Senior-Loans-Analyst_R-1009055 | outside US
-- [SKIP] Fidelity Investments | Sustainability Analyst | fit~- | https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/200-Seaport-Blvd-Boston-MA/Sustainability-Analyst_2139187 | eligibility: "Fidelity will not provide immigration sponsorship for this position."
-- [SKIP] Fortrea | Clinical Data Specialist- Colombia (Home Based) | fit~- | https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Bogot/Clinical-Data-Specialist--Colombia_262289 | outside US
-- [SKIP] Guidehouse | Managing Consultant - Impact Evaluation | fit~- | https://guidehouse.wd1.myworkdayjobs.com/external/job/US---CO-Boulder/Managing-Consultant---Impact-Evaluation_47297 | eligibility: "Job Family : Sustainability Consulting Travel Required : Up to 10% Clearance Required : None What You Will Do: Our customer programs team is a community of experts working on the front lines of the utility industry trans"
-- [SKIP] Hewlett Packard (HP) | Global Product Compliance & Sustainable Impact Transformation – PM | fit~- | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Global-Product-Compliance---Sustainable-Impact-Transformation---PM_3171129 | outside US (Spain)
-- [SKIP] Hewlett Packard (HP) | Senior Data Scientist– Pricing | fit~- | https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Bengaluru-Karnataka-India/Senior-Data-Scientist---Pricing---Causal-Inference_3168321 | asks 4+ years
-- [SKIP] Huntington Bancshares | Project Delivery Analyst | fit~- | https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Project-Delivery-Analyst_R0077606 | eligibility: "Huntington will not sponsor applicants for this position for immigration benefits, including but not limited to assisting with obtaining work permission for F-1 students, H-1B professionals, O-1 workers, TN workers, E-3 "
+Internships this sweep: 5 new, 3 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [HOT] Maven Clinic | Actuary, Health Economist  | fit~56 | https://job-boards.greenhouse.io/mavenclinic/jobs/8982909002
+- [CHECK] ABB | Senior Technical Business Developer – Grid Automation | fit~0 | https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/Senior-Technical-Business-Developer---Grid-Automation_JR00039399 | description not readable by the scanner; open the link
+- [CHECK] Argonne National Laboratory | Predoctoral Appointee – SI Analytics Services | fit~0 | https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826 | description not readable by the scanner; open the link
+- [CHECK] Assurant | Sr Pricing Analyst | fit~0 | https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/United-States-Virtual/Sr-Pricing-Analyst_R-115595-1 | description not readable by the scanner; open the link
+- [CHECK] Barry-Wehmiller | Marketing Analytics Intern | fit~0 | https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447 | description not readable by the scanner; open the link
+- [CHECK] Booz Allen | C5ISRT Intelligence Analyst | fit~0 | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/C5ISRT-Intelligence-Analyst_R0255150 | description not readable by the scanner; open the link
+- [CHECK] Boys Town | Research Assistant I- BrAIC Lab | fit~0 | https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Research-Assistant-I--BrAIC-Lab_REQ-2026-9871-1 | description not readable by the scanner; open the link
+- [CHECK] Boys Town | Research Assistant I - Petro Lab | fit~0 | https://boystown.wd1.myworkdayjobs.com/boystowncareers/job/Omaha-NE/Research-Assistant-I---Petro-Lab_REQ-2026-9860 | description not readable by the scanner; open the link
+- [CHECK] Covestro | Forward Deployed Engineer – Digital Acceleration (m/f/d) – with salary details | fit~0 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Forward-Deployed-Engineer---Digital-Acceleration--m-w-d----mit-Gehaltsangabe_JR-2026-02728 | description not readable by the scanner; open the link
+- [CHECK] Covestro | Applied AI Engineer – Data & Analytics Platform (m/f/d) – with salary details | fit~0 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Applied-AI-Engineer---Data---Analytics-Platform--m-w-d----mit-Gehaltsangabe_JR-2026-02731 | description not readable by the scanner; open the link
+- [CHECK] Covestro | R&D Full-Stack Engineer – Agentic Systems (m/f/d) – with salary details | fit~0 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/R-D-Full-Stack-Engineer---Agentic-Systems--m-w-d----mit-Gehaltsangabe_JR-2026-02718 | description not readable by the scanner; open the link
+- [CHECK] Covestro | Senior R&D AI Engineer (m/f/d) – with salary details | fit~0 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Leverkusen/Senior-R-D-AI-Engineer--m-w-d----mit-Gehaltsangabe_JR-2026-02720 | description not readable by the scanner; open the link
+- [CHECK] Etsy | Senior Financial Systems Analyst | fit~0 | https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Senior-Financial-Systems---Transformation-Manager_JR6213-1 | description not readable by the scanner; open the link
+- [CHECK] Fiserv | Senior AI Data Scientist | fit~0 | https://fiserv.wd5.myworkdayjobs.com/ext/job/Washington-District-of-Columbia/AI-Data-Science---Advisor_R-10403920 | description not readable by the scanner; open the link
+- [CHECK] GlobalFoundries | Construction Planning Business Analyst | fit~0 | https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Construction-Planning-Business-Analyst_JR-2606998 | description not readable by the scanner; open the link
+- [CHECK] HCSC | Early Careers - Automation Programmer Intern | fit~0 | https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Early-Careers---Automation-Programmer-Intern_R0059484 | description not readable by the scanner; open the link
+- [CHECK] HCSC | Sr Systems Analyst | fit~0 | https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Sr-Systems-Analyst_R0056775-1 | description not readable by the scanner; open the link
+- [CHECK] Intuitive Research and Technology Corporation | Senior Financial Analyst | fit~0 | https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Senior-Financial-Analyst_2627-180 | description not readable by the scanner; open the link
+- [CHECK] Intuitive Research and Technology Corporation | Entry Level Model Based Systems Engineer/Analyst | fit~0 | https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Model-Based-Systems-Engineer-Analyst_2627-176 | description not readable by the scanner; open the link
+- [CHECK] Johnson & Johnson | Data Analyst, CX Insights | fit~0 | https://jj.wd5.myworkdayjobs.com/JJ/job/Jacksonville-Florida-United-States-of-America/Data-Analyst--CX-Insights_R-112054-1 | description not readable by the scanner; open the link
+- [CHECK] Labcorp | RCM Data Analyst I - Hybrid | fit~0 | https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/RCM-Data-Analyst-I---Hybrid_2638586 | description not readable by the scanner; open the link
+- [CHECK] Light & Wonder | Supply Planning Senior Analyst | fit~0 | https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Supply-Planning-Senior-Analyst_R323384 | description not readable by the scanner; open the link
+- [CHECK] Agilent Technologies | Automation Project Engineer | fit~0 | https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CO-Boulder/Automation-Project-Engineer_4034967 | description not readable by the scanner; open the link
+- [MAYBE] Elsevier | Senior ML Ops Engineer | fit~56 | https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1 | title says Senior/II: no years stated, check the level
+- [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | fit~45 | https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
+- [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst | fit~40 | https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
+- [LOW] Jitsu | Operations Analyst, Final Mile  | fit~61 | https://ats.rippling.com/jitsu/jobs/bd7bd69c-3b3d-4dd8-a291-14ffc97aba7e
+- [LOW] HUB International | Senior Financial Analyst | fit~54 | https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Essex-Junction-VT/Senior-Financial-Analyst_R0040007 | senior title below the bar
+- [LOW] ITT | Customs Reconciliation Analyst | fit~40 | https://careersenus-itt-inc.icims.com/jobs/22389/customs-reconciliation-analyst/job
+- [LOW] Cortica | Board Certified Behavior Analyst - Hybrid | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8983054002
+- [LOW] Dartmouth Health | Senior Applications Systems Analyst - Registration and Billing | fit~0 | https://careers-dartmouth-hitchcock.icims.com/jobs/42777/senior-applications-systems-analyst---registration-and-billing/job | senior title below the bar
+- [LOW] Louisiana State University (LSU) | Research Associate Specialist (Temp/Hourly) | fit~0 | https://lsu.wd1.myworkdayjobs.com/lsuwaiver/job/0302-Life-Sciences-Building/Research-Associate-Specialist--Temp-Hourly-_R00122700
+- [SKIP] Baseten | Analytics Engineer - GTM | fit~- | https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e | asks 5+ years
+- [SKIP] Charles Schwab | Senior Data Engineer | fit~- | https://career-schwab.icims.com/jobs/134651/senior-data-engineer/job | asks 8+ years
+- [SKIP] General Dynamics Mission Systems | Advanced Software Engineer - AI Reliability Engineering | fit~- | https://careers-gdms.icims.com/jobs/87279/advanced-software-engineer---ai-reliability-engineering/job | eligibility: "citizenship is required."
+- [SKIP] Citizens Financial Group | Sr Data Scientist- Generative AI | fit~- | https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50138 | eligibility: "Technical Skills Generative AI & LLMs GPT, Claude, Llama and other foundation models Retrieval-Augmented Generation (RAG) AI Agents and Multi-Agent Systems Prompt Engineering and Prompt Optimization Fine-Tuning and Model"
+- [SKIP] Kroll | Analyst, Valuation Services | fit~- | https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014765 | eligibility: "Must be available to start between December 2026 and July 2027 Major GPA of 3.2 Strong Excel & Microsoft Word skills Strong analytical, critical thinking and problem solving skills, as well as strong verbal and written c"
+- [SKIP] Opiniion | Senior Data Engineer | fit~- | https://ats.rippling.com/opiniion/jobs/b87894d5-910e-4cf6-a46c-4cbf473c8ef8 | asks 6+ years
+- [SKIP] Fortune Brands | Sr. Financial Analyst | fit~- | https://jobs.smartrecruiters.com/FortuneBrands/744000166702459 | asks 5+ years
+- [SKIP] ALFA LAVAL | Treasury Analyst | fit~- | https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Panama-City/Treasury-Analyst_JR0050314 | outside US (Panama)
+- [SKIP] Anglian Water | Water Aesthetics Analyst | fit~- | https://awg.wd3.myworkdayjobs.com/AW/job/Spalding-Depot/Water-Aesthetics-Analyst_R41581-2 | outside US (United Kingdom)
+- [SKIP] AVEVA | Services Analyst | fit~- | https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Sao-Paulo-Brazil/Services-Analyst_R015805 | outside US (Brazil)
+- [SKIP] BDO Canada | Administrative Professional, Financial Reporting & Insights | fit~- | https://bdo.wd3.myworkdayjobs.com/BDO/job/Vernon/Administrative-Professional--Financial-Reporting---Insights_JR7514 | outside US (Canada)
+- [SKIP] Booz Allen | Data Visualization Analyst | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Lexington-Park-MD/Data-Visualization-Analyst_R0255168 | eligibility: "...ing Ability to gather and analyze data Ability to obtain a Secret clearance Bachelor's degree Nice If You..."
+- [SKIP] Booz Allen | All-Source Intelligence Analyst, Mid | fit~- | https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/All-Source-Intelligence-Analyst--Mid_R0255154 | eligibility: "TS/SCI clearance is required."
+- [SKIP] Edwards Lifesciences | Senior Analyst, Clinical Data Management | fit~- | https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Senior-Analyst--Clinical-Data-Management_Req-52734-1 | asks 5+ years
+- [SKIP] Envista | Senior Business Intelligence Analyst | fit~- | https://envista.wd1.myworkdayjobs.com/envistacareers/job/Heredia-Heredia-Costa-Rica/Senior-Business-Intelligence-Analyst_R5027950 | not a W-2 job he can take (fee, corp-to-corp or 1099): "...ncy free of charge and Envista will not pay a fee for any placement resulting f..."
+- [SKIP] Fidelity Investments | Senior Pension Administrator - Early Career | fit~- | https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Senior-Pension-Administrator---Early-Career_2139787 | eligibility: "Fidelity will not provide immigration sponsorship for this position."
+- [SKIP] First Quantum Minerals | Data Analyst, Process Control | fit~- | https://firstquantum.wd3.myworkdayjobs.com/First_Quantum_Careers/job/Solwezi/Data-Analyst--Process-Control_JR19494 | asks 4+ years
+- [SKIP] Hastings Direct | Business Analyst | fit~- | https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Bexhill/Business-Analyst_60014281-2 | eligibility: "For more information on the DCS, please visit our inclusive business page on our career's website Regrettably, we're not in a position to offer visa sponsorship for these roles, either now or in the foreseeable future."
+- [SKIP] Hastings Direct | Senior Business Analyst | fit~- | https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Bexhill/Senior-Business-Analyst_60013955-1 | eligibility: "For more information on the DCS, please visit our inclusive business page on our career's website Regrettably, we're not in a position to offer visa sponsorship for these roles, either now or in the foreseeable future."
+- [SKIP] HCSC | Analytics Consultant - Hybrid | fit~- | https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Analytics-Consultant---Hybrid_R0056832-1 | eligibility: "Please note that this role is HYBRID with an in-office requirement of 3 days a week and that NO VISA sponsorship is available for this role."
+- [SKIP] Hiscox | Data Engineer | fit~- | https://hiscox.wd3.myworkdayjobs.com/Hiscox_External_Site/job/Lisbon/Data-Engineer_R0020478-1 | outside US (Portugal)
+- [SKIP] Iberdrola Group | Analyst - Budget & Billing | fit~- | https://iberdrola.wd3.myworkdayjobs.com/iberdrola/job/United-States-Of-America-New-York-Binghamton/Analyst---Budget---Billing_R-35463 | asks 5+ years
+- [SKIP] McGill University | Research Assistant 2 | fit~- | https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Duff-Medical-Bldg/Research-Assistant-2_JR0000084136-1 | eligibility: "We welcome applications from racialized persons/visible minorities, women, Indigenous persons, persons with disabilities, ethnic minorities, and persons of minority sexual orientations and gender identities, as well as f"
+- [SKIP] McGill University | Research Associate | fit~- | https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Macdonald-Eng-Bldg/Research-Associate_JR0000083994 | eligibility: "We welcome applications from racialized persons/visible minorities, women, Indigenous persons, persons with disabilities, ethnic minorities, and persons of minority sexual orientations and gender identities, as well as f"
+- [SKIP] McGill University | Research Assistant 1 | fit~- | https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/McGill-College-2001/Research-Assistant-1_JR0000084124 | eligibility: "We welcome applications from racialized persons/visible minorities, women, Indigenous persons, persons with disabilities, ethnic minorities, and persons of minority sexual orientations and gender identities, as well as f"
+- [SKIP] Menasha Corporation | Data Analytics Intern | fit~- | https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535 | student-only internship: "...g capabilities. Required Qualifications Currently pursuing a bachelor’s degree in Data Analytics, Information Technolo..."
+- [SKIP] Menasha Corporation | Data Analyst Intern | fit~- | https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500 | student-only internship: "...es as assigned. Required Qualifications Currently pursuing a bachelor’s or master’s degree in Data Analytics, Supply C..."
+- [SKIP] Menasha Corporation | Business Transformation Intern | fit~- | https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Business-Transformation-Intern_R16506 | student-only internship: "...es as assigned. Required Qualifications Currently pursuing a bachelor’s or master’s degree in industrial engineering ,..."
 
 ## Board errors
 - 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
 - 3PillarGlobal (lever:3pillarglobal:): HTTPError HTTP Error 404: Not Found
 - ABB (workday:abb.wd3:external_career_page): HTTPError HTTP Error 429: Too Many Requests
 - AI Fund (lever:aifund:): HTTPError HTTP Error 404: Not Found
-- ALFA LAVAL (workday:alfalaval.wd3:Alfa_Laval_jobs): stage deadline reached
+- AIG (workday:aig.wd1:early_careers): stage deadline reached
 - AMCA (greenhouse:amca:): HTTPError HTTP Error 404: Not Found
-- AMN Healthcare (workday:amn.wd1:amn_careers): stage deadline reached
 - APM Terminals (workday:maersk.wd3:APMT_Careers): stage deadline reached
 - ASDA (workday:asda.wd103:AsdaJobs): stage deadline reached
 - ASML (workday:asml.wd3:asmlext1): stage deadline reached
-- AT&T (workday:att.wd1:attcollege): stage deadline reached
-- AVEVA (workday:aveva.wd3:AVEVA_careers): stage deadline reached
-- AWE (workday:awepeople.wd3:Grad_Careers): stage deadline reached
+- AT&T (workday:att.wd1:ATTGeneral): stage deadline reached
+- ATC (workday:atcllc.wd5:atcllc): stage deadline reached
 - Abbott (workday:abbott.wd5:abbottcareers): HTTPError HTTP Error 429: Too Many Requests
+- Abbott (workday:abbott.wd5:abbottcareers2): HTTPError HTTP Error 429: Too Many Requests
+- Accenture (workday:accenture.wd103:AccentureCareers): stage deadline reached
 - Accordion Partners (greenhouse:accordion:): stage deadline reached
 - AcreTrader (rippling:acretrader-jobs:): HTTPError HTTP Error 404: Not Found
-- Adient (workday:adient.wd3:External): HTTPError HTTP Error 429: Too Many Requests
 - Aditude (ashby:aditude:): HTTPError HTTP Error 404: Not Found
-- Adtran (workday:adtran.wd3:adtran): stage deadline reached
+- Adobe (workday:adobe.wd5:external_experienced): stage deadline reached
+- Advance Auto Parts (workday:advanceauto.wd5:advanceexternalcareers): stage deadline reached
 - Age of Learning (lever:aofl:): HTTPError HTTP Error 404: Not Found
-- Air Liquide (workday:airliquidehr.wd3:AirLiquideExternalCareer): stage deadline reached
+- Agiliti (workday:agiliti.wd5:careers): stage deadline reached
 - Air Products (workday:airproducts.wd5:AP0001): stage deadline reached
 - Airbus (workday:ag.wd3:Airbus): stage deadline reached
 - Aircall (lever:aircall:): HTTPError HTTP Error 404: Not Found
-- Airgas (workday:airliquidehr.wd3:airgasexternalcareer): stage deadline reached
+- Albany Medical College (workday:albanymed.wd5:albany_med): stage deadline reached
+- Albemarle (workday:albemarle.wd5:External): stage deadline reached
 - Alcoa (workday:alcoa.wd5:Careers): stage deadline reached
 - Alcon (workday:alcon.wd5:careers_alcon): stage deadline reached
-- Alexion (workday:astrazeneca.wd3:alexion): stage deadline reached
+- Alegeus (workday:alegeus.wd1:Alegeus_External_Careers): stage deadline reached
 - Alfa Financial Software (workday:alfa.wd3:alfa): stage deadline reached
-- Alliaxis (workday:aliaxis.wd3:aliaxis): stage deadline reached
+- Alkegen (workday:alkegen.wd5:alkegen): stage deadline reached
+- Allegion (workday:allegion.wd5:careers): stage deadline reached
+- AllianceBernstein (workday:abglobal.wd1:abcampuscareers): stage deadline reached
+- AllianceBernstein (workday:abglobal.wd1:alliancebernsteincareers): stage deadline reached
+- Alliant Energy (workday:alliantenergy.wd1:alliant): stage deadline reached
 - Allina Health (workday:allina.wd5:external): stage deadline reached
-- Allison Transmission (workday:allisontransmission.wd1:ATI-External): stage deadline reached
 - Alloy (greenhouse:alloy:): stage deadline reached
+- Allstate Insurance Company (workday:allstate.wd5:allstate_careers): stage deadline reached
 - Allstate Insurance Company (workday:allstate.wd5:sourcing_event): stage deadline reached
 - Ally Bank (workday:ally.wd1:ALLY): stage deadline reached
 - Alma (greenhouse:alma:): HTTPError HTTP Error 404: Not Found
 - Alston & Bird Law Firm (workday:alston.wd1:ExternalCareer): stage deadline reached
+- AltaGas (workday:wgl.wd5:altagas): stage deadline reached
 - Altasciences (workday:altasciences.wd1:Careers): stage deadline reached
+- Altera Corporation (workday:altera.wd1:altera): stage deadline reached
 - Always Compassionate Home Care (workday:alwayscompassionate.wd1:achomecare): stage deadline reached
 - Amazon (amazon:amazon:): stage deadline reached
+- Amcor (workday:amcor.wd5:amcor_external_career_site): stage deadline reached
 - Amentum (workday:pae.wd1:amentum_careers): stage deadline reached
-- American Cancer Society (workday:acs.wd5:acscareers): stage deadline reached
+- American Electric Power (workday:aep.wd1:AEPCareerSite): stage deadline reached
+- American Family Insurance Group (workday:amfam.wd1:AmFamGroupInternCareers): stage deadline reached
 - American Family Insurance Group (workday:amfam.wd1:Careers): stage deadline reached
+- American Fidelity (workday:americanfidelity.wd5:External): stage deadline reached
 - American Red Cross (workday:americanredcross.wd1:american_red_cross_careers): stage deadline reached
-- American University (workday:american.wd1:au): stage deadline reached
 - Ameriprise Financial (workday:ameriprise.wd5:Ameriprise): stage deadline reached
 - Amerisure (workday:osv-amerisure.wd5:Amerisure): stage deadline reached
 - Amgen (workday:amgen.wd1:careers): stage deadline reached
 - Amica Insurance (workday:amica.wd503:CareersAmica): stage deadline reached
 - Amigo AI (ashby:amigo:): HTTPError HTTP Error 404: Not Found
-- Amplify (workday:amplify.wd1:Amplify_Careers): stage deadline reached
+- Amplify (workday:amplify.wd1:Amplify_Careers): HTTPError HTTP Error 403: Forbidden
+- Analog Devices (workday:analogdevices.wd1:External): stage deadline reached
 - Analytic Services Inc (greenhouse:analyticservicesinc:): stage deadline reached
-- Anglian Water (workday:awg.wd3:AW): stage deadline reached
 - Anglian Water (workday:awg.wd3:broadbean_external): stage deadline reached
+- Ann & Robert H. Lurie Children’s Hospital of Chicago (workday:luriechildrens.wd1:externalportal): stage deadline reached
 - Anysphere (ashby:cursor:): HTTPError HTTP Error 404: Not Found
 - Apera AI (greenhouse:aperaaiinc:): HTTPError HTTP Error 404: Not Found
 - Applied Intuition (greenhouse:appliedintuition:): HTTPError HTTP Error 404: Not Found
+- Applied Materials (workday:amat.wd1:External): stage deadline reached
 - Aprio (lever:aprio:): HTTPError HTTP Error 404: Not Found
 - Arch (ashby:arch.co:): HTTPError HTTP Error 404: Not Found
 - Arch Capital Group (workday:archgroup.wd1:careers): stage deadline reached
-- Argonne National Laboratory (workday:argonne.wd1:Argonne_Careers): stage deadline reached
-- Argonne National Laboratory (workday:argonne.wd1:EDU_PUB): stage deadline reached
+- Ardian (workday:ardian.wd103:ArdianCareers): stage deadline reached
+- Ares Management (workday:aresmgmt.wd1:External): stage deadline reached
 - Arine (greenhouse:arine:): HTTPError HTTP Error 404: Not Found
 - Aristocrat Leisure (workday:aristocrat.wd3:aristocratexternalcareerssite): stage deadline reached
+- Arizona State University (workday:asu.wd1:ASUStaffCareers): stage deadline reached
 - Arkansas Blue Cross (workday:arkbluecross.wd1:abcbs_external_careers): stage deadline reached
-- Arkansas Children's (workday:archildrens.wd1:external_career_site): stage deadline reached
 - Arkestro (greenhouse:arkestroinc:): stage deadline reached
-- Arrow Electronics (workday:arrow.wd1:ac): stage deadline reached
 - Artefact North America (greenhouse:artefactnoram:): stage deadline reached
 - Arthrex (smartrecruiters:arthrex:): stage deadline reached
-- AspenTech (workday:aspentech.wd5:aspentech): stage deadline reached
-- Associated Bank (workday:associatedbank.wd1:external_careers): stage deadline reached
+- Ascend Performance Materials (workday:ascendperformancematerials.wd1:ascend): stage deadline reached
+- Aspen Dental (workday:aspendental.wd1:careers_aspen_dental): stage deadline reached
+- AssetWorks (workday:volarisgroup.wd3:AssetWorks): stage deadline reached
+- Assurant (workday:assurant.wd1:External_Limited_Posting): stage deadline reached
 - AstraZeneca (workday:astrazeneca.wd3:Careers): stage deadline reached
 - Astreya (workday:astreya.wd5:life-at-astreya-opportunities): stage deadline reached
+- Asurion (workday:asurion.wd5:asurioncareers_us): stage deadline reached
+- Athena Health (workday:athenahealth.wd1:External): stage deadline reached
 - Athene (workday:athene.wd5:athene_careers): stage deadline reached
-- AtkinsRéalis (workday:slihrms.wd3:careers): stage deadline reached
 - Atlas Energy Solutions (greenhouse:atlassand:): HTTPError HTTP Error 404: Not Found
 - Atomic Semi (ashby:atomicsemi:): HTTPError HTTP Error 404: Not Found
 - Augusta National Golf Club (workday:angc.wd5:ANGC): stage deadline reached
-- Austin Community College District (workday:austincc.wd1:external): stage deadline reached
 - Auto Club Group (workday:acg.wd1:Careers): stage deadline reached
+- Auto-Owners Insurance (workday:aoins.wd5:AutoOwners): stage deadline reached
 - AutoNation (workday:autonation.wd5:Careers): stage deadline reached
-- Autodesk (workday:autodesk.wd1:Ext): stage deadline reached
-- Autodesk (workday:autodesk.wd1:uni): stage deadline reached
 - Autoroboto (lever:autoroboto:): HTTPError HTTP Error 404: Not Found
-- Autostore (workday:autostore.wd3:autostore): stage deadline reached
-- Availity (workday:availity.wd1:availity_careers_us): stage deadline reached
-- Aviagen (workday:aviagen.wd1:aviagen-careers): stage deadline reached
 - AvicenaTech (rippling:general:): HTTPError HTTP Error 404: Not Found
-- Avis Budget Group (workday:avisbudget.wd1:abg_careers): stage deadline reached
-- Axos Bank (workday:axos.wd5:Axos): stage deadline reached
-- BCBST (workday:bcbst.wd1:External): stage deadline reached
-- BDO Canada (workday:bdo.wd3:BDO): stage deadline reached
-- BECU (workday:becu.wd1:External): stage deadline reached
-- BP (workday:bpinternational.wd3:bpCareers): stage deadline reached
-- BP (workday:bpinternational.wd3:bpEarlyCareers): stage deadline reached
-- Bacardi (workday:bacardi.wd3:Jobs_Bacardi): stage deadline reached
+- Avnet (workday:avnet.wd1:external): stage deadline reached
+- Axalta (workday:axalta.wd1:axalta): stage deadline reached
 - Bain Capital (ashby:bain-capital:): HTTPError HTTP Error 404: Not Found
-- Bain Capital (workday:baincapital.wd1:External_Public): stage deadline reached
 - Baird (workday:baird.wd1:careers): stage deadline reached
 - Baker Hughes (workday:bakerhughes.wd5:BakerHughes): stage deadline reached
 - Baldwin Group (workday:baldwin.wd1:Baldwin): stage deadline reached
 - Banco Bilbao Vizcaya Argentaria (workday:bbva.wd3:BBVA): stage deadline reached
+- Bank of America (workday:ghr.wd1:lateral-emea): stage deadline reached
 - Bank of Montreal (workday:bmo.wd3:Campus): stage deadline reached
-- Bank of Montreal (workday:bmo.wd3:External): stage deadline reached
 - Bank of Montreal (workday:bmo.wd3:Privileged): stage deadline reached
+- Baptist Health (workday:bhs.wd1:careers): stage deadline reached
 - Barclays (workday:barclays.wd3:External_Career_Site_Barclays): stage deadline reached
-- Barnard College (workday:barnard.wd1:Staff): stage deadline reached
+- Barr (workday:barr.wd1:barrcareers): stage deadline reached
+- Barry-Wehmiller (workday:barrywehmiller.wd1:BWCareers): stage deadline reached
+- Barry-Wehmiller (workday:barrywehmiller.wd1:BWConfidential): stage deadline reached
 - Bass Pro Shops (workday:basspro.wd1:careers): stage deadline reached
 - Baxter International (workday:baxter.wd1:baxter): stage deadline reached
 - Beacon Software (ashby:beaconsoftware:): HTTPError HTTP Error 404: Not Found
+- Becton Dickinson (workday:bdx.wd1:EXTERNAL_CAREER_SITE_USA): stage deadline reached
 - Becton Dickinson (workday:bdx.wd1:US_EARLY_TALENT_SITE): stage deadline reached
 - BeiGene (smartrecruiters:beigene:): stage deadline reached
-- Belk (workday:belk.wd1:careers): stage deadline reached
-- Belk (workday:belk.wd1:careers-collegecampus): stage deadline reached
-- Best Buy (workday:bestbuycanada.wd3:BestBuyCA_Career): stage deadline reached
+- Benefis Health System (workday:benefis.wd1:bhs): stage deadline reached
 - Best Egg (lever:bestegg:): HTTPError HTTP Error 404: Not Found
-- BetMGM (workday:betmgminc.wd5:BetMGM): stage deadline reached
-- Betway (workday:myhcm.wd3:Betway): stage deadline reached
-- BiblioCommons (workday:volarisgroup.wd3:BiblioCommons): stage deadline reached
+- Beth Israel Lahey Health (workday:bilh.wd1:External): stage deadline reached
 - Bio-Techne (workday:biotechne.wd5:Biotechne): stage deadline reached
-- Biogen (workday:biibhr.wd3:external): stage deadline reached
-- Bird Construction (workday:bird.wd3:BirdConstructionCareers): stage deadline reached
 - BlackRock (workday:blackrock.wd1:BlackRock_Professional): stage deadline reached
-- Blackberry (workday:bb.wd3:QNX): stage deadline reached
-- Blackberry (workday:bb.wd3:Student): stage deadline reached
-- Blackberry (workday:bb.wd3:blackberry): stage deadline reached
-- Blackstone (workday:blackstone.wd1:Blackstone_Campus_Careers): stage deadline reached
 - Blackstone (workday:blackstone.wd1:bx_external_site): stage deadline reached
 - Bloom Energy (workday:bloomenergy.wd1:bloomenergycareers): stage deadline reached
 - Bloomberg (avature:bloomberg.avature.net:): stage deadline reached
+- Blue Cross Blue Shield (workday:bcbsa.wd1:careers): stage deadline reached
 - Blue Cross Blue Shield of Arizona (workday:bcbsaz.wd1:bcbsazcareers): stage deadline reached
-- Blue Cross and Blue Shield of Kansas (workday:bcbsks.wd1:External): stage deadline reached
 - Blue Cross and Blue Shield of Rhode Island (workday:bcbsri.wd1:BCBSRICareers): stage deadline reached
+- Blue Cross of Idaho (workday:bcidaho.wd5:BCI): stage deadline reached
+- Blue Nile (workday:signetjewelers.wd1:bluenile): stage deadline reached
 - Blue Origin (workday:blueorigin.wd5:blueorigin): stage deadline reached
 - Blue Yonder (workday:jda.wd5:JDA_Careers): stage deadline reached
 - BlueCross BlueShield of Nebraska (workday:nebraskablue.wd1:BCBSNE): stage deadline reached
 - BlueScope (workday:bluescopenac.wd5:BNACareers): stage deadline reached
-- Boar’s Head Brand (workday:boarshead.wd1:BHC): HTTPError HTTP Error 403: Forbidden
+- Boar’s Head Brand (workday:boarshead.wd1:BHC): stage deadline reached
 - Boeing (workday:boeing.wd1:external_subsidiary): stage deadline reached
 - Booz Allen (workday:bah.wd1:bah_jobs): stage deadline reached
 - Boston Dynamics (workday:bostondynamics.wd1:Boston_Dynamics): stage deadline reached
 - Boston Medical Center (workday:bmc.wd1:BMC): stage deadline reached
 - Breeze Airways (greenhouse:breezeairways:): HTTPError HTTP Error 404: Not Found
-- Brevan Howard (workday:brevanhoward.wd3:BH_ExternalCareers): stage deadline reached
 - Brigham Young University (workday:byu.wd1:byu-careers): stage deadline reached
 - Brightstar.AI (ashby:brightstar-ai:): HTTPError HTTP Error 404: Not Found
 - Brink (workday:brinks.wd5:brinkscareersus): HTTPError HTTP Error 404: Not Found
-- Broadcom Limited (workday:broadcom.wd1:external_career): stage deadline reached
+- Bristol Myers Squibb (workday:bristolmyerssquibb.wd5:bms): stage deadline reached
 - Broadview Federal Credit Union (workday:broadviewfcu.wd1:broadviewfcucareers): stage deadline reached
-- Brock University (workday:brocku.wd3:brocku_careers): stage deadline reached
-- Brown & Brown Insurance (workday:bbinsurance.wd1:careers): stage deadline reached
-- Bupa (workday:bupa.wd3:ext_career): stage deadline reached
-- Busuu (workday:osv-chegg.wd5:Busuu): HTTPError HTTP Error 422: Unprocessable Entity
+- Brookhaven Lab (workday:bnl.wd1:externa): stage deadline reached
+- Brooks Automation (workday:brooksauto.wd1:Brooks_External_Site): stage deadline reached
+- Burlington Stores (workday:burlington.wd5:BurlingtonCareers): stage deadline reached
+- Busuu (workday:osv-chegg.wd5:Busuu): stage deadline reached
 - Buyers Edge Platform (greenhouse:buyersedgeplatformrecruiting:): HTTPError HTTP Error 404: Not Found
 - C Spire (workday:cspire-telapex.wd12:external-careers): HTTPError HTTP Error 422: Unprocessable Entity
+- C&S Wholesale Grocers (workday:cswg.wd1:cs_careers): stage deadline reached
+- C.H. Robinson (workday:chrobinson.wd5:CHRobinson): stage deadline reached
 - CACI (workday:caci.wd1:external): stage deadline reached
-- CAE (workday:cae.wd3:career): stage deadline reached
 - CAI (workday:cai.wd5:computer_aid): stage deadline reached
 - CALSTART (lever:calstart:): HTTPError HTTP Error 404: Not Found
-- CFA Institute (workday:osv-cfainstitute.wd5:Careers): stage deadline reached
+- CCC Intelligent Solutions (workday:cccis.wd1:broadbean_external): stage deadline reached
+- CDW Corporation (workday:cdw.wd5:careers): stage deadline reached
+- CFA Institute (workday:osv-cfainstitute.wd5:Careers): HTTPError HTTP Error 422: Unprocessable Entity
+- CHEP (workday:brambles.wd5:Brambles_Careers): stage deadline reached
 - CIBC (workday:cibc.wd3:campus): stage deadline reached
-- CMC Markets (workday:cmcmarkets.wd3:CMC_Markets_Careers): stage deadline reached
 - CME Group (workday:cmegroup.wd1:cme_careers): stage deadline reached
-- CSA Group (workday:csagroup.wd3:csagroup): stage deadline reached
+- CNA Insurance (workday:cna.wd1:CNA_Careers): stage deadline reached
+- CNO Financial Group (workday:cnoinc.wd5:Careers): stage deadline reached
+- COUNTRY Financial (workday:countryfinancial.wd5:COUNTRYCorporateExternal): stage deadline reached
 - CSAA Insurance Group (workday:aaaie.wd1:CSAACareers2): stage deadline reached
 - CSI (workday:csiweb.wd1:CSI_Careers): stage deadline reached
-- CSL (workday:csl.wd1:CSL_External): stage deadline reached
 - CTI (greenhouse:cti:): HTTPError HTTP Error 404: Not Found
 - CVS Health (workday:cvshealth.wd1:CVS_Health_Careers): stage deadline reached
-- CWS (workday:cws.wd3:cws_jobs): stage deadline reached
+- Cable One (workday:cableone.wd1:Cable_One_External_Careers): stage deadline reached
+- Cadence Design Systems (workday:cadence.wd1:OpenEye_Careers): stage deadline reached
 - Cadence Design Systems (workday:cadence.wd1:Univ_Careers): stage deadline reached
 - Cadence Design Systems (workday:cadence.wd1:University_Talent): stage deadline reached
+- Cadence Design Systems (workday:cadence.wd1:University_Talent_Intern): stage deadline reached
+- Cadence Design Systems (workday:cadence.wd1:University_Talent_NCG): stage deadline reached
 - Caliber (workday:calibercollision.wd1:caliber): stage deadline reached
-- Calista Brice (workday:calistacorp.wd1:calistabrice): stage deadline reached
+- Calix (workday:calix.wd1:External): stage deadline reached
+- Callaway Golf (workday:tcbrands.wd1:callaway-careers): stage deadline reached
 - Cambium Learning Group (workday:cambiumlearning.wd1:camb): stage deadline reached
-- Cambridge Associates (workday:cambridgeassociates.wd5:Handshake): stage deadline reached
+- Cambria (workday:cambria.wd1:cambria_careers): stage deadline reached
+- Cambridge Associates (workday:cambridgeassociates.wd5:Cambridge_Associates): stage deadline reached
 - Camping World (workday:campingworld.wd5:Jobs): stage deadline reached
 - Canadian Solar (workday:canadiansolar.wd5:CanadianSolar): stage deadline reached
-- Canadian Tire (workday:canadiantirecorporation.wd3:Enterprise_External_Careers_Site): stage deadline reached
 - Capchase (ashby:capchase:): stage deadline reached
+- Capital Group (workday:capgroup.wd1:capitalgroupcareers): stage deadline reached
 - Capital Health (workday:capitalhealth.wd1:CapitalHealthCareers): stage deadline reached
 - Capital Rx (greenhouse:capitalrx:): HTTPError HTTP Error 404: Not Found
 - CarMax (workday:carmax.wd1:External): stage deadline reached
-- Cardinal Health (workday:cardinalhealth.wd1:EXT): stage deadline reached
 - CareBridge (workday:elevancehealth.wd1:ANT): stage deadline reached
+- CareSource (workday:caresource.wd1:caresource): stage deadline reached
 - Carrier Global (workday:carrier.wd5:jobs): stage deadline reached
-- Cart.com (workday:cart.wd1:Cart): stage deadline reached
-- Carter's (workday:carters.wd1:CartersCareers): stage deadline reached
 - Carvana (greenhouse:carvana:): stage deadline reached
 - Castleton Commodities International (workday:osv-cci.wd1:CCICareers): HTTPError HTTP Error 422: Unprocessable Entity
 - Caterpillar Inc. (workday:cat.wd5:CaterpillarCareers): stage deadline reached
 - Cboe (workday:cboe.wd1:External_Career_CBOE): stage deadline reached
 - Cedars-Sinai Medical Center (oracle:hdkk.fa.us6.oraclecloud.com:CX): stage deadline reached
 - Cencora (workday:myhrabc.wd5:Global): stage deadline reached
-- Cenovus Energy (workday:cenovus.wd3:careers): stage deadline reached
-- Centene (workday:centene.wd5:Centene_External): stage deadline reached
-- Centerstone (workday:centerstone.wd5:centerstonecareers): stage deadline reached
-- Centrica (workday:centrica.wd3:Centrica): stage deadline reached
+- Center for Internet Security (CIS) (workday:cisecurity.wd1:CIS_External_Career_Site): stage deadline reached
+- CenterWell (workday:humana.wd5:centerwell_external_career_site): stage deadline reached
+- Centific (workday:centific.wd1:Centific_Global): stage deadline reached
 - Cerebras (greenhouse:embed:): HTTPError HTTP Error 404: Not Found
+- Cerence (workday:cerence.wd5:Cerence): stage deadline reached
 - CesiumAstro (lever:cesiumastro:): HTTPError HTTP Error 404: Not Found
 - Chainlink Labs (ashby:chainlink-labs:): HTTPError HTTP Error 404: Not Found
-- Chanel (workday:cc.wd3:ChanelCareers): stage deadline reached
-- Chaucer Group (workday:chaucergroup.wd3:chaucer_group_careers): stage deadline reached
+- Chamberlain Group (workday:chamberlain.wd1:Chamberlain_Group): stage deadline reached
+- ChampionX (workday:championx.wd1:championx_external): stage deadline reached
+- Charter Manufacturing (workday:chartermfg.wd5:Charter_Careers): stage deadline reached
 - Chegg (workday:osv-chegg.wd5:Chegg): stage deadline reached
 - Chemours (workday:chemours.wd103:Chemours): stage deadline reached
 - ChenMed (workday:chenmed.wd1:chenmed): stage deadline reached
 - Cherry Technologies (ashby:withcherry:): HTTPError HTTP Error 404: Not Found
+- Chevron Corporation (workday:chevron.wd5:University): stage deadline reached
+- Chewy (workday:chewy.wd5:External): stage deadline reached
+- Chipotle Mexican Grill (workday:chipotle.wd5:ChipotleCareers): stage deadline reached
+- Choice Hotels (workday:choicehotels.wd5:External): stage deadline reached
 - Chord Energy (workday:chordenergy.wd1:external): stage deadline reached
+- Church & Dwight (workday:churchdwight.wd1:chdcareers): stage deadline reached
+- Ciena (workday:ciena.wd5:Careers): stage deadline reached
+- Cigna Group (workday:cigna.wd5:cignacareers): stage deadline reached
 - Circle (workday:circle.wd1:Circle): stage deadline reached
 - Circle K (workday:circlek.wd3:circlekstorejobs): stage deadline reached
 - Citi (workday:citi.wd5:2): stage deadline reached
-- Citi (workday:citi.wd5:Citi_Early_Careers_Events_Site): stage deadline reached
 - Citigroup Global Markets Inc. (workday:cgm.wd3:CGM): stage deadline reached
+- City Of Olathe (workday:olatheks.wd1:olatheks): stage deadline reached
 - City of Austin (workday:austintexas.wd5:COA_Careers): stage deadline reached
-- City of Largo (workday:largo.wd1:external): stage deadline reached
+- City of Vancouver (workday:cityofvancouver.wd5:COV): stage deadline reached
 - City of Virginia Beach (workday:vbgov.wd5:City_Of_Virginia_Beach_Careers): stage deadline reached
-- Clairo (workday:clarioclinical.wd1:clarioclinical_careers): stage deadline reached
-- Clarios (workday:clarios.wd5:clarioscareers): stage deadline reached
 - Clarivate (workday:clarivate.wd3:Clarivate_Careers): stage deadline reached
 - Clearco (ashby:clearco:): stage deadline reached
-- Clearwater Analytics (workday:clearwateranalytics.wd1:Clearwater_Analytics_Careers): stage deadline reached
 - Clemson University (workday:clemson.wd12:Clemson_Careers): stage deadline reached
 - Cleveland Clinic (workday:ccf.wd1:ClevelandClinicCareers): stage deadline reached
 - Cleveland-Cliffs (workday:aksteel.wd1:careers): stage deadline reached
 - ClimateAI (greenhouse:climateai:): HTTPError HTTP Error 404: Not Found
 - ClinChoice (greenhouse:clinchoice:): stage deadline reached
 - Clio (workday:clio.wd3:ClioCareerSite): stage deadline reached
+- Clorox (workday:clorox.wd1:Clorox): stage deadline reached
+- Clorox (workday:clorox.wd1:InviteClorox): stage deadline reached
 - CoStar Group (workday:costar.wd1:CoStarCareers): stage deadline reached
-- CoStar Group (workday:costar.wd1:Costar_Campus): stage deadline reached
 - Coastal Community Bank (ashby:coastal:): stage deadline reached
 - Codat (ashby:codat:): stage deadline reached
-- Cognex (workday:cognex.wd1:External_Career_Site): stage deadline reached
-- Cohesity (workday:cohesity.wd5:Cohesity_Careers): stage deadline reached
 - Cold Spring Harbor Laboratory (workday:cshl.wd12:CSHL): stage deadline reached
-- Collectors (workday:collectorsuniverse.wd1:collectors): stage deadline reached
 - Color (lever:color:): HTTPError HTTP Error 404: Not Found
 - Column (ashby:column:): stage deadline reached
 - Comcast (radancy:jobs.comcast.com:): stage deadline reached
 - Commerce Bank (workday:commercebank.wd1:CommerceJobs): stage deadline reached
-- Conagra Brands (workday:conagrabrands.wd1:Careers_US): stage deadline reached
-- Constellation Brands (workday:cbrands.wd5:CBI_External_Careers): stage deadline reached
+- ConocoPhillips (workday:conocophillips.wd1:External): stage deadline reached
 - Context (ashby:context:): HTTPError HTTP Error 404: Not Found
+- Cooper Standard (workday:cooperstandard.wd1:CooperStandard): stage deadline reached
+- CoorsTek (workday:coorstek.wd1:CoorsTekCareers): stage deadline reached
 - Copeland (workday:copeland.wd5:copeland_external_careers_page): stage deadline reached
-- Core & Main (workday:coreandmain.wd1:coreandmain): stage deadline reached
-- Corebridge Financial (workday:corebridgefinancial.wd1:CorebridgeFinancial): stage deadline reached
+- Corewell Health (workday:spectrumhealth.wd5:CorewellHealthCareers): stage deadline reached
 - Corpay (workday:corpay.wd103:ext_001): stage deadline reached
 - Corteva (workday:corteva.wd5:corteva): stage deadline reached
 - Corteva (workday:corteva.wd5:ctp): stage deadline reached
 - Coupang (greenhouse:coupang:): stage deadline reached
-- CoverMyMeds (workday:mckesson.wd3:CoverMyMeds_External_Careers): stage deadline reached
-- Covestro (workday:covestro.wd3:cov_external): stage deadline reached
 - Cox (workday:cox.wd1:Cox_External_Career_Site_1): stage deadline reached
 - CoxHealth (workday:coxhealth.wd5:CoxHealth_External): stage deadline reached
 - Crane Co. (workday:cranecompany.wd5:Careers): stage deadline reached
-- Creation Technologies (workday:creationtech.wd1:Creation): stage deadline reached
-- Crest Nicholson (workday:crestnicholson.wd103:CN): stage deadline reached
-- CrossCountry Mortgage (workday:crosscountrymortgage.wd1:CCMCareers): stage deadline reached
+- Creative Artists Agency (workday:caa.wd1:Careers): stage deadline reached
+- Cubic (workday:cubic.wd1:cubic_USA_careers): stage deadline reached
 - Cubic (workday:cubic.wd1:cubic_global_careers): stage deadline reached
-- Curtiss-Wright Corporation (workday:curtisswright.wd1:cw_external_career_site): stage deadline reached
 - Cushman & Wakefield (workday:cw.wd1:external): stage deadline reached
+- Customers Bank (workday:customersbank.wd1:customersbankcareers): stage deadline reached
+- CyrusOne (workday:cyrusone.wd1:CyrusOneCareerPortal): stage deadline reached
 - DESIGNME Hair (greenhouse:designmehair:): HTTPError HTTP Error 404: Not Found
+- DIRECTV (workday:directv.wd1:careers): stage deadline reached
 - DPR Family of Companies (workday:mydpr.wd5:11212017): stage deadline reached
 - DXC Technology (workday:dxctechnology.wd1:dxcjobs): stage deadline reached
 - DaVita (workday:davita.wd1:DKC_External): stage deadline reached
 - Daikin Applied (workday:daikinapplied.wd1:Daikin-Careers): stage deadline reached
-- Daikin Applied (workday:daikinapplied.wd1:Pre-Selected_Candidate_Site): stage deadline reached
-- Daimler Truck (workday:dtna.wd5:dtna_affiliate): stage deadline reached
-- Daimler Truck (workday:dtna.wd5:dtna_external): stage deadline reached
+- Dairyland Power Cooperative (workday:dairynet.wd1:DPCcareers): stage deadline reached
 - Dallas College (workday:dallascollege.wd1:Dallas_College_Careers): stage deadline reached
-- Dallas Fort Worth International Airport (workday:dfwairport.wd5:External): stage deadline reached
 - Danaher Corporation (workday:danaher.wd1:danaherjobs): stage deadline reached
-- Darktrace (workday:darktrace.wd3:DarktaceExternal): stage deadline reached
+- DataRobot (workday:datarobot.wd1:DataRobot_External_Careers): stage deadline reached
 - Datasite (workday:datasite.wd1:datasite): stage deadline reached
 - Dave & Busters (workday:daveandbusters.wd1:dave_and_busters_careers): stage deadline reached
 - Dave (ashby:dave:): stage deadline reached
-- David Yurman (workday:davidyurman.wd1:DavidYurmanCareers): stage deadline reached
 - DebtBook (greenhouse:debtbook:): HTTPError HTTP Error 404: Not Found
-- Deckers Brands (workday:deckers.wd5:Deckers): stage deadline reached
 - Dedalus (workday:dedalus.wd3:External): stage deadline reached
-- Delta Dental (workday:rhsc.wd5:delta_dental_of_michigan): stage deadline reached
 - Delta Faucet (workday:masco.wd1:deltafaucet): stage deadline reached
-- Deluxe Media (workday:bydeluxe.wd5:Deluxe_External): stage deadline reached
-- Dent Wizard (workday:dealertire.wd5:4710): stage deadline reached
+- Deluxe (workday:deluxe.wd5:USA_CAN): stage deadline reached
 - Dentsu (workday:dentsuaegis.wd3:DAN_GLOBAL): stage deadline reached
-- Denver (workday:denver.wd1:CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs): stage deadline reached
-- Denver Health (workday:denverhealth.wd1:DHHA-Main): stage deadline reached
-- Depop (workday:etsy.wd5:Depop_Careers): stage deadline reached
+- Detroit Tigers (workday:ilitch.wd5:detroit-tigers): stage deadline reached
 - Deutsche Bank (workday:db.wd3:DBWebsite): stage deadline reached
-- Devon Energy (workday:devonenergy.wd5:Careers): stage deadline reached
 - Dexcom (workday:dexcom.wd1:Dexcom): stage deadline reached
 - Dick's Sporting Goods (workday:dickssportinggoods.wd1:DSG): stage deadline reached
-- Dimensional Fund Advisors (workday:dimensional.wd5:dfa_careers): stage deadline reached
 - Dollar Tree (workday:dollartree.wd5:dollartreeus): stage deadline reached
 - Dow Chemical Company (workday:dow.wd1:ExternalCareers): stage deadline reached
+- Dow Jones (workday:dowjones.wd1:Dow_Jones_Career): stage deadline reached
 - DraftKings (workday:draftkings.wd1:Campus_Career_Portal): stage deadline reached
 - DraftKings (workday:draftkings.wd1:Employee_Referral_Portal): stage deadline reached
 - Draper (workday:draper.wd5:Draper_Careers): stage deadline reached
 - DriveTime (workday:drivetime.wd1:DriveTime): stage deadline reached
 - DriveWealth (greenhouse:drivewealth:): HTTPError HTTP Error 404: Not Found
+- DuBois Chemicals (workday:duboischemicals.wd1:external): stage deadline reached
+- Duku AI (rippling:duku-ai:): HTTPError HTTP Error 404: Not Found
+- Dusty Robotics (greenhouse:dustyrobotics:): HTTPError HTTP Error 404: Not Found
+- Dutch Bros (workday:dutchbros.wd1:DBShops): stage deadline reached
+- EDFT (workday:edftrading.wd1:EDFTrading): stage deadline reached

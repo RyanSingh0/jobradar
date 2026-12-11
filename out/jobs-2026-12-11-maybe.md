@@ -7,12 +7,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
 | 2 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
 | 3 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
-| 4 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 5 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 6 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 7 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 8 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 9 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 4 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 5 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 6 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 7 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 8 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 9 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 10 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 11 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 12 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
 
 ---
 
@@ -61,7 +64,22 @@ Key Responsibilities Design, develop, and maintain data models for reporting and
 
 ---
 
-## 4. [MAYBE] Fullbay | Customer Success Associate
+## 4. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+- Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
+- Location: New York, NY, United States US
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 772 in data/analytics/finance occupations
+- Type: full-time (20 h/week stated)
+- Title scope: core | Has: excel, python, statistic, portfolio, quantitative, risk, trading | Lacks: c++, java
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+What We Do At Goldman Sachs, quantitative strategists are the cutting edge of our businesses, solving real-world problems through a variety of analytical methods. Working in close collaboration with traders and sales, strats' invaluable quantitative perspectives on complex financial and technical challenges power our business decisions. Within the firm's Global Banking & Markets business, our Resource Management Strats team is central to decisions made by senior business leaders, deploying actionable strategies to enhance business performance and drive cross-business initiatives in partnership with the leadership team. Our team works across various functions such as capital allocation, liquidity management, fee and expenses optimization, etc. Who We Look For For this position, we are seeking a professional to focus on optimization of scarce resources (Capital and Liquidity). Our ideal candidate will demonstrate strong statistical, quantitative modelling, and programming skills as well as excellent communication, presentation, and interpersonal skills. Our current portfolio of projects has a significant impact on the bottom-line of the firm. Yet, simultaneously, the bespoke nature of our team allows flexibility to onboard any new ideas with commercial impact. How Will You Fulfill Your Potential Create innovative models and calculators to help drive our Capital and Liquidity optimization efforts across the firm's Global Banking & Markets business. Apply numerical optimization techniques to the minimization of the firm’s scarce resources (capital, initial margin, contingent liquidity). Develop a deep understanding of regulatory capital, methodology, and model implementation. Stay abreast of industry best practices, regulatory changes, and advancements in quantitative finance and risk modelling. Interact with business leaders to explain your findings and drive their implementation. Basic Qualifications Strong academic background in quantitative field such as Computer Science, Applied Mathematics, Physics, Engineering, Statistics, etc. Strong programming background in a structured language such as C, C++, Python, Java. Interest in financial markets/products. Preferred Qualifications Commercial focus, team oriented, self-motivated. Excellent written and verbal communication skills. Experience working on a trading desk. Exposure to recent regulatory developments (CCAR, Basel III, Balance Sheet, LCR, NSFR). Intellectual curiosity, follow through. Salary Range The expected base salary for this New York, NY, United States-based position is $155000-$300000. In addition, you may be eligible for a discretionary bonus if you are an active employee as of fiscal year-end. Benefits Goldman Sachs is committed to providing our people with valuable and competitive benefits and wellness offerings, as it is a core part of providing a strong overall employee experience. A summary of these offerings, which are generally available to active, non-temporary, full-time and part-time US employees who work at least 20 hours per week, can be found here .
+
+---
+
+## 5. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -76,7 +94,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 5. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 6. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -91,7 +109,22 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 6. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 7. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+- Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
+- Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 213 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, research, risk | Lacks: -
+- Eligibility: CHECK | Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analyst Location New York Overview As a BIN Sponsorship Product Analyst, you will support the execution of product-related commercial and governa / BIN Sponsorship is a key product enabling our clients and Corporate Cash Management to GROW – join us to be part of that journey!
+
+### Job description
+
+Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analyst Location New York Overview As a BIN Sponsorship Product Analyst, you will support the execution of product-related commercial and governance initiatives. You will work with senior product managers and internal business and control-function stakeholders to support business growth in line with the product’s risk appetite. You will contribute to the success of the team and our clients by managing assigned product activities, supporting effective governance, and developing your expertise in product and risk management. BIN Sponsorship is a key product enabling our clients and Corporate Cash Management to GROW – join us to be part of that journey! What We Offer You A diverse and inclusive environment that embraces change, innovation, and collaboration A hybrid working model, allowing for in-office / work from home flexibility, generous vacation, personal and volunteer days Employee Resource Groups support an inclusive workplace for everyone and promote community engagement Competitive compensation packages including health and wellbeing benefits, retirement savings plans, parental leave, and family building benefits Educational resources, matching gift, and volunteer programs What You’ll Do Support client relationships and prepare and participate in meetings related to these relationships, including product, compliance, and risk reviews Support growth initiatives through market research, competitive analysis and pricing reviews Identify product related process and control enhancement potential, and support initiatives designed to implement related measures Analyze, track and report risk-appetite metrics such as chargebacks and PCI compliance to team leadership Support engagement with card schemes, including Visa and Mastercard and help track relevant scheme regulation updates, rule changes and new programs Engage with colleagues across sales, client coverage and control partner functions to build a healthy, collaborative relationships Skills You’ll Need University degree in Business, Finance, Economics, or a related field Proven relevant professional experience in payments, cards, acquiring, product management, or a related financial services area Practical knowledge of regulatory, compliance, and risk frameworks relevant to the payments industry Ability to analyze product or process information, identify key issues, and translate findings into clear actions and follow-up plans Excellent with the Microsoft Office product suite Proven ability to leverage AI tools to enhance productivity, optimize workflows to solve business problems, while applying critical judgment to ensure responsible and ethical use of data and AI outputs Skills That Will Help You Excel Clear written and verbal communication skills Analytical and structured mindset Hands-on, pro-active and pragmatic approach, with the ability to understand broader product and business objectives High learning agility and adaptability in a rapidly evolving market environment, including new scheme rules and emerging technologies Actively seeking, embracing, and applying constructive feedback to accelerate professional growth. Expectations It is the Bank’s expectation that employees hired into this role will work in the New York City office in accordance with the Bank’s hybrid working model. Deutsche Bank provides
+
+---
+
+## 8. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -106,7 +139,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 7. [MAYBE] American Express | Senior Analyst-Data Science
+## 9. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -121,7 +154,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 8. [MAYBE] Oracle | Senior Data Engineer
+## 10. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -136,7 +169,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 9. [MAYBE] Brown University Health | Sr. Research Assistant
+## 11. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -148,4 +181,19 @@ You will work closely with engineers, architects, product managers, business sta
 ### Job description
 
 SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI of Research Program, following established policies and procedures, performs clinical research in areas related to operation of research projects including recruitment, implementation, project processes and outcome evaluation of the project. Researches literature in the field, may participate in the design of experimental protocols. Collects and analyzes data using statistical methodology. May assist in writing presentations and papers for publication based on the research performed. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus Collaborate RESPONSIBILITIES Identify patients meeting criteria for inclusion in clinical research studies ensuring research protocol eligibility requirements are met. Review medical records to extract information necessary to complete research data forms. Conduct the informed consent process, ensuring compliance with the protocol. Establish and maintain study record for each participant. Coordinate follow-up appointments, meet with study subjects and complete reimbursements. Maintain and update research study questionnaires, scripts and other study forms. Collect and organize patient data into appropriate format to maintain study database. Coordinate collaborative work with other investigators and/or sites. Help to coordinate audits and on-site visits by the sponsor and other groups. May participate in IRB filing and maintenance including project submission, IRB revisions, renewals and adverse event tracking while maintaining IRB compliance. May assist in tabulating and reviewing data for publication as well as writing papers for publications. May assist Principal Investigator(s) with development design and data management specifics of new studies. Maintain and enhance professional expertise through educational opportunities and review of pertinent literature. MINIMUM QUALIFICATIONS Basic Knowledge Bachelor’s Degree in Applied or Life Sciences with experience in clinical research methodologies. Clinical Research certification or certification eligible. CITI Training for Human Subjects Research or similar training recommended but not required. Requires valid driver’s license for travel to other clinic sites. Demonstrated knowledge and skills necessary to support PI with human subject based research to include: Professional correspondence and interaction with research subjects. Knowledge of research ethics. Regulatory management. Good clinical practice principles as related to clinical projects. Strong organizational skills, ability to manage and prioritize multiple research project tasks. Experience Minimum of 1 year of experience conducting and managing human subject trials is required; 2 years’ experience is preferred. Strong interpersonal skills. Experience with Microsoft Word and Excel is required. Experience with IRBNet and REDCap preferred. WORK ENVIRONMENT Office-based position with travels off-site for project related tasks to include but not limited to: Travel to various clinical sites for recruitment and enrollment of study subjects. Travel to Brown University for research tests such as MRI. INDEPENDENT ACTION Performs independently within the department’s policies and practices. Refers specific complex problems to the supervisor when clarification of the departmental policies and procedures are required. SUPERVISORY RESPONSIBILITY Provides functional guidance to other research staff as necessary. Pay Range: $48,068.80-$79,372.80
+
+---
+
+## 12. [MAYBE] Elsevier | Senior ML Ops Engineer
+- Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
+- Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~56 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: a/b test, aws, llm, machine learning, nlp, python, pytorch, spark, statistic, tensorflow, pipeline, research, validation | Lacks: azure, databricks, java, scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Are you a collaborative Machine Learning Ops Engineer looking to work for a mission driven global organization? Are you looking to drive cutting edge products that have a true societal impact? About the team, this team that powers Elsevier’s Health platforms: Clinical Key AI, Sherpath AI, and AI-driven automated clinical and content workflows. You will bridge Data Science and Engineering to turn experimental NLP/IR/GenAI models into secure, reliable, and scalable services. Our systems operate over one of the world’s largest medical and scholarly landscapes. About the role, as a Senior Machine Learning Engineer you’ll work on AI-based features (GenAI, Agentic AI, RAG, etc.) search/ranking quality, and knowledge graph aware retrieval while enforcing content rights and editorial confidentiality. Key Responsibilities ML & LLM Engineering, Search and Recommendation Engines Automate and orchestrate machine learning workflows across major cloud and AI platforms (AWS, Azure, Databricks, and foundation model APIs such as OpenAI). Maintain and version model registries and artifact stores to ensure reproducibility and governance. Develop and manage CI/CD for ML, including automated data validation, model testing, and deployment. Implement ML Engineering solutions using popular MLOps platforms such as AWS SageMaker, MLflow, Azure ML. Scale end-end custom Sagemaker pipelines. Design and implement the engineering components of GAR+RAG systems (e.g., query interpretation and reflection, chunking, embeddings, hybrid retrieval, semantic search), manage prompt libraries, guardrails and structured output for LLMs hosted on Bedrock/SageMaker or self-hosted. Design and implement ML pipelines that utilize Elasticsearch/OpenSearch/Solr, vector DBs, and graph DBs . Build evaluation pipelines: offline IR metrics (NDCG, MAP, MRR), LLM quality metrics (faithfulness, grounding), and A/B testing. Optimize infrastructure costs through monitoring, scaling strategies, and efficient resource utilization. Stay current with the latest GAI research, NLP and RAG and apply the state-of-the-art in our experiments and systems. Collaboration Partner with Subject-Matter Experts, Product Managers, Data Scientists and Responsible AI experts to translate business problems into cutting edge data science solutions Collaborate and interface with Operations Engineers who deploy and run production infrastructure. Qualifications Current experience in ML Engineering, MLOps platforms, shipping ML or search/GenAI systems to production. Strong Python, Java, and/or Scala experience will be considered a plus. Hands-on‑ experience with major cloud vendor solutions (AWS, Azure and/or Google) Experience with Search/vector/graph technologies (e.g., Elasticsearch / OpenSearch / Solr / Neo4j). Experience in evaluating LLM models. A strong understanding of the Data Science Life Cycle including feature engineering, model training, and evaluation metrics. Background in health technology and/or medical content workflows is preferred. Familiarity with ML frameworks, e.g., PyTorch, TensorFlow, PySpark. Experience with large-scale data processing systems, e.g., Spark. Experience with statistical analysis, machine learning theory and natural language processing. Elsevier is a renowned global information analytics company that primarily focuses on providing scientific, technical, and medical (STM) research content, tools, and services. It is one of the largest publishers of academic journals and scholarly literature in the world. Elsevier operates in various domains, including science, technology, medicine, social sciences, and more. They publish a vast number of peer-reviewed journals covering a wide range of disciplines. These journals act as platforms for researchers and academics to share their findings and contribute to the advancement of knowledge in their respective fields. &#xa;&#xa;U.S. National Base Pay Range: $95,300 - $158,800. Geographic differentials may apply in some locations to better reflect local market rates.&#xa;&#xa;If performed in Maryland, the base pay range is $100,100 - $166,800.If performed in New Jersey, the base pay range is $112,574 - $179,826.&#xa;&#xa;This job is eligible for an annual incentive bonus.&#xa;&#xa;&#xa;&#xa;&#xa;&#xa; We know your well-being and happiness are key to a long and successful career. We are delighted to offer country specific benefits. Click here to access benefits specific to your location. We are committed to providing a fair and accessible hiring process. If you have a disability or other need that requires accommodation or adjustment, please let us know by completing our Applicant Request Support Form or please contact 1-855-833-5120. Criminals may pose as recruiters asking for money or personal information. We never request money or banking details from job applicants. Learn more about spotting and avoiding scams here . Please read our Candidate Privacy Policy .
 
