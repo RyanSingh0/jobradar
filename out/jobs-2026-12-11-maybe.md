@@ -7,20 +7,22 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Impiricus | Data Analyst | 74 | none found (check myvisajobs) | Dec 11 12:39 ET |
 | 2 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
 | 3 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
-| 4 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
-| 5 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 6 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 7 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 8 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 9 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 10 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
-| 11 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
-| 12 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 13 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 14 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 15 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 16 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 17 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 4 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 10 (board gives the date only) |
+| 5 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
+| 6 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 7 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 8 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 9 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 10 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 11 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
+| 12 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
+| 13 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 14 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 15 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 16 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 17 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 18 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 19 | AbbVie | Associate Data Scientist II- Bioinformatics | 55 | 96 in data/analytics/finance occupations | Dec 11 14:00 ET |
 
 ---
 
@@ -69,7 +71,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 4. [MAYBE] Jobs for Humanity | Analytics Engineer
+## 4. [MAYBE] CareBridge | AI Engineer
+- Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR213049
+- Location: 3 Locations ; GA-ATLANTA, 740 W PEACHTREE ST NW ; VA-RICHMOND, 2015 STAPLES MILL RD, ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
+- Posted: Dec 10 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, statistic, git, healthcare, quantitative, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Anticipated End Date: 2026-12-18 Position Title: AI Engineer Job Description: AI Engineer Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Ideal candidates will be able to report to one of our Pulse Point locations in Atlanta, GA, Norfolk, VA or Richmond, VA . Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law. The AI Engineer is responsible for analyzing and modeling organizational data for the Artificial Intelligence (AI) function to draw business insights, which can be used to make business decisions. How you will make an impact: Applies data extraction, transformation and loading techniques in order to connect large data sets from a variety of sources. Minimum Requirements: Requires a Bachelor’s degree in a highly quantitative field (Computer Science, Machine Learning, Operational Research, Statistics, Mathematics, etc.) or equivalent degree and 4 or more years of experience; or any combination of education and experience in configuration management, which would provide an equivalent background. Preferred Skills, Capabilities and Experiences: Experience in AI strategy, emerging technology research, and market analysis highly preferred. Experience developing and implementing agentic AI models, proofs of concept (POCs), and pilot programs highly preferred. Experience leveraging AI technologies within customer service and telephony environments preferred. Healthcare industry experience preferred, particularly within Service, GMA, and IDR functions. For candidates working in person or virtually in the below location(s), the salary* range for this specific position is $128,160 to $192,240 Location: Virginia In addition to your salary, Elevance Health offers benefits such as a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). The salary offered for this specific position is based on a number of legitimate, non-discriminatory factors set by the Company. The Company is fully committed to ensuring equal pay opportunities for equal work regardless of gender, race, or any other category protected by federal, state, and local pay equity laws . * The salary range is the range Elevance Health in good faith believes is the range of possible compensation for this role at the time of this posting. This range may be modified in the future and actual compensation may vary from posting based on geographic location, work experience, education and/or skill level. Even within the range, the actual compensation will vary depending on the above factors as well as market/business considerations. No amount is considered to be wages or compensation until such amount is earned, vested, and determinable under the terms and conditions of the applicable policies and plans. The amount and availability of any bonus, commission, benefits, paid time off, stock, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law. Job Level: Non-Management Exempt Workshift: 1st Shift (United States of America) Job Family: IFT > Artificial Intelligence Please be advised that Elevance Health only accepts resumes for compensation from agencies that have a signed agreement with Elevance Health. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of Elevance Health. Who We Are Elevance Health is a health company dedicated to improving lives and communities – and making healthcare simpler. We are a Fortune 25 company with a longstanding history in the healthcare industry, looking for leaders at all levels of the organization who are passionate about making an impact on our members and the communities we serve. How We Work At Elevance Health, we are creating a culture that is designed to advance our strategy but will also lead to personal and professional growth for our associates. Our values and behaviors are the root of our culture. They are how we achieve our strategy, power our business outcomes and drive our shared success - for our consumers, our associates, our communities and our business. We offer a range of market-competitive total rewards that include merit increases, paid holidays, Paid Time Off, and incentive bonus programs (unless covered by a collective bargaining agreement), medical, dental, vision, short and long term disability benefits, 401(k) +match, stock purchase plan, life insurance, wellness programs and financial education resources, to name a few. Elevance Health operates in a Hybrid Workforce Strategy. Unless specified as primarily virtual by the hiring manager, associates are required to work at an Elevance Health location at least once per week, and potentially several times per week. Specific requirements and expectations for time onsite will be discussed as part of the hiring process. The health of our associates and communities is a top priority for Elevance Health. We require all new candidates in certain patient/member-facing roles to become vaccinated against COVID-19 and Influenza. If you are not vaccinated, your offer will be rescinded unless you provide an acceptable explanation. Elevance Health will also follow all relevant federal, state and local laws. Elevance Health
+
+---
+
+## 5. [MAYBE] Jobs for Humanity | Analytics Engineer
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166679027
 - Location: Dallas TX us remote
 - Posted: Dec 11 10:20 ET
@@ -84,7 +101,7 @@ Key Responsibilities Design, develop, and maintain data models for reporting and
 
 ---
 
-## 5. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
+## 6. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
 - Link: https://jobs-childrensmercykc.icims.com/jobs/40636/research-scientist-phd/job
 - Location: Kansas City, MO, US
 - Posted: new since the previous sweep (board shows no date)
@@ -99,7 +116,7 @@ Thanks for your interest in Children's Mercy! Do you envision finding a meaningf
 
 ---
 
-## 6. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+## 7. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -114,7 +131,7 @@ What We Do At Goldman Sachs, quantitative strategists are the cutting edge of ou
 
 ---
 
-## 7. [MAYBE] Fullbay | Customer Success Associate
+## 8. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -129,7 +146,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 8. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 9. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -144,7 +161,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 9. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+## 10. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
 - Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
 - Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -159,7 +176,7 @@ Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analy
 
 ---
 
-## 10. [MAYBE] True Platform | TrueBridge Research Associate
+## 11. [MAYBE] True Platform | TrueBridge Research Associate
 - Link: https://jobs.lever.co/trueplatform/ad6fe005-333a-4f57-8322-f52ed80e0693
 - Location: Multiple Locations (US) Multiple Locations (US) Boston, MA Philadelphia, Pennsylvania San Francisco, CA Chicago, IL US
 - Posted: Dec 11 12:21 ET
@@ -207,7 +224,7 @@ We will ensure that individuals with disabilities are provided
 
 ---
 
-## 11. [MAYBE] Jobs for Humanity | Remote Data Analyst
+## 12. [MAYBE] Jobs for Humanity | Remote Data Analyst
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480
 - Location: California City CA us remote
 - Posted: Dec 11 12:16 ET
@@ -222,7 +239,7 @@ In this role, primary responsibilities include: Analyzing complex scientific dat
 
 ---
 
-## 12. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 13. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -237,7 +254,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 13. [MAYBE] American Express | Senior Analyst-Data Science
+## 14. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -252,7 +269,7 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 14. [MAYBE] Mayo Clinic | Senior Biostatistician
+## 15. [MAYBE] Mayo Clinic | Senior Biostatistician
 - Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397011
 - Location: Scottsdale, AZ, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -267,7 +284,7 @@ The Senior Biostatistician functions as a statistical consultant/project manager
 
 ---
 
-## 15. [MAYBE] Oracle | Senior Data Engineer
+## 16. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -282,7 +299,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 16. [MAYBE] Brown University Health | Sr. Research Assistant
+## 17. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -297,7 +314,7 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 
 ---
 
-## 17. [MAYBE] Elsevier | Senior ML Ops Engineer
+## 18. [MAYBE] Elsevier | Senior ML Ops Engineer
 - Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
 - Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -309,4 +326,19 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 ### Job description
 
 Are you a collaborative Machine Learning Ops Engineer looking to work for a mission driven global organization? Are you looking to drive cutting edge products that have a true societal impact? About the team, this team that powers Elsevier’s Health platforms: Clinical Key AI, Sherpath AI, and AI-driven automated clinical and content workflows. You will bridge Data Science and Engineering to turn experimental NLP/IR/GenAI models into secure, reliable, and scalable services. Our systems operate over one of the world’s largest medical and scholarly landscapes. About the role, as a Senior Machine Learning Engineer you’ll work on AI-based features (GenAI, Agentic AI, RAG, etc.) search/ranking quality, and knowledge graph aware retrieval while enforcing content rights and editorial confidentiality. Key Responsibilities ML & LLM Engineering, Search and Recommendation Engines Automate and orchestrate machine learning workflows across major cloud and AI platforms (AWS, Azure, Databricks, and foundation model APIs such as OpenAI). Maintain and version model registries and artifact stores to ensure reproducibility and governance. Develop and manage CI/CD for ML, including automated data validation, model testing, and deployment. Implement ML Engineering solutions using popular MLOps platforms such as AWS SageMaker, MLflow, Azure ML. Scale end-end custom Sagemaker pipelines. Design and implement the engineering components of GAR+RAG systems (e.g., query interpretation and reflection, chunking, embeddings, hybrid retrieval, semantic search), manage prompt libraries, guardrails and structured output for LLMs hosted on Bedrock/SageMaker or self-hosted. Design and implement ML pipelines that utilize Elasticsearch/OpenSearch/Solr, vector DBs, and graph DBs . Build evaluation pipelines: offline IR metrics (NDCG, MAP, MRR), LLM quality metrics (faithfulness, grounding), and A/B testing. Optimize infrastructure costs through monitoring, scaling strategies, and efficient resource utilization. Stay current with the latest GAI research, NLP and RAG and apply the state-of-the-art in our experiments and systems. Collaboration Partner with Subject-Matter Experts, Product Managers, Data Scientists and Responsible AI experts to translate business problems into cutting edge data science solutions Collaborate and interface with Operations Engineers who deploy and run production infrastructure. Qualifications Current experience in ML Engineering, MLOps platforms, shipping ML or search/GenAI systems to production. Strong Python, Java, and/or Scala experience will be considered a plus. Hands-on‑ experience with major cloud vendor solutions (AWS, Azure and/or Google) Experience with Search/vector/graph technologies (e.g., Elasticsearch / OpenSearch / Solr / Neo4j). Experience in evaluating LLM models. A strong understanding of the Data Science Life Cycle including feature engineering, model training, and evaluation metrics. Background in health technology and/or medical content workflows is preferred. Familiarity with ML frameworks, e.g., PyTorch, TensorFlow, PySpark. Experience with large-scale data processing systems, e.g., Spark. Experience with statistical analysis, machine learning theory and natural language processing. Elsevier is a renowned global information analytics company that primarily focuses on providing scientific, technical, and medical (STM) research content, tools, and services. It is one of the largest publishers of academic journals and scholarly literature in the world. Elsevier operates in various domains, including science, technology, medicine, social sciences, and more. They publish a vast number of peer-reviewed journals covering a wide range of disciplines. These journals act as platforms for researchers and academics to share their findings and contribute to the advancement of knowledge in their respective fields. &#xa;&#xa;U.S. National Base Pay Range: $95,300 - $158,800. Geographic differentials may apply in some locations to better reflect local market rates.&#xa;&#xa;If performed in Maryland, the base pay range is $100,100 - $166,800.If performed in New Jersey, the base pay range is $112,574 - $179,826.&#xa;&#xa;This job is eligible for an annual incentive bonus.&#xa;&#xa;&#xa;&#xa;&#xa;&#xa; We know your well-being and happiness are key to a long and successful career. We are delighted to offer country specific benefits. Click here to access benefits specific to your location. We are committed to providing a fair and accessible hiring process. If you have a disability or other need that requires accommodation or adjustment, please let us know by completing our Applicant Request Support Form or please contact 1-855-833-5120. Criminals may pose as recruiters asking for money or personal information. We never request money or banking details from job applicants. Learn more about spotting and avoiding scams here . Please read our Candidate Privacy Policy .
+
+---
+
+## 19. [MAYBE] AbbVie | Associate Data Scientist II- Bioinformatics
+- Link: https://jobs.smartrecruiters.com/AbbVie/3743990017403526
+- Location: Cambridge MA us
+- Posted: Dec 11 14:00 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 96 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, data visualization, etl, excel, python, r, data quality, git, pipeline | Lacks: scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+As an Associate Bioinformatics Scientist, you will implement technologies to help build bioinformatics platforms that streamline, integrate, and standardize scientific workflows across R&D. In this role, you will work with data scientists and software engineers to develop multiomics bioinformatics platforms, providing scientific expertise on multiomics workflows, data generation, and data visualization to help streamline data capture and visualization. Responsibilities Platform development. Design database schemas, ETLs, and software solutions to make multiomics data available to R&D scientists. Workflow implementation. Work with data scientists, software engineers to ingest bioinformatics and multiomics data into visualization applications. Ensure that solutions are scalable and reproducible. Scientific expertise. As a bioinformatician, understand the biological workflows of our R&D computational biologists to help design practical solutions for data management. Technology evaluation. Learn and understand new computational methods and technologies, particularly with high dimensionality data. Troubleshoot algorithms, protocols, and software programs that we design. Compliance and Security. Understand and adhere to corporate standards regarding applicable Corporate and Divisional Policies, including code of conduct, safety, GxP compliance, and data security. Bachelor’s Degree with 3 years of experience or Master’s Degree in bioinformatics, computational biology, biology, or related field. Theoretical and practical knowledge to carry out job functions, reproducible reports, or solutions in a timely manner, under the direction of a more senior leader. Experience developing bioinformatics platforms or pipelines for multi-omics data (e.g. genomics, transcriptomics, proteomics, single-cell or spatial modalities) using Python. Application skills (e.g. Streamlit, R Shiny, Code Ocean), with an intent to learn software engineering. Demonstrated experience with bioinformatics best practices, including code documentation, versioning via Github. Understanding of scientific platforms, pipelines, and data operation, including data quality, lineage, and metadata. Experience communicating with people of various technical expertise and backgrounds (e.g. wet lab scientists, bioinformaticians, software engineers, data architects, business systems analysts). Excellent written and oral communication skills across a broad audience. Preferred : Experience using Databases, AWS environments, and production-quality data architecture and infrastructures. Software engineering skills (e.g. Python, REST API, React Query). Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​ The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future. ​ We offer a comprehensive package of benefits including paid time off (vacation, holidays, sick), medical/dental/vision insurance and 401(k) to eligible employees.​ This job is eligible to participate in our short-term incentive programs. ​ Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law. ​ AbbVie
 
