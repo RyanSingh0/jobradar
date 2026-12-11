@@ -4,22 +4,42 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
-| 2 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
-| 3 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
-| 4 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 5 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 6 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 7 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 8 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
-| 9 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
-| 10 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
-| 11 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
-| 12 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 1 | Impiricus | Data Analyst | 74 | none found (check myvisajobs) | Dec 11 12:39 ET |
+| 2 | Jobs for Humanity | Data Analyst | 68 | none found (check myvisajobs) | Dec 11 09:28 ET |
+| 3 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 11 06:42 ET |
+| 4 | Jobs for Humanity | Analytics Engineer | 61 | none found (check myvisajobs) | Dec 11 10:20 ET |
+| 5 | The Children's Mercy Hospital | Research Scientist PhD | 50 | 2 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 6 | Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management | 45 | 772 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 7 | Fullbay | Customer Success Associate | 44 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 8 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 9 | Deutsche Bank | BIN Sponsorship Product Analyst | 40 | 213 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 10 | True Platform | TrueBridge Research Associate | 40 | none found (check myvisajobs) | Dec 11 12:21 ET |
+| 11 | Jobs for Humanity | Remote Data Analyst | 40 | none found (check myvisajobs) | Dec 11 12:16 ET |
+| 12 | Mercury | Senior Data Scientist - Risk ML and AI | 70 | 9 in data/analytics/finance occupations | Dec 11 10:56 ET |
+| 13 | American Express | Senior Analyst-Data Science | 69 | 82 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 14 | Mayo Clinic | Senior Biostatistician | 69 | 26 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
+| 15 | Oracle | Senior Data Engineer | 57 | 136 in data/analytics/finance occupations | Dec 10 (board gives the date only) |
+| 16 | Brown University Health | Sr. Research Assistant | 57 | cap-exempt employer | Dec 10 (board gives the date only) |
+| 17 | Elsevier | Senior ML Ops Engineer | 56 | 7 in data/analytics/finance occupations | Dec 11 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Jobs for Humanity | Data Analyst
+## 1. [MAYBE] Impiricus | Data Analyst
+- Link: https://job-boards.greenhouse.io/impiricus/jobs/5508778008
+- Location: Atlanta, GA, New York, NY, or Remote, USA
+- Posted: Dec 11 12:39 ET
+- Scanner fit: ~74 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, excel, power bi, sql, tableau, data quality, healthcare, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Location: Atlanta, GA | New York, NY | Remote, USA Department: Development Job type: Full Time, Exempt &nbsp; Who We Are Impiricus is the next-gen ecosystem bridging the gap between HCPs and healthcare through multi-directional communication powered by AI. Founded by a practicing physician and a senior pharmaceutical executive, Impiricus was created to cut through the noise and put physician care delivery at the forefront. With our unique access to HCPs, their insights, and clinical expertise, we are committed to providing life science companies with innovations needed to deliver clear, reliable, and evidence-based resources into the hands of HCPs. Guided by a council of trusted physician advisors, we ensure every message leads to better patient care. Job Summary: As a commercial Data Analyst at Impiricus, you will play a vital role in driving data-informed decision-making across our commercial operations. You will be responsible for analyzing campaign performance, supporting client-facing teams with actionable insights. This position combines analytical expertise with business acumen to deliver valuable insights that enhance our client relationships and drive business growth. Responsibilities: Campaign Performance Analysis &amp; Insights Analyze campaign performance to identify trends, measure effectiveness, and deliver actionable recommendations. Translate complex data into clear business narratives that support commercial strategy and client success. Develop dashboards and recurring reports to monitor key performance metrics and drive data-informed decision-making. Commercial Analytics Partner with Client Services and Sales to provide analytical support for client conversations, quarterly business reviews (QBRs), and commercial initiatives. Analyze cross-campaign and cross-brand performance to uncover insights that inform business development and growth strategies. Leverage internal and external data sources to generate recommendations that improve commercial outcomes. Data Management &amp; Reporting Build, validate, and optimize target lists while ensuring data quality and reporting accuracy. Create impactful visualizations and reports using business intelligence tools for technical and non-technical stakeholders. Identify opportunities to improve reporting processes through automation, AI-enabled tools, and continuous process improvements. Experience: Bachelor's degree, STEM field preferred 1–3 years of experience in data analytics, business analytics, marketing analytics, decision science, or a related analytical role in a consulting or agency setting.&nbsp; Solid experience using data visualization tools such as Sigma, Tableau, Power BI, or similar BI platforms. Strong SQL skills, including the ability to understand and interpret complex queries, joins, and analytical outputs. Experience working with Excel or Google Sheets for data analysis. Familiarity with AI-assisted analytics, workflow automation, or modern productivity tools that enhance reporting and data analysis. Strong analytical and problem-solving skills with exceptional attention to detail. Excellent communication skills with the ability to translate data into actionable business insights. Ability to manage competing priorities while collaborating effectively with cross-functional teams and stakeholders. Healthcare, health-tech, or pharmaceutical experience preferred.&nbsp; The base salary range for this role is $80,000 - $85,000. Where you land within the range will reflect your skills, experience, and location, while keeping team parity in mind and leaving room for future growth. &nbsp; Benefits: Impiricus focuses on taking care of our teammates’ professional and personal growth and well-being. Healthcare : Medical, dental, and vision coverage for you and your dependents + on-demand healthcare concierge HSA, FSA &amp; DCFSA : Pre-tax savings options for healthcare and dependent care, with monthly employer contributions to HSA (if enrolled in a high-deductible plan) Coverage &amp; Protection : 100% paid short- and long-term disability, plus life and AD&amp;D insurance Flexible Time Off : Take the time you need with a flexible vacation policy — recharge your batteries your way Parental Leave : Parental Leave : Paid parental leave to spend time with your newborn, adopted, or foster child (available after 6 months). Your Work, Your Way : If you’re close to an office, we encourage spending some time in-person to collaborate and connect. If not, remote is always an option. Home Office Setup : We’ll ship you the gear you need to create a comfortable workspace at home. 401(k) : Save for your future with tax advantages (and company match!) &nbsp; Impiricus provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+---
+
+## 2. [MAYBE] Jobs for Humanity | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166668720
 - Location: Columbus OH us remote
 - Posted: Dec 11 09:28 ET
@@ -34,7 +54,7 @@ Key Responsibilities Collect, organize, clean, and analyze data from various org
 
 ---
 
-## 2. [MAYBE] City of New York | Data Analyst
+## 3. [MAYBE] City of New York | Data Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017389931
 - Location: East Elmhurst NY us
 - Posted: Dec 11 06:42 ET
@@ -49,7 +69,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 3. [MAYBE] Jobs for Humanity | Analytics Engineer
+## 4. [MAYBE] Jobs for Humanity | Analytics Engineer
 - Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166679027
 - Location: Dallas TX us remote
 - Posted: Dec 11 10:20 ET
@@ -64,7 +84,22 @@ Key Responsibilities Design, develop, and maintain data models for reporting and
 
 ---
 
-## 4. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
+## 5. [MAYBE] The Children's Mercy Hospital | Research Scientist PhD
+- Link: https://jobs-childrensmercykc.icims.com/jobs/40636/research-scientist-phd/job
+- Location: Kansas City, MO, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~50 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, statistic, cohort, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Thanks for your interest in Children's Mercy! Do you envision finding a meaningful role with an inclusive and compassionate team? At Children’s Mercy, we believe in making a difference in the lives of all children and shining a light of hope to the patients and families we serve. Our employees make the difference, which is why we have been recognized by U.S. News & World Report as a top pediatric hospital, for eleven consecutive years. Children’s Mercy is in the heart of Kansas City – a metro abounding in cultural experiences, vibrant communities and thriving businesses. This is where our patients and families live, work and play. This is a community that has embraced our hospital and we strive to say thanks by giving back. As a leader in children’s health, we engage in meaningful programs and partnerships throughout the region so that we can improve the lives of children beyond the walls of our hospital. Overview The Neonatal Diseases Research Program (Director: Dr. Venkatesh Sampath) and the Division of Neonatology (Director: Dr. Steve Olsen) are looking to hire a PhD scientist to conduct translational/ basic science research in the areas of neonatal lung injury and lung developmental biology. The NDRP, which focuses broadly on the molecular mechanisms regulating endothelial and epithelial injury in the context of the developing lung and intestine, is funded by the NHLBI, NICHD, NIDDK, research foundations, and institutional funds. The laboratory uses transgenic mouse models, human genetics, cell-culture models, microbiome analyses, and novel therapeutics to study the inflammatory/ developmental basis of diseases such as bronchopulmonary dysplasia, necrotizing enterocolitis, and infectious diseases. The laboratory currently employs 5 full time PhD and masters level scientists. Translational research endeavors are supported by neonatal research coordinators. Faculty and clinical fellows from Neonatology as well as faculty from infectious disease and immunology participate in the NDRP. We advocate a culture of discovery, innovation, team science and excellence. Access to an active neonatal genomic biorepository established by Dr. Sampath, that houses de-identified DNA samples from phenotypically well-characterized preterm cohorts, is available. The Neonatal Diseases Research Program (NDRP) laboratories has >1000 sq. feet of wet lab space located on the west side of 7th floor of Children’s Mercy Research Institute, a modern state-of-art research tower that houses 375,000 total sq. ft of research space. Apart from individual labs, the CMRI houses research cores that support genomics, flow cytometry, imaging, GMP biologics, and is developing a rodent vivarium. We are looking for a highly motivated individual with advanced molecular and cell biology techniques to study endothelial/epithelial injury in the context of the developing lung. Specific expertise in endothelial/vascular biology, Crispr/Cas9 gene targeting, use of single cell RNA-sequencing and bioinformatics and rodent work in the lung is preferred. Minimal requirements include a PhD degree with 2-5 years of post-graduate experience. The qualified applicant will work as part of a vibrant team consisting of physician-scientists, research technicians and PhD scientists under the guidance of Dr. Sampath. At Children’s Mercy, we are committed to ensuring that everyone feels welcomed within our walls. A successful candidate for this position will join us as we strive to create a workplace that reflects the community we serve, as well as our core values of kindness, curiosity, inclusion, team and integrity. Additionally, it’s important to us that we remain transparent with all potential job candidates. Because we value the safety of the patients and families we serve, as well as the Children’s Mercy staff, we want to let you know that the seasonal influenza vaccine is a condition of employment for all employees in our organization. New employees must be willing to be vaccinated if found non-immune to measles, mumps, rubella (MMR) and chicken pox (varicella) and/or without evidence of tetanus, diphtheria, acellular pertussis (Tdap) vaccination since 2005. If you are selected for this position, you will be asked to supply your immunization records as proof of vaccination. If you and have any concerns about receiving these vaccines, medical and/or religious exemptions can be further discussed with Human Resources. Responsibilities Ability to work independently as well as in a team (required) Good oral and written communication skills (required) Writes and executes protocols for experiments. Organizes, analyzes, and summarizes acquired data, using scientific and statistical techniques, manuscript writing (required) Single cell RNA sequencing, transcriptomics, and computational analysis tools (preferred). Molecular biology - Cloning, nucleic acid purifications, Sequencing, CoIP, ChIP, Southern and Northern blot, Western blot, In vitro phosphatase assay, Protein purification, ELISA (preferred). Cell biology – Stem cell isolation and propagation, cell line creation, cell phenotyping by FACS analysis, cell culture and endothelial cell culture, drug treatment, Cell Transfection (preferred) Animal models – Making transgenic constructs (knock-out/in and conditional knock-out), Mouse embryo dissection and organ mirco-dissection (preferred) Experience in working in mice (genotyping, drug treatment etc) is required. Expertise in endothelial/vascular signaling and lung biology (preferred) Ability to work with trainees and guide them through their projects Qualifications Post-graduate degree in biological sciences, chemistry, or an affiliated field. 3-5 years of experience. Benefits at Children's Mercy The benefits plans at Children’s Mercy are one of many reasons we are recognized as one of the best places to work in Kansas City. Our plans are designed to meet the changing needs of our employees and their families. Learn more about Children’s Mercy benefits. Starting Pay Our pay ranges are market competitive. The pay range for this job begins at $34.51/hr, but your offer will be determined based on your education and experience. Remote Work/Work from Home This position is not eligible to work remotely, which means that the person hired will be required to work onsite at one of our Children’s Mercy locations and may not work from home.
+
+---
+
+## 6. [MAYBE] Goldman Sachs | Quantitative Strategist, Global Banking & Markets, FICC Resource Management
 - Link: https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/182192
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -79,7 +114,7 @@ What We Do At Goldman Sachs, quantitative strategists are the cutting edge of ou
 
 ---
 
-## 5. [MAYBE] Fullbay | Customer Success Associate
+## 7. [MAYBE] Fullbay | Customer Success Associate
 - Link: https://fullbay.bamboohr.com/careers/284
 - Location: None None
 - Posted: new since the previous sweep (board shows no date)
@@ -94,7 +129,7 @@ Customer Success Associate At Fullbay, our mission is simple — to create safer
 
 ---
 
-## 6. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 8. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787714
 - Location: Tampa, FL, United States US
 - Posted: Dec 10 (board gives the date only)
@@ -109,7 +144,7 @@ Help protect clients and the firm by strengthening investor due diligence for al
 
 ---
 
-## 7. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
+## 9. [MAYBE] Deutsche Bank | BIN Sponsorship Product Analyst
 - Link: https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/BIN-Sponsorship-Product-Analyst_R0440662
 - Location: New York, 1 Columbus Circle ; New York, 1 Columbus Circle (United States of America)
 - Posted: Dec 11 (board gives the date only)
@@ -124,7 +159,70 @@ Job Description: Job Title BIN Sponsorship Product Analyst Corporate Title Analy
 
 ---
 
-## 8. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
+## 10. [MAYBE] True Platform | TrueBridge Research Associate
+- Link: https://jobs.lever.co/trueplatform/ad6fe005-333a-4f57-8322-f52ed80e0693
+- Location: Multiple Locations (US) Multiple Locations (US) Boston, MA Philadelphia, Pennsylvania San Francisco, CA Chicago, IL US
+- Posted: Dec 11 12:21 ET
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, pipeline, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+about true 
+True is a global platform of companies that optimizes value creation. As one of the fastest-growingorganizations in the talent advisory space, True places executive talent, assesses business leaders, createsdiverse and inclusive networks, and uses innovative technology to advance executive talent priorities.Our clients include innovative growth brands backed by leading venture capital and private equity firmsas well as established public and private organizations. 
+With offices in North America, EMEA, & APAC, our team of industry and functional experts leveragetheir deep networks to connect companies with leading talent to transform businesses and industries. Truewas recognized as a 2022 best workplace by Inc. Magazine for the 3rd year and is North America’s sixthlargest firm in the industry according to the recently published Hunt Scanlon annual ranking. 
+True was founded on the belief that doing good is the pathway to doing well. Our growth and success area by-product of our values—treating people right, listening to new ideas and keeping culture at the heartof our business. 
+
+about the role
+We are looking for a Research Associate. The Research Associate at TrueBridge will act as a strategic partner to our practice group, serving as a key source of intelligence and market knowledge. This individual will be responsible for building and maintaining the foundational data that powers our search execution. An effective Research Associate provides the insights and candidate pipelines that enable our search teams to deliver exceptional results, ensuring our firm stays ahead of industry trends.
+ 
+what you’ll do 
+Highlight a few key new talent sourced in slack channel who could be in high demand
+Assess talent who apply via website and determine entry into network
+Perform quarterly clean up on statuses and tags of talent in network to ensure network is up to date
+Develop strong expertise in LinkedIn searching while also pro-actively sourcing from other channels such as job boards, community sites, etc.
+Conduct detailed research projects to create comprehensive market maps and identify target companies at the outset of a search.
+Take primary ownership of developing robust, diverse pipelines of potential candidates through deep-sourcing and research.
+Serve as the main source of truth for your practice's data within our database, Thrive TRM, ensuring all information is accurate, current, and well-organized.
+Proactively track executive moves, industry news, and funding announcements to identify and add new, high-quality candidates to our network.
+Collaborate with Associates and Partners by providing critical research and data-driven insights to inform search strategy and client conversations.
+Immediate time sensitive client needs
+Generate a pipeline of candidates, achieving a 24-48 hour TAT
+Introduce new talent to TB, screen for fit based on criteria from deal team, and act as liaison between new talent and deal team  
+Continuously build pipeline of talent in high demand, low supply areas through creative sourcing and messaging with goal to convert best candidates.
+ 
+who you are 
+Analytical and Curious: A deep-seated curiosity and a passion for uncovering information, connecting dots, and learning about new markets and industries.
+Organized and Detail-Oriented: Able to manage complex datasets and multiple research projects with exceptional attention to detail in a fast-paced environment.
+Excellent Collaborator: A strong team player with a desire to work with and support colleagues across different teams and regions.
+Strong Communicator: Clear and concise written and verbal communication skills, with the ability to synthesize and present research findings.
+Initiator: A proactive self-starter who can work independently and is driven to take initiative on new projects.
+Thrives in fast-paced environment with ability to multitask between various projects
+High intellectual curiosity with appetite to learn about different industries and roles
+Self-starter who is resourceful and proactive
+ 
+We will ensure that individuals with disabilities are provided
+
+---
+
+## 11. [MAYBE] Jobs for Humanity | Remote Data Analyst
+- Link: https://jobs.smartrecruiters.com/JobsForHumanity/744000166707480
+- Location: California City CA us remote
+- Posted: Dec 11 12:16 ET
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, kpi, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+In this role, primary responsibilities include: Analyzing complex scientific datasets to uncover meaningful insights and support strategic initiatives. Mapping key business process rules to ensure data solutions align with operational realities. Creating insight-driven solutions that bring visibility into critical KPIs and performance metrics. Conducting deep-dive analyses to solve challenging problems and support evidence-based recommendations. Engage Business Stakeholders at all levels to identify requirements for current and future products through ongoing interaction. Lead requirements workshops and User Acceptance Testing for new data, products and analytics solutions. Analyze business processes and develop business flow diagrams and data flow diagrams to support system design and optimization. Work cross-functionally with engineering, product, and business teams to ensure alignment and successful delivery. Data Profiling, mining, and data validation/testing to ensure data is fit for use by the business. Perform ad-hoc analysis and present results in a clear and user-friendly manner. Build strong business relationships that foster a collaborative and trusting approach and partnership. We are looking for the following minimum qualifications for this role: Excellent analytical and problem-solving skills with the ability to approach challenges creatively. Ability to understand and make sense of complex datasets with a strong attention to detail Ability to translate requirements to well-written user stories to bridge the gap between business and technology. Strong business mindset with ability to collaborate with business partners to identify needs and opportunities for improved data management and delivery. Ability to see big picture and then identify key areas for deep analysis to support sound solutions. Self-driven and capable of working both independently and collaboratively within a team setting. Experience in life science or Biotechnology industry is a plus. Compensation & Benefits Competitive compensation based on experience and qualifications. $300 Sign up bonus Flexible scheduling options, subject to organizational needs. Paid onboarding and job-related training. Paid time off for eligible employees. Paid holidays, where applicable. Health and wellness benefits, subject to eligibility. Employee assistance and wellness resources. Retirement savings benefits, where available. Professional development and skills training. Opportunities for career growth and advancement. Supportive and mission-driven work environment. Necessary work resources and software access, where applicable.
+
+---
+
+## 12. [MAYBE] Mercury | Senior Data Scientist - Risk ML and AI
 - Link: https://job-boards.greenhouse.io/mercury/jobs/6289483004
 - Location: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States
 - Posted: Dec 11 10:56 ET
@@ -139,7 +237,7 @@ In 1999, NASA lost contact with its Mars Climate Orbiter after a 9-month journey
 
 ---
 
-## 9. [MAYBE] American Express | Senior Analyst-Data Science
+## 13. [MAYBE] American Express | Senior Analyst-Data Science
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017933
 - Location: New York, NY, United States US
 - Posted: Dec 11 (board gives the date only)
@@ -154,7 +252,22 @@ About the Team The Global Servicing Decision Science (GSDS) team is the Decision
 
 ---
 
-## 10. [MAYBE] Oracle | Senior Data Engineer
+## 14. [MAYBE] Mayo Clinic | Senior Biostatistician
+- Link: https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397011
+- Location: Scottsdale, AZ, United States US
+- Posted: Dec 11 (board gives the date only)
+- Scanner fit: ~69 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 26 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, probability, python, r, sql, statistic, cohort, git, publication, reporting, research, risk | Lacks: sas  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: CHECK | - Working knowledge of claims coding systems (ICD-9/10-CM, CPT/HCPCS including J-codes, NDC) and of continuous enrollment, washout and look-back windows.
+
+### Job description
+
+The Senior Biostatistician functions as a statistical consultant/project manager by applying statistical, programming and related methods such as machine learning and scientific expertise to the design, implementation, analysis, interpretation, and reporting of research, clinical and administrative studies. The Senior Biostatistician must possess intermediate-level expertise in a wide variety of statistical and techniques and other skills listed for Biostatistician, to meet the demands of study teams and investigators. The Senior Biostatistician must possess intermediate-level knowledge of biology and medicine, and be able to identify and apply analytical approaches as they relate to these fields. The Senior Biostatistician will direct development of case report forms (CRFs) and/or databases as well as monitor the progress for some well-defined biostatistical aspects of research and clinical studies. The Senior Biostatistician will delegate tasks to statistical programmers, Biostatisticians, and other study personnel for some well-defined studies. The Senior Biostatistician will summarize and communicate project findings to study team members, investigators, journal and grant reviewers, committees, and other individuals and entities as needed. The Senior Biostatistician will contribute to grant and report writing, scientific publications and/or regulatory reports. The Senior Biostatistician functions as the primary statistician on some well-defined studies. Additional Information: This Senior Biostatistician will join Dr. Singh’s BRIDGE Lab (Bridging Clinical Trials and Real-World Care), which conducts comparative effectiveness and pharmacoepidemiology research in inflammatory bowel disease and other immune-mediated inflammatory diseases using large electronic health record and administrative claims data. Working collaboratively with senior methodologists, the incumbent will lead cohort construction in SQL, contribute to study design and analytic strategy, and implement advanced causal inference methods. The role involves regular participation in BRIDGE Lab meetings alongside PhD students, data analysts, clinician-investigators and senior collaborators, with the opportunity to shape analytic approaches and provide technical guidance to junior team members.  Master's degree in Statistics, Biostatistics or equivalent. Alternatively, a Masters' degree in Mathematics, Public Health or Data Science with at least 12 graduate level semester hours in statistics, biostatistics or equivalent. Three years of experience as a Biostatistician or equivalent required. Experience in statistical analysis or programming software such as SAS, R or python. Prefer graduate GPA of 3.0 or greater. Expertise in the use of statistical computing and data management packages. Well-developed oral and written communication skills. Ability to prioritize, organize, and delegate various tasks on multiple, concurrent projects. Contributes to organizational initiatives in administration, education, or software development. Demonstrated success in project management. Demonstrates initiative in administration and education (e.g., seminars or training). A commitment to customer service with an attitude of owning the experience of each customer is required. Preferred Qualifications: - Experience with Mayo Clinic Cloud and the Longitudinal Patient Register (LPR). - Experience with administrative claims databases, such as Medicare (CMS research files), Optum Labs Data Warehouse, or comparable commercial or Medicaid claims. - Working knowledge of claims coding systems (ICD-9/10-CM, CPT/HCPCS including J-codes, NDC) and of continuous enrollment, washout and look-back windows. - Experience implementing new-user active-comparator designs and target trial emulation; inverse probability of treatment and overlap weighting; marginal structural models and other g-methods; instrumental variable analysis; competing risks; and sensitivity analyses for unmeasured confounding (e.g., E-values, negative control outcomes). - Experience with version control (e.g., Git) and reproducible, well-documented code in secure cloud computing environments. Why Mayo Clinic Mayo Clinic is top-ranked in more specialties than any other care provider according to U.S. News & World Report. As we work together to put the needs of the patient first, we are also dedicated to our employees, investing in competitive compensation and comprehensive benefit plans – to take care of you and your family, now and in the future. And with continuing education and advancement opportunities at every turn, you can build a long, successful career with Mayo Clinic. Benefits Highlights Medical: Multiple plan options. Dental: Delta Dental or reimbursement account for flexible coverage. Vision: Affordable plan with national network. Pre-Tax Savings: HSA and FSAs for eligible expenses. Retirement: Competitive retirement package to secure your future.
+
+---
+
+## 15. [MAYBE] Oracle | Senior Data Engineer
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461
 - Location: United States US
 - Posted: Dec 10 (board gives the date only)
@@ -169,7 +282,7 @@ You will work closely with engineers, architects, product managers, business sta
 
 ---
 
-## 11. [MAYBE] Brown University Health | Sr. Research Assistant
+## 16. [MAYBE] Brown University Health | Sr. Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Sr-Research-Assistant_JR-111740
 - Location: Brown University Health ; Brown University Health (United States of America)
 - Posted: Dec 10 (board gives the date only)
@@ -184,7 +297,7 @@ SUMMARY Under supervision of the Dept. Clinical Research Supervisor and the PI o
 
 ---
 
-## 12. [MAYBE] Elsevier | Senior ML Ops Engineer
+## 17. [MAYBE] Elsevier | Senior ML Ops Engineer
 - Link: https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-1
 - Location: 9 Locations ; Philadelphia, PA ; Home based-Connecticut ; Home based-Georgia ; Home based-New Jersey ; Home based-Virginia ; Home based-Maryland ; Home based-Massachusetts ; Home based-Pennsylvania ; Home based-Delaware (United States of America)
 - Posted: Dec 11 (board gives the date only)
