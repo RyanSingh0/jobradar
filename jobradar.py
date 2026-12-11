@@ -5,7 +5,7 @@ Run:   python jobradar.py               one sweep, 24-hour window (scheduled Mon
        python jobradar.py --dry-run     no push, no state update
        python jobradar.py --only greenhouse,ashby   limit to some ATS types (testing)
 Env:   NTFY_TOPIC=<secret topic>        phone push via the free ntfy app (optional)
-Files: companies.csv (company,ats,slug,site,lca)  state.json  sponsors.csv (optional)
+Files: companies.csv (company,ats,slug,site,lca)  careers.csv (company,url,lca,source)  state.json  sponsors.csv (optional)
 Out:   out/jobs-YYYY-MM-DD.md  full JDs of every kept posting today (the file you hand to Claude)
        out/latest.md  last sweep summary     out/history.csv  posting-time log
 """
@@ -31,7 +31,9 @@ TITLE_OK = re.compile(
     r"insights|reporting|forecast|actuarial analyst|strategy (associate|analytics)|evaluation|\bllms?\b|\bnlp\b|"
     r"new grad|early career|graduate program|rotational|development program|associate,? data|junior data|"
     r"forward[- ]deployed|deploy(ment|ed) engineer|automation|transformation|agentic|generative|\bgen ?ai\b|"
-    r"prompt engineer", re.I)  # 23 Nov: builder family
+    r"prompt engineer|"
+    r"(delivery|success|solutions?|implementation|deployment|onboarding|customer|technical|product)( and \w+)? (associate|strategist)|"
+    r"associate,? (deployment|solutions?|implementation|delivery|product|technical)", re.I)  # 23 Nov: builder family; 10 Dec: associate roles
 CORE = re.compile(  # his target families: these can be HOT; any other TITLE_OK match is "broad" (max MAYBE)
     r"data (analyst|scien|engineer|analytics|quality|validation)|business intelligence|\bbi (analyst|developer|engineer)|"
     r"analytics (analyst|engineer|associate|specialist|consultant)|(decision|product|marketing|growth|insights|reporting|pricing|"
@@ -39,7 +41,10 @@ CORE = re.compile(  # his target families: these can be HOT; any other TITLE_OK 
     r"healthcare data|financial data|strategy) analy|decision scien|quantitative|\bquant\b|model (risk|validation|development)|"
     r"risk (model|analytics|scien)|machine learning|\bml\b|applied scien|\bai (engineer|scientist|evaluation)|\bllms?\b|\bnlp\b|"
     r"statistician|biostatistic|econometric|economist|research (associate|assistant|professional|data|scientist)|predoc|pre-doc|"
-    r"analytics|data science|\bai/ml\b", re.I)
+    r"analytics|data science|\bai/ml\b|"
+    # 10 Dec 2026 (Aryan): associate and customer-facing tech roles (a recruiter brought Ketryx's Delivery and Success
+    # Associate - Enterprise); year gates in classify() still apply
+    r"(delivery|success|solutions|implementation|deployment)( and \w+)? (associate|strategist)|associate,? (deployment|solutions|implementation|delivery)", re.I)
 TITLE_BAD = re.compile(
     r"\blead\b|leader|expert|\bavp\b|manager|director|principal|distinguished|staff|\bhead\b|\bvp\b|vice president|"
     r"\bchief\b|partner\b|co-op|\bcoop\b|summer 20|\b20\d\d[ -]?(summer|fall|spring|winter|autumn)\b|(fall|spring|winter|autumn) 20\d\d|"
@@ -396,7 +401,7 @@ def min_yoe(text):
 
 # ---------------- http helpers ----------------
 import threading
-LIMIT = {"workable": threading.Semaphore(2), "rippling": threading.Semaphore(4), "bamboohr": threading.Semaphore(4),
+LIMIT = {"careerpage": threading.Semaphore(4), "workable": threading.Semaphore(2), "rippling": threading.Semaphore(4), "bamboohr": threading.Semaphore(4),
          "radancy": threading.Semaphore(2), "successfactors": threading.Semaphore(4), "adp": threading.Semaphore(4)}
 
 
@@ -948,10 +953,94 @@ def radancy(c, cut):  # Radancy / TalentBrew career sites (careers.unitedhealthg
             return
 
 
+# ---------------- company career pages (10 Dec 2026) ----------------
+# For employers with no public board JobRadar can read (careers.csv: company,url,lca,source). The page is read once per
+# sweep. If it links or embeds a hiring system JobRadar knows (Greenhouse, Lever, Ashby, Workable, Rippling, BambooHR,
+# SmartRecruiters, Workday), that board is read instead, with its dates. Otherwise every schema.org JobPosting block and
+# every same-site link that looks like a job is listed; these have no dates, so "new" means not seen on an earlier sweep
+# (the first sweep only remembers them). Pages built only by JavaScript show 0 jobs: `--careers-report` lists them so
+# they can move to the board watchlist or get an alert instead.
+EMBEDS = [
+    ("greenhouse", r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([A-Za-z0-9_-]+)"),
+    ("lever", r"jobs\.lever\.co/([A-Za-z0-9_.-]+)"),
+    ("ashby", r"jobs\.ashbyhq\.com/([A-Za-z0-9_.%-]+)"),
+    ("workable", r"apply\.workable\.com/([A-Za-z0-9_-]+)"),
+    ("rippling", r"ats\.rippling\.com/([A-Za-z0-9_-]+)"),
+    ("bamboohr", r"([A-Za-z0-9_-]+)\.bamboohr\.com/(?:careers|jobs)"),
+    ("smartrecruiters", r"(?:jobs|careers)\.smartrecruiters\.com/([A-Za-z0-9_-]+)"),
+]
+EMBED_SKIP = {"embed", "v1", "api", "jobs", "careers", "boards", "static", "assets", "js", "widget"}
+WD_LINK = re.compile(r"https://([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)")
+JOB_HREF = re.compile(r"/(jobs?|careers?|positions?|openings?|opportunit(y|ies)|vacanc(y|ies)|requisitions?)/", re.I)
+
+
+def detect_board(page):
+    """A hiring system the career page links or embeds, as a companies.csv-style dict, or None."""
+    m = WD_LINK.search(page or "")
+    if m:
+        return {"ats": "workday", "slug": f"{m.group(1)}.{m.group(2)}", "site": m.group(3)}
+    for ats, pat in EMBEDS:
+        for m in re.finditer(pat, page or ""):
+            slug = urllib.parse.unquote(m.group(1)).strip("./")
+            if slug and slug.lower() not in EMBED_SKIP:
+                return {"ats": ats, "slug": slug, "site": ""}
+    return None
+
+
+def page_jobs(page, base):
+    """Jobs listed on a plain career page: JobPosting blocks first, then same-site links that look like jobs."""
+    seen, out = set(), []
+    for blob in re.findall(r'(?is)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page or ""):
+        try:
+            d = json.loads(blob.strip())
+        except Exception:
+            continue
+        items = d if isinstance(d, list) else (d.get("@graph") or d.get("itemListElement") or [d]) if isinstance(d, dict) else []
+        for x in items:
+            x = x.get("item", x) if isinstance(x, dict) else x
+            if isinstance(x, dict) and x.get("@type") == "JobPosting" and x.get("title"):
+                u = urllib.parse.urljoin(base, x.get("url") or base)
+                if u not in seen:
+                    seen.add(u); out.append((html.unescape(x["title"]).strip(), u, iso(x.get("datePosted"))))
+    host = urllib.parse.urlparse(base).netloc.split(":")[0].removeprefix("www.")
+    for href, inner in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', page or ""):
+        u = urllib.parse.urljoin(base, html.unescape(href))
+        h = urllib.parse.urlparse(u).netloc.split(":")[0].removeprefix("www.")
+        t = strip(inner)
+        if (h == host or h.endswith("." + host)) and JOB_HREF.search(urllib.parse.urlparse(u).path) and 6 <= len(t) <= 120 \
+                and u.rstrip("/") != base.rstrip("/") and u not in seen:
+            seen.add(u); out.append((t, u, None))
+    return out
+
+
+def careerpage(c, cut):
+    url = c["slug"]
+    page = get(url, raw=True, timeout=30)
+    b = detect_board(page)
+    if b and b["ats"] in FETCH and b["ats"] != "careerpage":
+        yield from FETCH[b["ats"]]({**c, **b}, cut)
+        return
+    for title, u, posted in page_jobs(page, url):
+        yield J(title=title, location="", url=u, posted=posted, dated=bool(posted),
+                detail=lambda u=u: page_detail(u))
+
+
+def load_careers(root):
+    """careers.csv rows as companies.csv rows (ats = careerpage, slug = the careers URL)."""
+    p = root / "careers.csv"
+    if not p.exists():
+        return []
+    with open(p, newline="", encoding="utf-8") as f:
+        return [{"company": r["company"], "ats": "careerpage", "slug": r["url"].strip(), "site": "", "lca": r.get("lca", ""),
+                 "source": r.get("source", "")} for r in csv.DictReader(f)
+                if r.get("url", "").startswith("http") and not r["company"].startswith("#")]
+
+
 FETCH = dict(greenhouse=greenhouse, lever=lever, ashby=ashby, smartrecruiters=smartrecruiters, workday=workday,
              oracle=oracle, workable=workable, rippling=rippling, bamboohr=bamboohr, icims=icims,
              amazon=amazon, google=google, eightfold=eightfold, tiktok=tiktok, avature=avature, fantastic=fantastic,
-             jibe=jibe, adp=adp, paylocity=paylocity, successfactors=successfactors, radancy=radancy)
+             jibe=jibe, adp=adp, paylocity=paylocity, successfactors=successfactors, radancy=radancy,
+             careerpage=careerpage)
 
 
 # ---------------- pipeline ----------------
@@ -1341,6 +1430,9 @@ def main():
         companies = [r for r in csv.DictReader(f) if r.get("ats") in FETCH and not r["company"].startswith("#")
                      and (not only or r["ats"] in only) and r["ats"] not in skip
                      and (r["ats"] != "fantastic" or "fantastic" in only)]
+    known = {norm(r["company"]) for r in companies}
+    companies += [r for r in load_careers(ROOT) if norm(r["company"]) not in known  # a real board row wins
+                  and (not only or "careerpage" in only) and "careerpage" not in skip]
     if a.delay:
         a.workers = 1
     sp = ROOT / "state.json"

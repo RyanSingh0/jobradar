@@ -20,6 +20,9 @@
 
 **US-only location gate (23 Nov 2026):** Workday postings now carry their own country from Workday's detail record, so site names such as "CRI-Sabana", "Corp - Zug Corporate Office" or "Cork" no longer slip through. Foreign city and country names need word boundaries, country codes no longer pass as state codes ("Haifa ... IL", Lever "CA"), Ashby's "remote" tag no longer makes a London posting American, and US towns that share a foreign name (Dublin OH, Melbourne FL, Vancouver WA, anything in Indiana or New Mexico) are kept. A non-Workday location the gate cannot place is kept only if the description names a US place, a dollar pay range, 401(k), E-Verify or a US-style EEO line. Cases live in `tests/test_filters.py`.
 
+
+**Career pages and associate roles (10 Dec 2026):** employers with no board JobRadar can read go in `careers.csv` (company, careers-page URL). Each sweep reads the page once: if it links or embeds Greenhouse, Lever, Ashby, Workable, Rippling, BambooHR, SmartRecruiters or Workday, that board is read with its dates; otherwise JobPosting blocks and same-site job links are listed, and since they carry no dates a job counts as new the first sweep it appears (the first sweep only remembers). A companies.csv row for the same employer wins. `python find_careers.py "Company" "Company=domain.com"` tries the usual careers addresses and prints the row to add (`--write` appends it); pages built only by JavaScript show 0 jobs and belong on the board watchlist or an email alert instead. Titles such as Delivery and Success Associate, Solutions or Implementation Associate and Associate Deployment Strategist now pass the title filter and count as core (year gates still apply); sales and customer-service associates stay out. Ketryx, Vouch and Arkestro were added as Greenhouse boards found this way. Tests: `python tests/test_careers.py`.
+
 ---
 
 ## Deploy (about 40 minutes)
