@@ -6,7 +6,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | Jobs for Humanity | Copy of Copy of Data Analyst | 68 | none found (check myvisajobs) | Dec 11 18:09 ET |
 | 2 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 11 21:44 ET |
-| 3 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 11 21:11 ET |
+| 3 | City of New York | Appian Dev-Reporting & Analytics | 57 | none found (check myvisajobs) | Dec 12 06:07 ET |
+| 4 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 11 21:11 ET |
 
 ---
 
@@ -75,7 +76,22 @@ On-site. The primary location was not provided.
 
 ---
 
-## 3. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
+## 3. [MAYBE] City of New York | Appian Dev-Reporting & Analytics
+- Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017413136
+- Location: New York NY us
+- Posted: Dec 12 06:07 ET
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, excel, sql, credit, reporting | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | This is an excellent opportunity for someone who is passionate about serving public sector and solving citizen centric challenges.
+
+### Job description
+
+NYC Department of Finance (DOF) is responsible for administering the tax revenue laws of the city fairly, efficiently, and transparently to instill public confidence and encourage compliance while providing exceptional customer service. DOF’s Finance Information Technology (FIT) Division designs, builds, and supports all facets of DOF’s computer systems, including hardware, software, applications, infrastructure, telephone, and data security. FIT delivers and administers tax-related payment programs for the City of New York by providing the information technology solutions needed to achieve its mission of collecting revenue while ensuring an efficient and improved customer experience. FIT is also responsible for the systems and websites which enable citywide payments, land records, property assessment, parking adjudications, customer service, and the Sheriff’s public safety work. FIT is seeking an experienced Appian Software Developer with a focus on developing reporting, analytics, and dashboards to deliver exceptional experiences. Once on board, the selected candidate will become an integral part of a dedicated technology team, actively contributing to the overall development of high-quality software with hands-on designing, coding, and testing of new applications. Development and testing will take place in a collaborative environment that aligns technical efforts with business goals. The ideal candidate will be responsible for ensuring the successful delivery of applications built on low-code platforms. This is an excellent opportunity for someone who is passionate about serving public sector and solving citizen centric challenges. Reporting to the Director of Parking & Collections, the selected candidate’s duties and responsibilities will include, but not be limited to: - Build and maintain high-impact Appian dashboards and user interfaces using SAIL (Self-Assembling Interface Layer), Record Views, and Process HQ, ensuring data is accurate and visually intuitive. - Aggregate, format, and structure data within Appian’s Data Fabric to ensure reports update dynamically as new cases and data are processed. - Develop and configure reporting features, Appian reports, and analytics. Build, and maintain report objects, data visualizations, process mining, and reporting solutions within the low-code Appian platform. - Write and optimize complex SQL queries to extract and integrate data from relational databases, APIs, and enterprise systems into the front-end UI. - Monitor and perform troubleshooting related to Appian performance. Report response times and suggest logic, data structure, or indexing tweaks to prevent bottlenecks and maintain data integrity. - Design, develop, and deploy enterprise-grade, highly integrated, complex web and mobile environment applications, harnessing your knowledge of data structures, algorithms, and design patterns to develop full stack and low-code platform solutions, utilizing frameworks such as process models, record actions, Rules, Expressions, custom web interfaces SAIL (Self-Assembling Interface Layer), custom plug-ins and other out of the box tools. - Utilize APIs and SQL queries to seamlessly pull and map data from external enterprise systems into Appian for unified reporting. - Work alongside Business Analysts and stakeholders to translate business goals into analytical frameworks. Translate business requirements into functional, real-time dashboards to optimize operational workflows. - Contribute to the architectural design and development of complex low-code applications, ensuring they are scalable, reliable, secure, and aligned with DOF’s business objectives. - Foster a culture of learning and growth. Perform application reviews, providing constructive feedback on quality, design and implementation that help ensure applications meet high standards of performance and reliability. - Test and debug applications to ensure cross-browser compatibility, responsiveness, and performance optimization. Additional Information: In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification document form upon hire. This position may be eligible for remote work up to 2 days per week, pursuant to the Remote Work Pilot Program agreed between the City and the Collective Bargaining Unit representing employees serving in the civil service title. IT PROJECT SPECIALIST - 06797 1. A baccalaureate degree from an accredited college and four years of satisfactory full-time experience related to the area(s) required by the particular position; or, 2. Education and/or experience which is equivalent to "1" above. The City of New York is an inclusive
+
+---
+
+## 4. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
 - Link: https://job-boards.greenhouse.io/didi/jobs/8477977
 - Location: San Jose, CA
 - Posted: Dec 11 21:11 ET
