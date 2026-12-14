@@ -6,23 +6,28 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | First Financial Bank | Commercial Credit Analytics Officer | 68 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
 | 2 | Clera | Founding AI/ML Engineer | 65 | none found (check myvisajobs) | Dec 13 12:04 ET |
-| 3 | SOSi | Data Scientist | 60 | none found (check myvisajobs) | Dec 14 11:32 ET |
-| 4 | Apex Service Partners | Data Engineer, Customer Data Platform | 57 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 5 | SOSi | Jr. Geospatial Research Analyst | 57 | none found (check myvisajobs) | Dec 14 11:37 ET |
-| 6 | Bobyard | Product Analyst | 55 | none found (check myvisajobs) | Dec 14 11:59 ET |
-| 7 | HCSC | Advanced Analytics Consultant | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 8 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 9 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
-| 10 | Molina Healthcare | Analyst, Data & Analytics | 53 | 11 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 11 | Dell Technologies | Analyst, Data Science | 53 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 12 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
-| 13 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
-| 14 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 15 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 16 | JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | 44 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 17 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 18 | Cleveland Clinic | Research Assistant - Sleep Center | 40 | 8 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 19 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 3 | Appian | Machine Learning Engineer, Security Assurance, McLean, VA | 62 | 1 in data/analytics/finance occupations | Dec 14 15:39 ET |
+| 4 | SOSi | Data Scientist | 60 | none found (check myvisajobs) | Dec 14 11:32 ET |
+| 5 | Apex Service Partners | Data Engineer, Customer Data Platform | 57 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 6 | SOSi | Jr. Geospatial Research Analyst | 57 | none found (check myvisajobs) | Dec 14 11:37 ET |
+| 7 | Bobyard | Product Analyst | 55 | none found (check myvisajobs) | Dec 14 11:59 ET |
+| 8 | HCSC | Advanced Analytics Consultant | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 9 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 10 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
+| 11 | Emory University | Program Coordinator, ECAS - Data & Decision Sciences | 54 | cap-exempt employer | new since the previous sweep (board shows no date) |
+| 12 | Molina Healthcare | Analyst, Data & Analytics | 53 | 11 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 13 | Dell Technologies | Analyst, Data Science | 53 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 14 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
+| 15 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
+| 16 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 17 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 18 | JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | 44 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 19 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 20 | Cleveland Clinic | Research Assistant - Sleep Center | 40 | 8 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 21 | Stripe | Finance & Strategy Analyst, Crypto | 40 | 52 in data/analytics/finance occupations | Dec 14 15:09 ET |
+| 22 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 23 | American Express | AI Engineer II - GSGT Corporate Technology | 55 | 82 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 24 | Navy Federal | Senior Data Scientist | 55 | 111 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
 
 ---
 
@@ -98,7 +103,22 @@ Hybrid in San Jose, California. The role description also notes that in-person w
 
 ---
 
-## 3. [MAYBE] SOSi | Data Scientist
+## 3. [MAYBE] Appian | Machine Learning Engineer, Security Assurance, McLean, VA
+- Link: https://job-boards.greenhouse.io/appian/jobs/8485159
+- Location: McLean, Virginia
+- Posted: Dec 14 15:39 ET
+- Scanner fit: ~62 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, llm, machine learning, ai agent, pipeline | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Here at Appian, our values of Intensity and Excellence define who we are. We set high standards and live up to them, ensuring that everything we do is done with care and quality. We approach every challenge with ambition and commitment, holding ourselves and each other accountable to achieve the best results. When you join Appian, you’ll be part of a passionate team dedicated to accomplishing hard things, together. Position: Join Appian Security Assurance team to accelerate the security assurance function. Apply exp. with open-weight AI models, building agents with Strands/LangChain, LLM deployment and operation, LLM hallucination mitigation and performance analysis to work across full lifecycle: from prototyping AI agents and integrating LLMs, to deploying production inference pipelines with robust observability. Monitor model efficacy assuring uptime, performance and quality of decision-making is upheld and growing. Troubleshoot hallucinations and build tooling to detect and minimize disruptions. Implement session memory and contextual reasoning, so agents consistently generate coherent outputs across complex, multi-turn operations. Leverage knowledge of data structures, algorithms, and design patterns to develop best practice embedded LLM solutions. Effectively communicate technical designs verbally, visually and/or in writing for small to medium-sized technical audiences.&nbsp; Requirements: MS in CS, Info Sys or related + 2 years of exp in Information Security Engineering or in lieu of the employer will accept BS in CS, Info Sys or related &nbsp;+ 4 years of exp. in Information Security Engineering. Base salary: $152,838 + comprehensive benefits package The base salary range represents a good faith and reasonable estimate of the range at the time of posting. Actual compensation will be dependent on a number of factors including, but not limited to, the candidate’s relevant work experience, qualifications, internal peer equity, and market and business conditions that exist when extending an offer. A discretionary bonus may be awarded in recognition of individual and company performance. In addition, Appian provides generous benefits offerings that include a 401(k) plan with company match, flexible time off, paid parental leave, medical, dental, and vision plans, life insurance, disability insurance, wellness programs, flexible spending accounts, health savings account contributions, an employee referral bonus program, and learning and development resources. Certain positions may be eligible for equity awards.&nbsp; Pay and benefits are subject to change at any time, consistent with the terms of any applicable compensation, commission, bonus, or benefit plans. Base Salary Range $152,838 &mdash; $152,838 USD Tools and Resources&nbsp; Training and Development: During onboarding, we focus on equipping new hires with the skills and knowledge for success through department-specific training. Continuous learning is a central focus at Appian, with dedicated mentorship and the First-Friend program being widely utilized resources for new hires.&nbsp; Growth Opportunities: Appian provides a diverse array of growth and development opportunities, including our leadership program tailored for new and aspiring managers, a comprehensive library of specialized department training through Appian University, skills based training, and tuition reimbursement for those aiming to advance their education. This commitment ensures that employees have access to a holistic range of development opportunities. Community: We’ll immerse you into our community rooted in respect starting on day one. Appian fosters inclusivity through our 8 employee-led affinity groups . These groups help employees build stronger internal and external networks by planning social, educational, and outreach activities to connect with Appianites and larger initiatives throughout the company. Benefits Appian offers a comprehensive benefits package designed to support your health, wellbeing, and financial future. Benefits may include health coverage, Employee Assistance Program (EAP) with free mental health support, life and disability insurance, an Employee Stock Purchase Program (ESPP), a retirement/pension plan, wellness dollars, tuition reimbursement, family-forming benefits and more. Benefits vary by country—please ask your Talent Acquisition contact for details specific to the location you are applying to. About Appian Appian provides AI automation for the most important business processes at the world’s largest organizations. Our platform is known for its unique power, reliability, and scale. We’ve been automating processes for more than 25 years and have proven expertise in enterprise operations. For more information, visit appian.com .&nbsp; Follow Appian: LinkedIn , YouTube , Instagram , Facebook , and X .&nbsp; Appian
+
+---
+
+## 4. [MAYBE] SOSi | Data Scientist
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017427135
 - Location: Remote OR us remote
 - Posted: Dec 14 11:32 ET
@@ -113,7 +133,7 @@ Hybrid in San Jose, California. The role description also notes that in-person w
 
 ---
 
-## 4. [MAYBE] Apex Service Partners | Data Engineer, Customer Data Platform
+## 5. [MAYBE] Apex Service Partners | Data Engineer, Customer Data Platform
 - Link: https://careers-apexservicepartners.icims.com/jobs/30742/data-engineer%2c-customer-data-platform/job
 - Location: Irving, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -128,7 +148,7 @@ Overview Data Engineer, Customer Data Platform About Apex Service Partners Apex 
 
 ---
 
-## 5. [MAYBE] SOSi | Jr. Geospatial Research Analyst
+## 6. [MAYBE] SOSi | Jr. Geospatial Research Analyst
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017427766
 - Location: Remote Remote us remote
 - Posted: Dec 14 11:37 ET
@@ -143,7 +163,7 @@ Overview Data Engineer, Customer Data Platform About Apex Service Partners Apex 
 
 ---
 
-## 6. [MAYBE] Bobyard | Product Analyst
+## 7. [MAYBE] Bobyard | Product Analyst
 - Link: https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980
 - Location: San Francisco United States
 - Posted: Dec 14 11:59 ET
@@ -242,7 +262,7 @@ Come build with us!
 
 ---
 
-## 7. [MAYBE] HCSC | Advanced Analytics Consultant
+## 8. [MAYBE] HCSC | Advanced Analytics Consultant
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Advanced-Analytics-Consultant_R0056719-1
 - Location: 5 Locations ; IL - Chicago ; MT - Helena ; NM - Albuquerque ; OK - Tulsa ; TX - Richardson (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -257,7 +277,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 8. [MAYBE] UCSF | Research Assistant
+## 9. [MAYBE] UCSF | Research Assistant
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10077
 - Location: San Francisco, CA, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -272,7 +292,7 @@ The Research Assistant (Staff Research Associate I) position is in a highly dyna
 
 ---
 
-## 9. [MAYBE] Airgas | Data Product Analyst
+## 10. [MAYBE] Airgas | Data Product Analyst
 - Link: https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411
 - Location: Radnor, PA (Airgas HO) ; Radnor, PA (Airgas HO) (United States of America)
 - Posted: Dec 13 (board gives the date only)
@@ -287,7 +307,22 @@ R10106411 Data Product Analyst (Open) Location: Radnor, PA (Airgas HO) - Managem
 
 ---
 
-## 10. [MAYBE] Molina Healthcare | Analyst, Data & Analytics
+## 11. [MAYBE] Emory University | Program Coordinator, ECAS - Data & Decision Sciences
+- Link: https://staff-emory.icims.com/jobs/218076/program-coordinator%2c-ecas---data-%26-decision-sciences/job
+- Location: Atlanta, GA, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, publication, reporting, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Discover Your Career at Emory University Emory University is a leading research university that fosters excellence and attracts world-class talent to innovate today and prepare leaders for the future. We welcome candidates who can contribute to the excellence of our academic community. Description The Department of Data and Decision Sciences seeks a full-time Program Coordinator to carry out the responsibilities below: Provide strategic planning, reporting, and programmatic and logistical support for the department’s experiential learning offerings in collaboration with the department's Director of Undergraduate Research. Duties include support for career readiness and senior capstone courses for applied research, the Honor’s Program, and co-curricular offerings such as methods training workshops, internships, and fellowships; Plan and coordinate student-facing department events; Manage the department’s virtual Slack community for students, alumni, faculty/staff, and community partners; Maintain alumni placement records, student opportunity archives, and collaborate with the department's Alumni Council to plan outreach and programming. A bachelor’s or master’s degree and previous student-facing experience within higher education is highly desirable. The Program Coordinator duties are organizing, coordinating, and planning operational facets of a program and its related activities which include, but are not limited to the following: establishing long-term operational objectives, researching factors that may impact the success of the program, and working with individuals or groups to research and document program requirements in order to provide appropriate input into the development of strategic plans. KEY RESPONSIBILITIES: Develops work plans to accomplish program goals and objectives and monitors progress toward their achievement. Conducts research and gathers information to develop various publications. Develops promotional materials which may include content for reports, briefings, newsletters, grants or other written information related to the program. Assists in developing and coordinating program-related conferences, conventions, or meetings. Monitors expenditures and may participate in the budget planning process and prepare financial reports. May assist in identifying funding resources and developing fund-raising strategies and initiatives. Prepares operational and statistical reports. Conducts training, represents the program at meetings and conferences, and networks with affiliated groups. May supervise assigned project staff, interns and/or volunteers. Performs related responsibilities as required. MINIMUM QUALIFICATIONS: Bachelor's degree in a field related to the program. Two years of related experience, or an equivalent combination of education, training and experience. NOTE: Position tasks are generally required to be performed in-person at an Emory University location. Remote work from home day options may be granted at department discretion. Emory reserves the right to change remote work status with notice to employee. Additional Details Emory
+
+---
+
+## 12. [MAYBE] Molina Healthcare | Analyst, Data & Analytics
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040739
 - Location: United States US
 - Posted: Dec 14 (board gives the date only)
@@ -302,7 +337,7 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 11. [MAYBE] Dell Technologies | Analyst, Data Science
+## 13. [MAYBE] Dell Technologies | Analyst, Data Science
 - Link: https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303262
 - Location: Round Rock, TX, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -317,7 +352,7 @@ Analyst, Data Science - Artificial Intelligence (AI) Solutions Data Science is a
 
 ---
 
-## 12. [MAYBE] iCapital Network | Analytics Engineer - Associate
+## 14. [MAYBE] iCapital Network | Analytics Engineer - Associate
 - Link: https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002
 - Location: Salt Lake City, Utah, United States
 - Posted: Dec 14 12:03 ET
@@ -332,7 +367,7 @@ About the Role &nbsp; iCapital is looking to hire a detail-oriented Data and Ana
 
 ---
 
-## 13. [MAYBE] Blueprint Technologies | Data Engineer
+## 15. [MAYBE] Blueprint Technologies | Data Engineer
 - Link: https://job-boards.greenhouse.io/bpcs/jobs/8484198
 - Location: Washington, DC Metro Area (DMV)
 - Posted: Dec 13 21:17 ET
@@ -347,7 +382,7 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 14. [MAYBE] eClerx | AI Engineer
+## 16. [MAYBE] eClerx | AI Engineer
 - Link: https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124
 - Location: New York, New York, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -362,7 +397,7 @@ AI Engineer Location: New York Type: Full-time, Hybrid Job Summary Help the eCle
 
 ---
 
-## 15. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
+## 17. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790493
 - Location: Tampa, FL, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -377,7 +412,7 @@ Do you enjoy using your detective skills to research complex situations? Are you
 
 ---
 
-## 16. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer
+## 18. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814082
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -392,7 +427,7 @@ Help modernize payments operations by turning applied machine learning and stron
 
 ---
 
-## 17. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
+## 19. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
 - Link: https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/Research-Associate-I---Corces-Lab_REQ-4000
 - Location: San Francisco ; San Francisco (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -407,7 +442,7 @@ Category: Science Lab/Area: Corces Lab Description: At Gladstone Institutes, eve
 
 ---
 
-## 18. [MAYBE] Cleveland Clinic | Research Assistant - Sleep Center
+## 20. [MAYBE] Cleveland Clinic | Research Assistant - Sleep Center
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant---Sleep-Center_362797
 - Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -422,7 +457,22 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 19. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
+## 21. [MAYBE] Stripe | Finance & Strategy Analyst, Crypto
+- Link: https://stripe.com/jobs/search?gh_jid=8477964
+- Location: SF, SEA, NYC, CHI
+- Posted: Dec 14 15:09 ET
+- Scanner fit: ~40 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 52 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: forecast, sql | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Finance &amp; Strategy team is an integral thought partner to Stripe’s core functional leaders. We bring understanding and predictability to Stripe’s bottom line financials. We work cross functionally across many surfaces at Stripe and help steward Stripe’s resource investments to improve the durability of our long term financial performance. What you’ll do At Stripe, crypto is central to our strategy. We’ve made significant investments in crypto because we believe stablecoins can change how businesses move money around the world. Adoption is still early, and our platform gives us a rare opportunity to bring stablecoin payments to businesses at scale. You’ll join us while that shift is still taking shape. In this role, you’ll own the revenue forecast for Privy and Stripe Crypto, which together form the backbone of products that let businesses accept payments and move money using stablecoins. You’ll work with business leads to understand what’s driving growth, spot trends early, and translate what you learn into a clear view of where revenue is headed. Responsibilities &nbsp; Study how the business works. Spend real time getting to know the products: why customers choose them, how they use them, and how that usage turns into revenue. Own the revenue forecast for Privy and Stripe Crypto. Turn what you learn about each business into a forecast you can stand behind and a model that helps leaders see what’s driving revenue. Help shape how the business grows. Work with business leads to answer open questions, big and small. Bring a rigorous, data-driven point of view to how ambitious our targets should be, how we price, and where we expand. Help the team see what’s possible and understand the tradeoffs. Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 3–5 years of relevant experience in investment banking, private equity, strategic finance, FP&amp;A, or a similarly analytical role. Strong financial modeling and forecasting skills. You understand the key drivers of the business, use data and business context to form an informed view of how those drivers might change, and build a model that reflects that view. You can turn the model’s outputs into clear takeaways that teams outside Finance can use. Resourcefulness with data. You learn how the data is structured, use AI tools to investigate independently, and verify what you find. SQL experience isn’t a must. Clear communication. You can explain your findings in plain language and make it clear why they matter to the business. Strong motivation to learn. You’re eager to understand how crypto products work and how they become businesses Preferred qualifications &nbsp;Prior experience in crypto, stablecoins, payments, or fintech.
+
+---
+
+## 22. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816847
 - Location: Columbus, OH, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -434,4 +484,34 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 ### Job description
 
 Help shape digital shopping experiences by turning customer and experiment data into insights that inform business decisions. In this collaborative role, you’ll work across teams, build your analytical and storytelling skills, and help improve how customers discover and engage with products. Job summary As a Digital Shopping Analytics professional on a cross-functional team, you’ll measure the digital shopping funnel, evaluate customer-level experiments, and uncover insights that help improve discoverability and conversion. You’ll turn complex analyses into clear recommendations for partners across the organization and help guide improvements to the customer experience. Job responsibilities Analyze customer digital shopping journeys to identify friction and opportunities to improve discoverability, personalization, and conversion. Monitor digital platform health, detect anomalies, and partner with marketing, product, and technology teams to diagnose issues and mitigate impacts to business results and customer experience. Build interactive dashboards and executive-level reports on customer engagement and digital shopping funnel health to support timely decisions and inform team priorities. Deliver actionable analytics to inform business and marketing strategies for feature launches and customer journey optimization. Partner with experimentation teams to source data, size digital experiments, and inform the experimentation roadmap. Evaluate A/B experiment performance and communicate results and recommendations to cross-functional partners and senior leaders. Partner with the cross-functional team to implement growth initiatives and establish ongoing performance measurement. Collaborate with Analytics and Marketing teams to develop integrated insights on business performance drivers and customer behavior trends. Apply AI tools and automation to streamline analyses, reduce cycle times, and accelerate insights. Required qualifications, capabilities, and skills Bachelor’s degree in Business Analytics, Data Science, Mathematics, Statistics, or a related field. 3+ years of relevant experience analyzing customer experiences and journeys. 3+ years of experience with SQL and Python. 3+ years of experience with Adobe Analytics, Tableau, and Alteryx. Hands-on experience with behavioral and transactional analytics tools and techniques. Experience using business intelligence platforms to deliver dashboards. Experience sizing and evaluating digital A/B experiments. Demonstrated experience using AI tools to improve productivity and accelerate insights. Demonstrated ability to define business KPIs and establish measurement frameworks. Strong PowerPoint and slide-writing skills, with the ability to deliver analytical insights. Strong communication skills, including the ability to translate complex analyses into clear narratives for executive, business, and technical audiences; demonstrated ability to take initiative, influence others, and achieve results. Preferred qualifications, capabilities, and skills Experience in financial services or another regulated environment. Intellectual curiosity and eagerness to become a subject matter expert in your focus area. Creative problem-solving skills and strong analytical rigor. Strong communication skills and the ability to build relationships with key stakeholders.   Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 23. [MAYBE] American Express | AI Engineer II - GSGT Corporate Technology
+- Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017804
+- Location: New York, NY, United States US Phoenix, AZ, United States
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 82 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, gcp, llm, python, kubernetes, pipeline, research, validation | Lacks: kafka  | Note: title says Senior/II: asks 3 years
+- Eligibility: OK | Depending on factors such as business unit requirements, the nature of the position, cost and applicable laws, American Express may provide visa sponsorship for certain positions.
+
+### Job description
+
+At American Express, AI is reshaping the future of commerce and redefining the experiences our commercial customers and card members expect. Within Amex Technology, we are building platforms, products, and governance that enable agentic AI systems to operate responsibly and at scale across the enterprise. Our focus is on agentic AI development: designing intelligent, adaptive systems that can plan, reason, and act across complex workflows with appropriate levels of autonomy. These systems power autonomous workflows, decision support, and customer-facing experiences—while meeting the high standards for security, explainability, reliability, and compliance required in financial services. We partner closely with product, design, and business teams to deliver agentic capabilities that reduce operational friction, improve decision-making, and transform how customers interact, transact, and grow. The Role As AI Engineer II – Agentic AI, you will be a core builder responsible for turning complex, ambiguous problems into production-grade agentic systems that operate on real financial data, serve real customers, and meet real regulatory requirements. You will work end to end: shaping solutions with product and design, building and shipping production code, and owning what you deliver after launch. The scope of this role spans customer-facing LLM-powered features, agentic systems that automate financial workflows, and internal AI capabilities that enable other engineers to build with AI safely and efficiently. This is not a research-only role. We are looking for engineers who are comfortable operating with autonomy, exercising sound judgment, and pushing the technical envelope within the realities of a regulated financial environment. What You’ll Do Design, build, and ship LLM-powered and agentic product features that change how customers manage their finances. Build agentic AI systems that reason over context, invoke tools, take real actions, and recover gracefully from failure. Architect and implement production-grade RAG pipelines over sensitive financial data, with strict requirements for correctness, auditability, and safety. Contribute to shared AI infrastructure, including LLM services, agent orchestration frameworks, and evaluation and monitoring tooling, that scales agentic development across Amex Technology. Own the systems you build in production, including reliability, latency, cost, and failure modes. Work closely with product and design partners; engineers in this role are expected to think in terms of customer outcomes, not just technical execution. Technical Environment We don’t hire to a narrow checklist, but candidates should be comfortable operating in a modern, enterprise-scale environment with a strong emphasis on agentic AI. Core engineering stack Languages: Python, Go, TypeScript Cloud and infrastructure: AWS and/or GCP, Kubernetes APIs and services: REST, gRPC Distributed systems: event-driven architectures, including Kafka Agentic AI and ML Commercial and open-source LLMs integrated into agentic workflows Tooling for agent orchestration, retrieval-augmented generation, vector storage, and evaluation Strong schema, validation, and state management practices AI-assisted development Fluency with AI-assisted and agentic development workflows for design, implementation, testing, debugging, and refactoring Thoughtful use of these tools while maintaining production-quality engineering standards All systems are built to meet high standards for reliability, security, and auditability, reflecting the responsibility of deploying autonomous AI in a financial services environment. What We’re Looking For: 3+ years of software engineering experience, including meaningful production experience with LLMs or applied ML systems.. A track record of shipping AI-powered or agentic systems that real users depend on.. Strong engineering fundamentals across backend systems, APIs, data pipelines, and cloud infrastructure.. Hands-on experience with modern LLM tooling and agentic patterns and architectures.. Fluency with AI-assisted and agentic development workflows.. Strong sense of ownership and sound technical judgment.. Comfort operating with ambiguity and turning it into shipped reliable product.. A strong product mindset and customer orientation.. Preferred Qualifications: Experience building agentic systems in fintech or other regulated industries. Experience as a founding engineer or early technical contributor in high-growth environments. Demonstrated ability to ship technically complex systems in regulated contexts that customers actively rely on. Meaningful open-source contributions, particularly in AI or developer tooling. Depending on factors such as business unit requirements, the nature of the position, cost and applicable laws, American Express may provide visa sponsorship for certain positions. Salary Range $89,250 to $150,250 annually + bonus + benefits The above represents the expected salary range for this job requisition. Ultimately, in determining your pay, we'll consider your location, experience, and other job-related factors. We back you with benefits that support your holistic well-being so you can be and deliver your best. This means caring for you and your loved ones’ physical, financial and mental health, as well as providing the flexibility you need to thrive personally and professionally: Competitive base salaries Bonus incentives 6% Company Match on retirement savings plan Free financial coaching and financial well-being support Comprehensive medical, dental, vision, life insurance, and disability benefits Flexible working model with hybrid, onsite or virtual arrangements depending on role and business need 20+ weeks paid parental leave for all parents, regardless of gender, offered for pregnancy, adoption or surrogacy Free access to global on-site wellness centers staffed with nurses and doctors (depending on location) Free and confidential counselling support through our Healthy Minds program Career development and training opportunities For a full list of Team Amex benefits, visit our Colleague Benefits Site . American Express
+
+---
+
+## 24. [MAYBE] Navy Federal | Senior Data Scientist
+- Link: https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35322
+- Location: Vienna, VA, United States US Winchester, VA, United States Pensacola, FL, United States
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 111 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, machine learning, python, r, sql, statistic, credit, quantitative, research, validation | Lacks: hadoop, sas, scala  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Provide independent data science, machine learning, and analytical insights using member, financial, and organizational data to support mission critical decision making for various areas of the organization. Understand business needs and identify opportunities for new products, services, and process optimization to meet business objectives through the use of cutting-edge data science. Create descriptive, predictive, and prescriptive models and insights to drive impact across the organization. Conduct work assignments of increasing complexity, under moderate supervision with some latitude for independent judgment. Intermediate professional within field; requires moderate skill set and proficiency in discipline. Design, develop, and evaluate moderately complex predictive models and advanced algorithms Identifies meaningful insights from large data and metadata sources Test hypotheses/models, analyze, and interpret results Exercise sound judgment and discretion within defined procedures and practices Develop and code moderately complex software programs, algorithms, and automated processes Use modeling and trend analysis to analyze data and provide insights Develop understanding of best practices and ethical AI Transform data into charts, tables, or format that aids effective decision making Build working relationships with team members and subject matter experts Lead small projects and initiatives Utilize effective written and verbal communication to document and present findings of analyses to a diverse audience of stakeholders 3-5 years of experience in exploratory data analysis Basic understanding of business and operating environment Statistics Programming, data modeling, simulation, and advanced mathematics SQL, R, Python, Hadoop, SAS, SPSS, Scala, AWS Model lifecycle execution Technical writing Data storytelling and technical presentation skills Research Skills Interpersonal Skills Working knowledge of procedures, instructions, and validation techniques Model Development Communication Critical Thinking Collaborate and Build Relationships Initiative with sound judgement Technical (Big Data Analysis, Coding, Project Management, Technical Writing, etc.) Sound Judgment Problem Solving (Responds as problems and issues are identified) Bachelor's Degree in Data Science, Statistics, Mathematics, Computers Science, Engineering, or degrees in similar quantitative fields Desired Qualifications Master's/PhD Degree in Data Science, Statistics, Mathematics, Computers Science, or Engineering Additional Information Hours: Monday - Friday, 8:00AM - 4:30PM Location: 820 Follin Lane, Vienna, VA 22180 5510 Heritage Oaks Drive, Pensacola, FL 32526 141 Security Drive, Winchester, VA 22602 Navy Federal provides much more than a job. We provide a meaningful career experience, including a culture that is energized, engaged and committed; and fierce appreciation for our teams, who are rewarded with highly competitive pay and generous benefits and perks. Our approach to careers is simple yet powerful: Make our mission your passion. FORTUNE 100 Best Companies to Work For® 2025 Yello and WayUp Top 100 Internship Programs Computerworld® Best Places to Work in IT Newsweek Most Loved Workplaces 2025 PEOPLE® Companies That Care Newsweek Most Trustworthy Companies in America Military Times 2025 Best for Vets Employers Best Companies for Latinos to Work for 2025 Forbes® 2025 America’s Best Large Employers Forbes® 2025 America's Best Employers for New Grads Forbes® 2025 America's Best Employers for Tech Workers 2025 RippleMatch Campus Forward Award Winner for Overall Excellence Military.com Top Military Spouse Employers 2025 2025 Handshake Early Talent Award From Fortune . ©2025 Fortune Media IP Limited. All rights reserved. Used under license. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of, Navy Federal Credit Union. Equal Employment Opportunity: All qualified applicants will receive consideration for employment without regard to age, race, sex, color, religion, national origin, disability, veteran status, pregnancy, sexual orientation, genetic information, gender identity or any other basis protected by applicable law. Accommodations: If you need accommodation or assistance for a qualifying condition to complete the online application (or during any stage of the hiring process), you can contact Navy Federal's Medical Accommodations team at medicalaccommodations@navyfederal.org or by calling 1-888-503-6013. This team cannot provide any information on job postings or application status. Disclaimers: Navy Federal reserves the right to fill this role at a higher/lower grade level based on business need. An assessment may be required to compete for this position. Job postings are subject to close early or extend out longer than the anticipated closing date at the hiring team’s discretion based on qualified applicant volume. Navy Federal Credit Union assesses market data to establish salary ranges that enable us to remain competitive. You are paid within the salary range, based on your experience, location and market position. For additional details regarding compensation and benefits, review the Benefits page of the Navy Federal Career Site. Protect Yourself from Job Scams: Navy Federal Credit Union jobs are posted on our career site, jobs.navyfederal.org and reputable job boards (e.g., LinkedIn, Indeed). We do not post jobs on social media marketplaces, messaging apps or unverified websites. We will never ask candidates for payment, bank details or personal financial information during the hiring process. Bank Secrecy Act: Remains cognizant of and adheres to Navy Federal policies and procedures, and regulations pertaining to the Bank Secrecy Act.
 
