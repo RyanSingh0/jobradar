@@ -4,21 +4,38 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Clera | Founding AI/ML Engineer | 65 | none found (check myvisajobs) | Dec 13 12:04 ET |
-| 2 | SOSi | Data Scientist | 60 | none found (check myvisajobs) | Dec 14 11:32 ET |
-| 3 | Apex Service Partners | Data Engineer, Customer Data Platform | 57 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 4 | SOSi | Jr. Geospatial Research Analyst | 57 | none found (check myvisajobs) | Dec 14 11:37 ET |
-| 5 | Bobyard | Product Analyst | 55 | none found (check myvisajobs) | Dec 14 11:59 ET |
-| 6 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 7 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
-| 8 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
-| 9 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
-| 10 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 11 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 1 | First Financial Bank | Commercial Credit Analytics Officer | 68 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 2 | Clera | Founding AI/ML Engineer | 65 | none found (check myvisajobs) | Dec 13 12:04 ET |
+| 3 | SOSi | Data Scientist | 60 | none found (check myvisajobs) | Dec 14 11:32 ET |
+| 4 | Apex Service Partners | Data Engineer, Customer Data Platform | 57 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 5 | SOSi | Jr. Geospatial Research Analyst | 57 | none found (check myvisajobs) | Dec 14 11:37 ET |
+| 6 | Bobyard | Product Analyst | 55 | none found (check myvisajobs) | Dec 14 11:59 ET |
+| 7 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 8 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
+| 9 | Molina Healthcare | Analyst, Data & Analytics | 53 | 11 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 10 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
+| 11 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
+| 12 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 13 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Clera | Founding AI/ML Engineer
+## 1. [MAYBE] First Financial Bank | Commercial Credit Analytics Officer
+- Link: https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---5th-St/Commercial-Credit-Analytics-Officer_R9497-1
+- Location: OH - Cincinnati - 5th St ; OH - Cincinnati - 5th St (United States of America)
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, sql, statistic, credit, portfolio, reporting, risk, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+We do the right things, right now. We do them in a way that is relevant to our clients. Become a part of our history as it continues to be written! If you are interested and qualified for this role, we invite you to apply. Develops and maintains commercial credit analyses, dashboards, scorecards, and monitoring routines that support portfolio oversight and decision-making. Combines technical capability and commercial credit understanding to identify trends, investigate exceptions, and produce clear recommendations within established analytical and governance frameworks. Essential Functions/Responsibilities Develop and maintain assigned portfolio analyses, dashboards, scorecards, and recurring reports. Investigate risk migration, concentrations, policy exceptions, and other portfolio indicators; explain findings and limitations. Build and enhance analytical tools and early-warning indicators using agreed methods and applicable review requirements. Translate business questions into data requirements and analytical specifications with credit and technical partners. Perform data validation, analytical testing, documentation, and quality checks for assigned products. Recommend improvements to monitoring, reporting, data capture, and related processes; escalate material findings and limitations. Prepare concise analytical commentary and supporting materials for portfolio reviews and governance discussions. Minimum Knowledge, Skills, and Abilities Needed to Perform Essential Functions of the Job Bachelor’s degree in analytics, statistics, finance, economics, business, computer science, or a related field, or equivalent education and experience. Seven or more years of relevant credit analytics, portfolio analytics, financial-services reporting, or related experience. Strong understanding of commercial credit concepts and portfolio monitoring. Experience developing analytical reports, dashboards, scorecards, or monitoring tools. Proficiency with relevant business-intelligence and data-query tools. Ability to interpret findings, document limitations, and communicate recommendations to varied audiences. Preferred Knowledge and Skills Ten or more years of relevant experience. Advanced SQL or analytical programming experience. Experience with early-warning models, exception analysis, and model documentation or monitoring. Experience preparing materials for senior-management or credit-governance forums. Level of Complexity and Scope Supports commercial credit monitoring across assigned portfolios and analytical workstreams, potentially serving multiple business lines. Accountable for defined analytical outputs, rather than the overall commercial credit policy or analytics framework. Degree of Independence and Decision-Making Exercises judgment in executing assigned analyses within established priorities and standards. Accountable for output accuracy, documentation, interpretation, and timely escalation. Proposes material methodology or framework changes for review by designated owners. No individual credit approval or final policy authority is assigned. Required Supervisory Responsibilities No current direct reports. May coordinate inputs for assigned projects and share technical expertise. Influences stakeholders through analytical evidence Physical Requirements Sitting and Movement: Sit at a desk or computer workstation for extended periods (often over 50% of the workday), with occasional walking or standing. Lifting and Carrying: Exert up to 10 pounds of force occasionally (or negligible force frequently) to lift, carry, push, or pull office items and supplies. Manual Dexterity: Perform repetitive motions of the hands, wrists, and fingers to operate a keyboard, mouse, phone, and standard office equipment. Vision: Maintain close visual acuity to read text, analyze data, and view a computer monitor. Communication: Speak clearly and hear well—in person, over the phone, or via headset—to exchange information and participate in meetings. Work Environment: Work indoors under typical office lighting and moderate noise levels. Compliance Statement The associate is responsible for meeting all compliance requirements imposed on First Financial Bank by State and Federal law and regulation, as well as all related First Financial Bank policies and procedures. This includes all Bank Secrecy Act, Anti-Money Laundering, OFAC and Suspicious Activity reporting requirements, as well as all other lending and deposit compliance requirements. Development and Training Pay Range: $107,000/year to $142,760/year Benefits We have relevant, thoughtful benefits and programs that support every aspect of our associates' holistic wellbeing. Please review our Benefits Guide. Incentive Eligibility All roles are incentive eligible with the exception of Co-Op, Intern, or Student positions. It is our policy to not discriminate against any individual in violation of federal, state, and local laws as it relates to age, race, color, religion, national origin, sex, marital status, pregnancy, gender identity, disability, sexual orientation, genetic information, veteran/military service, or any other characteristic protected by law. We are an
+
+---
+
+## 2. [MAYBE] Clera | Founding AI/ML Engineer
 - Link: https://jobs.ashbyhq.com/Clera/51400881-fbf6-470d-a089-54c64d7bdea8
 - Location: San Jose United States remote
 - Posted: Dec 13 12:04 ET
@@ -75,7 +92,7 @@ Hybrid in San Jose, California. The role description also notes that in-person w
 
 ---
 
-## 2. [MAYBE] SOSi | Data Scientist
+## 3. [MAYBE] SOSi | Data Scientist
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017427135
 - Location: Remote OR us remote
 - Posted: Dec 14 11:32 ET
@@ -90,7 +107,7 @@ Hybrid in San Jose, California. The role description also notes that in-person w
 
 ---
 
-## 3. [MAYBE] Apex Service Partners | Data Engineer, Customer Data Platform
+## 4. [MAYBE] Apex Service Partners | Data Engineer, Customer Data Platform
 - Link: https://careers-apexservicepartners.icims.com/jobs/30742/data-engineer%2c-customer-data-platform/job
 - Location: Irving, TX, US
 - Posted: new since the previous sweep (board shows no date)
@@ -105,7 +122,7 @@ Overview Data Engineer, Customer Data Platform About Apex Service Partners Apex 
 
 ---
 
-## 4. [MAYBE] SOSi | Jr. Geospatial Research Analyst
+## 5. [MAYBE] SOSi | Jr. Geospatial Research Analyst
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017427766
 - Location: Remote Remote us remote
 - Posted: Dec 14 11:37 ET
@@ -120,7 +137,7 @@ Overview Data Engineer, Customer Data Platform About Apex Service Partners Apex 
 
 ---
 
-## 5. [MAYBE] Bobyard | Product Analyst
+## 6. [MAYBE] Bobyard | Product Analyst
 - Link: https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980
 - Location: San Francisco United States
 - Posted: Dec 14 11:59 ET
@@ -219,7 +236,7 @@ Come build with us!
 
 ---
 
-## 6. [MAYBE] UCSF | Research Assistant
+## 7. [MAYBE] UCSF | Research Assistant
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10077
 - Location: San Francisco, CA, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -234,7 +251,7 @@ The Research Assistant (Staff Research Associate I) position is in a highly dyna
 
 ---
 
-## 7. [MAYBE] Airgas | Data Product Analyst
+## 8. [MAYBE] Airgas | Data Product Analyst
 - Link: https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411
 - Location: Radnor, PA (Airgas HO) ; Radnor, PA (Airgas HO) (United States of America)
 - Posted: Dec 13 (board gives the date only)
@@ -249,7 +266,22 @@ R10106411 Data Product Analyst (Open) Location: Radnor, PA (Airgas HO) - Managem
 
 ---
 
-## 8. [MAYBE] iCapital Network | Analytics Engineer - Associate
+## 9. [MAYBE] Molina Healthcare | Analyst, Data & Analytics
+- Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040739
+- Location: United States US
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, etl, excel, forecast, power bi, sql, statistic, data quality, healthcare, reporting, research, risk, validation | Lacks: azure, salesforce, scala, ssis
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB DESCRIPTION Job Summary Provides analyst support for data analysis and reporting activities. Responsible for organizing data from multiple sources to produce reports, dashboards, and analyses related to utilization, cost-containment, and business performance. Generates data-related insights that support decision-making and cost-containment. Designs and delivers reporting, analytics, and data solutions across business and healthcare domains, including claims, utilization, finance, and other business areas. Partners with stakeholders to define requirements, develop scalable reporting and data processes, and apply analytical techniques to identify trends, forecast outcomes, and drive business performance. Supports projects, regulatory requests, and initiatives that improve data quality, reporting workflows, and process efficiencies. Essential Job Duties • Analyzes datasets from multiple sources to identify trends, patterns, risks, and opportunities. • Designs, develops, and maintains reports, dashboards, and data solutions using tools such as Structured Query Language (SQL), Microsoft Excel, and SQL Server Reporting Services (SSRS), that support utilization analysis, cost-containment, and operational performance. • Translates business needs into reporting and analytical requirements; partners with stakeholders to deliver actionable insights. • Facilitates healthcare data analysis, including data related to claims, pharmacy, lab, utilization, cost, and other areas. • Develops and maintains data processes for extraction, transformation, validation, and integration. • Ensures data accuracy, integrity, and consistency through quality assurance and validation processes. • Creates forecasts, models, and recommendations based on statistical analysis and business context. • Organizes, documents, and maintains datasets and reporting workflows across multiple business areas. • Consolidates research and analysis into clear summaries and recommendations for business stakeholders. • Supports regulatory, contractual, and enterprise reporting requirements, including state mandated submissions. • Identifies and implements enhancements or fixes to existing reports and reporting processes. • Collaborates with cross-functional teams to define reporting requirements and maintain project/report timelines. • Documents methodologies, reporting processes, and business requirements. • Identifies and drives process improvements, standardization, and automation opportunities. • Presents findings and recommendations to leadership and cross-functional teams. • Supports projects, including timeline management, requirements gathering, and deliverable execution. • Supports regulatory, audit, and ad hoc data requests as needed. Required Qualifications • At least 2 years of experience in data analysis, reporting, or healthcare analytics, or equivalent combination of relevant education and experience. • Analytical problem-solving skills, including ability to interpret datasets, identify patterns, and translate findings into actionable insights. • Technical proficiency with SQL, Excel, and reporting/analytics tools, and ability to learn new technologies quickly. • Attention to detail, accuracy in data validation, report development, and documentation. • Ability to work cross-functionally across a highly matrixed organization. • Effective verbal, written, and interpersonal communication skills, and ability to collaborate with cross-functional teams to clarify requirements, present data-related findings and solutions. • Microsoft Office suite and applicable software programs proficiency. Preferred Qualifications • Experience with SQL Server Reporting Services (SSRS), Crystal Reports, MedInsight, Power BI, relational databases or similar tools. • Experience with customer relationship management (CRM) systems (e.g., Salesforce). • Experience with Extract, Transform, Load (ETL) tools such as SQL Server Integration Services (SSIS) and data warehousing concepts. • Familiarity with cloud data platforms (e.g., Azure data lakes) and business intelligence (BI) tools. • Experience supporting regulatory reporting and healthcare payer systems (e.g., QNXT or similar platforms). • Knowledge of healthcare utilization metrics, medical cost analysis, and performance indicators. • Familiarity with predictive modeling concepts and trend forecasting. • Experience working with healthcare claims, pharmacy, or utilization data. • Project management experience. • Microsoft certification or similar technical credentials. To all current Molina employees: If you are interested in applying for this position, please apply through the Internal Job Board. Molina Healthcare offers a competitive benefits and compensation package. Molina Healthcare
+
+---
+
+## 10. [MAYBE] iCapital Network | Analytics Engineer - Associate
 - Link: https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002
 - Location: Salt Lake City, Utah, United States
 - Posted: Dec 14 12:03 ET
@@ -264,7 +296,7 @@ About the Role &nbsp; iCapital is looking to hire a detail-oriented Data and Ana
 
 ---
 
-## 9. [MAYBE] Blueprint Technologies | Data Engineer
+## 11. [MAYBE] Blueprint Technologies | Data Engineer
 - Link: https://job-boards.greenhouse.io/bpcs/jobs/8484198
 - Location: Washington, DC Metro Area (DMV)
 - Posted: Dec 13 21:17 ET
@@ -279,7 +311,7 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 10. [MAYBE] eClerx | AI Engineer
+## 12. [MAYBE] eClerx | AI Engineer
 - Link: https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124
 - Location: New York, New York, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -294,7 +326,7 @@ AI Engineer Location: New York Type: Full-time, Hybrid Job Summary Help the eCle
 
 ---
 
-## 11. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
+## 13. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
 - Link: https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/Research-Associate-I---Corces-Lab_REQ-4000
 - Location: San Francisco ; San Francisco (United States of America)
 - Posted: Dec 14 (board gives the date only)
