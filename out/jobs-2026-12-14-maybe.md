@@ -19,15 +19,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 13 | Dell Technologies | Analyst, Data Science | 53 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
 | 14 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
 | 15 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
-| 16 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 17 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 18 | JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | 44 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 19 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 20 | Cleveland Clinic | Research Assistant - Sleep Center | 40 | 8 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 21 | Stripe | Finance & Strategy Analyst, Crypto | 40 | 52 in data/analytics/finance occupations | Dec 14 15:09 ET |
-| 22 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 23 | American Express | AI Engineer II - GSGT Corporate Technology | 55 | 82 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 24 | Navy Federal | Senior Data Scientist | 55 | 111 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 16 | Samsara | Applied Scientist, Safety AI | 50 | 21 in data/analytics/finance occupations | Dec 14 16:58 ET |
+| 17 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 18 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 19 | JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | 44 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 20 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 21 | Cleveland Clinic | Research Assistant - Sleep Center | 40 | 8 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 22 | Stripe | Finance & Strategy Analyst, Crypto | 40 | 52 in data/analytics/finance occupations | Dec 14 15:09 ET |
+| 23 | JP Morgan Chase | Data Scientist Associate Sr -  Home Lending Data & Analytics | 57 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 24 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 25 | American Express | AI Engineer II - GSGT Corporate Technology | 55 | 82 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 26 | Navy Federal | Senior Data Scientist | 55 | 111 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
 
 ---
 
@@ -382,7 +384,22 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 16. [MAYBE] eClerx | AI Engineer
+## 16. [MAYBE] Samsara | Applied Scientist, Safety AI
+- Link: https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056
+- Location: Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US
+- Posted: Dec 14 16:58 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 21 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, fraud, git, pipeline, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role A fleet team doesn’t need another video clip to review. It needs to know what happened and whether to act. Samsara’s Safety AI team builds computer vision and machine learning for real-world operations, from in-cab safety alerts to tools that help operators make smart decisions. Across Samsara, we use AI-powered detections and video evidence to detect unsafe behaviors and prevent life-threatening collisions, continuously learning from trillions of datapoints. As an Applied Scientist, you’ll help turn advances in vision-language models into dependable features for people who work on the road and in the field. You’ll own the experiments that tell us what works, build the models and pipelines, and deploy them for our customers with constant feedback to loops around what to build next.&nbsp;&nbsp; This is a remote position open to candidates residing in the US. You should apply if You want to see your research make a difference in a massive and underserved field You like the constraints of the real world including edge computing and complex datasets You enjoy working directly with the people who use what you build and using their feedback to decide what to improve You like staying hands-on while helping others make better technical decisions You want access to a massive dataset and huge, real-world customer base others can’t offer In this role, you will Turn customer problems into testable questions: define what the system needs to detect, build representative datasets, and decide how to measure success. Prototype and compare approaches, from focused computer vision models to vision-language models. Adapt or fine-tune models when the evidence shows it’s worth doing. Examine missed detections and false alerts across real operating conditions. Make trade-offs among accuracy, speed, reliability, and cost, including what should run on a device versus in the cloud. Partner with engineering and product to launch, monitor, and improve ML-powered features. Set technical direction, mentor teammates, and help teams reuse what works. Minimum requirements for the role A track record of building and shipping applied ML systems that real users rely on, with hands-on ownership from experimentation through production. Experience building or adapting vision-language and other multimodal models for problems involving real-world imagery, video, or sensor data. Strong foundations in ML: curating data, training or adapting models, designing evaluations, and diagnosing failures beyond aggregate metrics. Evidence of leading technical decisions across disciplines and communicating the reasoning behind them. An ideal candidate also has Experience deploying models at the edge or working within tight latency, compute, or bandwidth constraints. Experience with video understanding, sensor fusion, or applied research in robotics, transportation, industrial settings, or another physical-world domain. The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed. The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below. Annual Base Salary $125,009 &mdash; $210,100 USD Total Rewards At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why our rewards are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time. Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here. Flexible Working&nbsp; At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable. Belonging at Samsara At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact. Accommodations&nbsp; Samsara is an inclusive work environment, a [...]
+
+---
+
+## 17. [MAYBE] eClerx | AI Engineer
 - Link: https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124
 - Location: New York, New York, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -397,7 +414,7 @@ AI Engineer Location: New York Type: Full-time, Hybrid Job Summary Help the eCle
 
 ---
 
-## 17. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
+## 18. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790493
 - Location: Tampa, FL, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -412,7 +429,7 @@ Do you enjoy using your detective skills to research complex situations? Are you
 
 ---
 
-## 18. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer
+## 19. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814082
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -427,7 +444,7 @@ Help modernize payments operations by turning applied machine learning and stron
 
 ---
 
-## 19. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
+## 20. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
 - Link: https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/Research-Associate-I---Corces-Lab_REQ-4000
 - Location: San Francisco ; San Francisco (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -442,7 +459,7 @@ Category: Science Lab/Area: Corces Lab Description: At Gladstone Institutes, eve
 
 ---
 
-## 20. [MAYBE] Cleveland Clinic | Research Assistant - Sleep Center
+## 21. [MAYBE] Cleveland Clinic | Research Assistant - Sleep Center
 - Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant---Sleep-Center_362797
 - Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -457,7 +474,7 @@ At Cleveland Clinic Health System, we believe in a better future for healthcare.
 
 ---
 
-## 21. [MAYBE] Stripe | Finance & Strategy Analyst, Crypto
+## 22. [MAYBE] Stripe | Finance & Strategy Analyst, Crypto
 - Link: https://stripe.com/jobs/search?gh_jid=8477964
 - Location: SF, SEA, NYC, CHI
 - Posted: Dec 14 15:09 ET
@@ -472,7 +489,22 @@ Who we are About Stripe Stripe is a financial infrastructure platform for busine
 
 ---
 
-## 22. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
+## 23. [MAYBE] JP Morgan Chase | Data Scientist Associate Sr -  Home Lending Data & Analytics
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814839
+- Location: Jacksonville, FL, United States US Plano, TX, United States Columbus, OH, United States
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: a/b test, dashboard, excel, llm, python, r, sql, git, validation | Lacks: alteryx, sas  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Turn complex marketing data into insights that help teams make better decisions. In this role, you’ll investigate campaign performance, test new approaches, and identify opportunities to improve how we reach and serve customers. You’ll work across teams and data sources, using modern analytics techniques to explore questions efficiently and share what the evidence shows—including what didn’t work. Job summary As a Data Scientist, Sr Associate on the Home Lending Data & Analytics team, you’ll support Originations by partnering primarily with Marketing to measure and improve campaign performance. You’ll combine business analysis, strategy, and data skills to identify trends, understand what drives results, and recommend what to do next. You’ll also use predictive model outputs and GenAI/LLM-assisted workflows thoughtfully, validating findings and taking ownership of your conclusions. Job responsibilities Identify and communicate actionable insights on campaign performance, funnel conversion, lead quality, and outreach effectiveness. Plan and analyze A/B tests and other experiments to measure targeting effectiveness and incremental impact. Translate measurement results into clear recommendations for marketing stakeholders. Apply predictive analytics outputs to targeted campaigns, accounting for model intent, inputs, and limitations. Explore campaign, digital funnel, lead, and outreach data to investigate performance drivers and develop testable hypotheses. Use GenAI/LLM-assisted workflows to accelerate exploration and summarize findings, then validate results with data and sound measurement practices. Partner with sales strategy analytics and other teams to pilot programs, evaluate results, and support successful pilots as they move into production. Create stakeholder-ready presentations, dashboards, and other deliverables that explain assumptions, methods, tradeoffs, and limitations. Required qualifications, capabilities, and skills Three years of experience in business analysis, marketing analytics, or a similar role supporting campaign measurement and optimization. Strong SQL skills, including the ability to merge data from multiple sources. Strong Microsoft Excel skills. Experience using Python or another analytics tool or language, such as SAS, R, or Alteryx. Practical familiarity with using predictive model outputs in marketing, including understanding assumptions and limitations. Comfort using GenAI/LLM tools to support analytical work, with sound judgment, validation discipline, and ownership of final conclusions. Strong analytical problem-solving skills, including the ability to investigate underlying drivers and develop actionable solutions. Strong verbal and written communication skills, including the ability to explain findings and build stakeholder support. Preferred qualifications, capabilities, and skills Mortgage banking experience. Experience working with Marketing or CRM data. Experience using Python for analytics.   Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 24. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816847
 - Location: Columbus, OH, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -487,7 +519,7 @@ Help shape digital shopping experiences by turning customer and experiment data 
 
 ---
 
-## 23. [MAYBE] American Express | AI Engineer II - GSGT Corporate Technology
+## 25. [MAYBE] American Express | AI Engineer II - GSGT Corporate Technology
 - Link: https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017804
 - Location: New York, NY, United States US Phoenix, AZ, United States
 - Posted: Dec 14 (board gives the date only)
@@ -502,7 +534,7 @@ At American Express, AI is reshaping the future of commerce and redefining the e
 
 ---
 
-## 24. [MAYBE] Navy Federal | Senior Data Scientist
+## 26. [MAYBE] Navy Federal | Senior Data Scientist
 - Link: https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35322
 - Location: Vienna, VA, United States US Winchester, VA, United States Pensacola, FL, United States
 - Posted: Dec 14 (board gives the date only)
