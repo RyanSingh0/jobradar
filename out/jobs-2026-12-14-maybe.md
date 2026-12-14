@@ -10,16 +10,19 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 4 | Apex Service Partners | Data Engineer, Customer Data Platform | 57 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
 | 5 | SOSi | Jr. Geospatial Research Analyst | 57 | none found (check myvisajobs) | Dec 14 11:37 ET |
 | 6 | Bobyard | Product Analyst | 55 | none found (check myvisajobs) | Dec 14 11:59 ET |
-| 7 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 8 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
-| 9 | Molina Healthcare | Analyst, Data & Analytics | 53 | 11 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 10 | Dell Technologies | Analyst, Data Science | 53 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 11 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
-| 12 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
-| 13 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 14 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 15 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 16 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 7 | HCSC | Advanced Analytics Consultant | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 8 | UCSF | Research Assistant | 54 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 9 | Airgas | Data Product Analyst | 54 | 1 in data/analytics/finance occupations | Dec 13 (board gives the date only) |
+| 10 | Molina Healthcare | Analyst, Data & Analytics | 53 | 11 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 11 | Dell Technologies | Analyst, Data Science | 53 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 12 | iCapital Network | Analytics Engineer - Associate | 52 | none found (check myvisajobs) | Dec 14 12:03 ET |
+| 13 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 13 21:17 ET |
+| 14 | eClerx | AI Engineer | 48 | 6 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 15 | JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese | 45 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 16 | JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer | 44 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 17 | Gladstone Institutes | Research Associate I - Corces Lab | 40 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 18 | Cleveland Clinic | Research Assistant - Sleep Center | 40 | 8 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 19 | JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
 
 ---
 
@@ -239,7 +242,22 @@ Come build with us!
 
 ---
 
-## 7. [MAYBE] UCSF | Research Assistant
+## 7. [MAYBE] HCSC | Advanced Analytics Consultant
+- Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Advanced-Analytics-Consultant_R0056719-1
+- Location: 5 Locations ; IL - Chicago ; MT - Helena ; NM - Albuquerque ; OK - Tulsa ; TX - Richardson (United States of America)
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, power bi, python, r, sql, statistic, tableau, data quality, git, healthcare, reporting, segmentation | Lacks: alteryx, azure, databricks, scala  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Please note: Candidates who require current or future visa sponsorship (e.g., H-1B, TN, OPT, CPT, or other employment-based sponsorship) are not eligible for consideration for this position.
+
+### Job description
+
+At HCSC, our employees are the cornerstone of our business and the foundation to our success. We empower employees with curated development plans that foster growth and promote rewarding, fulfilling careers. Join HCSC and be part of a purpose-driven company that will invest in your professional development. Job Summary The Advanced Analytics Consultant will lead the development and evolution of sophisticated marketing communications measurement solutions, leveraging multiple data sources and advanced analytical methodologies to evaluate communication effectiveness, audience behavior, and downstream business outcomes. This individual will serve as a strategic analytics partner to business stakeholders, independently identifying measurement opportunities, designing scalable technical solutions, and delivering actionable recommendations that influence marketing strategies, enhance the recipient experience, increase engagement, and drive business value. The role requires advanced technical proficiency, strong analytical judgment, strategic thinking, and the ability to translate complex data into meaningful business recommendations. Please note: Candidates who require current or future visa sponsorship (e.g., H-1B, TN, OPT, CPT, or other employment-based sponsorship) are not eligible for consideration for this position. Required Job Qualifications: Bachelor's degree and 5 years of experience in health care services, statistical analysis, or insurance industry economics or related field OR Master’s degree in related field with 3 years of experience in health care services, statistical analysis, or insurance industry economics or related field OR 9 years of experience in health care services, statistical analysis, or insurance industry economics or related field Understanding, and being highly proficient at querying a wide variety of internal and external data sources to get meaningful insights. Performance excellence in computer languages, such as SQL, R, Python. Ability to create a dynamic and visually engaging dashboard leveraging data visualization tools such as Tableau or Power BI High degree of business intelligence and understanding how to take a business case from inception to customer or partner execution. Experience leading an analytic initiative to success. Excellent communication and presentation skills. Ability to work independently and as part of a team. Performance excellence in championing initiatives and collaborating with multiple stakeholders to bring the initiative to life. Preferred Job Qualifications: Advanced experience developing, optimizing, and maintaining complex Alteryx workflows. Experience developing comprehensive marketing measurement frameworks and performance strategies. Experience with customer journey analytics, audience segmentation, and behavioral analysis. Knowledge of attribution methodologies, statistical modeling, experimental design, and campaign effectiveness measurement. Experience evaluating downstream business outcomes, including revenue, utilization, retention, and customer experience. Experience analyzing healthcare, insurance, claims, or pharmacy data. Experience with digital analytics platforms, such as Adobe Analytics or Customer Journey Analytics. Familiarity with cloud-based data environments, such as Azure or Databricks, and data virtualization platforms, such as Denodo. Experience designing scalable data models, automated reporting frameworks, and implementing data quality controls. Experience providing technical guidance, peer mentorship, and establishing analytical best practices. This position is expected to adhere to HCSC's hybrid Flex policy of 3 days in office weekly. #LI-Hybrid Are you being referred to one of our roles? If so, ask your connection at HCSC about our Employee Referral process! Pay Transparency Statement: At Health Care Service Corporation, you will be part of an organization committed to offering meaningful benefits to our employees to support their life outside of work. From health and wellness benefits, 401(k) savings plan, pension plan, paid time off, paid parental leave, disability insurance, supplemental life insurance, employee assistance program, paid holidays, tuition reimbursement, plus other incentives, we offer a robust total rewards package for employees. Learn more about our benefit offerings by visiting https://careers.hcsc.com/totalrewards . The compensation offered will vary depending on your job-related skills, education, knowledge, and experience. This role aligns with an annual incentive bonus plan subject to the terms and the conditions of the plan. Flex employees are expected to be in the office a minimum of three days a week. Management will have discretion to modify an employee's weekly schedule for exigent circumstances. HCSC Employment Statement:
+
+---
+
+## 8. [MAYBE] UCSF | Research Assistant
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10077
 - Location: San Francisco, CA, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -254,7 +272,7 @@ The Research Assistant (Staff Research Associate I) position is in a highly dyna
 
 ---
 
-## 8. [MAYBE] Airgas | Data Product Analyst
+## 9. [MAYBE] Airgas | Data Product Analyst
 - Link: https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411
 - Location: Radnor, PA (Airgas HO) ; Radnor, PA (Airgas HO) (United States of America)
 - Posted: Dec 13 (board gives the date only)
@@ -269,7 +287,7 @@ R10106411 Data Product Analyst (Open) Location: Radnor, PA (Airgas HO) - Managem
 
 ---
 
-## 9. [MAYBE] Molina Healthcare | Analyst, Data & Analytics
+## 10. [MAYBE] Molina Healthcare | Analyst, Data & Analytics
 - Link: https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040739
 - Location: United States US
 - Posted: Dec 14 (board gives the date only)
@@ -284,7 +302,7 @@ JOB DESCRIPTION Job Summary Provides analyst support for data analysis and repor
 
 ---
 
-## 10. [MAYBE] Dell Technologies | Analyst, Data Science
+## 11. [MAYBE] Dell Technologies | Analyst, Data Science
 - Link: https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303262
 - Location: Round Rock, TX, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -299,7 +317,7 @@ Analyst, Data Science - Artificial Intelligence (AI) Solutions Data Science is a
 
 ---
 
-## 11. [MAYBE] iCapital Network | Analytics Engineer - Associate
+## 12. [MAYBE] iCapital Network | Analytics Engineer - Associate
 - Link: https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002
 - Location: Salt Lake City, Utah, United States
 - Posted: Dec 14 12:03 ET
@@ -314,7 +332,7 @@ About the Role &nbsp; iCapital is looking to hire a detail-oriented Data and Ana
 
 ---
 
-## 12. [MAYBE] Blueprint Technologies | Data Engineer
+## 13. [MAYBE] Blueprint Technologies | Data Engineer
 - Link: https://job-boards.greenhouse.io/bpcs/jobs/8484198
 - Location: Washington, DC Metro Area (DMV)
 - Posted: Dec 13 21:17 ET
@@ -329,7 +347,7 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 13. [MAYBE] eClerx | AI Engineer
+## 14. [MAYBE] eClerx | AI Engineer
 - Link: https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124
 - Location: New York, New York, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -344,7 +362,7 @@ AI Engineer Location: New York Type: Full-time, Hybrid Job Summary Help the eCle
 
 ---
 
-## 14. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
+## 15. [MAYBE] JP Morgan Chase | Fraud Analyst-Bilingual in English/Portuguese
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790493
 - Location: Tampa, FL, United States US
 - Posted: Dec 14 (board gives the date only)
@@ -359,7 +377,22 @@ Do you enjoy using your detective skills to research complex situations? Are you
 
 ---
 
-## 15. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
+## 16. [MAYBE] JP Morgan Chase | Applied Artificial Intelligence and Machine Learning Engineer
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814082
+- Location: Jersey City, NJ, United States US
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~44 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, python, classification, pipeline, risk | Lacks: scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Help modernize payments operations by turning applied machine learning and strong software engineering into reliable, production-ready services. You will partner with operations, product, engineering, and risk stakeholders to deliver measurable outcomes such as faster decisions, improved risk detection, and smarter workflows. You will work on real production constraints—reliability, monitoring, and performance—while helping teams adopt responsible, scalable AI practices. As an Applied Artificial Intelligence and Machine Learning Engineer in Wholesale Payments Operations, you build, deploy, and continuously improve AI-enabled products that solve complex, high-impact operational problems. You translate ambiguous opportunities into clear technical approaches, success metrics, and shippable releases. You develop models and services that perform in real production conditions and improve them through monitoring and feedback loops. You help shape safe, scalable adoption by designing controls, evaluations, and operational readiness into every solution. In this role, you will contribute across the full lifecycle—from problem framing and data preparation through deployment, observability, and iteration. You will collaborate in a team culture that values ownership, continuous learning, and measurable delivery. Job responsibilities Deliver end-to-end AI solutions by framing problems, defining success metrics, and shipping production releases that drive measurable operational impact Partner with operations, product, and engineering stakeholders to design workflows that augment decision-making and reduce manual effort Build and deploy cloud-based AI services with reliability, monitoring, and operational readiness aligned to production constraints Develop and maintain data, training, and evaluation pipelines that enable repeatable testing and continuous improvement in production Apply machine learning to text and document use cases (for example, classification, document understanding, and optical character recognition) to enable automation and decision support Design AI-enabled automation with appropriate safeguards by defining interfaces, controlling behavior, and measuring quality, latency, and cost tradeoffs Improve codebases through refactoring, automated testing, documentation, and engineering best practices to maintain long-term quality and maintainability Diagnose model and service performance issues, identify root causes, and implement improvements using evidence and feedback loops Required qualifications, capabilities, and skills Formal training or certification on applied artificial intelligence and machine learning concepts and 2+ years applied experience Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent practical experience) Hands-on Python experience building production-grade software (services, APIs, testing, and refactoring) Experience deploying services to cloud infrastructure and supporting production constraints (reliability, observability, and latency) Demonstrated ability to apply machine learning to real-world text and document use cases and evaluate model quality using clear metrics Strong software engineering fundamentals, including object-oriented design and concurrency concepts Experience driving work from problem definition through deployment and iteration, including communicating tradeoffs and progress to partners Experience using AI coding assistants responsibly to improve delivery speed while maintaining code quality, security-mindedness, and test coverage Strong communication skills and a collaborative working style Preferred qualifications, capabilities, and skills Experience with managed machine learning platforms (for example: Amazon SageMaker or equivalent) for training and deployment workflows Experience building and operating large language model solutions, including structured evaluation approaches and guardrails Experience productionizing natural language processing and/or document understanding solutions at scale Experience designing AI-enabled automation workflows with measurable quality and ongoing monitoring in production Familiarity with prompt design and iterative improvement practices that make AI behavior reviewable and reproducible   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 17. [MAYBE] Gladstone Institutes | Research Associate I - Corces Lab
 - Link: https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/Research-Associate-I---Corces-Lab_REQ-4000
 - Location: San Francisco ; San Francisco (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -374,7 +407,22 @@ Category: Science Lab/Area: Corces Lab Description: At Gladstone Institutes, eve
 
 ---
 
-## 16. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
+## 18. [MAYBE] Cleveland Clinic | Research Assistant - Sleep Center
+- Link: https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Research-Assistant---Sleep-Center_362797
+- Location: Cleveland Clinic Main Campus ; Cleveland Clinic Main Campus (United States of America)
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 8 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, healthcare, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Cleveland Clinic Health System, we believe in a better future for healthcare. And each of us is responsible for honoring our commitment to excellence, pushing the boundaries and transforming the patient experience, every day. We all have the power to help, heal and change lives — beginning with our own. That’s the power of the Cleveland Clinic Health System team, and The Power of Every One. Job Title Research Assistant - Sleep Center Location Cleveland Facility Cleveland Clinic Main Campus Department Research Administration-Research Innov and Educ Job Code U99968 Shift Days Schedule 8:30am-5:00pm Job Summary Job Details Join Cleveland Clinic's Main Campus where research and surgery are advanced, technology is leading-edge, patient care is world-class, and caregivers are family. Cleveland Clinic is recognized as one of the top hospitals in the nation. At Cleveland Clinic, you will work alongside passionate and dedicated caregivers, receive endless support and appreciation and build a rewarding career with one of the most respected healthcare organizations in the world. The Neurological Institute advances research on diseases of the brain and spine and conducts clinical therapeutic trials to support people with neurological disorders. Our multidisciplinary research collaboration combines our clinical expertise with leading-edge imaging and data analysis to develop new approaches to the treatment of neurological diseases. As a Research Assistant on our team, you will help facilitate this vision by assisting with the implementation and conduct of human subject research projects. A caregiver in this role works days from 8:30 a.m. – 5:00 p.m. This position will be on-site during the new hire training period, with the option to transition to a hybrid schedule (typically on-site once per week). A caregiver who excels in this role will: Assist the research team with research study related tasks. Assist with completion of protocol related activities. Obtain and maintain clinical competencies for unlicensed caregivers such as phlebotomy, vital signs, ECG, POC testing and other testing as required. Assist with the development and coordination of the research subject schedule in compliance with the research protocol. Assis with the collection, recording and maintenance of research study records. Assist in the development and maintenance of research tools, such as spreadsheets, questionnaires, and/or brochures. Maintain study personnel certification records (license, CV, CITI, etc.). Train to open sleep study software and export files into required formats Minimum qualifications for the ideal future caregiver include: High School Diploma/GED and one year of experience in a healthcare setting OR Bachelor’s Degree Demonstrated proficiency with a variety of computer-based skills, including Word processing, spreadsheets, and database and presentation software Preferred qualifications for the ideal future caregiver include: Bachelor’s Degree Knowledge of medical terminology Physical Requirements: Ability to perform work in a stationary position for extended periods Ability to operate a computer and other office equipment Ability to communicate and exchange accurate information In some locations, ability to move up to 25 pounds Personal Protective Equipment: Follows standard precautions using personal protective equipment as required. The policy of Cleveland Clinic Health System and its system hospitals (Cleveland Clinic Health System) is to provide equal opportunity to all of our caregivers and applicants for employment in our drug free environment. All offers of employment are followed by testing for controlled substances. Cleveland Clinic Health System administers an influenza prevention program. You will be required to comply with this program, which will include obtaining an influenza vaccination on an annual basis or obtaining an approved exemption. Decisions concerning employment, transfers and promotions are made upon the basis of the best qualified candidate without regard to color, race, religion, national origin, age, sex, sexual orientation, marital status, ancestry, status as a disabled or Vietnam era veteran or any other characteristic protected by law. Information provided on this application may be shared with any Cleveland Clinic Health System facility. If applying for a Florida position, please see the following website for more information on the background screening requirements required by the Agency of Health Care Administration: https://info.flclearinghouse.com/ Please review the Equal Employment Opportunity poster . Cleveland Clinic is pleased to be an equal employment opportunity employer.
+
+---
+
+## 19. [MAYBE] JP Morgan Chase | Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816847
 - Location: Columbus, OH, United States US
 - Posted: Dec 14 (board gives the date only)
