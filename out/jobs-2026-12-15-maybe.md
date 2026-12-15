@@ -7,17 +7,19 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
 | 2 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 3 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
-| 4 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 5 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
-| 6 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
-| 7 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
-| 8 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
-| 9 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
-| 10 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
-| 11 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 12 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 13 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
-| 14 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 4 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 5 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 6 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
+| 7 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
+| 8 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
+| 9 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
+| 10 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
+| 11 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
+| 12 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 13 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 14 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 15 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
+| 16 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
 
 ---
 
@@ -99,7 +101,22 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 4. [MAYBE] WSP | Experienced Professional, Data Science
+## 4. [MAYBE] Hewlett Packard (HP) | Data Scientist
+- Link: https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States/Data-Scientist_3171880
+- Location: Spring, Texas, United States ; Spring, Texas, United States (United States of America)
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, llm, machine learning, nlp, python, r, spark, sql, statistic, tableau, deep learning, git, pipeline, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Data Scientist Description - Job Summary • This role is responsible for analyzing and interpreting complex data sets using statistical techniques to identify trends, patterns, and insights that can be used to form business decisions and improve organizational performance. The role designs and develops methods, processes, and systems to consolidate and analyze unstructured, diverse big data sources to generate actionable insights and solutions. The role develops programs, algorithms, and automated processes to cleanse, integrate and evaluate large datasets from multiple disparate sources. Responsibilities • Oversees data mining using modern tools and programming languages. • Develops predictive and prescriptive models of moderate complexity to surface insights; drives action, defines success measures and tracks performance of models. • Drives the implementation of models to uncover patterns and predictions creating business value and innovation. • Partners with data engineering teams across multiple business lines to build data pipelines, improve data assets, quality, metrics, and insights. • Creates visualizations and other forms of communication that effectively showcase insights and findings to both technical and non-technical audiences. • Leads a project team of data science professionals and provides guidance, training and mentoring to less experienced staff members. • Collaborates and communicates with project team regarding project progress and issue resolution. • Represents the data science team for all phases of larger and more-complex development projects. • Identifies and recommends improvement upon existing methodologies by developing new data sources, testing model assumptions, and fine-tuning model parameters. • Maintains proficiency within the data science domain by keeping up with technology and trend shifts. Education & Experience Recommended • Four-year or Graduate Degree in Mathematics, Statistics, Economics, Computer Science, Data Science, or any other related discipline or commensurate work experience or demonstrated competence. • Typically has 4-7 years of work experience, preferably in data analytics, statistical modeling, machine learning, or a related field or an advanced degree with 3-5 years of work experience. Preferred Certifications • Programming Language/s Certification (SQL, Python, or similar) Knowledge & Skills • Algorithms • AI expertise: Generative AI, LLMs, RAG, and NLP. • Amazon Web Services • Apache Spark • Artificial Intelligence • Big Data • Computer Science • Data Analysis • Data Mining • Data Science • Data Visualization • Deep Learning • Machine Learning • Natural Language Processing • Predictive Modeling • Python (Programming Language) • R (Programming Language) • SQL (Programming Language) • Statistical Modeling • Statistics • Tableau (Business Intelligence Software) Cross-Org Skills • Effective Communication • Results Orientation • Learning Agility • Digital Fluency • Customer Centricity Impact & Scope • Impacts multiple teams and may act as a team or project leader providing direction to team activities and facilitates information validation and team decision making process. Complexity • Responds to moderately complex issues within established guidelines. Disclaimer • This job description describes the general nature and level of work performed in this role. It is not intended to be an exhaustive list of all duties, skills, responsibilities, knowledge, etc. These may be subject to change and additional functions may be assigned as needed by management. The pay range for this role is $105,050 to $161,800 USD annually with additional opportunities for pay in the form of bonus and/or equity (applies to United States of America candidates only). Pay varies by work location, job-related knowledge, skills, and experience. Benefits: HP offers a comprehensive benefits package for this position, including: Health insurance Dental insurance Vision insurance Long term/short term disability insurance Employee assistance program Flexible spending account Life insurance Generous time off policies, including; 4-12 weeks fully paid parental leave based on tenure 11 paid holidays Additional flexible paid vacation and sick leave ( US benefits overview ) The compensation and benefits information is accurate as of the date of this posting. The Company reserves the right to modify this information at any time, with or without notice, subject to applicable law. Job - Data & Information Technology Schedule - Full time Shift - No shift premium (United States of America) Travel - Relocation -
+
+---
+
+## 5. [MAYBE] WSP | Experienced Professional, Data Science
 - Link: https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066
 - Location: Seattle, WA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -114,7 +131,7 @@ This Opportunity Provides technical assistance and guidance for collecting, inte
 
 ---
 
-## 5. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
+## 6. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
 - Link: https://jobs.smartrecruiters.com/RedBull/744000167090889
 - Location: Morristown NJ us
 - Posted: Dec 15 01:07 ET
@@ -129,7 +146,7 @@ Communication skills in an elite sporting environment Ability to foster a data-d
 
 ---
 
-## 6. [MAYBE] J.S. Held | Data Analyst
+## 7. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068
 - Location: Fairview Heights IL us
 - Posted: Dec 15 04:03 ET
@@ -144,7 +161,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 7. [MAYBE] J.S. Held | Data Analyst
+## 8. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167225779
 - Location: Fairview Heights IL us
 - Posted: Dec 15 09:06 ET
@@ -159,7 +176,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 8. [MAYBE] Peregrine | GTM AI Engineer
+## 9. [MAYBE] Peregrine | GTM AI Engineer
 - Link: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764364005
 - Location: San Francisco, California, United States
 - Posted: Dec 14 19:15 ET
@@ -174,7 +191,7 @@ Backed by leading Silicon Valley investors, Peregrine helps public safety organi
 
 ---
 
-## 9. [MAYBE] City of New York | Data Engineering Developer
+## 10. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448146
 - Location: Queens NY us
 - Posted: Dec 15 06:34 ET
@@ -189,7 +206,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 10. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017447753
 - Location: New York City NY us
 - Posted: Dec 15 06:33 ET
@@ -204,7 +221,22 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 11. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
+## 12. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
+- Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Emerging-Payments---AirKey_R1005307-2
+- Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
+- Posted: Dec 14 (board gives the date only)
+- Scanner fit: ~64 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 458 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, python, r, spark, sql, statistic, credit, data quality, git, quantitative, research | Lacks: informatica, snowflake  | Note: title says Senior/II: asks 1 years
+- Eligibility: OK | Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.
+
+### Job description
+
+Senior Data Analyst - Emerging Payments & AirKey At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged by three types of work – Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within Snowflake services Basic Qualifications: Currently has, or is in the process of obtaining a Bachelor’s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master’s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master’s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies – Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $111,200 - $126,900 for Sr. Data Analyst New York, NY: $121,300 - $138,400 for Sr. Data Analyst Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan. Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level. This role is expected to accept applications for a minimum of 5 business days. No agencies please. Capital One
+
+---
+
+## 13. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
 - Link: https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job
 - Location: South Jordan, UT, US
 - Posted: new since the previous sweep (board shows no date)
@@ -219,7 +251,7 @@ Overview Opening available for Sr. Data Engineer – Risk Adjustment at Structur
 
 ---
 
-## 12. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
+## 14. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Analytics-Insights_R0017956
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -234,7 +266,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 13. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
+## 15. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
 - Link: https://job-boards.greenhouse.io/scopely/jobs/5504747008?gh_jid=5504747008
 - Location: US - United States
 - Posted: Dec 15 07:22 ET
@@ -249,7 +281,7 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 
 ---
 
-## 14. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
+## 16. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
 - Link: https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Senior-Financial-Analyst--Manufacturing-Finance---Analytics_JR101630
 - Location: 2 Locations ; Farmers Branch, TX ; Remote, TX (United States of America)
 - Posted: Dec 14 (board gives the date only)
