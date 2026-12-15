@@ -5,27 +5,32 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Northwestern Medicine | Quantitative Research Engineer (Griffin Esophageal Center) | 74 | none found (check myvisajobs) | Dec 15 12:24 ET |
-| 2 | Clera | Mid-Level AI Engineer | 67 | none found (check myvisajobs) | Dec 15 12:13 ET |
-| 3 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
-| 4 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 5 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
-| 6 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 7 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 8 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
-| 9 | Zededa | Early Career & Internships (Opportunistic)  | 47 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 10 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
-| 11 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
-| 12 | JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate | 44 | 1098 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 13 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
-| 14 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
-| 15 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
-| 16 | Southern Company | Pricing Analyst - Contract Administration & Risk | 40 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 17 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 18 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 19 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 20 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
-| 21 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 22 | Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required | 55 | 136 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 2 | American Bankers Association | Economic Research Associate | 68 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 3 | Clera | Mid-Level AI Engineer | 67 | none found (check myvisajobs) | Dec 15 12:13 ET |
+| 4 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
+| 5 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 6 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
+| 7 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 8 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 9 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
+| 10 | Zededa | Early Career & Internships (Opportunistic)  | 47 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 11 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
+| 12 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
+| 13 | Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D | 45 | cap-exempt employer | Dec 15 (board gives the date only) |
+| 14 | JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate | 44 | 1098 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 15 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
+| 16 | City of Philadelphia | Data Engineer | 42 | 6 in data/analytics/finance occupations | Dec 15 14:36 ET |
+| 17 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
+| 18 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
+| 19 | Southern Company | Pricing Analyst - Contract Administration & Risk | 40 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 20 | Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D | 40 | cap-exempt employer | Dec 15 (board gives the date only) |
+| 21 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 22 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 23 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 24 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
+| 25 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 26 | Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required | 55 | 136 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 27 | PatientPoint | Sr. Pricing Analyst | 55 | 2 in data/analytics/finance occupations | Dec 15 14:26 ET |
 
 ---
 
@@ -44,7 +49,22 @@ The Quantitative Research Engineer reflects the mission, vision, and values of N
 
 ---
 
-## 2. [MAYBE] Clera | Mid-Level AI Engineer
+## 2. [MAYBE] American Bankers Association | Economic Research Associate
+- Link: https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642
+- Location: US DC Main Office ; US DC Main Office (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, excel, power bi, python, r, statistic, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Want to work for a great Organization? The American Bankers Association is the banking industry's champion. Joining ABA makes you part of a team that: • has Extraordinary People - ABA experts are the "go to" sources for bankers, policy makers and the media for credible information and insights for the banking industry. • has Unmatched Scope and Scale - ABA's unparalleled information and services keep members current, knowledgeable and prepared. • is Impact-Driven - ABA has a proven record of bringing about positive change for our members and the industry. We take action and achieve results. Plus competitive pay, an outstanding benefits package, a convenient DC location, a professional collegial work environment and an opportunity to work on issues of national significance equals a winning combination! Click Here to review ABA's holistic approach to Benefits and Total Rewards. Employer of Choice: Recognized year after year as a Great Place to Work , ABA is also a proud recipient of the Great Company Culture Award ! Job Description: The Research Associate will provide research on a wide variety of topics to support ABA’s policy initiatives. Research includes data gathering, analysis, and producing data visualizations (e.g., charts and tables) and written summaries. The Research Associate will be responsible for collecting and analyzing data on a wide variety of issues related to ABA’s advocacy efforts. This data-driven research includes tracking banking industry trends, economic and policy developments, assisting the surveys group, sharing information within the OCE group and across the full policy staff, undertaking analysis of relevant issues, and providing perspectives and insights via presentations and interactions with team members, ABA staff and senior executives. This role has some degree of independence to pursue emerging issues consistent with ABA’s policy objectives. The essential functions of this position include: Analyzing banking industry data to provide insights on industry trends and issues; Following policy developments, identifying data to support ABA’s position and providing analysis to internal staff; Creating presentations for senior management to present complex messages in more easily understood terms through the use of tables and charts; Assisting the surveys team with questionnaire development, data collection & scrubbing, result compilation & analysis, and drafting summary reports; Supporting coworkers in a team effort – expected to coordinate work with others in the office to assure accuracy in a fast-paced environment; and Producing informational products to articulate the impacts of regulations to banks and to policymakers. Creating written pieces as appropriate to support the ABA Data Bank Requirements: Bachelor's in a related field (Business, Economics, Finance, Statistics). 0-2 years of experience in Economics, Research or a related field. Strong Excel and PowerPoint skills. Coding and data analysis skills using R, or Python, or Power BI. Demonstrated interest in bank issues and policies. Driven individual motivated to pursue issues beyond what may be specifically requested Team-focused mindset. Attention to details. Ability to effectively communicate complex ideas through speech, writing and presentations. Interest in macroeconomics and financial markets and institutions. Salary Band Range: $61,645.00 - $84,000.00 - $106,355.00 American Bankers Association (ABA)
+
+---
+
+## 3. [MAYBE] Clera | Mid-Level AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/7940ce2b-5a57-449a-b563-c2d31a82a4cb
 - Location: San Francisco United States
 - Posted: Dec 15 12:13 ET
@@ -105,7 +125,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 3. [MAYBE] Clera | AI Engineer, Core Product
+## 4. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a
 - Location: San Francisco United States
 - Posted: Dec 15 05:44 ET
@@ -153,7 +173,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 4. [MAYBE] BNY | Associate, Data Analyst & BI
+## 5. [MAYBE] BNY | Associate, Data Analyst & BI
 - Link: https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523
 - Location: New York, NY, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -168,7 +188,7 @@ Role Overview: This is an opportunity to contribute to Wealth Management by adva
 
 ---
 
-## 5. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 6. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448293
 - Location: New York NY us
 - Posted: Dec 15 06:35 ET
@@ -183,7 +203,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 6. [MAYBE] Hewlett Packard (HP) | Data Scientist
+## 7. [MAYBE] Hewlett Packard (HP) | Data Scientist
 - Link: https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States/Data-Scientist_3171880
 - Location: Spring, Texas, United States ; Spring, Texas, United States (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -198,7 +218,7 @@ Data Scientist Description - Job Summary • This role is responsible for analyz
 
 ---
 
-## 7. [MAYBE] WSP | Experienced Professional, Data Science
+## 8. [MAYBE] WSP | Experienced Professional, Data Science
 - Link: https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066
 - Location: Seattle, WA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -213,7 +233,7 @@ This Opportunity Provides technical assistance and guidance for collecting, inte
 
 ---
 
-## 8. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
+## 9. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
 - Link: https://jobs.smartrecruiters.com/RedBull/744000167090889
 - Location: Morristown NJ us
 - Posted: Dec 15 01:07 ET
@@ -228,7 +248,7 @@ Communication skills in an elite sporting environment Ability to foster a data-d
 
 ---
 
-## 9. [MAYBE] Zededa | Early Career & Internships (Opportunistic) 
+## 10. [MAYBE] Zededa | Early Career & Internships (Opportunistic) 
 - Link: https://ats.rippling.com/zededa/jobs/ab1cfcd1-b531-4c3b-9d5b-e0da72dbd7a8
 - Location: San Jose, CA United States
 - Posted: new since the previous sweep (board shows no date)
@@ -243,7 +263,7 @@ Early Career & Internships (Opportunistic) Early Career & Internships (Opportuni
 
 ---
 
-## 10. [MAYBE] J.S. Held | Data Analyst
+## 11. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068
 - Location: Fairview Heights IL us
 - Posted: Dec 15 04:03 ET
@@ -258,7 +278,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 11. [MAYBE] J.S. Held | Data Analyst
+## 12. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167225779
 - Location: Fairview Heights IL us
 - Posted: Dec 15 09:06 ET
@@ -273,7 +293,22 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 12. [MAYBE] JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate
+## 13. [MAYBE] Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D
+- Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Kenneth-C-Griffin-School-of-Computer-Science---S3D_2025471
+- Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, machine learning, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Carnegie Mellon University is a private, global research university that stands among the world’s most renowned education institutions. With ground-breaking brain science, path-breaking performances, creative start-ups, big data, big ambitions, hands-on learning, and a whole lot of robots, CMU doesn’t imagine the future, we invent it. If you’re passionate about joining a community that challenges the curious to deliver work that matters, your journey starts here! The Software and Societal Systems (S3D) department within the School of Computer Science explores the vital intersection of the confluence of software, systems, and society to understand how computational technologies might better serve humanity. We are studying the bigger picture of computing in context in order to develop tools, policies, methods, and much more — all in the name of making the world a safer, more equitable, better place to call home. We are seeking a highly motivated and detail-orientated Research Assistant to contribute to research in the field of mobile health. This role will involve supporting research projects focused on embedded systems, wearable devices, real-time acoustic and speech processing, wireless power and data delivery, on-device machine learning, and neutral interfaces. This position offers an excellent opportunity to gain valuable experience in a rapidly evolving and impactful area of computer science. Core Responsibilities Plan and conduct original research in collaboration with the faculty host, including designing studies or experiments and selecting appropriate methods. Collect, manage, analyze, and interpret research data, maintaining accurate and complete records of methods and results. Prepare and contribute to manuscripts, reports, conference papers, and presentations that disseminate research findings. Review and stay current with scholarly literature and developments in the field to inform research direction. Participate in research group meetings, seminars, and other scholarly activities of the host unit, and share expertise with faculty, staff, and students. Comply with University policies and applicable regulations governing research integrity, safety, data security, and intellectual property. Adaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work. Qualifications: High school diploma or GED required. Bachelor’s degree preferred. Previous research experience preferred. Strong background in embedded systems and machine learning on time-series signals preferred. A combination of education and proven experience from which comparable knowledge is demonstrated may be considered. Requirements : Successful completion of a pre-employment background check Joining the CMU team opens the door to an array of exceptional benefits. Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous retirement savings program with employer contributions. Unlock your potential with tuition benefits , take well-deserved breaks with ample paid time off and observed holidays , and rest easy with life and accidental death and disability insurance. Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center access , and much more! For a comprehensive overview of the benefits available, explore our Benefits page . At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us is about more than just a job; it’s about finding the perfect fit for your professional growth and personal aspirations. Are you interested in an exciting opportunity with an exceptional organization?! Apply today! Location Pittsburgh, PA Job Function Researchers Position Type Staff – Fixed Term (Fixed Term) Full Time/Part time Full time Pay Basis Hourly More Information: Please visit “ Why Carnegie Mellon ” to learn more about becoming part of an institution inspiring innovations that change the world. Click here to view a listing of employee benefits Carnegie Mellon University
+
+---
+
+## 14. [MAYBE] JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801495
 - Location: Jersey City, NJ, United States US New York, NY, United States
 - Posted: Dec 15 (board gives the date only)
@@ -288,7 +323,7 @@ Join a team where you can turn advanced machine learning and modern software eng
 
 ---
 
-## 13. [MAYBE] Peregrine | GTM AI Engineer
+## 15. [MAYBE] Peregrine | GTM AI Engineer
 - Link: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764364005
 - Location: San Francisco, California, United States
 - Posted: Dec 14 19:15 ET
@@ -303,7 +338,22 @@ Backed by leading Silicon Valley investors, Peregrine helps public safety organi
 
 ---
 
-## 14. [MAYBE] City of New York | Data Engineering Developer
+## 16. [MAYBE] City of Philadelphia | Data Engineer
+- Link: https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167294247
+- Location: Philadelphia PA us
+- Posted: Dec 15 14:36 ET
+- Scanner fit: ~42 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 6 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, postgres, python, sql, docker, git, pipeline, publication, reporting | Lacks: airflow, dbt, sas, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+This is professional and technical work in the field of data engineering and enterprise systems integration. Employees in this class are responsible for the design, development, and maintenance of scalable data pipelines, enterprise integrations, and workflow automation tools that support citywide operations and public-facing services. Work involves analyzing complex datasets, developing and implementing data models, and enhancing data infrastructure using modern technologies and best practices in software engineering and data management. Employees serve as technical liaisons between departmental data producers and consumers, working to standardize, enrich, and optimize data for operational use, reporting, and public transparency. Data integration is a significant part of this position. Work is performed as part of a multidisciplinary team and requires independent judgment, technical expertise, and the ability to communicate complex concepts clearly to both technical and non-technical stakeholders. Assignments are performed with considerable independence and evaluated based on overall data platform performance, successful delivery of integration services, and support of enterprise data initiatives. This position reports to the First Deputy of PhillyStat360. Essential Functions Develop an intimate understanding of the City’s diverse data and contribute to improving the City’s data engineering infrastructure, pipelines, models, and integrations. Use a blend of open source, custom developed and off-the-shelf tools, including Python, Bash, SQL, DBT, GIS, Apache Airflow, Jenkins, Postgres, AWS, GitHubExposure to Docker, Terraform, PostCIS, Mulesoft as an iPaaS and SAS API provides like ArcGIS Online and CARTO. Design, develop, and maintain robust data pipelines and workflows using Python, Apache Airflow, and related tools. Build and support scalable data integrations between diverse systems of record, centralized databases, and cloud-based platforms (AWS, SaaS tools, etc.). Collaborate with City departments and agencies to understand business needs and deliver data integrations that improve public services and resident-facing applications. Design and maintain data pipelines that promote equitable access to information by supporting the publication of open datasets and GIS tools that inform the public on key City initiatives. Document technical procedures, system architectures, and operational workflows in a clear and organized manner for internal reference and audit purposes. Communicate effectively with both technical and non-technical stakeholders, ensuring alignment between system capabilities and departmental needs. Collaborate with business partners and stakeholders to understand technical needs, create integration solutions, and make data more accessible to internal departments and the public. Analyze complex datasets to identify trends, correlations, and data anomalies. Write technical documentation, data dictionaries, and integration specifications; effectively communicate technical information to non-technical stakeholders. All other duties as assigned. Required Competencies, Knowledge, Skills, and Abilities Knowledge of: Python programming and scripting for automation and data workflows. SQL and relational databases (PostgreSQL preferred). Modern data engineering tools such as Apache Airflow, DBT, and Jenkins. Cloud infrastructure and services (especially AWS). Git and GitHub for version control and CI/CD. Linux-based server environments. Geospatial data and tools (PostGIS, ArcGIS Online, CARTO) preferred. Skill in: Data modeling and integration design. Writing clear, maintainable code and documentation. Analyzing large, diverse datasets to extract meaningful insights. Managing multiple concurrent workflows and priorities. Troubleshooting technical issues and implementing solutions independently. Ability to: Collaborate effectively across departments with varying levels of technical expertise. Design and implement secure, scalable, and maintainable data systems. Communicate technical concepts clearly to both technical and non-technical audiences. Learn new tools, platforms, and programming languages as needed. Thrive and contribute to a collaborative, innovative team with diverse backgrounds and differing priorities,. Bachelor’s degree in Computer Science, Data Science, Information Systems, Engineering, or a related field. Equivalent experience may be considered. At least three or more years of experience in data engineering, software development, or enterprise system integration. Additional Information Successful candidates must be a city of Philadelphia resident within six months of hire. The City of Philadelphia
+
+---
+
+## 17. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448146
 - Location: Queens NY us
 - Posted: Dec 15 06:34 ET
@@ -318,7 +368,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 15. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 18. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017447753
 - Location: New York City NY us
 - Posted: Dec 15 06:33 ET
@@ -333,7 +383,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 16. [MAYBE] Southern Company | Pricing Analyst - Contract Administration & Risk
+## 19. [MAYBE] Southern Company | Pricing Analyst - Contract Administration & Risk
 - Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23263
 - Location: Atlanta, GA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -348,7 +398,22 @@ JOB SUMMARY Georgia Power and Southern Company are experiencing extraordinary gr
 
 ---
 
-## 17. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
+## 20. [MAYBE] Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D
+- Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Associate---Kenneth-C-Griffin-School-of-Computer-Science---S3D_2025450
+- Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, publication, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Carnegie Mellon University is a private, global research university that stands among the world’s most renowned education institutions. With ground-breaking brain science, path-breaking performances, creative start-ups, big data, big ambitions, hands-on learning, and a whole lot of robots, CMU doesn’t imagine the future, we invent it. If you’re passionate about joining a community that challenges the curious to deliver work that matters, your journey starts here! The Software and Societal Systems (S3D) department within the School of Computer Science explores the vital intersection of the confluence of software, systems, and society to understand how computational technologies might better serve humanity. We are studying the bigger picture of computing in context in order to develop tools, policies, methods, and much more — all in the name of making the world a safer, more equitable, better place to call home. We are seeking a Research Associate to join the team! Under the direction of Prof. Eunsuk Kang at S3D, the research staff will apply formal methods to help secure scientific computing infrastructure. Core responsibilities include building a software platform for automated access control policy analysis, running experiments to test and validate the system, and joining regular meetings with Prof. Kang and project collaborators. Depending on project progress and interest, there may also be opportunities to contribute to a research publication. Core Responsibilities Perform software development tasks to support the research project on secure scientific computing infrastructure. Develop and perform tests and experiments to evaluate the effectiveness of the artifacts produced for the project. Prepare weekly updates on the development progress and report them during regular research meetings with the project director and collaborators. Participate in preparation and submission of a research publication based on the outcome of the project. Adaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work. Qualifications: Bachelor’s degree required. Master’s degree is CS or Software Engineering preferred. 1-3 years of research experience required. Experience with developing medium-sized software systems, and knowledge of software engineering and formal methods. Strong communication, analytical, problem-solving and reasoning skills. A combination of education and proven experience from which comparable knowledge is demonstrated may be considered. Requirements : Successful completion of a pre-employment background check Joining the CMU team opens the door to an array of exceptional benefits. Benefits eligible employees enjoy a wide array of benefits including comprehensive medical, prescription, dental, and vision insurance as well as a generous retirement savings program with employer contributions. Unlock your potential with tuition benefits , take well-deserved breaks with ample paid time off and observed holidays , and rest easy with life and accidental death and disability insurance. Additional perks include a free Pittsburgh Regional Transit bus pass, access to our Family Concierge Team to help navigate childcare needs, fitness center access , and much more! For a comprehensive overview of the benefits available, explore our Benefits page . At Carnegie Mellon, we value the whole package when extending offers of employment. Beyond credentials, we evaluate the role and responsibilities, your valuable work experience, and the knowledge gained through education and training. We appreciate your unique skills and the perspective you bring. Your journey with us is about more than just a job; it’s about finding the perfect fit for your professional growth and personal aspirations. Are you interested in an exciting opportunity with an exceptional organization?! Apply today! Location Pittsburgh, PA Job Function Researchers Position Type Staff – Fixed Term (Fixed Term) Full Time/Part time Part time Pay Basis Hourly More Information: Please visit “ Why Carnegie Mellon ” to learn more about becoming part of an institution inspiring innovations that change the world. Click here to view a listing of employee benefits Carnegie Mellon University
+
+---
+
+## 21. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Emerging-Payments---AirKey_R1005307-2
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -363,7 +428,7 @@ Senior Data Analyst - Emerging Payments & AirKey At Capital One, data is at the 
 
 ---
 
-## 18. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
+## 22. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
 - Link: https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job
 - Location: South Jordan, UT, US
 - Posted: new since the previous sweep (board shows no date)
@@ -378,7 +443,7 @@ Overview Opening available for Sr. Data Engineer – Risk Adjustment at Structur
 
 ---
 
-## 19. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
+## 23. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Analytics-Insights_R0017956
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -393,7 +458,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 20. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
+## 24. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
 - Link: https://job-boards.greenhouse.io/scopely/jobs/5504747008?gh_jid=5504747008
 - Location: US - United States
 - Posted: Dec 15 07:22 ET
@@ -408,7 +473,7 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 
 ---
 
-## 21. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
+## 25. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
 - Link: https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Senior-Financial-Analyst--Manufacturing-Finance---Analytics_JR101630
 - Location: 2 Locations ; Farmers Branch, TX ; Remote, TX (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -423,7 +488,7 @@ Forming Our Future together FormFactor, Inc. (NASDAQ: FORM), is a leading provid
 
 ---
 
-## 22. [MAYBE] Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required
+## 26. [MAYBE] Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348603
 - Location: Newark, NJ, United States US United States
 - Posted: Dec 15 (board gives the date only)
@@ -435,4 +500,19 @@ Forming Our Future together FormFactor, Inc. (NASDAQ: FORM), is a leading provid
 ### Job description
 
 Oracle Life Sciences is seeking a Senior Biostatistics with a minimum of a Master’s degree to work alongside our Principal Investigators in leading and mentoring others in the completion of analytical components of research studies for our health outcomes projects. Our research help life science companies develop products that improve people’s lives and well-being. Our blend of consulting, data analytics, and real-world research and evidence enables clients to understand patients, physicians and payers, bring products to market quickly, navigate the regulatory pathway and negotiate payer reimbursement and coverage. Key Responsibilities Set and contribute to a positive working culture and environment that fosters a high level of productivity and efficiency, team collaboration and quality results that result in long-term client relationships Responsible for the leadership and development of research staff in the Health Outcomes, Real World Evidence team in the US Consult with research teams in the development of study protocols and execution of statistical analysis plans. Assist with data cleaning and data management of various types of data, such as survey and claims/EHR data. Execute the statistical analysis of assigned projects. Contribute toward process improvements with respect to data management and analysis. Present analytical results to clients. Contribute to publications (e.g., posters, manuscripts) for the methods and results sections. Mentor staff on research-specific skills including, statistical analysis, analytical interpretation, report writing, statistical analysis plan writing, and supporting writing for publications for relevant sections Mentor staff on consulting skills including client engagement skills, proactive client consulting, and engagement-extension consulting Work closely and potentially oversee external partners Lead and oversee process improvements with respect to project management, knowledge sharing and quality control Master’s degree in Biostatistics or a related quantitative field required (PhD would be a plus). Must have at least 3 years health outcomes/RWE experience in the pharmaceutical industry (either pharmaceutical/biotech company or health outcomes consulting company) Must have independent research experience and a publication history (peer-reviewed manuscripts strongly preferred) Must have at least 5 years of knowledge of and experience working with statistical regression models, such as linear regression, logistic regression, generalized linear models, survival and longitudinal analysis. Experience with non-parametric approaches data reduction techniques (e.g., factor analysis, SEM), model selection (e.g., LASSO), and machine-learning algorithms is desirable. Must have experience with data management and analysis of large and complex datasets. Experience in survey development, design, methods and data management for patient-reported outcome measures and validated instruments is desirable. Knowledge and experience of working with medical and/or prescription claims data is desirable. Knowledge and experience of working with electronic health records (EHR) data is desirable. Knowledge of development and validation techniques for scales (Classic Test Theory and IRT knowledge) and/or experience with patient preference studies (trade-off methods and DCE) is a plus. Previous managerial experience preferred Advanced ability to program in SAS, R, SPSS, or Stata (working or advanced knowledge in 3+ of these highly desirable); experience in developing macros/functions. Ability to use SQL, Python, and/or other programming languages highly desirable. Experience using sample weights in analysis is desirable. Intellectual horsepower, with the ability to comfortably deal with complex concepts and a curiosity that drives exploration and learning of new methodological approaches and methods. Effective organizational and time management skills – orchestrating, multitasking, and prioritizing with a strong attention to detail to accomplish goals in an efficient manner. Able to work independently and a self-learner. Proven ability to work on high functioning teams, building relationships and collaborating with local peers and virtual colleagues in support of business objectives. Excellent oral and written communication skills Proficiency in MS PowerPoint, MS Excel, MS Word Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $74,100 to $148,300 per annum. May be eligible for bonus and equity. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: 1. Medical, dental, and vision insurance, including expert medical opinion 2. Short term disability and long term disability 3. Life insurance and AD&D 4. Supplemental life insurance (Employee/Spouse/Child) 5. Health care and dependent care Flexible Spending Accounts 6. Pre-tax commuter and parking benefits 7. 401(k) Savings and Investment Plan with company match 8. Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 9. 11 paid holidays 10. Paid sick leave: 72 hours of paid sick leave upon date of hire. Refreshes each calendar year. Unused balance will carry over each year up to a maximum cap of 112 hours. 11. Paid parental leave 12. Adoption assistance 13. Employee Stock Purchase Plan 14. Financial planning and group legal 15. Voluntary benefits including auto, homeowner and pet insurance The role will generally accept applications for at least three calendar days from the posting date or as long as the job remains posted. As part of Oracle's onboarding process and consistent with applicable law, US-based employees are required to complete identity verification, which involves the collection and processing of their biometric information. Accommodations to this requirement may be granted following an individualized assessment. Only Oracle brings together  [...]
+
+---
+
+## 27. [MAYBE] PatientPoint | Sr. Pricing Analyst
+- Link: https://job-boards.greenhouse.io/patientpoint/jobs/4763069005
+- Location: Cincinnati, Ohio, United States
+- Posted: Dec 15 14:26 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, r, sql, statistic, tableau, git, healthcare, research | Lacks: salesforce  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Join PatientPoint and help people make healthier decisions in and around the doctor's office. We're a digital health company reaching millions of patients nationwide with the right information at the right time. Here, you'll keep growing and improving how we work, know who owns the call and act on your ideas, focus on outcomes over activity, and win alongside teammates who think beyond their own team. Job Summary &nbsp; The Senior Pricing Analyst works with advertisers, via their agencies and our sales team, to design point of care advertising campaigns that use available inventory to meet client goals, and price them appropriately. In this role, you would serve as the key point of contact for our client sales team focused on high revenue and complex accounts and partner internally with cross-functional teams to develop and present brand-specific physician and patient targeting recommendations within the Patient Point network. This role contributes to profitable growth by providing analytical support for renewals, supporting upsell opportunities, and delivering evidence for increased price realization. &nbsp; Who You Will Work With &nbsp; You’ll partner with advertisers (via their agencies), our client sales team, and cross-functional teams, and you’ll work closely with the strategy and insights team to develop targeting recommendations and inform renewal approaches. &nbsp; What You Will Do &nbsp; Determine a brand’s program pricing, prepare campaign cost proposals and targets. &nbsp; Develop and apply deep expertise in PatientPoint product offerings and pricing approaches. &nbsp; Ensure proposals are developed in accordance with company pricing standards. &nbsp; Identify the right campaign targeting structure and metrics to meet customer and company needs. &nbsp; Manage inventory availability during the pricing/proposal process and throughout a brand’s contract. &nbsp; Maintain a holistic view on historic pricing data and competitive intensity for client brands across programs. &nbsp; Query and analyze prescription sales data. &nbsp; Partner with strategy and insights team to inform renewal approaches using campaign performance history, brand-specific life cycle factors, and baseline sales trends. &nbsp; The Must-Haves You Will Need &nbsp; 3+ years of professional experience in an analyst, pricing, statistics, or related position. &nbsp; Advanced Excel experience required including V-lookups, Pivot tables &amp; Charts, and IF functions. &nbsp; Experience working with large datasets (tens of thousands of records). &nbsp; What Could Make You Stand Out &nbsp; You don't need to check every box in 'What Could Make You Stand Out' to apply — if you meet the Must-Haves above, we want to hear from you. &nbsp; Bachelor's Degree in Pricing, Marketing, Marketing Research, Statistics, Healthcare, Business or other related fields. &nbsp; Knowledge and prior use of Salesforce. &nbsp; Experience with Pharmaceutical data. &nbsp; Experience with R and SQL. &nbsp; Experience with Tableau. &nbsp; Strong leadership, energy, initiative, passion for customers, discipline, and influencing skills. &nbsp; Interest in collaborating with and mentoring less experienced team members. &nbsp; Ability to work well under pressure, juggle multiple requests, and adhere to tight deadlines. What We Offer:&nbsp; We know you bring your whole self to work every day, and we are committed to supporting our full-time teammates with a comprehensive range of modernized benefits and cultural perks. We offer competitive compensation, flexible time off to recharge, hybrid work options, mental and emotional wellness resources, a 401K plan, and more. While these benefits are available to full-time team members, we strive to create a positive and supportive environment for all teammates, including part-time and interns. Compensation: The base salary range listed above is just one part of your total compensation. We analyze and carefully consider several factors when determining pay, including skills, qualifications, geographic location, and professional experience, which can cause compensation to vary from that range. About PatientPoint:&nbsp; PatientPoint® is the Point of Change company, transforming the healthcare experience through the strategic delivery of behavior-changing content at critical moments of care. As the nation's largest and most impactful digital network in 30,000 physician offices, we connect patients, providers and health brands with relevant information that is proven to drive healthier decisions and better outcomes. Learn more at patientpoint.com .&nbsp; Latest News &amp; Innovations:&nbsp; Named One of America's Most Loved Workplaces! Read More Work-Life Balance Recognized at PatientPoint. Read More Recognized on MM+M's Best Places to Work.&nbsp; Read More PatientPoint recognizes that privacy is important to you. Please read the PatientPoint privacy policy , we want you to be familiar with how we may collect, use, and disclose your information. Employer is EOE/M/F/D/V
 
