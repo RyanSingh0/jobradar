@@ -5,32 +5,39 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Northwestern Medicine | Quantitative Research Engineer (Griffin Esophageal Center) | 74 | none found (check myvisajobs) | Dec 15 12:24 ET |
-| 2 | American Bankers Association | Economic Research Associate | 68 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 3 | Clera | Mid-Level AI Engineer | 67 | none found (check myvisajobs) | Dec 15 12:13 ET |
-| 4 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
-| 5 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 6 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
-| 7 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 8 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 9 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
-| 10 | Zededa | Early Career & Internships (Opportunistic)  | 47 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
-| 11 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
-| 12 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
-| 13 | Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D | 45 | cap-exempt employer | Dec 15 (board gives the date only) |
-| 14 | JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate | 44 | 1098 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 15 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
-| 16 | City of Philadelphia | Data Engineer | 42 | 6 in data/analytics/finance occupations | Dec 15 14:36 ET |
-| 17 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
-| 18 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
-| 19 | Southern Company | Pricing Analyst - Contract Administration & Risk | 40 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 20 | Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D | 40 | cap-exempt employer | Dec 15 (board gives the date only) |
-| 21 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 22 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 23 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 24 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
-| 25 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 26 | Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required | 55 | 136 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 27 | PatientPoint | Sr. Pricing Analyst | 55 | 2 in data/analytics/finance occupations | Dec 15 14:26 ET |
+| 2 | Axle | Nichd Data Scientist | 70 | none found (check myvisajobs) | Dec 15 15:58 ET |
+| 3 | American Bankers Association | Economic Research Associate | 68 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 4 | Clera | Mid-Level AI Engineer | 67 | none found (check myvisajobs) | Dec 15 12:13 ET |
+| 5 | Happyrobot | Research Engineer - Agentic RL & Post Training | 65 | 2 in data/analytics/finance occupations | Dec 15 15:59 ET |
+| 6 | Judi Health | Analyst, Analytics - Corporate Insights | 64 | none found (check myvisajobs) | Dec 15 16:05 ET |
+| 7 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
+| 8 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 9 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
+| 10 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 11 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 12 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
+| 13 | City of Austin | Business Intelligence Consultant (Austin Budget and Organizational Excellence) | 54 | 1 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 14 | CDW Corporation | Azure AI Engineer – Managed Services - 7 positions available | 53 | 8 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 15 | Kroll | Quantitative Finance Application Developer, Financial Instruments and Technology | 52 | 19 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 16 | Zededa | Early Career & Internships (Opportunistic)  | 47 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 17 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
+| 18 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
+| 19 | Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D | 45 | cap-exempt employer | Dec 15 (board gives the date only) |
+| 20 | JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate | 44 | 1098 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 21 | Ford Motor Company | Full Stack Data Engineer | 44 | 133 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 22 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
+| 23 | City of Philadelphia | Data Engineer | 42 | 6 in data/analytics/finance occupations | Dec 15 14:36 ET |
+| 24 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
+| 25 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
+| 26 | Southern Company | Pricing Analyst - Contract Administration & Risk | 40 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 27 | Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D | 40 | cap-exempt employer | Dec 15 (board gives the date only) |
+| 28 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 29 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 30 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 31 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
+| 32 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 33 | Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required | 55 | 136 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 34 | PatientPoint | Sr. Pricing Analyst | 55 | 2 in data/analytics/finance occupations | Dec 15 14:26 ET |
 
 ---
 
@@ -49,7 +56,22 @@ The Quantitative Research Engineer reflects the mission, vision, and values of N
 
 ---
 
-## 2. [MAYBE] American Bankers Association | Economic Research Associate
+## 2. [MAYBE] Axle | Nichd Data Scientist
+- Link: https://job-boards.greenhouse.io/axle/jobs/5323298007
+- Location: Bethesda, MD
+- Posted: Dec 15 15:58 ET
+- Scanner fit: ~70 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: machine learning, r, statistic, data cleaning, data quality, git, healthcare, pipeline, publication, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+(ID: 2026-4191) Axle is a bioscience and information technology company that offers advancements in translational research, biomedical informatics, and data science applications to research centers and healthcare organizations nationally and abroad. With experts in biomedical science, software engineering, and program management, we focus on developing and applying research tools and techniques to empower decision-making and accelerate research discoveries. We work with some of the top research organizations and facilities in the country including multiple institutes at the National Institutes of Health (NIH). Axle is seeking a&nbsp; Data Scientist to join our vibrant team at the National Institutes of Health (NIH) supporting the National Institute of Child Health and Human Development (NICHD) located in Bethesda, MD. Benefits We Offer: 100% Medical, Dental &amp; Vision Coverage for Employees Paid Time Off and Paid Holidays 401K match up to 5% Educational Benefits for Career Growth Employee Referral Bonus Flexible Spending Accounts: Healthcare (FSA) Parking Reimbursement Account (PRK) Dependent Care Assistant Program (DCAP) Transportation Reimbursement Account (TRN) Position Information: &nbsp; The purpose of this position is to provide bioinformatics and statistical analysis of cell free RNA and proteomic data generated by the Perinatology Research Branch, NICHD, on preterm birth, preeclampsia and term parturition, and to draft materials and methods and results sections for manuscripts. &nbsp; Additional Qualifications: &nbsp; Certifications &amp; Licenses Minimum of Ph.D. in Statistics or related field. &nbsp; Field of Study Statistics and Decision Science &nbsp; Software R Powerpoint Outlook STATA SPSS Word &nbsp; Skills Next gen sequencing data analysis: Bulk RNA-Sequencing Clinical and/or translational research Work with large data sets &nbsp; Deliverables: &nbsp; Work products, documents, including, but not limited to, the material and methods section as well as the results section of each manuscript and supplementary materials including figures, graphs, tables and relevant references - Ad-Hoc &nbsp; Statement of Work Details: &nbsp; Project 1 – Cell free RNA analysis in maternal circulation: development-related changes and predictors of preterm birth and term preeclampsia. a. Preprocess the RNA-Seq data in FASTQ format using established protocols including aligning the paired-end short reads to the genome using STAR and RSubread pipelines b. Perform unsupervised visualization of data using techniques including Principal Coordinates Analysis (PCoA) and Uniform Manifold Approximation and Projection (UMAP) c. Conduct differential expression abundance analysis between study groups using negative binomial models implemented in the DESeq2 and EdgeR package of Bioconductor d. Determine the effect of relevant covariates such as maternal characteristics and obstetrical history on the significance of differences between cases and controls e. Perform functional profiling to identify biological process and other gene ontologies associated with the proteins with significant changes in each contrast of interest using hypergeometric tests implemented in packages such as GOStats, iPathwayGuide f. Use alternative approaches such as Pathway Analysis with Down-weighting of Overlapping Genes (PADOG) and GSEA if there is not a sufficient number of genes that pass significance cut-offs for enrichment analyses g. Explore different pathways and gene sets such as MSigDB and DFLAT in enrichment analyses h. Integrate results with single cell RNA-Seq signatures previously derived by the PRB to identify which placenta and immune cell type could have contributed to the observed changes in cell free RNAs in circulation i. Determine possible tissue-specific contributions to the RNA signatures for preeclampsia based on the Gene Atlas collection j. Evaluate correlations with previously reposted cell free RNA signatures of preeclampsia and preterm birth in maternal blood k. Build network representations of the most relevant RNAs using STRING and other tools l. Use cross-validation to estimate the accuracy, sensitivity and specificity of cell free RNA-based machine learning methods for prediction of preterm and term preeclampsia using longitudinal data m. Apply top performing machine-learning pipelines identified in the DREAM Preterm Birth Prediction Challenge to the prediction of preeclampsia n. Conduct sub-analyses after disaggregation of preeclampsia cases by presence of specific types of lesions in the placenta o. Draft material and methods section and results section for manuscripts p. Assist with the response to the comments of reviewers and editors including but not limited to correspondence such as letters to the editor after the publication of manuscripts - 1 Analysis of the amniotic fluid, maternal blood and cord blood proteomes in term parturition. a. Assess the data quality based on specific metrics described by the manufacturer of the SomaScan v 4.1 assays b. Determine inter-platform agreement for specific analytes (e.g. IL6) for which ELISA-based data is available c. Remove the effect of gestational age and maternal characteristics using previously defined proteomic models (e.g. SomaPreg package for maternal blood) d. Perform unsupervised visualization of data using techniques including Principal Component Analysis (PCA) and Uniform Manifold Approximation and Projection (UMAP) e. Identify the biological pathways associated with the proteins contributing the most to principal components f. Conduct differential protein abundance analyses between study groups using linear models with evaluation of significance via moderated t-tests implemented in the limma package of Bioconductor g. Perform a dose-response analysis to identify proteins that are more dysregulated with a higher degree of cervical dilatation among women in the labor group h. Determine the effect of relevant covariates such as maternal characteristics and obstetrical history (for cord blood and amniotic fluid) i. Perform functional profiling to identify biological process and other gene ontologies associated with the proteins with significant changes in each contrast of interest (e.g. TL vs TNL) using hypergeometric tests implemented in packages such as GOStats, iPathwayGuide j. Use alternative approaches such as Pathway Analysis with Down-weighting of Overlapping Genes (PADOG) if not sufficient proteins pass significance cut-offs for enrichment analyses k. Explore several collections of pathways and gene sets such as MSigDB and DFLAT in enrichment analyses l. Integrate results with single cell RNA-Seq signatures previously derived by the Perinatology Research Branch to identify which placenta and immune cell type could have contributed to the observed changes in the proteome m. Determine possible tissue specific contributions to the signatures based on the Gene Atlas collection n. Evaluate correlations with previously est [...]
+
+---
+
+## 3. [MAYBE] American Bankers Association | Economic Research Associate
 - Link: https://aba.wd1.myworkdayjobs.com/aba/job/US-DC-Main-Office/Economic-Research-Associate_R642
 - Location: US DC Main Office ; US DC Main Office (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -64,7 +86,7 @@ Want to work for a great Organization? The American Bankers Association is the b
 
 ---
 
-## 3. [MAYBE] Clera | Mid-Level AI Engineer
+## 4. [MAYBE] Clera | Mid-Level AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/7940ce2b-5a57-449a-b563-c2d31a82a4cb
 - Location: San Francisco United States
 - Posted: Dec 15 12:13 ET
@@ -125,7 +147,148 @@ On-site in San Francisco, California.
 
 ---
 
-## 4. [MAYBE] Clera | AI Engineer, Core Product
+## 5. [MAYBE] Happyrobot | Research Engineer - Agentic RL & Post Training
+- Link: https://jobs.ashbyhq.com/happyrobot.ai/59620a9a-4893-4fbf-bee9-c8496fe6e28e
+- Location: San Francisco United States remote
+- Posted: Dec 15 15:59 ET
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, llm, machine learning, probability, python, pytorch, credit, deep learning, healthcare, publication, research | Lacks: scala  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT HAPPYROBOT
+
+HappyRobot is the infrastructure for enterprises to build and orchestrate AI workforces. Our AI workers don't just communicate through voice and email - they make decisions, take action, and run operations autonomously across entire enterprise systems. Born in Y Combinator (S23) and backed by a16z, Base10, Prysm Capital and Eurazeo with over $200M raised, we power critical operations for global enterprises worldwide.
+
+Our platform is battle-tested in the most demanding environments, where AI has real consequences. We started in logistics, built our own voice stack, models, and orchestration layer from the ground up, and are now bringing that infrastructure to every enterprise that runs the real economy. Learn more about our vision in our manifesto. https://www.happyrobot.ai/blog/manifesto
+
+
+
+
+ABOUT THE ROLE
+
+
+You'll be building and training language models that can reason, use tools, make decisions and act autonomously in complex real-world environments. At HappyRobot Labs, our research lab, we're developing both the learning algorithms and the interactive worlds in which agents learn through exploration, feedback and repeated interaction. You'll own research end to end, from designing RL environments and post-training methods to evaluating how well the resulting agents generalize to unseen tasks and transferring successful ideas into production.
+
+ - Design and run post-training experiments using supervised fine-tuning (SFT), reinforcement learning (RL), preference optimization and distillation.
+
+ - Develop agentic RL methods, including GRPO and related approaches, to improve multi-step reasoning, tool use and long-horizon decision-making.
+
+ - Design and build interactive, stateful RL environments and scalable synthetic worlds that simulate humans, agents, tools and real-world business dynamics.
+
+ - Explore multi-agent reinforcement learning, self-play, curriculum learning and environment generation to improve exploration and generalization.
+
+ - Build reward models, verifiers and training objectives that turn noisy, sparse or delayed feedback into useful learning signals.
+
+ - Explore teacher-student learning and on-policy distillation to transfer capabilities to specialized, efficient models.
+
+ - Own the research lifecycle: design rollouts and controlled experiments, evaluate failures and sim-to-real transfer, and take promising models into production.
+
+
+
+
+REQUIRED QUALIFICATIONS
+
+ - Strong foundations in machine learning, deep learning, reinforcement learning, probability and optimization.
+
+ - Hands-on experience in at least one of two areas: language model training or post-training; or building interactive RL environments, simulations or agent learning systems.
+
+ - Strong Python and ML engineering skills, with the ability to implement and debug algorithms or complex learning systems from first principles.
+
+ - Ability to design rigorous experiments, build meaningful evaluations and diagnose failures beyond aggregate benchmark scores.
+
+ - Evidence of exceptional technical ability through research, open-source contributions, independently built systems or other challenging technical work.
+
+ - Founder mindset: ownership, independence, intellectual curiosity and willingness to go deep.
+
+
+
+
+PREFERRED QUALIFICATIONS
+
+ - Experience with SFT, GRPO, PPO, DPO, RL with verifiable rewards (RLVR), reward modeling or on-policy distillation.
+
+ - Experience with transformer-based language models, PyTorch, tool-using agents or long-horizon credit assignment.
+
+ - Experience with multi-agent RL, self-play, procedural generation, world models or sim-to-real transfer.
+
+ - Experience building LLM agent environments with simulated users, tools, persistent state or complex task dependencies.
+
+ - Experience with distributed training, high-throughput rollouts or frameworks such as verl, TRL or OpenRLHF.
+
+ - Research publications, open-source contributions or original work in model training, reinforcement learning, simulation or agent evaluation.
+
+
+
+
+WHY JOIN US?
+
+ - Join a world-class team of engineers and builders.
+
+ - Backed by top investors including a16z, Y Combinator, Base10, Prysm Capital and Eurazeo.
+
+ - Have ownership and autonomy of projects and are encouraged to ship.
+
+ - Comprehensive Benefits including healthcare, dental, vision coverage.
+
+ - Competitive salary + equity in a high-growth startup.
+
+ 
+
+
+OUR OPERATING PRINCIPLES
+
+
+Extreme Ownership
+
+We take full responsibility for our work, outcomes, and team success. No excuses, no blame-shifting — if something needs fixing, we own it and make it better. This means stepping up, even when it’s not “your job.” If a ball is dropped, we pick it up. If a customer is unhappy, we fix it. If a process is broken, we redesign it. We don’t wait for someone else to solve it — we lead with accountability and expect the same from those around us.
+
+ 
+
+Craftsmanship
+
+Putting care and intention into every task, striving for excellence, and taking deep ownership of the quality and outcome of your work. Craftsmanship means never settling for “just fine.” We sweat the details because details compound. Whether it’s a product feature, an internal doc, or a sales call — we treat it as a reflection of our standards. We aim to deliver jaw-dropping customer experiences by being curious, meticulous, and proud of what we build — even when nobody’s watching.
+
+ 
+
+We are “majos”
+Be friendly & have fun with your coworkers. Always be genuine & honest, but kind. “Majo” is our way of saying: be a good human. Be approachable, helpful, and warm. We’re building something ambitious, and it’s easier (and more fun) when we enjoy the ride together. We give feedback with kindness, challenge each other with respect, and celebrate wins together without ego.
+
+ 
+
+Urgency with Focus
+Create the highest impact in the shortest amount of time. Move fast, but in the right direction. We operate with speed because time is our most limited resource. But speed without focus is chaos. We prioritize ruthlessly, act decisively, and stay aligned. We aim for high leverage: the biggest results from the simplest, smartest actions. We’re running a high-speed marathon — not a sprint with no strategy.
+
+ 
+
+Talent Density and Meritocracy
+Hire only people who can raise the average; ‘exceptional performance is the passing grade.’ Ability trumps seniority. We believe the best teams are built on talent density — every hire should raise the bar. We reward contribution, not titles or tenure. We give ownership to those who earn it, and we all hold each other to a high standard. A-players want to work with other A-players — that’s how we win.
+
+ 
+
+First-Principles Thinking
+Strip a problem to physics-level facts, ignore industry dogma, rebuild the solution from scratch. We don’t copy-paste solutions. We go back to basics, ask why things are the way they are, and rebuild from the ground up if needed. This mindset pushes us to innovate, challenge stale assumptions, and move faster than incumbent [...]
+
+---
+
+## 6. [MAYBE] Judi Health | Analyst, Analytics - Corporate Insights
+- Link: https://job-boards.greenhouse.io/judihealth/jobs/5504969008
+- Location: Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States
+- Posted: Dec 15 16:05 ET
+- Scanner fit: ~64 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, forecast, python, sql, statistic, tableau, data quality, git, healthcare, pipeline, reporting, risk, validation | Lacks: scala, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Judi Health Judi Health is a health technology company providing benefit administration solutions to employers, unions, health plans, and government entities. Judi Health replaces fragmented, outdated systems with the industry's first Unified Claims Processing™ architecture, seamlessly consolidating pharmacy and medical benefit administration on a single, secure platform. By delivering true price transparency, eliminating unnecessary middleman fees, and leveraging advanced AI-powered care delivery, Judi Health helps clients achieve unprecedented operational efficiency and service levels. At Judi Health, we're deploying the infrastructure our country needs to deliver the healthcare we all deserve. We are the intelligence platform powering benefits plans for millions of Americans and proudly leading the next generation of care. To learn more, visit www.judi.health . Location: Hybrid 3 days (offices in NYC, Denver, CO and Charlotte, NC area) Position Summary: Judi Health is seeking a detail-oriented and analytical professional to join our Corporate Insights Analytics team, with a focus on Finance and Supply Chain initiatives. This role will work closely with Finance and other cross-functional stakeholders to support financial reporting, forecasting, data reconciliation, and process automation. The ideal candidate will have strong SQL and analytical skills, experience working with complex datasets, and an interest in developing scalable solutions that improve operational efficiency and financial decision-making. This individual will contribute to the development of automated reporting processes, financial forecasting models, and analytical frameworks that support business performance monitoring and strategic planning. Key Responsibilities: Financial Analytics &amp; Cross Functional Collaboration &nbsp; &nbsp; Partner with Finance to support financial reporting, reconciliation, and analysis of pharmacy spend, revenue, and operational costs. Analyze financial and operational datasets to identify trends, variances, risks, and opportunities for improvement. Support the validation and reconciliation of financial data across multiple systems to improve accuracy and consistency. Translate business requirements into actionable analytical solutions and reporting deliverables. Automation &amp; Process Improvement Develop and maintain automated reporting and analytical workflows using SQL, Python, and other analytical tools. Identify opportunities to eliminate manual processes, improve efficiency, and reduce reporting errors. Build reusable analytical frameworks and standardized reporting solutions that support scalability. Document processes, methodologies, and business logic to ensure consistency and maintainability. Financial Forecasting &amp; Modeling &nbsp; &nbsp; Support the development and maintenance of financial forecasting models for pharmacy spend, revenue, and other key financial metrics. Analyze historical trends and business drivers to improve forecasting accuracy. Assist in developing automated forecasting processes that support monthly, quarterly, and annual financial planning. Collaborate with Finance to evaluate forecast variances and identify underlying drivers of financial performance. Reporting &amp; Business Insights &nbsp; Develop dashboards and analytical reports to monitor financial and operational performance. Support Supply Chain initiatives through data analysis, performance monitoring, and financial impact assessments. Present analytical findings clearly to technical and non-technical stakeholders. Maintain data quality controls and validation procedures to ensure reliable reporting. Required Qualifications: &nbsp; 1–2 years of experience in data analytics, business intelligence, finance analytics, or&nbsp; a related field. &nbsp; &nbsp; Experience in PBM or healthcare industry field. Proficiency in SQL, including querying and analyzing complex datasets. Experience with Python or similar programming languages for data analysis and automation. Familiarity with Jira/Agile frameworks. Strong analytical and problem-solving skills with attention to detail. Experience developing reports, dashboards, or analytical models. Ability to communicate analytical findings clearly and collaborate with cross-functional teams. Strong organizational skills and ability to manage multiple priorities. Preferred Qualifications: Experience working with Snowflake or other cloud-based data warehouses. Familiarity with Tableau or similar business intelligence platforms. Experience supporting financial reporting, forecasting, or reconciliation processes. Knowledge of pharmacy benefit management, healthcare claims, or financial operations. Experience developing automated data pipelines or repeatable analytical workflows. Familiarity with GitHub, version control, and analytical documentation practices Bachelor's degree in Analytics, Finance, Economics, Statistics, Computer Science, or a related field. What Success looks like: Improved efficiency through automation of recurring financial and operational reporting. Reliable, repeatable analytical processes with documented methodologies and validation controls. Strong collaboration with Finance to deliver accurate and timely financial insights. Continued development of scalable forecasting and reporting solutions. Reduced manual effort and improved consistency across analytical deliverables. &nbsp; New York, NY Salary Range $96,800 &mdash; $121,000 USD Denver, CO Salary Range $88,800 &mdash; $111,000 USD Charlotte, NC Salary Range $80,800 &mdash; $101,000 USD All employees are responsible for adherence to the Judi Health Code of Conduct including the reporting of non-compliance. This position description is designed to be flexible, allowing management the opportunity to assign or reassign duties and responsibilities as needed to best meet organizational goals. We provide equal employment opportunities to all employees and applicants for employment and prohibit discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, medical condition, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. &nbsp; By submitting an application, you agree to the retention of your personal data for consideration for a future position at Judi Health. More details about Judi Health's privacy practices can be found at &nbsp; https://www.judi.health/legal/privacy-policy .
+
+---
+
+## 7. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a
 - Location: San Francisco United States
 - Posted: Dec 15 05:44 ET
@@ -173,7 +336,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 5. [MAYBE] BNY | Associate, Data Analyst & BI
+## 8. [MAYBE] BNY | Associate, Data Analyst & BI
 - Link: https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523
 - Location: New York, NY, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -188,7 +351,7 @@ Role Overview: This is an opportunity to contribute to Wealth Management by adva
 
 ---
 
-## 6. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 9. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448293
 - Location: New York NY us
 - Posted: Dec 15 06:35 ET
@@ -203,7 +366,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 7. [MAYBE] Hewlett Packard (HP) | Data Scientist
+## 10. [MAYBE] Hewlett Packard (HP) | Data Scientist
 - Link: https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States/Data-Scientist_3171880
 - Location: Spring, Texas, United States ; Spring, Texas, United States (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -218,7 +381,7 @@ Data Scientist Description - Job Summary • This role is responsible for analyz
 
 ---
 
-## 8. [MAYBE] WSP | Experienced Professional, Data Science
+## 11. [MAYBE] WSP | Experienced Professional, Data Science
 - Link: https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066
 - Location: Seattle, WA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -233,7 +396,7 @@ This Opportunity Provides technical assistance and guidance for collecting, inte
 
 ---
 
-## 9. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
+## 12. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
 - Link: https://jobs.smartrecruiters.com/RedBull/744000167090889
 - Location: Morristown NJ us
 - Posted: Dec 15 01:07 ET
@@ -248,7 +411,52 @@ Communication skills in an elite sporting environment Ability to foster a data-d
 
 ---
 
-## 10. [MAYBE] Zededa | Early Career & Internships (Opportunistic) 
+## 13. [MAYBE] City of Austin | Business Intelligence Consultant (Austin Budget and Organizational Excellence)
+- Link: https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-City-Hall/Business-Intelligence-Consultant--Austin-Budget-and-Organizational-Excellence-_JR106137-1
+- Location: Austin City Hall ; Austin City Hall (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, power bi, sql, credit, data quality, git, publication, reporting, risk | Lacks: sap, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About This Position Job Description: Purpose: Under general supervision, is responsible for utilizing Business Intelligence (BI) tools to help business teams maintain and drive improvement in business results. Duties, Functions and Responsibilities: Essential duties and functions, pursuant to the Americans with Disabilities Act, may include the following. Other related duties may be assigned. Analyzes business and functional requirements and translates these requirements into robust, scalable, and operable solutions. Collects, analyzes, and shares data to help business teams drive improvement in key business metrics, customer experience, and business results. Utilizes database and web application technologies to design, develop, and evaluate innovative business intelligence tools and automated reports. Designs, develops, and tests BI solutions such as databases, data warehouses, queries and views, reports, and dashboards. Performs conversions, imports, and exports of data within and between internal and external software systems. Merges BI platforms with enterprise systems and applications and documents new and existing models, solutions, and implementations. Enhances the performance of BI tools by defining data to filter and indexes. Troubleshoots BI tools, systems, and software. Troubleshoots reported data loads or reconciliation inconsistencies in conjunction with the sites for data models and/or reports. Tracks, monitors, and analyzes performance and production issues, and implements improvements. Supports and helps manage external resources, such as service providers and vendor support and participates in vendor evaluations. Maintains the quality of Metadata Repository by adding, modifying, and deleting data. Provides input to the development of data/information quality metrics. Tracks and reports on issues and enhancement requests for the business in a timely manner. Analyzes and tests new releases/versions of software. Designs and delivers end-user training and training materials. Trains users to transform data into action-oriented information and to use that information correctly. Responsibilities - Supervisor and/or Leadership Exercised: May provide leadership, work assignments, evaluation, training, and guidance to others. Knowledge, Skills, and Abilities: Must possess required knowledge, skills, abilities, and experience and be able to explain and demonstrate, with or without reasonable accommodations, that the essential functions of the job can be performed. Knowledge of reporting analysis, design, and programming principles as well as knowledge of multiple industry standard reporting tools such as Crystal and Business Objects. Knowledge of industry standard database systems such as MS, SQL, and Oracle. Knowledge of Software Development Life Cycle (SDLC) and Information Technology Infrastructure Library (ITIL) concepts. Knowledge of release, change, configuration, and incident management. Knowledge of industry reporting techniques and developing and maintaining interactive reports. Knowledge of relational data modeling and relational database design. Knowledge of standard industry ERP technologies such as SAP. Knowledge of business operations as well as one or more business functional areas. Skill in data analysis and data mining. Skill in identifying and solving system and application problems. Skill in coordinating work projects and providing technical assistance. Skill in preparing data structures, flowcharts, and logic flow diagrams. Skill in applying migration procedures. Skill in analyzing and meeting the data processing needs of users. Skill in working with people of varying technical abilities in a team environment. Skill in training groups on reporting standards. Skill in analyzing major system reporting problems and applying appropriate solutions. Skill in actively participating in functional unit testing, integration testing, stress testing, systems testing, and user acceptance testing. Ability to learn City specific and industry standard reporting tool sets. Ability to explain complex technical information in business terms and communicate clearly and effectively both verbally and in writing. Ability to support and work with Business Intelligence/Data Warehousing environments. Ability to establish and maintain effective working relationships with City staff and the general public. Minimum Qualifications: Graduation with a Bachelor's degree from an accredited four (4) year college or university with major coursework in a related field, plus five (5) years of relevant experience in consultation and the utilization of BI tools. Graduation with a Master's degree from an accredited college or university may substitute for up to two (2) years of the required experience. Preferred Qualifications: Experience developing business intelligence solutions using Microsoft Power BI, including DAX, Power Query, and data modeling. Experience using Microsoft Power Automate or similar workflow automation tools to streamline business processes, improve data quality, or support reporting solutions. Experience leading the development of dashboards or analytical products through their full lifecycle, from business requirements gathering through implementation and ongoing improvement. Experience applying visual design, digital accessibility standards, and web publishing technologies to develop engaging, accessible, and user-centered reports, dashboards, and digital publications. &#xa;&#xa; Compensation Range: The hiring range for this position is $75,950.00-$95,700.00&#xa;&#xa; Physical Location: 301 W 2nd St&#xa;Austin, TX 78701&#xa;&#xa;&#xa; Notes to Candidate: Austin Budget and Organizational Excellence is seeking a forward-thinking, intellectually curious professional to develop innovative data products that support strategic decision-making, organizational performance, and public transparency across the City of Austin. The Business Intelligence Consultant will combine technical expertise, analytical thinking, and business consulting to translate complex business needs into meaningful, reliable, and actionable data products. This position will partner with departments across the City to design, develop, maintain, and continuously improve dashboards, reporting tools, and analytical solutions that provide City leadership, staff, and Austinites with accessible and data-driven insights. The ideal candidate is a proactive problem-solver who demonstrates initiative, exercises sound professional judgment, and takes ownership of projects from initial discovery through implementation and continuous improvement. They are quick to learn and committed to designing intuitive, user-centered data products that are well-documented, sustainable, and accessible. When completing the City of Austin employment application: Please be sure to detail on the application all previous employment that you wish to be considered as part of your qualifications. A detailed, complete employment  [...]
+
+---
+
+## 14. [MAYBE] CDW Corporation | Azure AI Engineer – Managed Services - 7 positions available
+- Link: https://cdw.wd5.myworkdayjobs.com/careers/job/Virtual---Illinois/Azure-AI-Engineer---Managed-Services---7-positions-available_R26_00003700
+- Location: 2 Locations ; Virtual - Illinois ; Remote – USA (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~53 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 8 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, python, regression, healthcare, pipeline, portfolio, reporting | Lacks: azure
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Summary: The Azure AI Engineer – Managed Services operates and optimizes deployed AI solutions across Microsoft 365, Copilot, Azure AI, Fabric, and agent ecosystems. They own monitoring, incident response, model and agent lifecycle activities, governance controls, and continuous improvement work that keeps customer AI investments secure, adopted, and tied to business outcomes after deployment. The role sits within the Managed AI Success initiative of CDW's FY27 Microsoft SPF investment and works alongside architects, Azure AI Engineers, and Modern Work AI Engineers to sustain production AI services at scale. Please note there are 7 positions available. What you will do: Monitor the health, performance, cost, and consumption of deployed AI services across Microsoft 365 Copilot, Azure AI, Azure OpenAI, Fabric, and customer agent estates. Respond to and resolve incidents affecting AI services, agents, connectors, and data pipelines, driving root cause analysis and permanent corrective action. Execute model and agent lifecycle activities, including version upgrades, prompt and grounding updates, regression testing, and controlled release into customer environments. Maintain governance and responsible AI controls covering data access, identity, sensitivity labeling, content safety, auditing, and usage policy enforcement. Tune deployed solutions for accuracy, latency, and cost, and recommend optimizations that improve adoption and measurable business outcomes. Track adoption and usage telemetry, produce service reporting, and translate findings into improvement plans reviewed with customers. Support change management, runbook development, and knowledge transfer so operational practices remain repeatable across the managed AI portfolio. Produce proof of execution artifacts such as deployment logs, release notes, and evidence of live agents and services in support of program reporting requirements. What we expect of you: Bachelor's degree and 5 years of total IT experience, OR 9 years of total IT experience. 2-3 years of experience in cloud, Microsoft 365 or AI platform operations, support, or managed services delivery. Frontier Transformation badge certifications required within 60 days of hire - at least one of AI-103, GH-300, or AB-100. Hands-on experience operating Microsoft 365, Copilot, or Azure AI workloads in production customer environments. Working knowledge of AI and generative AI concepts, including prompt design, retrieval grounding, and agent behavior. Experience with Copilot Studio, Azure AI Foundry, Azure OpenAI, or comparable agent and model platforms. Working knowledge of Microsoft Entra ID, Purview, and Microsoft 365 governance controls as they apply to AI workloads. Strong troubleshooting skills, excellent communication, and the ability to work directly with customers in a collaborative team environment. Additional certifications (SC-300, SC-401, DP-600), experience with Microsoft Fabric or Power Platform, scripting with PowerShell or Python, and familiarity with ITIL and responsible AI governance frameworks, a plus. Pay range: $80,000 - $150,000 depending on experience and skill set Bonus target of 10%, paid quarterly - subject to terms and conditions of plan Benefits overview: https://cdw.benefit-info.com/ Salary ranges may be subject to geographic differentials CDW is committed to being an AI-fluent organization We’re looking for people who bring curiosity, a learner’s mindset, and a willingness to engage with ever-evolving technology and tools. We value adopting AI as a partner, openness to experimentation, and a shared interest in learning together on AI. Our goal is to create a culture where AI enhances—not replaces—human creativity and decision-making. You don’t need to be an expert today; what matters is your readiness to explore, adapt, and grow with us as we integrate AI responsibly and effectively into our work. Additionally, CDW is committed to fostering an equitable, transparent, and respectful hiring process for all applicants. During our application process, our goal is to understand your experience, strengths, skills, and qualifications. As an AI forward company, we see AI not just as a tool, but as a catalyst for new ways of thinking, creating, and communicating. We encourage candidates to embrace an AI mindset, one that’s curious, adaptive, and ready to explore what’s possible. We welcome thoughtful use of AI to expand your perspective and elevate how you share your story, while ensuring your application remains rooted in your own background, judgment, and voice. About Us CDW is a Fortune 500 technology solutions provider that helps businesses, government, education, and healthcare organizations achieve what’s possible through technology. What makes CDW different isn’t just what we do—it’s how we do it. At CDW we act as one—building trust, speaking candidly, and working together to achieve more. We play to win—focusing on what matters most and delivering for our customers. And we think forward—staying curious, moving fast, and continuously learning. We believe meaningful work happens when people feel supported, heard, and empowered to contribute. That’s why we think of ourselves as coworkers, not just employees—working together to solve complex challenges and deliver real impact for our customers and communities. As a full‑stack, full‑lifecycle technology partner, CDW brings deep expertise, strong relationships, and broad industry knowledge to help turn ideas into outcomes. When you join CDW, you become part of a collaborative environment where your work matters, your growth is supported, and your contributions help shape what’s next. Together, we deliver the full promise of what technology can do. Together, we Make Amazing Happen. CDW
+
+---
+
+## 15. [MAYBE] Kroll | Quantitative Finance Application Developer, Financial Instruments and Technology
+- Link: https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015544
+- Location: New York, NY, United States US
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~52 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): 19 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: pandas, python, sql, git, healthcare, pipeline, quantitative, reporting, risk, validation | Lacks: azure, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Kroll is a global financial and risk advisory firm and a leading independent provider of risk and financial advisory solutions. Kroll leverages its unique insights, data, and technology to help clients stay ahead of complex demands. With a global team of more than 6,500 experts across more than 30 countries and territories, the firm continues a nearly 100-year history of trusted expertise spanning risk, governance, transactions, and valuation. Kroll is a trusted advisor to 6 out of 10 Fortune 500 companies. Kroll's Private Asset Valuation Solutions (PAVS) practice is a leading valuation and advisory solutions provider to asset managers, hedge funds, banks, insurers, and private equity firms. We are seeking a Software Engineer (Python) with at least five years of software development experience to join the PAVS team to support the build of a greenfield financial platform. The role requires strong expertise in Python along with experience building APIs Other languages or front-end skills are an added advantage. Day to Day Responsibilities: Partner with PAVS valuation professionals to turn financial models and valuation methodologies into scalable, well-tested Python applications and backend services that power pricing analysis, historical trend reporting, and threshold alerts. Develop FastAPI services for business logic, data validation, and integration with on-premises SQL Server and Azure Blob Storage. Design and optimize SQL queries, stored procedures, and database structures. Build and maintain data processing pipelines and scheduled jobs, with robust error handling and performance tuning. Participate in code reviews, sprint planning, and design discussions, working closely with product and business stakeholders. Essential Traits: 5+ years of software development experience, including hands-on Python application development. Bachelor’s degree in computer science, Engineering, or a related field, or equivalent practical experience. Strong Python skills, including object-oriented design, asynchronous programming, NumPy/pandas, and writing clean, testable, maintainable code. FastAPI experience, including REST APIs, validation, error handling, and security. Experience with Git, automated testing (for example, pytest), debugging, and troubleshooting production Python applications. Preferred Skills Other languages or front-end frameworks (for example, TypeScript, React, or Angular); CI/CD pipelines; and exposure to financial instruments, valuation, or financial modeling. Your recruiter will be happy to walk you through your U.S.-specific benefits, which include: Healthcare Coverage: Comprehensive medical, dental, and vision plans. Time Off and Leave Policies: Generous paid time off (PTO), paid company holidays, generous parental and family leave. Protective Insurances: Life insurance, short- and long-term disability coverage, and accident protection. Compensation and Rewards: Competitive salary structures, performance-based incentives, and merit-based compensation reviews. Retirement Plans: 401(k) plans with company matching. Please note that benefits may vary by region, department and role. We encourage you to speak with your recruiter to learn more about the specific benefits available for your position. About Kroll Join the global leader in risk and financial advisory solutions—Kroll. With a nearly century-long legacy, we blend trusted expertise with cutting-edge technology to navigate and redefine industry complexities. As a part of One Team, One Kroll, you'll contribute to a collaborative and empowering environment, propelling your career to new heights. Ready to build, protect, restore and maximize our clients’ value? Your journey begins with Kroll. In order to be considered for a position, you must formally apply via careers.kroll.com. We are proud to be an
+
+---
+
+## 16. [MAYBE] Zededa | Early Career & Internships (Opportunistic) 
 - Link: https://ats.rippling.com/zededa/jobs/ab1cfcd1-b531-4c3b-9d5b-e0da72dbd7a8
 - Location: San Jose, CA United States
 - Posted: new since the previous sweep (board shows no date)
@@ -263,7 +471,7 @@ Early Career & Internships (Opportunistic) Early Career & Internships (Opportuni
 
 ---
 
-## 11. [MAYBE] J.S. Held | Data Analyst
+## 17. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068
 - Location: Fairview Heights IL us
 - Posted: Dec 15 04:03 ET
@@ -278,7 +486,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 12. [MAYBE] J.S. Held | Data Analyst
+## 18. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167225779
 - Location: Fairview Heights IL us
 - Posted: Dec 15 09:06 ET
@@ -293,7 +501,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 13. [MAYBE] Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D
+## 19. [MAYBE] Carnegie Mellon University | Research Assistant - Kenneth C. Griffin School of Computer Science - S3D
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---Kenneth-C-Griffin-School-of-Computer-Science---S3D_2025471
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -308,7 +516,7 @@ Carnegie Mellon University is a private, global research university that stands 
 
 ---
 
-## 14. [MAYBE] JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate
+## 20. [MAYBE] JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801495
 - Location: Jersey City, NJ, United States US New York, NY, United States
 - Posted: Dec 15 (board gives the date only)
@@ -323,7 +531,22 @@ Join a team where you can turn advanced machine learning and modern software eng
 
 ---
 
-## 15. [MAYBE] Peregrine | GTM AI Engineer
+## 21. [MAYBE] Ford Motor Company | Full Stack Data Engineer
+- Link: https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75817
+- Location: Dearborn, MI, United States US
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~44 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 133 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, bigquery, gcp, python, sql, data quality, pipeline | Lacks: dbt, java, scala
+- Eligibility: CHECK | For a detailed look at our benefits, click here: https://fordcareers.co/GSR Candidates for positions with Ford Motor Company must be legally authorized to work in the United States.
+
+### Job description
+
+At Ford Motor Company, we believe freedom of movement drives human progress. We also believe in providing you with the freedom to define and realize your dreams. With our incredible plans for the future of mobility, we have a wide variety of opportunities for you to accelerate your career potential as you help us define tomorrow’s transportation. What you’ll be able to do: Full Stack Data Engineer - positions offered by Ford Motor Company (Dearborn, Michigan). Note, this is a purely telecommuting/work-from-home position whereby the employee may reside anywhere within the U.S. Spearhead the design, development, and maintenance of scalable data ingestion and curation pipelines from diverse sources. Ensure data is standardized, high-quality, and optimized for analytical use. Leverage cutting-edge tools and technologies, including Python, SQL, and DBT/Dataform, build robust and efficient data pipelines. Utilize your full-stack skills to contribute to seamless end-to-end development, ensuring smooth and reliable data flow from source to insight. Leverage your deep expertise in GCP services (BigQuery, Dataflow, Pub/Sub, Cloud Functions, etc.) to build and manage data platforms that not only meet but exceed business needs and expectations. Implement and manage robust data governance policies, access controls, and security best practices, fully utilizing GCP's native security features to protect sensitive data. Employ Astronomer and Terraform for efficient data workflow management and cloud infrastructure provisioning, championing best practices in Infrastructure as Code (IaC). Continuously monitor and improve the performance, scalability, and efficiency of data pipelines and storage solutions, ensuring optimal resource utilization and cost-effectiveness. Collaborate effectively with data architects, application architects, service owners, and cross-functional teams to define and promote best practices, design patterns, and frameworks for cloud data engineering. Proactively automate data platform processes to enhance reliability, improve data quality, minimize manual intervention, and drive operational efficiency. Clearly and transparently communicate complex technical decisions to both technical and non-technical stakeholders, fostering understanding and alignment. Stay ahead of the curve by continuously learning about industry trends and emerging technologies, proactively identifying opportunities to improve our data platform and enhance our capabilities. complex business requirements into optimized data asset designs and efficient code, ensuring that our data solutions directly contribute to business goals. Develop comprehensive documentation for data engineering processes, promote knowledge sharing, facilitating collaboration, and ensuring long-term system maintainability. You'll have... Master’s degree or foreign equivalent in Computer Science, Information Technology, Information Systems, Data Analytics, Computer Engineering, Data Science or a related field. Experience and/or education must include the following skills: 1. Utilizing Python, Java, or Cypher to design and develop multilanguage codebases. 2. Utilizing NoSQL and SQL database technologies and databases including data modeling and GCP BigQuery. 3. Leveraging cloud platform to build end-to-end pipeline for data engineering and software engineering. 4. Designing and implementing large-scale distributed systems in a cloud-native environment (Google Cloud Platform or AWS cloud). 5. Data Warehousing strategy and data architecture. 6. Utilizing Terraform for continuous integration and multi-cloud continuous delivery to develop and maintain CI/CD pipelines and automate the testing and deployment process. 7. Data Governance Framework, Data encryption, and Data masking techniques in cloud environments and data assets development. We are offering a salary of $129,397.00 - $184,338.84/yr. You may not check every box, or your experience may look a little different from what we've outlined, but if you think you can bring value to Ford Motor Company, we encourage you to apply! As an established global company, we offer the benefit of choice. You can choose what your Ford future will look like: will your story span the globe, or keep you close to home? Will your career be a deep dive into what you love, or a series of new teams and new skills? Will you be a leader, a changemaker, a technical expert, a culture builder…or all the above? No matter what you choose, we offer a work life that works for you, including: • Immediate medical, dental, and prescription drug coverage • Flexible family care, parental leave, new parent ramp-up programs, subsidized back-up child care and more • Vehicle discount program for employees and family members, and management leases • Tuition assistance • Established and active employee resource groups • Paid time off for individual and team community service • A generous schedule of paid holidays, including the week between Christmas and New Year's Day • Paid time off and the option to purchase additional vacation time. For a detailed look at our benefits, click here: https://fordcareers.co/GSR Candidates for positions with Ford Motor Company must be legally authorized to work in the United States. Verification of employment eligibility will be required at the time of hire.
+
+---
+
+## 22. [MAYBE] Peregrine | GTM AI Engineer
 - Link: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764364005
 - Location: San Francisco, California, United States
 - Posted: Dec 14 19:15 ET
@@ -338,7 +561,7 @@ Backed by leading Silicon Valley investors, Peregrine helps public safety organi
 
 ---
 
-## 16. [MAYBE] City of Philadelphia | Data Engineer
+## 23. [MAYBE] City of Philadelphia | Data Engineer
 - Link: https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167294247
 - Location: Philadelphia PA us
 - Posted: Dec 15 14:36 ET
@@ -353,7 +576,7 @@ This is professional and technical work in the field of data engineering and ent
 
 ---
 
-## 17. [MAYBE] City of New York | Data Engineering Developer
+## 24. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448146
 - Location: Queens NY us
 - Posted: Dec 15 06:34 ET
@@ -368,7 +591,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 18. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 25. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017447753
 - Location: New York City NY us
 - Posted: Dec 15 06:33 ET
@@ -383,7 +606,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 19. [MAYBE] Southern Company | Pricing Analyst - Contract Administration & Risk
+## 26. [MAYBE] Southern Company | Pricing Analyst - Contract Administration & Risk
 - Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23263
 - Location: Atlanta, GA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -398,7 +621,7 @@ JOB SUMMARY Georgia Power and Southern Company are experiencing extraordinary gr
 
 ---
 
-## 20. [MAYBE] Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D
+## 27. [MAYBE] Carnegie Mellon University | Research Associate - Kenneth C. Griffin School of Computer Science - S3D
 - Link: https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Associate---Kenneth-C-Griffin-School-of-Computer-Science---S3D_2025450
 - Location: Pittsburgh, PA ; Pittsburgh, PA (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -413,7 +636,7 @@ Carnegie Mellon University is a private, global research university that stands 
 
 ---
 
-## 21. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
+## 28. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Emerging-Payments---AirKey_R1005307-2
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -428,7 +651,7 @@ Senior Data Analyst - Emerging Payments & AirKey At Capital One, data is at the 
 
 ---
 
-## 22. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
+## 29. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
 - Link: https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job
 - Location: South Jordan, UT, US
 - Posted: new since the previous sweep (board shows no date)
@@ -443,7 +666,7 @@ Overview Opening available for Sr. Data Engineer – Risk Adjustment at Structur
 
 ---
 
-## 23. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
+## 30. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Analytics-Insights_R0017956
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -458,7 +681,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 24. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
+## 31. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
 - Link: https://job-boards.greenhouse.io/scopely/jobs/5504747008?gh_jid=5504747008
 - Location: US - United States
 - Posted: Dec 15 07:22 ET
@@ -473,7 +696,7 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 
 ---
 
-## 25. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
+## 32. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
 - Link: https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Senior-Financial-Analyst--Manufacturing-Finance---Analytics_JR101630
 - Location: 2 Locations ; Farmers Branch, TX ; Remote, TX (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -488,7 +711,7 @@ Forming Our Future together FormFactor, Inc. (NASDAQ: FORM), is a leading provid
 
 ---
 
-## 26. [MAYBE] Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required
+## 33. [MAYBE] Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required
 - Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348603
 - Location: Newark, NJ, United States US United States
 - Posted: Dec 15 (board gives the date only)
@@ -503,7 +726,7 @@ Oracle Life Sciences is seeking a Senior Biostatistics with a minimum of a Maste
 
 ---
 
-## 27. [MAYBE] PatientPoint | Sr. Pricing Analyst
+## 34. [MAYBE] PatientPoint | Sr. Pricing Analyst
 - Link: https://job-boards.greenhouse.io/patientpoint/jobs/4763069005
 - Location: Cincinnati, Ohio, United States
 - Posted: Dec 15 14:26 ET
