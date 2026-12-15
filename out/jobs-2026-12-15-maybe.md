@@ -10,13 +10,14 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 4 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
 | 5 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
 | 6 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
-| 7 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
-| 8 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
-| 9 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
-| 10 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 11 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 12 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
-| 13 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 7 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
+| 8 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
+| 9 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
+| 10 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
+| 11 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 12 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 13 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
+| 14 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
 
 ---
 
@@ -143,7 +144,22 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 7. [MAYBE] Peregrine | GTM AI Engineer
+## 7. [MAYBE] J.S. Held | Data Analyst
+- Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167225779
+- Location: Fairview Heights IL us
+- Posted: Dec 15 09:06 ET
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, healthcare, reporting, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+J.S. Held is seeking an organized, detail-oriented professional to provide research, project coordination, and administrative support to its Environmental, Health & Safety Practice. Based in Fairview Heights, Illinois, this hybrid position will support technical consulting professionals, project managers, and practice leadership across a variety of environmental, health and safety engagements. The position combines project documentation, technical research assistance, administrative coordination, and local office support. The successful candidate must be comfortable working independently, managing competing priorities, and coordinating with professionals located throughout the United States. Job Responsibilities Technical Research and Project Support Assist technical professionals with research, information gathering, and document organization. Conduct preliminary literature searches and organize scientific and technical reference materials. Assist with preparation, formatting, and quality control of technical reports, presentations, and other deliverables. Maintain organized project records, reference materials, and supporting documentation. Support litigation consulting engagements through document management, information tracking, and preparation of supporting materials. Assist with data entry, spreadsheet management, and compilation of project information. Project Coordination and Administration Support project managers with administrative activities throughout the project lifecycle. Assist with project setup, documentation, and coordination with internal support teams. Track project deliverables, deadlines, and outstanding information requests. Coordinate document requests and communications among project teams. Assist with preparing proposals, correspondence, and project-related materials. Support accurate project documentation and administrative closeout. Office Administration and Coordination Serve as a local administrative resource for the Fairview Heights office. Coordinate office supplies, equipment requests, and routine administrative needs. Assist with conference room scheduling, meetings, and visitor arrangements. Coordinate with corporate departments regarding facilities, technology, and other office support requirements. Assist with incoming correspondence, mail, and document distribution. Support onboarding activities and logistical arrangements for new employees. Practice and Operational Support Assist EH&S leadership with administrative reporting and information management. Assist with timekeeping, expenses and invoicing using the J.S. Held systems and coordinating the activities for the Fairview Heights office in accordance with weekly and monthly Practice expectations. Maintain spreadsheets, tracking systems, and operational records. Support coordination between technical staff, project managers, and corporate administrative teams. Assist with organizing practice meetings, training activities, and internal communications. Identify opportunities to improve administrative efficiency and consistency. Required Associate's degree, bachelor's degree, or equivalent relevant professional experience. Ten or more years of experience in administrative support, project coordination, research assistance, or a related position. Strong proficiency with Microsoft Word, Excel, Outlook, PowerPoint, and Teams. Excellent organizational skills and attention to detail. Strong written and verbal communication skills. Ability to manage multiple assignments and deadlines. Ability to work independently in a hybrid environment. Professional judgment when handling confidential information. Preferred Experience managing accounting functions within environmental consulting, scientific consulting, engineering, healthcare, legal services, or another professional services organization. Experience working in environmental consulting, scientific consulting, engineering, healthcare, legal services, or another professional services organization. Experience supporting technical professionals consulting engagements. Familiarity with project management and document management systems. Experience preparing technical documents, proposals, and presentations. Familiarity with scientific research databases or literature searches. Experience coordinating administrative activities across multiple offices or geographic locations. Work Arrangement This position will operate under a hybrid work arrangement based in Fairview Heights, Illinois. The successful candidate will: Work remotely when assigned responsibilities do not require an office presence. Maintain regular availability during established business hours. Report to the Fairview Heights office on an agreed schedule. Attend the office when necessary to support meetings, visitors, administrative activities, and operational requirements. Collaborate remotely with J.S. Held professionals across multiple offices. The specific number of required in-office days will be established by management. Some of the Benefits We Have Include J.S. Held understands all our employees are people and sometimes life needs flexibility. We work to always provide an environment that best supports and suits our team’s needs. Our flexible work environment allows employees to work remotely, when needed Flexible Time Off Policy Medical, Dental, and Vision Insurance 401k Match Commuter Benefits A reasonable estimated hourly salary is $39.66. Any offered salary range is based on a wide array of factors including but not limited to skillset, experience, training, location, scope of role, management responsibility, etc. Other Duties Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. By submitting your application, you acknowledge that you have read the J.S. Held Online Privacy Notice and hereby freely and unambiguously give informed consent to the collection, processing, use, and storage of your personal information as required and described therein. Please explore what we’re all about at www.jsheld.com.
+
+---
+
+## 8. [MAYBE] Peregrine | GTM AI Engineer
 - Link: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764364005
 - Location: San Francisco, California, United States
 - Posted: Dec 14 19:15 ET
@@ -158,7 +174,7 @@ Backed by leading Silicon Valley investors, Peregrine helps public safety organi
 
 ---
 
-## 8. [MAYBE] City of New York | Data Engineering Developer
+## 9. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448146
 - Location: Queens NY us
 - Posted: Dec 15 06:34 ET
@@ -173,7 +189,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 9. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 10. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017447753
 - Location: New York City NY us
 - Posted: Dec 15 06:33 ET
@@ -188,7 +204,7 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 10. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
+## 11. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
 - Link: https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job
 - Location: South Jordan, UT, US
 - Posted: new since the previous sweep (board shows no date)
@@ -203,7 +219,7 @@ Overview Opening available for Sr. Data Engineer – Risk Adjustment at Structur
 
 ---
 
-## 11. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
+## 12. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Analytics-Insights_R0017956
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -218,7 +234,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 12. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
+## 13. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
 - Link: https://job-boards.greenhouse.io/scopely/jobs/5504747008?gh_jid=5504747008
 - Location: US - United States
 - Posted: Dec 15 07:22 ET
@@ -233,7 +249,7 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 
 ---
 
-## 13. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
+## 14. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
 - Link: https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Senior-Financial-Analyst--Manufacturing-Finance---Analytics_JR101630
 - Location: 2 Locations ; Farmers Branch, TX ; Remote, TX (United States of America)
 - Posted: Dec 14 (board gives the date only)
