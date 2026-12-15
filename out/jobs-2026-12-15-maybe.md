@@ -4,26 +4,108 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
-| 2 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 3 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
-| 4 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
-| 5 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 6 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
-| 7 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
-| 8 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
-| 9 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
-| 10 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
-| 11 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
-| 12 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 13 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 14 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
-| 15 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
-| 16 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 1 | Northwestern Medicine | Quantitative Research Engineer (Griffin Esophageal Center) | 74 | none found (check myvisajobs) | Dec 15 12:24 ET |
+| 2 | Clera | Mid-Level AI Engineer | 67 | none found (check myvisajobs) | Dec 15 12:13 ET |
+| 3 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 15 05:44 ET |
+| 4 | BNY | Associate, Data Analyst & BI | 55 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 5 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 15 06:35 ET |
+| 6 | Hewlett Packard (HP) | Data Scientist | 55 | none found (check myvisajobs) | Dec 14 (board gives the date only) |
+| 7 | WSP | Experienced Professional, Data Science | 54 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 8 | Red Bull | 2027 Internship, Summer - Data Science | 54 | 3 in data/analytics/finance occupations | Dec 15 01:07 ET |
+| 9 | Zededa | Early Career & Internships (Opportunistic)  | 47 | none found (check myvisajobs) | new since the previous sweep (board shows no date) |
+| 10 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 04:03 ET |
+| 11 | J.S. Held | Data Analyst | 45 | 5 in data/analytics/finance occupations | Dec 15 09:06 ET |
+| 12 | JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate | 44 | 1098 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 13 | Peregrine | GTM AI Engineer | 43 | 3 in data/analytics/finance occupations | Dec 14 19:15 ET |
+| 14 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 15 06:34 ET |
+| 15 | City of New York | Research Assistant (Part-Time) | 40 | none found (check myvisajobs) | Dec 15 06:33 ET |
+| 16 | Southern Company | Pricing Analyst - Contract Administration & Risk | 40 | 7 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 17 | Capital One | Senior Data Analyst - Emerging Payments & AirKey | 64 | 458 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 18 | Cotiviti | Senior Data Engineer – Risk Adjustment | 62 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 19 | Horizon media | Senior Analyst, Analytics Insights | 62 | 12 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 20 | Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks | 59 | 6 in data/analytics/finance occupations | Dec 15 07:22 ET |
+| 21 | FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics | 55 | 3 in data/analytics/finance occupations | Dec 14 (board gives the date only) |
+| 22 | Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required | 55 | 136 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Clera | AI Engineer, Core Product
+## 1. [MAYBE] Northwestern Medicine | Quantitative Research Engineer (Griffin Esophageal Center)
+- Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167273669
+- Location: Chicago IL us
+- Posted: Dec 15 12:24 ET
+- Scanner fit: ~74 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, machine learning, python, pytorch, sql, tensorflow, time series, classification, credit, docker, git, healthcare, kubernetes | Lacks: c++  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Quantitative Research Engineer reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards. The Research and Development Engineer is responsible for developing technology that impactful. Focuses on solving real-world problems that will work seamless with the end user. Northwestern Medicine Information Services drives innovative, high-value solutions to transform health care. We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly. Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by: Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies Implementing advanced technologies in clinical and administrative areas Furthering development of the end user support model to help enhance modern infrastructure Responsibilities: Design software and hardware solutions in a team-based environment. Working closely with the end user to support and improve workflows. Stay current on development tools, programming techniques and computing equipment; participating in educational opportunities; reading professional publications. Minimum Requirements: Education: Bachelor’s degree in Computer Science, Engineering, Mathematics, Physics, or related technical field or Master’s related to healthcare with some technical background. Experience: Experience working directly in software development, ML/AI, or healthcare related field. Experience and proficiency with: Manipulating a broad range of data types (e.g. text, 2D images, time series data) Traditional ML techniques (gradient descent, decision trees, etc.) High-level machine learning APIs (Pytorch, JAX, Tensorflow) Design and optimization of data pipelines Python (or similar Object-Oriented language) or C. git/Github, Containers Behavioral Attributes: Excellent written and verbal communication skills Comfort meeting with range of technical and clinical staff. Preferred: Advanced degree in Computer Science, Engineering, Mathematics, Physics, or related technical field Experience with a range of data types and manipulations Multimodal unstructured data (text, 2D images, video, 3D/4D tomographic imagery, waveforms, time series, sparse data) Understanding of how to write optimized data queries (SQL, NoSQL, legacy formats) ML/AI tools and methods: ML/AI optimization for training (distributed and others) and inference (ONNX) Deep neural network architectures (transformers, convolutional neural networks, recurrent neural networks, etc.) Design and optimization of high throughput data pipelines and computer infrastructure Low-level hardware programming (C, C++, Rust, assembly, Verilog/VHDL) Network design and infrastructure Containerization platforms and orchestration infrastructure (Docker, Kubernetes) Hybrid cloud infrastructure combining on-and-off prem high performance computing. Data and infrastructure security Domain specific tooling Weights & Biases/Tensorboard, unit testing methodologies, management of large code bases. Ability to robustly document solutions, including diagrams, charts, etc. Integrating code base with standardized documentation platforms (Sphinx) Healthcare Health care data experience (PHI/HIPAA, HL7 FHIR) Familiarity with FDA regulation Applied clinical experience. Northwestern Medicine
+
+---
+
+## 2. [MAYBE] Clera | Mid-Level AI Engineer
+- Link: https://jobs.ashbyhq.com/Clera/7940ce2b-5a57-449a-b563-c2d31a82a4cb
+- Location: San Francisco United States
+- Posted: Dec 15 12:13 ET
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, gcp, llm, python, sql, healthcare, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Join the core product team at a pre-seed SaaS startup building agentic systems that automate complex workflows across regulated and enterprise domains. You will develop production LLM services and full-stack AI products, with a focus on reliability, safety, and measurable user impact.
+
+
+WHAT YOU'LL DO
+
+ - Design and maintain agentic systems that automate multi-step workflows across healthcare, legal, fintech, logistics, and compliance.
+
+ - Own production RAG pipelines and retrieval infrastructure, including vector databases, embeddings, and indexing.
+
+ - Build multi-agent orchestration, tool-calling, memory, and reasoning components.
+
+ - Develop evaluations, automated tests, and safety and monitoring systems to track performance and reliability.
+
+ - Ship full-stack AI products by designing APIs and data models, building frontend and backend features, and operating production systems with CI/CD.
+
+ - Work with product and design partners to prioritize work, set success metrics, and iterate using user feedback and telemetry.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 2 to 8 years of software engineering experience delivering shipped user-facing or backend products.
+
+ - Production experience deploying LLMs or LLM-based services, including prompt design, orchestration, and tool integration.
+
+ - Proficiency in Python and TypeScript or React, or equivalent full-stack experience.
+
+ - Experience with AWS or GCP and relational or NoSQL databases.
+
+ - Working knowledge of RAG, vector databases, embeddings, and retrieval pipelines, plus experience owning production retrieval systems.
+
+ - Experience building agentic workflows, automated AI evaluations, testing, and monitoring; familiarity with frameworks such as LangGraph or CrewAI and orchestration tools such as Temporal or Trigger is useful.
+
+ - Experience with enterprise-ready or multi-tenant systems, high-throughput APIs, real-time features, or regulated domains such as healthcare, fintech, or legal is valuable.
+
+ - Familiarity with fine-tuning, parameter-efficient tuning, or multimodal models is a plus.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: $150,000 to $180,000 annually.
+
+
+LOCATION
+
+On-site in San Francisco, California.
+
+---
+
+## 3. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a
 - Location: San Francisco United States
 - Posted: Dec 15 05:44 ET
@@ -71,7 +153,7 @@ On-site in San Francisco, California.
 
 ---
 
-## 2. [MAYBE] BNY | Associate, Data Analyst & BI
+## 4. [MAYBE] BNY | Associate, Data Analyst & BI
 - Link: https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523
 - Location: New York, NY, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -86,7 +168,7 @@ Role Overview: This is an opportunity to contribute to Wealth Management by adva
 
 ---
 
-## 3. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 5. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448293
 - Location: New York NY us
 - Posted: Dec 15 06:35 ET
@@ -101,7 +183,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 4. [MAYBE] Hewlett Packard (HP) | Data Scientist
+## 6. [MAYBE] Hewlett Packard (HP) | Data Scientist
 - Link: https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States/Data-Scientist_3171880
 - Location: Spring, Texas, United States ; Spring, Texas, United States (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -116,7 +198,7 @@ Data Scientist Description - Job Summary • This role is responsible for analyz
 
 ---
 
-## 5. [MAYBE] WSP | Experienced Professional, Data Science
+## 7. [MAYBE] WSP | Experienced Professional, Data Science
 - Link: https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101066
 - Location: Seattle, WA, United States US
 - Posted: Dec 15 (board gives the date only)
@@ -131,7 +213,7 @@ This Opportunity Provides technical assistance and guidance for collecting, inte
 
 ---
 
-## 6. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
+## 8. [MAYBE] Red Bull | 2027 Internship, Summer - Data Science
 - Link: https://jobs.smartrecruiters.com/RedBull/744000167090889
 - Location: Morristown NJ us
 - Posted: Dec 15 01:07 ET
@@ -146,7 +228,22 @@ Communication skills in an elite sporting environment Ability to foster a data-d
 
 ---
 
-## 7. [MAYBE] J.S. Held | Data Analyst
+## 9. [MAYBE] Zededa | Early Career & Internships (Opportunistic) 
+- Link: https://ats.rippling.com/zededa/jobs/ab1cfcd1-b531-4c3b-9d5b-e0da72dbd7a8
+- Location: San Jose, CA United States
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~47 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: llm, python, ai agent, kubernetes, pipeline, research | Lacks: c++  | Note: no H-1B filings found for this employer internship open to graduates: confirm paid, 20+ h/week, degree-related and the end date early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Early Career & Internships (Opportunistic) Early Career & Internships (Opportunistic) About ZEDEDA ZEDEDA unlocks the value of AI where it matters most, enabling enterprises to create, secure and operate edge AI at scale. ZEDEDA’s Edge Intelligence products and solutions are used by global distributed enterprises to rapidly realize and deploy autonomous intelligence wherever they operate, turning real-time data into real and tangible business outcomes and decisions. Trusted by the world’s largest organizations, ZEDEDA is backed by world-class investors, with teams in the United States, Germany, India, and the United Arab Emirates. For more information, visit www.ZEDEDA.ai . Early in your career? Tell us why you belong at ZEDEDA. We hire for the person, not just the req. This is an always-open application for both Summer 2027 internships and full-time new-grad roles on our engineering teams. We review every application and create roles for the people who stand out. Because this is a future opportunities pipeline, we can't promise a timeline. We read every application and reply to everyone. What you could work on Edge AI: deploying and running models, including LLMs and computer vision, on hardware at the edge Kubernetes and cloud-native infrastructure: orchestrating apps across thousands of distributed devices Systems and platform engineering: Linux, virtualization, networking and security for EVE-OS and our cloud Developer tooling and automation: the tools, tests and AI agents that help us ship faster We're a small, senior engineering team in downtown San Jose. That means you won't be fixing typos in a corner of the codebase. You'll ship real features, sit in on design reviews, debug live systems and learn from engineers who've built infrastructure at scale. You'll fit right in if you Are graduating between December 2026 and June 2028, or graduated in the last 2 years Study computer science, computer or electrical engineering, data science or a related field, or you're self-taught with projects to show for it Have built something you're proud of : a capstone, research, an internship, an open-source contribution, a hackathon project or a home lab Know your way around at least one of Go, Python, C/C++ or Rust, and you're comfortable on the Linux command line Get excited about how things work under the hood, and you ask "why" a lot Why ZEDEDA Real impact from day one. Our platform runs for global enterprises in energy, manufacturing, logistics and retail. Learn fast. Small team, senior mentors, real ownership. Build with AI. We use AI tools across engineering and encourage you to as well. Open-source roots. Contribute to EVE-OS under the Linux Foundation. Benefits for full-time employees include stock options, medical, dental and vision, HSA/FSA, commuter benefits, company-paid life and disability insurance, and mental health care through Rula. Intern benefits may differ. The pay range for this role is: 100,000 - 150,000 USD per year (San Jose, CA - HQ) Apply now Engineering San Jose, CA Share on: Apply now Terms of service Privacy Cookies Powered by Rippling
+
+---
+
+## 10. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068
 - Location: Fairview Heights IL us
 - Posted: Dec 15 04:03 ET
@@ -161,7 +258,7 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 8. [MAYBE] J.S. Held | Data Analyst
+## 11. [MAYBE] J.S. Held | Data Analyst
 - Link: https://jobs.smartrecruiters.com/JSHeldLLC/744000167225779
 - Location: Fairview Heights IL us
 - Posted: Dec 15 09:06 ET
@@ -176,7 +273,22 @@ J.S. Held is seeking an organized, detail-oriented professional to provide resea
 
 ---
 
-## 9. [MAYBE] Peregrine | GTM AI Engineer
+## 12. [MAYBE] JP Morgan Chase | Wholesale Payments Operations - Applied AI ML Associate
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801495
+- Location: Jersey City, NJ, United States US New York, NY, United States
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~44 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, python, classification, pipeline, risk | Lacks: scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Join a team where you can turn advanced machine learning and modern software engineering into solutions that improve how payments operations run globally and partner closely with business and technology stakeholders to deliver measurable outcomes—faster decisioning, better risk detection, and smarter workflows—while building reliable, production-ready services. As an Applied AI/Machine Learning Engineer, within Wholesale Payments Operations, you will build, deploy, and continuously improve AI-enabled products that solve complex, high-impact business problems and translate ambiguous opportunities into clear technical approaches, develop models and services that perform in real production conditions, and help shape responsible, scalable adoption of modern AI. Job responsibilities: Deliver end-to-end AI solutions by framing problems, defining success metrics, and shipping production releases that drive measurable operational impact Partner with operations, product, and engineering stakeholders to design workflows that augment decision-making and reduce manual effort Build and deploy cloud-based AI services with strong reliability, monitoring, and operational readiness Develop and maintain data and evaluation pipelines that support repeatable training, testing, and continuous improvement in production Apply machine learning techniques across text and documents (for example: natural language processing, classification, document understanding, and optical character recognition) to enable automation and decision support Design AI-enabled automation with appropriate safeguards by defining interfaces, controlling behavior, and measuring quality, latency, and cost tradeoffs Improve codebases through refactoring, testing, documentation, and engineering best practices to maintain long-term quality and diagnose model and service performance issues, identify root causes, and implement improvements based on evidence and feedback loops Required qualifications, capabilities, and skills: Formal training or certification on applied artificial intelligence and machine learning concepts and 2+ years applied experience; Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent practical experience) Hands-on Python experience building production-grade software (services, APIs, testing, and refactoring) Experience deploying services to cloud infrastructure and supporting production constraints (reliability, observability, and latency) Demonstrated ability to apply machine learning to real-world text and document use cases and evaluate model quality using clear metrics Strong software engineering fundamentals, including object-oriented design and concurrency concepts Experience driving work from problem definition through deployment and iteration, including communicating tradeoffs and progress to partners Experience using AI coding assistants responsibly to improve delivery speed while maintaining code quality, security-mindedness, and test coverage Preferred qualifications, capabilities, and skills: Experience with managed machine learning platforms (for example: Amazon SageMaker or equivalent) for training and deployment workflows Experience building and operating large language model solutions, including structured evaluation approaches and guardrails Experience productionizing natural language processing and/or document understanding solutions at scale Experience designing AI-enabled automation workflows with measurable quality and ongoing monitoring in production and familiarity with prompt design and iterative improvement practices that make AI behavior reviewable and reproducible #LI-RB#   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 13. [MAYBE] Peregrine | GTM AI Engineer
 - Link: https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764364005
 - Location: San Francisco, California, United States
 - Posted: Dec 14 19:15 ET
@@ -191,7 +303,7 @@ Backed by leading Silicon Valley investors, Peregrine helps public safety organi
 
 ---
 
-## 10. [MAYBE] City of New York | Data Engineering Developer
+## 14. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017448146
 - Location: Queens NY us
 - Posted: Dec 15 06:34 ET
@@ -206,7 +318,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 11. [MAYBE] City of New York | Research Assistant (Part-Time)
+## 15. [MAYBE] City of New York | Research Assistant (Part-Time)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017447753
 - Location: New York City NY us
 - Posted: Dec 15 06:33 ET
@@ -221,7 +333,22 @@ The mission of the New York City Police Department is to enhance the quality of 
 
 ---
 
-## 12. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
+## 16. [MAYBE] Southern Company | Pricing Analyst - Contract Administration & Risk
+- Link: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23263
+- Location: Atlanta, GA, United States US
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 7 in data/analytics/finance occupations
+- Type: temporary/contract
+- Title scope: core | Has: excel, reporting, risk | Lacks: -  | Note: temporary or contract: confirm W-2 (not corp-to-corp), no fees, the end client, and the end date against the OPT and STEM OPT dates
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JOB SUMMARY Georgia Power and Southern Company are experiencing extraordinary growth, driven by unprecedented economic development and the arrival of some of the largest electric customers in the country. The Pricing Contracts and Risk team sits at the center of that momentum, strategically managing the customer agreements that power these landmark relationships. As a Pricing Analyst (Contract Administration & Risk), you will play a vital role in turning agreements into reliable results by keeping records, key obligations, billing handoffs, and reporting accurate and on track. This is a hands-on, high-visibility role in one of the fastest-growing areas of the company, with opportunities to simplify, automate, and strengthen how the team works. You will partner with teams across the organization and see the direct impact of your work on our customers and our success. The role is designed for someone who enjoys details, follows through, and wants to improve the process they own. JOB REQUIREMENTS Four-year degree in Business, Finance, Accounting, Engineering, Legal Studies, Supply Chain, or a related field Early-career candidates welcome; relevant internships, project work, or operational experience valued Experience with contract administration, operations, process improvement, reporting, or project coordination preferred Strong working knowledge of A.I, Excel and ability to organize, reconcile, and explain information; willingness to learn new systems and automation tools Experience with contracts, regulated utilities and revenue requirements is a plus Exceptional attention to detail, document discipline, organization, and consistent follow-through on repetitive as well as complex tasks Clear, concise communication; ability to identify missing information and follow up constructively across teams Ability to manage deadlines, competing requests, and handoffs using practical tracking tools Curiosity about why processes work as they do and initiative to propose practical improvements Sound judgment about when to resolve an issue independently and when to escalate contractual, financial, or compliance risks Demonstrates behaviors consistent with Georgia Power Company values: Safety First, Intentional Inclusion, Act with Integrity, and Superior Performance JOB RESPONSIBILITIES Take ownership of day-to-day administration of customer contracts for electric service: secure executed agreements, maintain complete records and version history, organize supporting documents, and respond to contract information requests with confidence Leverage contract management tools to enable reliable tracking of contract terms, pricing elements, milestones, service dates, notices, amendments, and follow-up items, and spot missing or conflicting information before it becomes an issue Ensure smooth post-execution handoffs to operational partners, including key provisions, effective dates, required setup actions, and evidence of completion Create recurring status reports, leadership-ready summaries, and insightful analyses of contract volumes, aging items, deadlines, and exceptions that help leaders make informed decisions Collaborate with Account Managers, Legal, Billing, and other project teams to clarify ownership and close administrative gaps Drive and support optimization initiatives: document recurring pain points, standardize checklists and templates, eliminate duplicate data entry, and help launch new contract lifecycle management workflows Test new process and system changes, document procedures, and measure the improvements that reduce rework and speed up turnaround time Grow your skills by supporting pricing analysis, risk reviews, regulatory filings, and other stretch assignments as capacity and readiness allows   Georgia Power is the largest electric subsidiary of Southern Company (NYSE: SO), America's premier energy company. Value, Reliability, Customer Service and Stewardship are the cornerstones of the Company's promise to 2.6 million customers in all but four of Georgia's 159 counties. Committed to delivering clean, safe, reliable, and affordable energy at rates below the national average, Georgia Power maintains a diverse, innovative generation mix that includes nuclear, coal and natural gas, as well as renewables such as solar, hydroelectric and wind. Georgia Power focuses on delivering world-class service to its customers every day and the Company is recognized by J.D. Power and Associates as an industry leader in customer satisfaction. For more information, visit www.GeogiaPower.com and connect with the Company on Facebook (Facebook.com/GeorgiaPower), Twitter (Twitter.com/GeorgiaPower) and Instagram (Instagram.com/ga_power). Southern Company (NYSE: SO ) is a leading energy provider serving 9 million customers across the Southeast and beyond through its family of companies. Providing clean, safe, reliable and affordable energy with excellent service is our mission. The company has electric operating companies in three states, natural gas distribution companies in four states, a competitive generation company, a leading distributed energy solutions provider with national capabilities, a fiber optics network and telecommunications services. Through an industry-leading commitment to innovation, resilience and sustainability, we are taking action to meet customers' and communities' needs while advancing our goal of net-zero greenhouse gas emissions by 2050. Our uncompromising values ensure we put the needs of those we serve at the center of everything we do and are the key to our sustained success. We are transforming energy into economic, environmental and social progress for tomorrow. Our corporate culture has been recognized by a variety of organizations, earning the company awards and recognitions that reflect Our Values and dedication to service. To learn more, visit www.southerncompany.com . Southern Company invests in the well-being of its employees and their families through a comprehensive total rewards strategy that includes competitive base salary, annual incentive awards for eligible employees and health, welfare and retirement benefits designed to support physical, financial, and emotional/social well-being. This position may also be eligible for additional compensation, such as an incentive program, with the amount of any bonus/awards subject to the terms and conditions of the applicable incentive plan(s). A summary of the benefits offered for this position can be found here https://seo.nlx.org/southernco/pdf/SOCO-Benefits.pdf . Additional and specific details about total compensation and beneﬁts will also be provided during the hiring process. Southern Company
+
+---
+
+## 17. [MAYBE] Capital One | Senior Data Analyst - Emerging Payments & AirKey
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst---Emerging-Payments---AirKey_R1005307-2
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -236,7 +363,7 @@ Senior Data Analyst - Emerging Payments & AirKey At Capital One, data is at the 
 
 ---
 
-## 13. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
+## 18. [MAYBE] Cotiviti | Senior Data Engineer – Risk Adjustment
 - Link: https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job
 - Location: South Jordan, UT, US
 - Posted: new since the previous sweep (board shows no date)
@@ -251,7 +378,7 @@ Overview Opening available for Sr. Data Engineer – Risk Adjustment at Structur
 
 ---
 
-## 14. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
+## 19. [MAYBE] Horizon media | Senior Analyst, Analytics Insights
 - Link: https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-Analyst--Analytics-Insights_R0017956
 - Location: New York, New York ; New York, New York (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -266,7 +393,7 @@ Job Description This is a posting representing a core business area we recruit f
 
 ---
 
-## 15. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
+## 20. [MAYBE] Scopely | Senior Product Analyst - Tiki Solitaire TriPeaks
 - Link: https://job-boards.greenhouse.io/scopely/jobs/5504747008?gh_jid=5504747008
 - Location: US - United States
 - Posted: Dec 15 07:22 ET
@@ -281,7 +408,7 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 
 ---
 
-## 16. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
+## 21. [MAYBE] FormFactor | Senior Financial Analyst, Manufacturing Finance & Analytics
 - Link: https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Senior-Financial-Analyst--Manufacturing-Finance---Analytics_JR101630
 - Location: 2 Locations ; Farmers Branch, TX ; Remote, TX (United States of America)
 - Posted: Dec 14 (board gives the date only)
@@ -293,4 +420,19 @@ Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPe
 ### Job description
 
 Forming Our Future together FormFactor, Inc. (NASDAQ: FORM), is a leading provider of essential test and measurement technologies along the full semiconductor product life cycle — from characterization, modeling, reliability, and design de-bug, to qualification and production test. Semiconductor companies rely upon FormFactor’s products and services to accelerate profitability by optimizing device performance and advancing yield knowledge. The company serves customers through its network of facilities in Asia, Europe, and North America. Rooted in our core values — Focus on the Customer, Ownership & Accountability, Respectfully & Effectively Communicate, and Motivate & Develop People — we foster an environment where diverse perspectives are not only welcomed but celebrated. Everyone can make an impact here. Whether it's improving products, supporting customers, or positively influencing peers and the community, the contributions of our people matter. Shift: The regular hours for this position are day shift. Job Description: Do you enjoy working at the intersection of manufacturing operations, finance, and data analytics? Are you interested in understanding what drives financial performance and using modern analytical tools to help business leaders make better decisions? FormFactor is seeking a Senior Financial Analyst, Manufacturing Finance & Analytics to serve as a Finance business partner to Manufacturing Operations. This role will analyze financial and operational performance, support forecasting and planning, improve management reporting, and develop scalable reporting and analytical solutions. This opportunity is well suited for someone who understands both the financial and operational implications of manufacturing decisions and is comfortable using data to challenge assumptions and influence outcomes. Key Responsibilities: Financial Analysis and Business Partnership Help Manufacturing Operations leaders understand financial performance, operational drivers, risks, and opportunities. Analyze manufacturing spending, cost performance, gross margin, productivity, capacity, utilization, yield, labor efficiency, throughput, and other key financial and operational measures. Perform variance and trend analysis, clearly explaining actual results compared with forecast and prior periods, and work with business partners to understand root causes of unusual results and emerging risks. Support forecasting, annual planning, and long-range planning activities. Develop financial models, ROI analyses, and business cases to evaluate manufacturing investments, cost-reduction opportunities, and productivity initiatives. Translate complex financial and operational information into clear recommendations for Finance and Operations leadership. Reporting and Data Analytics Develop and maintain recurring financial and operational reporting for Manufacturing Operations and Finance leadership. Build intuitive Power BI dashboards, and use Power Query to connect, clean, combine, validate, and transform data from multiple sources into effective data models, measures, and KPIs. Use Excel and other Microsoft tools to replace manual reporting with scalable, controlled, and maintainable solutions rather than one-time analyses. Partner with Finance and Operations stakeholders to establish consistent KPI definitions and reporting methodologies. Data Management and Process Improvement Work with financial, manufacturing, and operational data from ERP, planning, and reporting systems. Reconcile data across systems, establish controls to ensure completeness and accuracy, and document data sources, transformation logic, assumptions, and refresh procedures. Identify data-quality issues and partner with process owners to address underlying causes. Simplify and standardize Finance processes and improve the structure and reliability of existing financial models. Help advance the Finance organization's use of Microsoft analytics and automation capabilities. Preferred Qualifications & Experiences: Strong understanding of manufacturing processes, product costing, yields, capacity constraints and trade-offs, and the operational drivers that affect cost, quality, and profitability. Experience building ROI analyses, business cases, and investment justification models for manufacturing investments, cost-reduction opportunities, or productivity initiatives; experience supporting new product introductions is a plus. Advanced Excel and financial modeling skills, plus hands-on experience building Power BI dashboards and using Power Query to connect, clean, and transform data from multiple sources. Excellent communication and cross-functional collaboration skills, with the ability to work effectively with manufacturing operations, engineering, finance, and company leadership. Demonstrated ability to manage multiple priorities independently and deliver accurate analysis on forecast, planning, and reporting deadlines. Semiconductor manufacturing experience, including semiconductor test, probe card manufacturing, wafer fabrication, advanced packaging, MEMS, or a related environment. Experience with inventory valuation, standard costing, or cost roll processes in a manufacturing environment. Working knowledge of DAX, SQL, Power Pivot, or relational data-modeling concepts. Experience with ERP, enterprise planning, financial-reporting, or manufacturing-execution systems. Project management or cross-functional process-improvement experience. Skills: Accounting, Capacity Requirements, Communication, Cross-Functional Collaboration, Economics, Finance, Manufacturing Processes, Microsoft Excel, Microsoft Power BI, Product Costing, Product Costing and Inventory, ROI Analytics . Education & Experience: Minimum of 5 years of related experience with a Bachelor’s degree; or 3 years and a Master’s degree; or a PhD without experience; or equivalent work | Required . FormFactor Benefits: Benefits offered for this role include medical, dental, vision, EAP, short-term and long-term disability, life insurance, flexible spending and savings accounts, 401(k), ESPP and paid time off. Equal Employment Opportunity Statement FormFactor
+
+---
+
+## 22. [MAYBE] Oracle | Senior Biostatistics Researcher within Life Sciences- Masters Degree Required
+- Link: https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348603
+- Location: Newark, NJ, United States US United States
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 136 in data/analytics/finance occupations
+- Type: full-time (20 h/week stated)
+- Title scope: core | Has: excel, python, r, regression, sql, statistic, data cleaning, git, publication, quantitative, research, validation | Lacks: sas  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Oracle Life Sciences is seeking a Senior Biostatistics with a minimum of a Master’s degree to work alongside our Principal Investigators in leading and mentoring others in the completion of analytical components of research studies for our health outcomes projects. Our research help life science companies develop products that improve people’s lives and well-being. Our blend of consulting, data analytics, and real-world research and evidence enables clients to understand patients, physicians and payers, bring products to market quickly, navigate the regulatory pathway and negotiate payer reimbursement and coverage. Key Responsibilities Set and contribute to a positive working culture and environment that fosters a high level of productivity and efficiency, team collaboration and quality results that result in long-term client relationships Responsible for the leadership and development of research staff in the Health Outcomes, Real World Evidence team in the US Consult with research teams in the development of study protocols and execution of statistical analysis plans. Assist with data cleaning and data management of various types of data, such as survey and claims/EHR data. Execute the statistical analysis of assigned projects. Contribute toward process improvements with respect to data management and analysis. Present analytical results to clients. Contribute to publications (e.g., posters, manuscripts) for the methods and results sections. Mentor staff on research-specific skills including, statistical analysis, analytical interpretation, report writing, statistical analysis plan writing, and supporting writing for publications for relevant sections Mentor staff on consulting skills including client engagement skills, proactive client consulting, and engagement-extension consulting Work closely and potentially oversee external partners Lead and oversee process improvements with respect to project management, knowledge sharing and quality control Master’s degree in Biostatistics or a related quantitative field required (PhD would be a plus). Must have at least 3 years health outcomes/RWE experience in the pharmaceutical industry (either pharmaceutical/biotech company or health outcomes consulting company) Must have independent research experience and a publication history (peer-reviewed manuscripts strongly preferred) Must have at least 5 years of knowledge of and experience working with statistical regression models, such as linear regression, logistic regression, generalized linear models, survival and longitudinal analysis. Experience with non-parametric approaches data reduction techniques (e.g., factor analysis, SEM), model selection (e.g., LASSO), and machine-learning algorithms is desirable. Must have experience with data management and analysis of large and complex datasets. Experience in survey development, design, methods and data management for patient-reported outcome measures and validated instruments is desirable. Knowledge and experience of working with medical and/or prescription claims data is desirable. Knowledge and experience of working with electronic health records (EHR) data is desirable. Knowledge of development and validation techniques for scales (Classic Test Theory and IRT knowledge) and/or experience with patient preference studies (trade-off methods and DCE) is a plus. Previous managerial experience preferred Advanced ability to program in SAS, R, SPSS, or Stata (working or advanced knowledge in 3+ of these highly desirable); experience in developing macros/functions. Ability to use SQL, Python, and/or other programming languages highly desirable. Experience using sample weights in analysis is desirable. Intellectual horsepower, with the ability to comfortably deal with complex concepts and a curiosity that drives exploration and learning of new methodological approaches and methods. Effective organizational and time management skills – orchestrating, multitasking, and prioritizing with a strong attention to detail to accomplish goals in an efficient manner. Able to work independently and a self-learner. Proven ability to work on high functioning teams, building relationships and collaborating with local peers and virtual colleagues in support of business objectives. Excellent oral and written communication skills Proficiency in MS PowerPoint, MS Excel, MS Word Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $74,100 to $148,300 per annum. May be eligible for bonus and equity. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: 1. Medical, dental, and vision insurance, including expert medical opinion 2. Short term disability and long term disability 3. Life insurance and AD&D 4. Supplemental life insurance (Employee/Spouse/Child) 5. Health care and dependent care Flexible Spending Accounts 6. Pre-tax commuter and parking benefits 7. 401(k) Savings and Investment Plan with company match 8. Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 9. 11 paid holidays 10. Paid sick leave: 72 hours of paid sick leave upon date of hire. Refreshes each calendar year. Unused balance will carry over each year up to a maximum cap of 112 hours. 11. Paid parental leave 12. Adoption assistance 13. Employee Stock Purchase Plan 14. Financial planning and group legal 15. Voluntary benefits including auto, homeowner and pet insurance The role will generally accept applications for at least three calendar days from the posting date or as long as the job remains posted. As part of Oracle's onboarding process and consistent with applicable law, US-based employees are required to complete identity verification, which involves the collection and processing of their biometric information. Accommodations to this requirement may be granted following an individualized assessment. Only Oracle brings together  [...]
 
