@@ -4,26 +4,167 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 2 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 3 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 4 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 5 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 6 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 7 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 8 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 9 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 10 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 11 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 12 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 13 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 14 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 15 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 16 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 1 | OpenArt AI | Data Scientist (B2B) | 80 | none found (check myvisajobs) | Dec 16 12:47 ET |
+| 2 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 3 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 4 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 5 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 6 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 7 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 8 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 9 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 10 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 11 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 12 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 13 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 14 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 15 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 16 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 17 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] Cotiviti | Content Enablement Analyst
+## 1. [MAYBE] OpenArt AI | Data Scientist (B2B)
+- Link: https://jobs.ashbyhq.com/openart/09bc1c33-a8e4-48ac-a831-de4c16a77636
+- Location: San Carlos, California, USA USA remote
+- Posted: Dec 16 12:47 ET
+- Scanner fit: ~80 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, bigquery, dashboard, excel, forecast, gcp, hypothesis test, pandas, python, pytorch, scikit, sql, statistic, calibration | Lacks: salesforce  | Note: no H-1B filings found for this employer
+- Eligibility: OK | - Visa sponsorship available
+
+### Job description
+
+DATA SCIENTIST (B2B)
+
+
+
+🎨 ABOUT OPENART
+
+OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
+
+Our enterprise platform helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the 2026 Disney Accelerator and recognized by Notable Capital's Prosumer AI 40 as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
+
+
+
+
+🚀 WHY JOIN OPENART
+
+ - Ride an inflection point. OpenArt has grown 7–10X in revenue over the past 2 years, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
+
+ - Own the analytics engine behind B2B growth — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
+
+ - Direct impact on revenue. The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
+
+ - Meaningful equity, real upside at an early-stage company with strong momentum.
+
+ - Cross-functional partnership with Sales, B2B Marketing, Product, Finance, and the Data team.
+
+ - Build from 0 → 1. B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
+
+ - High ownership, low process, fast iteration environment.
+
+
+🎯 ABOUT THE ROLE
+
+We're looking for a B2B Data Scientist to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
+
+This role sits at the intersection of predictive modeling, experimentation, and B2B growth strategy. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
+
+You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
+
+
+
+
+🛠 WHAT YOU’LL DO
+
+
+PROPENSITY, PQL/MQL & LTV MODELING (PRIMARY)
+
+ - Build and own PQL (Product-Qualified Lead) models — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
+
+ - Build and own MQL (Marketing-Qualified Lead) scoring — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
+
+ - Build LTV models at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
+
+ - Develop look-alike and segmentation models to find new high-intent prospects based on the signals of our best B2B customers.
+
+ - Build expansion and churn-risk models for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
+
+ - Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
+
+
+B2B GROWTH, RETENTION & FUNNEL INSIGHTS
+
+ - Deep-dive analyses on the B2B funnel: self-serve signup → team expansion → paid conversion → retention → expansion.
+
+ - Own onboarding deep-dives — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
+
+ - Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
+
+ - Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
+
+
+EXPERIMENTATION
+
+ - Design, run, and analyze A/B tests and causal experiments across B2B signup, onboarding, pricing, and in-product expansion surfaces.
+
+ - Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
+
+ - Set the bar for experimental rigor on the B2B side.
+
+
+FORECASTING, PLANNING & ANOMALY DETECTION
+
+ - Build revenue and pipeline forecasts that feed quarterly and annual B2B goaling.
+
+ - Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
+
+ - Build and monitor fraud and anomaly detection signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
+
+
+COMMUNICATION & INFLUENCE
+
+ - Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
+
+ - Own the metric definitions and dashboards the B2B leadership team relies on.
+
+
+
+
+🧑‍💻 WHAT WE’RE LOOKING FOR
+
+
+CORE REQUIREMENTS
+
+ - 3–6 years of experience in data science or analytics (level and title flex based on candidate strength).
+
+ - Solid statistical modeling background. You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when not to use a model.
+
+ - Strong SQL and Python — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
+
+ - Solid experimentation foundation — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
+
+ - Product and business intuition — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
+
+ - Excellent communication — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
+
+ - High ownership and comfort in ambiguity. You can scope the work and go.
+
+
+NICE TO HAVE
+
+ - Experience supporting a B2B, SaaS, or enterprise motion — PLG, outbound sales, CS, or revenue analytics.
+
+ - Prior experience building PQL, MQL, lead scoring, LTV, or propensity models that fed into sales or marketing workflows.
+
+ - Experience with revenue forecasting, pipeline modeling, or financial planning.
+
+ - Experience with f [...]
+
+---
+
+## 2. [MAYBE] Cotiviti | Content Enablement Analyst
 - Link: https://careers-cotiviti.icims.com/jobs/27483/content-enablement-analyst/job
 - Location: Remote, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -38,7 +179,7 @@ Overview The Content Enablement Analyst works in small project teams to identify
 
 ---
 
-## 2. [MAYBE] Intermountain Healthcare | Data Analyst - Technical Consultant
+## 3. [MAYBE] Intermountain Healthcare | Data Analyst - Technical Consultant
 - Link: https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Peaks-Regional-Office/Data-Analyst---Technical-Consultant_R192460
 - Location: Peaks Regional Office ; Peaks Regional Office (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -53,7 +194,7 @@ Job Description: This role involves leading the development and deployment of da
 
 ---
 
-## 3. [MAYBE] Bass Pro Shops | CLUB Data Analyst I
+## 4. [MAYBE] Bass Pro Shops | CLUB Data Analyst I
 - Link: https://basspro.wd1.myworkdayjobs.com/careers/job/Lincoln-NE-Base-Camp/CLUB-Data-Analyst-I_R271517-1
 - Location: Lincoln, NE (Base Camp) ; Lincoln, NE (Base Camp) (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -68,7 +209,7 @@ POSITION SUMMARY: The CLUB Data Analyst I analyzes and executes cross-functional
 
 ---
 
-## 4. [MAYBE] Acrisure | Legal AI & Automation Analyst
+## 5. [MAYBE] Acrisure | Legal AI & Automation Analyst
 - Link: https://acrisure.wd1.myworkdayjobs.com/Acrisure/job/100-Ottawa-Ave-Sw----GRAND-RAPIDS-MI/Legal-AI---Automation-Analyst_JR114527
 - Location: 100 Ottawa Ave Sw - GRAND RAPIDS, MI ; 100 Ottawa Ave Sw - GRAND RAPIDS, MI (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -83,7 +224,7 @@ About Acrisure A global fintech leader, Acrisure empowers millions of ambitious 
 
 ---
 
-## 5. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 6. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -98,7 +239,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 6. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 7. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -113,7 +254,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 7. [MAYBE] Clera | AI Engineer, Core Product
+## 8. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -165,7 +306,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 8. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 9. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -180,7 +321,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 9. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 10. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -195,7 +336,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 10. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 11. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -210,7 +351,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 11. [MAYBE] Copeland | Data Engineer
+## 12. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -225,7 +366,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 12. [MAYBE] Superhuman | Data Engineer, Foundations
+## 13. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -342,7 +483,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 13. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 14. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -357,7 +498,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 14. [MAYBE] HCSC | Mgr Analytics Consulting
+## 15. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -372,7 +513,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 15. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 16. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -442,7 +583,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 16. [MAYBE] Brown University Health | Sr Research Assistant
+## 17. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
