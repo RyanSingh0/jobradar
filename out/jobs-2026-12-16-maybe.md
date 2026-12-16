@@ -10,19 +10,21 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 4 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 5 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 6 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 16 13:26 ET |
-| 7 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 8 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 9 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 10 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 11 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 12 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 13 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 14 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 15 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 16 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 17 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 18 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 19 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 7 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 8 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 9 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 10 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 11 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 12 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
+| 13 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 14 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 15 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 16 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 17 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 18 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 19 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 20 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 21 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -241,7 +243,22 @@ About Acrisure A global fintech leader, Acrisure empowers millions of ambitious 
 
 ---
 
-## 7. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 7. [MAYBE] Cleveland-Cliffs | Commercial Analyst
+- Link: https://aksteel.wd1.myworkdayjobs.com/careers/job/Ferrous-Processing-and-Trading-Shelbyville/Commercial-Analyst_R14281
+- Location: Ferrous Processing and Trading Shelbyville ; Ferrous Processing and Trading Shelbyville (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, llm, power bi, credit, reporting, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Location: Shelbyville, TN Ferrous Processing and Trading (FPT) is one of North America’s premier processors, buyers, sellers and recyclers of scrap metals of all kinds and is a key supplier to the metals industry of North America. FPT is a wholly-owned business of Cleveland-Cliffs has an immediate opportunity for a Commercial Analyst at the Shelbyville, TN location. The Commercial Analyst supports FPT's commercial team by keeping order administration accurate, pricing correct and shipment allocations across all yards. Summary of Responsibilities: Enter customer orders accurately and on time into the company's order management system. Check order details (grades, tonnage, pricing, delivery terms, shipping windows, freight rates and customer specifications) against contracts, purchase orders and email requests. Flag and resolve discrepancies with sales, customers and internal stakeholders before orders are released. Keep order files and supporting documents complete and organized. Reconcile internal order, shipment and receipt records against customer portals, mill receiving reports and customer-issued statements. Keep a log of reconciliation issues and their resolutions and escalate recurring problems. Track open orders through shipment and customer receipt. Prepare regular progress reports (daily, weekly and monthly) on order status, shipped versus committed tonnage, open balances and at-risk orders. Prevent and alert commercial leadership early to potential shortfalls, delays or overshipments. Allocate customer orders to shipping yards based on allocations given and real time adjustments due to material availability, and delivery requirements. Coordinate with yard managers and logistics to confirm allocations are achievable and on schedule. Monitor fulfillment by yard and relay potential issues to superior for adjustments. Verify that order and invoice pricing matches contracts, published indices, customer agreements and approved pricing. Identify pricing errors before invoicing and support corrections and credit or rebill processes when needed. Prepare monthly analysis of customer pricing by customer, grade and region, including month-over-month and market-index comparisons. Analyze freight costs from each yard to each customer destination ("home") and calculate delivered and landed values. Find opportunities to improve margins through better yard allocation, freight optimization or pricing adjustments. Present findings and recommendations to commercial leadership in a clear, concise format. Minimum Qualifications: Bachelor's degree in Business, Finance, Accounting, Supply Chain or a related field, or equivalent experience. At least 2 years of experience in commercial administration, sales support, order management, pricing analysis or a similar role. Advanced Microsoft Excel skills (pivot tables, lookups, data analysis); proficiency with Word and PowerPoint. Strong attention to detail and accuracy with high volumes of transactional data. Strong organizational skills and the ability to manage multiple priorities and deadlines. Clear written and verbal communication skills. Preferred Qualifications: Experience in scrap metal, steel, recycling, commodities or industrial manufacturing. Familiarity with ERP or order management systems and customer supplier portals. Experience with freight, logistics or transportation cost analysis. Experience with Power BI or similar reporting tools. Ferrous Processing and Trading is a subsidiary of Cleveland-Cliffs Inc., the largest flat-rolled steel company and the largest iron ore pellet producer in North America. Cleveland-Cliffs is vertically integrated from mined raw materials, direct reduced iron, and ferrous scrap to primary steelmaking and downstream finishing, stamping, tooling, and tubing. We offer an excellent total compensation package including competitive pay opportunities, health insurance, retirement plan, education assistance, paid time off, and more. Cleveland-Cliffs Inc. is committed to working with and providing
+
+---
+
+## 8. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -256,7 +273,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 8. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 9. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -271,7 +288,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 9. [MAYBE] Clera | AI Engineer, Core Product
+## 10. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -323,7 +340,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 10. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 11. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -338,7 +355,122 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 11. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 12. [MAYBE] Nexxen | Data Engineer 
+- Link: https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f
+- Location: Bellevue, WA United States
+- Posted: Dec 16 14:21 ET
+- Scanner fit: ~54 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, etl, llm, machine learning, python, spark, sql, athena, credit, data quality, deep learning, docker, fraud, git | Lacks: hadoop, java, kafka, looker, scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+This role will be based in the Bellevue, WA office. Our team follows a hybrid schedule working in-office three days a week and remotely for the rest. This is an exempt position. Each day can be different here at Nexxen, but some of the things you can expect to be doing daily are:
+
+
+
+What You’ll Do: 
+
+ 
+
+Build and maintain high-volume, performant and scalable data pipelines and ETLs across batch and streaming systems. 
+
+Develop features for the data layer and reporting frameworks that serve AI, data science and self-serve analytics users. 
+
+Contribute to ML and AI workloads on the platform using Spark, Ray and MLflow, helping move models from experimentation into reliable production pipelines. 
+
+Write clean, tested code in Java and Python, and take part in code reviews and design discussions guided by senior engineers and architects. 
+
+Use AI coding assistants, especially Claude, as well as ChatGPT, in your daily work to prototype quickly, generate and review code, write tests and documentation, and automate routine tasks. 
+
+Work with developers, product managers, business operations and customers to understand data needs and ship iterations quickly. 
+
+Monitor pipeline health, data quality and performance, and help troubleshoot production issues. 
+
+Work in an Agile development process. 
+
+ 
+
+What You'll Bring
+
+2+ years of data engineering experience. 
+
+2+ years of hands-on experience with Python and Java. 
+
+Experience with ETL pipelines, Hadoop HDFS, and Spark.  
+
+Familiarity with streaming systems such as Kafka. 
+
+Deep experience with SQL and familiarity with columnar databases, especially Vertica. 
+
+Practical experience with productionizing deep learning and machine learning models. 
+
+Day-to-day use of AI tools in your engineering workflow, particularly Claude (e.g., Claude Code), as well as ChatGPT. This includes vibe coding for rapid prototyping, with the judgment to review, test and harden AI-generated code before it reaches production. 
+
+A solid understanding of system design and distributed architectures. You’ll contribute to architecture decisions, but aren’t expected to own them. 
+
+Working knowledge of Linux, Docker and container orchestration. 
+
+Proficiency with Git. 
+
+BS (or higher) in Computer Science or a related field. 
+
+ 
+
+Extra credit: 
+
+Experience working with on-prem infrastructure and massive scale. 
+
+Experience with NoSQL databases. 
+
+Experience with Ray for distributed computing and MLflow for experiment tracking and model lifecycle management. 
+
+Experience with Vertica, ClickHouse, RDS, Redis, MySQL or Athena  
+
+Experience building agentic or LLM-powered tools, e.g., with the Claude API or MCP integrations. 
+
+Experience with CICD tooling, especially GitLab 
+
+Experience with analytics and BI platforms, especially Superset, DataHub, or Looker. 
+
+A basic understanding of internet advertising. 
+
+Experience running Linux systems in production. 
+
+Monitoring tools such as Prometheus, Grafana, Datadog or Kibana. 
+
+AWS experience (e.g., EC2, ECS, Kubernetes, Kinesis). 
+
+ 
+
+ - In support of pay transparency and equity, the minimum and maximum full-time annual base salary for this role is $110,000 - $150,000 the time of posting, with the potential of an incentive or bonus. While this is our reasonable expectation this is not a guarantee of compensation or salary, actual compensation is influenced by a wide range of factors including but not limited to skill set, level of experience, education, certifications, responsibility, and geographic location. Candidates hired to work in other locations will be subject to the pay range associated with that location. We offer a variety of benefits, including medical, dental, vision, disability insurance, 401(k), EAP, parental leave, unlimited vacation, and company-paid holidays. The specific programs and options available will vary depending on the state, start date, and employment type. Our Talent Acquisition team will be happy to answer any questions you may have.
+   
+   #LI-DN1
+   
+   #LI-Hybrid
+
+ 
+ 
+ 
+ 
+ 
+
+At Nexxen, we value our differences, varied experiences, and collective contribution. We know that not everyone takes the same career path, so if you don’t match this job description perfectly, don’t worry! We would rather see your application than risk missing out on your potential to make an impact. 
+
+
+
+For information about how we handle your personal information please view our Applicant and Candidate Privacy Notice https://nexxen.com/applicant-and-candidate-privacy-notice/
+
+Important Notice from Nexxen: Your Safety Matters
+
+At Nexxen, we care about the well-being of our current and future employees. We are aware of the growing number of online scams and fraudulent job postings, and we urge all job seekers to remain vigilant. Please be advised that Nexxen will never request payment (whether in cash, cryptocurrency, or any other form) as a condition of employment, offer positions that require you to invest in vague or dubious financial schemes, or promote roles that resemble get-rich-quick opportunities. If you receive a suspicious message claiming to be from Nexxen or encounter a questionable job posting associated with our name, please contact us at infosec@nexxen.com to verify its legitimacy. Your trust is important to us. Stay safe and informed.
+
+Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulent Activity https://nexxen.com/nexxen-fraud-alert-and-notice/
+
+---
+
+## 13. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -353,7 +485,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 12. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 14. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -368,7 +500,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 13. [MAYBE] Copeland | Data Engineer
+## 15. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -383,7 +515,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 14. [MAYBE] Superhuman | Data Engineer, Foundations
+## 16. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -500,7 +632,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 15. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 17. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -515,7 +647,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 16. [MAYBE] HCSC | Mgr Analytics Consulting
+## 18. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -530,7 +662,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 17. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 19. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -600,7 +732,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 18. [MAYBE] Brown University Health | Sr Research Assistant
+## 20. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -615,7 +747,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 19. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 21. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
