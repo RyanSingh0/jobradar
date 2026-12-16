@@ -17,6 +17,9 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 11 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 12 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
 | 13 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 14 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 15 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 16 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
 
 ---
 
@@ -351,4 +354,104 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 ### Job description
 
 Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp; At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp; A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. At Roblox, we believe machine learning belongs in production, driving core algorithmic advances at a global scale. In this role, you'll work alongside seasoned engineers and researchers to contribute to high-impact projects, from initial ideation to production deployment, while learning to solve complex, high-dimensional challenges at world-scale concurrency.&nbsp; Your curiosity, across areas including Deep Learning, Recommender Systems, Computer Vision and Graphics, Multimodality, or NLP, will help shape the experience for hundreds of millions of daily active users. Come build the AI-driven models powering the future of immersive entertainment. You Will Prototype and implement AI and machine learning solutions that support core platform features and innovation at scale. Help develop and deploy models (e.g., deep learning, generative AI, multimodal architectures) to solve complex, high-impact technical challenges. Collaborate with applied researchers, engineers, and product teams to translate research concepts into production-ready systems. Contribute to scalable, robust infrastructure that directly impacts hundreds of millions of daily active users. Work backward from user and product needs to architecture, and help deliver ML solutions that improve platform engagement, safety, and content ecosystem growth. You Are Pursuing or in possession of a Bachelor / Master in computer science, engineering, a related technical field, or an equivalent practical experience. Curious about a relevant technical domain, such as deep learning, computer vision, NLP, or reinforcement learning, with exposure through coursework, internships, personal projects, or previous roles. Proficient in one or more programming languages (e.g., Python, C++, Go, Java), with experience building systems through coursework, internships, or personal projects. For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on this page . Annual Salary Range $153,120 &mdash; $153,120 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides
+
+---
+
+## 14. [MAYBE] HCSC | Mgr Analytics Consulting
+- Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
+- Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, statistic, healthcare, reporting | Lacks: actuar  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At HCSC, our employees are the cornerstone of our business and the foundation to our success. We empower employees with curated development plans that foster growth and promote rewarding, fulfilling careers. Join HCSC and be part of a purpose-driven company that will invest in your professional development. Job Summary Responsible for planning, managing and controlling the activities of a team of analysts that provides business intelligence support for business segments; Leading initiatives to analyze complex business problems and issues using data from internal and external sources; bringing expertise or identifying subject matter experts in support of multi-functional efforts to identify, interpret and produce recommendations and plans based on company and external data analysis; JOB REQUIREMENTS : Bachelor Degree in Math, Actuarial Science, Business Statistics, Accounting or Finance OR 4 years experience. 5 years experience interfacing with external clients, large employers, brokers, or consultants OR 5 years experience in presenting analytic results to both internal and external audiences. 5 years experience in requiring data analysis and information reporting related to healthcare data. 2 years leadership experience. Negotiation, decision-making, organizational, and analytical skills. Verbal and written communication skills, including presentation skills. PC proficiency to include Access, Excel, Word, and PowerPoint. PREFERRED JOB REQUIREMENTS : Profession designation such as Managed Healthcare Professional (MHP) or Certified Employee Benefit Specialist (C.E.B.S.) Experience in a supervisory/management position. Experience in cost containment consultation. Experience in Project Management. #LI-AK2 #LI-Hybrid Are you being referred to one of our roles? If so, ask your connection at HCSC about our Employee Referral process! Pay Transparency Statement: At Health Care Service Corporation, you will be part of an organization committed to offering meaningful benefits to our employees to support their life outside of work. From health and wellness benefits, 401(k) savings plan, pension plan, paid time off, paid parental leave, disability insurance, supplemental life insurance, employee assistance program, paid holidays, tuition reimbursement, plus other incentives, we offer a robust total rewards package for employees. Learn more about our benefit offerings by visiting https://careers.hcsc.com/totalrewards . The compensation offered will vary depending on your job-related skills, education, knowledge, and experience. This role aligns with an annual incentive bonus plan subject to the terms and the conditions of the plan. Flex employees are expected to be in the office a minimum of three days a week. Management will have discretion to modify an employee's weekly schedule for exigent circumstances. HCSC Employment Statement:
+
+---
+
+## 15. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+- Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
+- Location: Bellevue, WA United States
+- Posted: Dec 16 11:12 ET
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: a/b test, machine learning, sql, fraud, git, pipeline, research, risk | Lacks: -  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Every ad request that hits our exchange runs through a real-time auction: a bidder decides, in milliseconds, whether to ask our demand partners to bid. Much of the traffic doesn’t get bid on, wasting load on both sides. Your job is to make the system smarter about what to send where.
+
+This role will be based in the Bellevue, WA office. Our team follows a hybrid schedule working in-office three days a week and remotely for the rest. This is an exempt position. Each day can be different here at Nexxen, but some of the things you can expect to be doing daily are:
+
+What You'll Do:
+
+That means you'll work across the whole stack of a live, high-throughput ad exchange: the Node.js bidder making the real-time decisions, the data pipeline that captures what happened, the SQL that turns billions of events into answers, and the machine-learning models that predict which traffic is worth sending. Few engineering roles let one person see a problem from the hot path to the model and back. This one does.
+
+We're hiring for curiosity, not a checklist. You will not have done all of this before. We care that you learn fast, reason from first principles, and want to understand why a system behaves the way it does.
+
+This role expects AI fluency. Directing AI tools well is core to how we work here. A lot of what we build, from data exploration to model code, is done by steering AI and rigorously checking its output. If that's already how you operate, you'll fit right in. If it's not, this isn't the role for you.
+
+ 
+
+The real-time bidder (Node.js) that decides which requests to forward to demand partners, and the throttling layer that acts on those decisions with near-zero latency.
+
+The job that aggregates traffic performance and produces the throttle layer — the bridge between our analytics and the live bidder.
+
+Data at scale: SQL over billions of bid requests and impressions to feed our research
+
+Applied machine learning: gradient-boosted models with interpretability to rank which request features predict a bid, then turning those findings into real-time rules the bidder can use.
+
+
+What You'll Bring
+
+ - Are a strong generalist, comfortable being dropped into an unfamiliar system and figuring it out.
+
+ - Can write and reason about production code, with careful attention to performance and correctness.
+
+ - Have expertise in at least one backend programming language and distributed systems.
+
+ - Are fluent in SQL, or eager to become fluent, and like working with large datasets.
+
+ - Ask "why is this like this?" and keep pulling the thread until it makes sense.
+
+ - Have experience with AdTech / RTB, real-time or low-latency systems, columnar databases, A/B testing, or ML tooling. Not all of these are required, but one or two would give you a great head start.
+
+ - Can work fluently with AI coding tools?  Use AI assistants (Claude Code, Copilot, ChatGPT, or similar) as a serious part of how you build — not to paste answers, but to direct the work, review what comes back critically, and move faster across unfamiliar territory than you could alone.
+   
+   In support of pay transparency and equity, the minimum and maximum full-time annual base salary for this role is $175,000 - $200,000 the time of posting, with the potential of an incentive or bonus. While this is our reasonable expectation this is not a guarantee of compensation or salary, actual compensation is influenced by a wide range of factors including but not limited to skill set, level of experience, education, certifications, responsibility, and geographic location. Candidates hired to work in other locations will be subject to the pay range associated with that location. We offer a variety of benefits, including medical, dental, vision, disability insurance, 401(k), EAP, parental leave, unlimited vacation, and company-paid holidays. The specific programs and options available will vary depending on the state, start date, and employment type. Our Talent Acquisition team will be happy to answer any questions you may have.
+   
+   #LI-DN1
+   
+   #LI-Hybrid
+
+At Nexxen, we value our differences, varied experiences, and collective contribution. We know that not everyone takes the same career path, so if you don’t match this job description perfectly, don’t worry! We would rather see your application than risk missing out on your potential to make an impact. 
+
+
+
+For information about how we handle your personal information please view our Applicant and Candidate Privacy Notice https://nexxen.com/applicant-and-candidate-privacy-notice/
+
+Important Notice from Nexxen: Your Safety Matters
+
+At Nexxen, we care about the well-being of our current and future employees. We are aware of the growing number of online scams and fraudulent job postings, and we urge all job seekers to remain vigilant. Please be advised that Nexxen will never request payment (whether in cash, cryptocurrency, or any other form) as a condition of employment, offer positions that require you to invest in vague or dubious financial schemes, or promote roles that resemble get-rich-quick opportunities. If you receive a suspicious message claiming to be from Nexxen or encounter a questionable job posting associated with our name, please contact us at infosec@nexxen.com to verify its legitimacy. Your trust is important to us. Stay safe and informed.
+
+Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulent Activity https://nexxen.com/nexxen-fraud-alert-and-notice/
+
+---
+
+## 16. [MAYBE] Brown University Health | Sr Research Assistant
+- Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
+- Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~57 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): cap-exempt employer
+- Type: full-time
+- Title scope: core | Has: excel, statistic, publication, quantitative, research, risk | Lacks: -  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+SUMMARY: Under the general supervision of the Principal Investigator, and within established policies and procedures, performs scientific investigative research in biopsychosocial areas related to patient care. Researches literature in the field; participates in the design of experimental protocols and develops new procedures to carry out established research objectives. Conducts research according to established protocols; collects and analyzes data using statistical methodology. May assist in writing presentations and papers for publication based on the research performed. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus and Collaborate RESPONSIBILITIES: Conducts experiments or participant interviews according to established protocols and research methodology.Participates in the design of experimental protocols to achieve the scientific objectives to allow quantitative and qualitative evaluation and interpretation of data obtained.Gathers, tabulates, graphs develops explanatory charts, and analyzes data applying statistical methodology and using statistical and spreadsheet software applications.Participates in the interpretation of the results through conferences with supervisors and other researchers to review data compared to hypothesis and research methodology in instances of inexplicable data.Reviews literature pertaining to research being conducted in the scientific are of interest.Assists in writing presentations and paper for publication based on research performed if necessary.Performs other duties as assigned. MINIMUM QUALIFICATIONS: BASIC KNOWLEDGE:BS/BA in related field. Master’s degree desirable.EXPERIENCE:Minimum 2 years’ professional research experience. Data entry skills and PC experience required.While most duties are performed in an office environment, incumbent is exposed to patient-care environment. Any risk of exposure to contagious or noxious elements is minimized by adherence to safety procedures and protocols. Normal office environment. Requires standing, bending and sitting. Sufficient visual acuity and manual dexterity to use computer keyboard and other common office equipment. Pay Range: $48,068.80-$79,372.80
 
