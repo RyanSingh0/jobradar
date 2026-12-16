@@ -5,9 +5,13 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 2 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 3 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 4 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 2 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 3 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 4 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 5 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 6 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 7 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 8 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
 
 ---
 
@@ -26,7 +30,52 @@ Overview The Content Enablement Analyst works in small project teams to identify
 
 ---
 
-## 2. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 2. [MAYBE] Intermountain Healthcare | Data Analyst - Technical Consultant
+- Link: https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Peaks-Regional-Office/Data-Analyst---Technical-Consultant_R192460
+- Location: Peaks Regional Office ; Peaks Regional Office (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, excel, power bi, sql, statistic, tableau, git, healthcare, reporting | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description: This role involves leading the development and deployment of data analytics at Intermountain Health. As a Data Analyst-Technical-Consultant, you will spearhead strategic initiatives, clinical standards, and operational goals through data insights. Reporting to senior leaders in Digital Technology Services (DTS), you will collaborate with business and clinical leaders across Intermountain Health. The team ensures data applications are maintained, monitored, promoted, and used effectively. This position will require some travel Essential Functions Provides expert support for management level leadership in a business or clinical area. Develops a comprehensive understanding of customer data and business/clinical operations they support. Fulfills high-level customer requests through data exploration, report development, and visual storytelling. Independently provides project updates and communicates analytic findings to their customers. Leads and mentors others in analytic work demonstrations and hands-on training for customers to promote understanding and independent consumption of analytic work. Continuously enhances their technical skillset through individual learning and participation in Intermountain analytic community educational offerings, guided by their leader. Stay updated on industry trends and advancements Provide mentorship and guidance to junior analysts Skills SQL & database design Data visualization tools Office applications proficiency Communication skills Health care data expertise Lifelong learner Individual & team success Qualifications Minimum Qualifications Mastery of advanced SQL techniques and database optimization strategies. Proficiency in advanced data visualization techniques using tools like Tableau and Power BI. Advanced proficiency in office applications, including creating templates and macros. Excellent verbal, written, and interpersonal communication skills, with experience presenting to senior leadership. Extensive knowledge of healthcare data analytics and industry trends. Proven experience leading cross-functional teams and driving collaborative projects. Demonstrated ability to stay updated on industry trends and advancements. Proven experience in providing mentorship and guidance to junior analysts. Expert understanding of Product Management, Project Management, or Program Management philosophies and methodologies, and capable of applying them to data analytic projects to ensure alignment with business goals and efficient execution. Preferred Qualifications Bachelor's degree in analytics related fields such as statistics, mathematics, information systems, computer science, finance, business management, or economics with six years of relevant work experience in a role performing data analysis. Bachelor’s degree in another area of study with eight years of relevant work experience in a role performing data analysis. Experience without a related degree will be considered if skill set and experience are robust Physical Requirements Remain sitting or standing for long periods of time to perform work on a computer, telephone, or other equipment. Location: Peaks Regional Office Work City: Broomfield Work State: Colorado Scheduled Weekly Hours: 40 The hourly range for this position is listed below. Actual hourly rate dependent upon experience. $49.24 - $77.53 We care about your well-being – mind, body, and spirit – which is why we provide our caregivers a generous benefits package that covers a wide range of programs to foster a sustainable culture of wellness that encompasses living healthy, happy, secure, connected, and engaged. Learn more about our comprehensive benefits package here . By applying for a position with Intermountain, I acknowledge that I will comply with all applicable Intermountain policies and expectations. If applying for a remote or hybrid role, this includes remote work expectations related to confidentiality, information security, work schedules, conflicts of interest, and use of company equipment. I further acknowledge that outside employment or activities may not interfere with job responsibilities or create a conflict of interest with Intermountain. Actual or reasonably perceived conflicts may be grounds for disqualification from consideration or, if hired, corrective action up to and including termination of employment. Intermountain Health
+
+---
+
+## 3. [MAYBE] Bass Pro Shops | CLUB Data Analyst I
+- Link: https://basspro.wd1.myworkdayjobs.com/careers/job/Lincoln-NE-Base-Camp/CLUB-Data-Analyst-I_R271517-1
+- Location: Lincoln, NE (Base Camp) ; Lincoln, NE (Base Camp) (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~70 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, data visualization, excel, r, sql, statistic, credit, fraud, kpi, portfolio, quantitative, research, risk | Lacks: sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+POSITION SUMMARY: The CLUB Data Analyst I analyzes and executes cross-functional CLUB acquisition, activation and retention strategies. Researches CLUB credit risk and portfolio management activities, including credit policy, collections, fraud, operations and accounting. Leads marketing programs and executes new and existing activities that support overall marketing strategies. ESSENTIAL FUNCTIONS: Analyzes existing marketing strategies to identify opportunities to enhance CLUB acquisition, activation and retention. Creates, reviews reports and analysis to determine how key business drivers can be manipulated through marketing programs and/or enhanced operations. Researches trend on the CLUB credit card portfolio to provide insights into performance and guide business priorities. Analyzes, develops, executes and validates marketing processes to support marketing strategies. Identifies and executes process improvements and maintains accurate documentation of processes. Ensures effective and efficient integration with other business units. Retrieves information from a data warehouse using Structured Query Language (SQL) and other various sources including auditing and validating the data. Creates clear and concise dashboards on KPI’s and metrics using BI software tools (DOMO). Develops and maintains relationships with internal and external partners through regular, proactive communication. ALL OTHER DUTIES AS ASSIGNED EXPERIENCE/QUALIFICATIONS: Minimum Degree Required: Bachelor’s Degree in Business, Finance, Statistics, Economics, or Math. Experience: 1 year of analytics experience preferred KNOWLEDGE, SKILLS, AND ABILITY Knowledge of qualitative and quantitative methodologies preferred. Ability to handle large datasets using SQL, SAS, R or another similar programming language preferred. Proficiency in Windows, Excel, Word and PowerPoint software. Experience in data visualization preferred. Strong communication (written and verbal), mediation (conflict resolution) and facilitation skills Ability to deliver accurate results within expected deadlines. Self-starter; demonstrates personal initiative and willingly assumes responsibility and ownership. Ability to build strong working relationships with internal and external customers. Customer focused behavior. Exemplary standards of integrity, personal work ethic and continuous involvement in self-education and development. Ability to consistently exceed customer expectations and show commitment to Cabela's & Bass Pro Core Values. TRAVEL REQUIREMENTS: 0-10% PHYSICAL REQUIREMENTS: Regular computer work, and sitting Occasional walking, standing, and lifting up to 50lbs INDEPENDENT JUDGEMENT : Performs duties within scope of general company policies, procedures, and objectives. Analyzes problems and performs needs assessments. Uses judgment in adapting broad guidelines to achieve desired result. Regular exercise of independent judgment within accepted practices. Makes recommendations that affect policies, procedures, and practices. Full Time Benefits Summary: Enjoy discounts on retail merchandise, our restaurants, world-class resorts and conservation attractions! Medical Dental Vision Health Savings Account Flexible Spending Account Voluntary benefits 401k Retirement Savings Paid holidays Paid vacation Paid sick time Bass Pro Cares Fund And more! We will be accepting applications on an ongoing basis. Bass Pro Shops
+
+---
+
+## 4. [MAYBE] Analytical Mechanics Associates | Data Analyst
+- Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
+- Location: Remote - Indiana ; Remote - Indiana (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: part-time
+- Title scope: core | Has: aws, python, calibration, git, publication, research, validation | Lacks: -  | Note: no H-1B filings found for this employer part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Description: Job Description: AMA seeks to hire a data analyst to provide scientific and technical support for preparation, development, review, and submission of NASA Langley Research Center proposals for future SAGE solar occultation missions. This opportunity is for a temporary part-time, remote position expected to cover the period from January 11th through April 30th, 2027, working in coordination with the SAGE mission and proposal development teams as part of the Research, Science, and Engineering Services (RSES) contract. Key Responsibilities: Analyzing existing SAGE IV Pathfinder Sunlook test data to derive an exoatmospheric calibration. Assisting in preparation of assigned technical proposal sections and coordinating contributions with the mission team. Preparing a draft calibration plan for the proposed mission using existing calibration documentation, test reports, and team input. Participating in Technical Coordination and Proposal Development Meetings. Developing technical summaries, figures, tables, and presentations supporting review preparation and readiness. Editing and assembling assigned proposal materials, reports, and presentations for clarity and conformance with applicable solicitation instructions and approved publication standards. Organizing and maintaining version-controlled analysis code, notebooks, supporting data, reports, and proposal drafts in approved repositories. Participating in assigned training and developmental activities relevant to systems lifecycle processes and proposal support responsibilities. Required Qualifications: BS or senior level undergraduate majoring in planetary science, astrophysics, earth science or related fields. Proficiency with remotely sensed dataset ingest, analysis, and presentation of related results. Previous experience with NASA SAGE program observational data. Experience with photon analysis related to instrument development and evaluation. Experience collaborating with multidisciplinary teams. Strong written and verbal communication skills. Required Skills : Accountability and self-discipline to work in a virtual environment. Ability to collaborate across multidisciplinary teams at varying levels. Strong time management and organizational skills. Experience with SAGE IV calibration and validation. Expertise in development and application of Python code to support satellite calibration efforts. Experience using GitHub for version control and project management. Analytical Mechanics Associates (AMA) is proud of our customer relationships, our diverse and dynamic work environment, and our employees' career satisfaction. AMA is a small business with a wide reach; headquartered in Hampton, VA, AMA has operations in Greenbelt, MD; Huntsville, AL; Dallas and Houston, TX; Denver, CO; Mountain View, CA; and Edwards Air Force Base, CA. With over 60 years of experience, AMA specializes in aerospace engineering, science, analytics, information technology, and visualization solutions. AMA combines the best of engineering, science, and mathematics capabilities with the latest in information technologies, visualization, and multimedia to build creative solutions. We offer competitive salaries and a substantial benefits package, including but not limited to paid personal and federally recognized holiday leave, salary deferrals into a 401(k)-matching plan with immediate vesting, tuition reimbursement, short/long term disability plans, and a variety of medical, dental, and vision insurance options. AMA is committed to the professional growth of every employee, understanding that the successes of our employees drive our success. We provide a work environment that is engaging, collaborative, and supportive. To learn more about our company, please visit our website at www.ama-inc.com/careers and follow us on Facebook and LinkedIn . AMA
+
+---
+
+## 5. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -41,7 +90,59 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 3. [MAYBE] Superhuman | Data Engineer, Foundations
+## 6. [MAYBE] Clera | AI Engineer, Core Product
+- Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
+- Location: San Francisco United States
+- Posted: Dec 16 06:14 ET
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Build and operate production AI features for a recruiting marketplace. The role spans LLM-powered agents, retrieval and ranking, RAG, and evaluation systems, with work across model integration and backend infrastructure.
+
+
+WHAT YOU'LL DO
+
+ - Design and deploy LLM-powered agents for core recruiting workflows.
+
+ - Build retrieval and ranking systems that surface relevant matches.
+
+ - Develop and maintain RAG pipelines that ground AI outputs in reliable data.
+
+ - Evaluate model performance and improve quality metrics.
+
+ - Operate production systems, monitor performance, and respond to issues.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Experience building and shipping production AI systems, particularly with LLMs.
+
+ - Proficiency in Python and familiarity with modern machine learning frameworks and tools.
+
+ - A foundation in machine learning, information retrieval, or natural language processing.
+
+ - Hands-on experience with retrieval, ranking, and RAG systems.
+
+ - Ability to work across the stack, from model development to backend systems.
+
+ - Experience evaluating AI model performance and iterating based on results.
+
+ - Comfort operating production systems and responding to issues.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 7. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -158,7 +259,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 4. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 8. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
