@@ -27,10 +27,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 21 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
 | 22 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
 | 23 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 24 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 25 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 26 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 27 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 24 | UTHealth Houston | Research Associate | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 25 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 26 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 27 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 28 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -831,7 +832,22 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 24. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 24. [MAYBE] UTHealth Houston | Research Associate
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8738
+- Location: San Antonio, TX, United States US
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, publication, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Under general supervision, responsible for performing technical or narrative research by designing, modifying and collaborating with primary investigator regarding protocol and methodology of research topics. Plans, designs and implements research experiments according to established protocols to assure high quality scientific results in support of project goals. Conducts experiments and studies and assesses outcome; adapts continued studies based on the organization of findings. Presents data in organized, readable formats including written reports and graphical summaries, account for relevant supplies and ordering them as needed and other activities related to each project. Conducts library and topical research pertinent to projects. Writes and prepares final papers to support findings; submits evidence for publication. Assures compliance with institutional policies, rules and regulations to meet federal, state and local standards and codes pertaining to safety and ethics. Performs all other duties as assigned. Demonstrated ability to organize and coordinate work within schedule constraints and handle emergent requirements in a timely manner. Demonstrated ability to monitor important and complex projects concurrently. Knowledge of Microsoft Word, Excel, PowerPoint, and Lotus Notes/other email software. Demonstrated ability to effectively communicate verbally and in writing, to include writing and preparing memorandums, letters, and other official correspondence. Education Bachelor's Degree in a specialized field of study is required
+
+---
+
+## 25. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -901,7 +917,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 25. [MAYBE] Brown University Health | Sr Research Assistant
+## 26. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -916,7 +932,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 26. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 27. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -931,7 +947,7 @@ Job Summary You’ll join the Card Data & Analytics team, a strategic partner to
 
 ---
 
-## 27. [MAYBE] Honeywell | Data Scientist II
+## 28. [MAYBE] Honeywell | Data Scientist II
 - Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
 - Location: Charlotte, NC, United States US
 - Posted: Dec 16 (board gives the date only)
