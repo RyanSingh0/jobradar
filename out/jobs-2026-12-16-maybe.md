@@ -12,23 +12,25 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 6 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 7 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 16 13:26 ET |
 | 8 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 9 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 10 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 11 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
-| 12 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 13 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 14 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
-| 15 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 16 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 17 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 18 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 19 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 20 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 21 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 22 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 23 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 24 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 25 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 9 | City of Austin | Risk Control Analyst (Middle Office) - Austin Energy | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 10 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 11 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 12 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
+| 13 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | 55 | none found (check myvisajobs) | Dec 16 16:57 ET |
+| 14 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 15 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 16 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
+| 17 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 18 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 19 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 20 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 21 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 22 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 23 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 24 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 25 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 26 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 27 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -277,7 +279,22 @@ Location: Shelbyville, TN Ferrous Processing and Trading (FPT) is one of North A
 
 ---
 
-## 9. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 9. [MAYBE] City of Austin | Risk Control Analyst (Middle Office) - Austin Energy
+- Link: https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-Energy-Headquarters/Risk-Control-Analyst--Middle-Office----Austin-Energy_JR106157
+- Location: Austin Energy Headquarters ; Austin Energy Headquarters (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, statistic, credit, portfolio, reporting, research, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About This Position This position serves within Austin Energy’s Risk Control (Middle Office) section of the Finance Department, which oversees the monitoring and reporting of energy transactions across the ERCOT wholesale power market and bilateral energy markets. The successful candidate will support critical risk management functions by ensuring compliance with Austin Energy’s Energy Risk Management Policies, maintaining effective controls, and supporting the utility’s financial and operational objectives. Job Description: Purpose: Under general direction, this position is responsible for monitoring, validating, confirming, and settling all fuel and electric trading activities to ensure compliance with Austin Energy's (AE) energy trading and risk management policies, procedures, and processes. Duties, Functions and Responsibilities: Essential duties and functions, pursuant to the Americans with Disabilities Act, may include the following. Other related duties may be assigned. Monitors compliance with approved fuel and energy trading and risk management policies, procedures, and processes, and perform regular audits. Reviews and validates historical price curves used for daily risk reporting and portfolio analysis. Develops, modifies, and implements computer models used in calculating risk management performance indicators including but not limited to portfolio market-to-market, VaR, P&L, and Option valuation. Develops models for automation of the risk control processes and functions using various advanced software. Apply new technology to improve risk control processes and reporting system. Provides support in the evaluation and selection of risk control and ERCOT settlement software. Researches and advises on the alternative technical solutions to the risk control related issues. Uses statistical modeling to track, evaluate, and report third party credit standings. Works closely with Energy Marketers to reconcile positions and align risk management strategies with short and mid term market conditions. Analyzes and confirms ERCOT settlement charges. Tests new risk calculations and evaluate risk model assumptions. Provides accounting support for wholesale power, fuel, and financial transactions. Monitors contracts for risk management activity compliance processes. Responsibilities - Supervisor and/or Leadership Exercised: None. Knowledge, Skills, and Abilities: Must possess required knowledge, skills, abilities, and experience and be able to explain and demonstrate, with or without reasonable accommodations, that the essential functions of the job can be performed. Knowledge of fuel and energy trading activities and associated risks. Knowledge of fuel and energy risk management tools. Knowledge of utility regulation and deregulation issues. Knowledge of ERCOT market rules and regulations. Knowledge of industry standard fuel and energy trading agreements. Skill in analyzing financial and statistical reports. Skill in using computers and related software applications. Minimum Qualifications: Graduation with a Bachelor’s degree from an accredited college or university with major course work in Accounting, Economics, Finance, Mathematics, or in a field related to the job, plus three (3) years related experience Graduation with a Master's degree in related fields or CPA may be substituted for one (1) year experience up to a maximum of two (2) years. Licenses and Certifications Required: None. Preferred Qualifications: Experience with settlements relating to fuel, electric power procurement, or trading programs. Experience with Energy Trading Risk Management (ETRM) systems or experience with commodities, trading strategies, agreements, financial instruments, cash flow and credit implications, and hedging. Ability to participate in presentations and communicate complex ideas concisely for a variety of technical and non-technical audiences. Experience with Risk Control (Middle Office) operations, including energy portfolio risk analysis, settlements, monitoring, reporting, data analysis, and problem solving. Experience managing complex projects and priorities in a fast-paced environment. &#xa;&#xa; Compensation Range: The hiring range for this position is $102,910.00-$131,700.00&#xa;&#xa; Physical Location: 4815 Mueller Blvd&#xa;Austin, TX 78723&#xa;&#xa;&#xa; Notes to Candidate: Schedule: Monday - Friday (8:00AM - 5:00PM) Employment Application : The City of Austin employment application is an official document; incomplete applications will not be considered. The Employment Record should be complete with job titles, employment dates, job duties, functions, and responsibilities for each position held. Starting salary will be based on overall relevant experience from your application. Responses to supplemental questions regarding experience should also be clearly documented in the ‘Experience’ section of the main application. Please be sure to detail on the application all current and previous employment that you wish to be considered as part of your qualifications. Résumés will not be accepted and statements such as “see résumé” will not be accepted. You may use “N/A” for fields that are not applicable. Please note that Austin Energy may close the job posting at any time after 7 days from the date of the initial advertisement. Once the job posting has closed, applications cannot be changed. To ensure a thorough evaluation of your qualifications, please answer all applicable questions in the questionnaire section completely. Incomplete, brief, or one-line responses may not provide enough detail and could impact your eligibility to move forward in the selection process. Current City of Austin employees must submit their application through ‘Job Hubs’ in Workday to be considered. If you are selected as a top candidate : Verification of your education (which may include high school graduation or GED, undergraduate and/or graduate degrees) will be required. You must provide proof of education from an accredited organization/institution This position may require a criminal background investigation. Good Standing Employees: Employees, in Good Standing, who are candidates within the department/division that the position resides in and who meet the minimum and all of the preferred qualifications (if any) of the position will be included in the initial interview. Department/division employee must remain in Good Standing through the Top Candidate Selection phase at which time the Good Standing status will be re-verified. Critical Employee: This position has been designated as a Critical Employee position. Critical Employees are considered necessary and vital and supports activities that impact City or department operations. This work can be done while at a designated work site or while working at an alternate work location. Critical employees who are able to work at an alternative work location are required to do so. Schedules may be modified, and employees may be reassigned to another [...]
+
+---
+
+## 10. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -292,7 +309,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 10. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 11. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -307,7 +324,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 11. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
+## 12. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
 - Link: https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007
 - Location: St. Louis, MO
 - Posted: Dec 16 15:42 ET
@@ -322,7 +339,110 @@ Freedom Technology Solutions Group is seeking a Data Scientist that combines str
 
 ---
 
-## 12. [MAYBE] Clera | AI Engineer, Core Product
+## 13. [MAYBE] Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML
+- Link: https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56
+- Location: Sunnyvale, CA United States remote
+- Posted: Dec 16 16:57 ET
+- Scanner fit: ~55 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, python, pytorch, publication, research, validation | Lacks: c++  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT CEREBRAS
+
+Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
+
+This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.
+
+Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds; over 10 times faster than GPU-based hyperscale cloud inference services.
+
+This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.
+
+Cerebras works with the leading model labs, global enterprises, and cutting-edge AI-native startups. OpenAI recently announced a multi-year partnership with Cerebras, to deploy 750 megawatts of scale, transforming key workloads with ultra high-speed inference.
+
+About The Role
+
+The Core ML team develops novel algorithms for efficient large-scale training and inference. We are looking for an engineer who can determine how these algorithms should be mapped to the Cerebras architecture, when they outperform competing approaches, and how their advantages change as models, workloads, and hardware systems scale.
+
+You will combine analytical performance modeling, empirical benchmarking, and hands-on prototyping to characterize the efficiency frontiers of emerging ML algorithms. Your work will span kernel-level and end-to-end performance, helping the team reason about trade-offs among model quality, latency, throughput, memory, communication, and compute utilization.
+
+This role will directly influence which research ideas Core ML pursues, how those ideas are implemented on current Cerebras systems, and which capabilities should be considered in future generations of hardware and software.
+
+Responsibilities
+
+ - Build analytical and empirical performance models for state-of-the-art ML training and inference algorithms.
+
+ - Characterize asymptotic behavior and identify how algorithmic trade-offs change with model size, sequence length, batch size, parallelism, and hardware scale.
+
+ - Construct Pareto frontiers across model quality, latency, throughput, memory footprint, communication, and compute cost.
+
+ - Develop prototype implementations and benchmarks for the Cerebras WSE and relevant GPU or software baselines.
+
+ - Analyze system behavior to identify kernel, compiler, runtime, communication, and algorithmic bottlenecks.
+
+ - Evaluate emerging techniques in areas such as parallel token generation, diffusion and speculative decoding, attention, sparsity, mixture-of-experts, low-precision computation, and distributed training.
+
+ - Partner with researchers and kernel, compiler, runtime, inference, and architecture teams to recommend high-value implementation and co-design directions.
+
+ - Develop tools and visualizations that make performance projections, measurements, and design trade-offs understandable across engineering and research teams.
+
+ - Clearly communicate conclusions, assumptions, limitations, and recommendations through technical reports, presentations, and design reviews.
+
+Skills & Qualifications
+
+ - Bachelor’s, Master’s, PhD, or equivalent practical experience in Computer Science, Computer Engineering, Electrical Engineering, Mathematics, or a related field.
+
+ - Strong foundation in computer architecture, parallel computing, and systems performance.
+
+ - Strong understanding of machine learning fundamentals and ML systems, including how model and algorithmic choices affect compute, memory, communication, accuracy, and scaling behavior.
+
+ - Experience with analytical performance modeling, algorithmic complexity analysis, benchmarking, or system simulation.
+
+ - Strong analytical and problem-solving skills, including the ability to reason from first principles about compute, memory, and communication costs.
+
+ - Proficiency in Python and comfort with C++.
+
+ - Experience profiling and debugging performance in an ML, HPC, CPU, GPU, or accelerator-based system.
+
+ - Ability to move between mathematical analysis, experimental validation, and practical engineering recommendations.
+
+Preferred Skills & Qualifications
+
+ - Experience with roofline analysis, CPU or GPU simulators, kernel optimization, or hardware–software co-design.
+
+ - Familiarity with CUDA, Triton, PyTorch, JAX, or open-source LLM training and inference systems.
+
+ - Understanding of transformer internals, including attention variants, KV-cache strategies, model parallelism, sparsity, quantization, and parallel generation.
+
+ - Research publications, patents, or significant open-source contributions related to ML systems, computer architecture, or computational efficiency.
+
+ - Experience evaluating technology choices for future hardware or software architectures.
+
+Why Join Cerebras
+
+People who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:
+
+ 1. Build a breakthrough AI platform beyond the constraints of the GPU.
+
+ 2. Publish and open source their cutting-edge AI research.
+
+ 3. Work on one of the fastest AI supercomputers in the world.
+
+ 4. Enjoy job stability with startup vitality.
+
+ 5. Our simple, non-corporate work culture that respects individual beliefs.
+
+Find out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! 
+
+Apply today and become part of the forefront of groundbreaking advancements in AI!
+
+Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an
+
+---
+
+## 14. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -374,7 +494,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 13. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 15. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -389,7 +509,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 14. [MAYBE] Nexxen | Data Engineer 
+## 16. [MAYBE] Nexxen | Data Engineer 
 - Link: https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f
 - Location: Bellevue, WA United States
 - Posted: Dec 16 14:21 ET
@@ -504,7 +624,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 15. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 17. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -519,7 +639,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 16. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 18. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -534,7 +654,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 17. [MAYBE] Copeland | Data Engineer
+## 19. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -549,7 +669,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 18. [MAYBE] Superhuman | Data Engineer, Foundations
+## 20. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -666,7 +786,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 19. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 21. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -681,7 +801,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 20. [MAYBE] HCSC | Mgr Analytics Consulting
+## 22. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -696,7 +816,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 21. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
+## 23. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8736
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -711,7 +831,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 22. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 24. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -781,7 +901,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 23. [MAYBE] Brown University Health | Sr Research Assistant
+## 25. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -796,7 +916,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 24. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 26. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -811,7 +931,7 @@ Job Summary You’ll join the Card Data & Analytics team, a strategic partner to
 
 ---
 
-## 25. [MAYBE] Honeywell | Data Scientist II
+## 27. [MAYBE] Honeywell | Data Scientist II
 - Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
 - Location: Charlotte, NC, United States US
 - Posted: Dec 16 (board gives the date only)
