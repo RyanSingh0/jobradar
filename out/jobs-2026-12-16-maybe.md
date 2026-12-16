@@ -7,14 +7,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
 | 2 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 3 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 4 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 5 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 6 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 7 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 8 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 9 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 10 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 11 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 4 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 5 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 6 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 7 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 8 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 9 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 10 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 11 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 12 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 13 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
 
 ---
 
@@ -63,7 +65,22 @@ POSITION SUMMARY: The CLUB Data Analyst I analyzes and executes cross-functional
 
 ---
 
-## 4. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 4. [MAYBE] Acrisure | Legal AI & Automation Analyst
+- Link: https://acrisure.wd1.myworkdayjobs.com/Acrisure/job/100-Ottawa-Ave-Sw----GRAND-RAPIDS-MI/Legal-AI---Automation-Analyst_JR114527
+- Location: 100 Ottawa Ave Sw - GRAND RAPIDS, MI ; 100 Ottawa Ave Sw - GRAND RAPIDS, MI (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: builder | Has: aws, excel, llm, power bi, python, sql, tableau, ai agent, fraud, reporting, risk | Lacks: scala  | Note: no H-1B filings found for this employer builder role: Python and SQL asked, 0-2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Acrisure A global fintech leader, Acrisure empowers millions of ambitious businesses and individuals with the solutions to grow boldly forward. Bringing cutting-edge technology and top-tier human support together, it connects clients with personalized solutions across a range of insurance, reinsurance, payroll, benefits, cybersecurity, real estate services – and beyond. Since 2013, Acrisure has grown in revenue from $38 million to ~$5 billion and employs ~20,000 colleagues in 19 countries. And this is just the beginning. To learn more, visit Acrisure.com. Job Summary: Acrisure is seeking a Legal AI & Automation Analyst to join our team in Grand Rapids, MI. Following a successful pilot and initial adoption of Harvey AI within the Legal Department, Acrisure is scaling its investment in legal AI and expanding these capabilities across the enterprise. Reporting to the Program Manager, the Technology Analyst will be a hands-on builder focused on the technical build-out of AI-powered workflows, working directly with teams to turn everyday processes into repeatable efficiencies. This role will help hyperscale adoption within Legal and extend proven solutions to other departments, adding the capacity needed to realize the full value of AI at Acrisure. Responsibilities: Design, build, test, and deploy repeatable Harvey AI solutions, including Workflow Agents, Review Tables, and Playbooks, that streamline high-volume daily work for legal teams. Partner directly with attorneys, paralegals, and legal staff to identify repetitive, time-intensive tasks and translate them into structured, automated AI workflows. Validate the accuracy, consistency, and quality of AI-generated outputs before release, and continuously refine solutions based on user feedback and performance results. Support the expansion of Harvey AI beyond the Legal Department to functions such as Regulatory Affairs, Risk, Equity Administration, Compliance, Sourcing, and Human Resources, adapting proven capabilities including template filling, large-scale document data extraction, contract analysis, document drafting and editing, and jurisdictional alignment. Facilitate ideation sessions with teams to uncover high-value use cases, then lead the technical build-out once teams are trained and familiar with the platform. Deliver user training, onboarding, and day-to-day technical support to drive adoption and confident, consistent use of AI tools across the organization. Track usage and adoption data, help quantify efficiency gains and cost savings, and contribute to program reporting for leadership. Maintain clear documentation, build standards, and a library of reusable workflows, prompts, and templates to support scalable, consistent deployment. Follow and help reinforce program governance, data privacy, and confidentiality standards in all solutions built and deployed. Stay current on Harvey product releases and emerging legal AI capabilities, including Long Horizon Agents, and recommend opportunities to apply new functionality. Enterprise software launches, integration, and scaling across various workstreams and teams. Required Qualifications: Hands-on experience building solutions with generative AI tools (e.g., Harvey, Microsoft Copilot, ChatGPT, or Claude), including advanced prompt design and iterative prompt refinement. Experience designing, configuring, or automating multi-step workflows using AI platforms, low-code/no-code tools, or similar technologies (e.g., Microsoft Power Automate or Copilot Studio). Strong technical aptitude and the ability to quickly learn new platforms, features, and capabilities as AI technology evolves. Experience testing and validating technology outputs for accuracy, consistency, and reliability, with meticulous attention to detail. Strong analytical and problem-solving skills, with the ability to break down complex business processes into clear, repeatable steps. Excellent written and verbal communication skills, including the ability to explain technical concepts to non-technical audiences. Ability to manage multiple projects and competing priorities in a fast-paced environment while handling confidential information with discretion. Advanced proficiency in Microsoft 365 (Excel, Word, Teams, SharePoint). Preferred Qualifications: Direct experience building in Harvey AI, including Workflow Agents, Review Tables, or Playbooks. Familiarity with AI concepts such as large language models (LLMs), retrieval-augmented generation (RAG), AI agents, and structured data extraction. Data analysis and reporting skills using tools such as Excel, Power BI, or Tableau. Understanding of responsible AI practices, AI governance, and data privacy considerations. Experience creating training materials or delivering end-user training. Familiarity with legal documents, contracts, or legal technology platforms (e.g., contract lifecycle management or document management systems). Experience with scripting, data, or integration tools (e.g., Python, SQL, or APIs). Education and Experience: Required Qualifications Bachelor's degree in Information Systems, Computer Science, Data Analytics, Information Science, Legal Studies, Business Administration (with a technology, analytics, or operations focus), or a related field, or equivalent practical experience. 2+ years of experience in a technical, analytical, or AI-focused role, such as business systems analyst, automation specialist, solutions analyst, or technology implementation. Demonstrated experience implementing or supporting the adoption of a technology solution with end users. Preferred Qualifications Certifications in AI, automation, or related platforms (e.g., Microsoft AI or Power Platform certifications) or in process improvement (e.g., Lean Six Sigma). Prior involvement in an AI tool pilot, rollout, or enterprise-wide adoption program. Experience supporting legal, compliance, risk, or other highly regulated functions, ideally within financial services, insurance, or fintech. Legal operations or paralegal experience is a plus but not required. #LI-hybrid Candidates should be comfortable with an on-site presence to support collaboration, team leadership, and cross-functional partnership. Why Join Us: At Acrisure, we’re building more than a business, we’re building a community where people can grow, thrive, and make an impact. Our benefits are designed to support every dimension of your life, from your health and finances to your family and future. Making a lasting impact on the communities it serves, Acrisure has pledged more than $22 million through its partnerships with Corewell Health Helen DeVos Children's Hospital in Grand Rapids, Michigan, UPMC Children's Hospital in Pittsburgh, Pennsylvania and Blythedale Children's Hospital in Valhalla, New York. Employee Benefits We also offer our employees a comprehensive suite of benefits and perks, including: Physical Wellness: Comprehensive medical insurance, dental insurance, and vision insurance; l [...]
+
+---
+
+## 5. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -78,7 +95,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 5. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 6. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -93,7 +110,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 6. [MAYBE] Clera | AI Engineer, Core Product
+## 7. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -145,7 +162,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 7. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 8. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -160,7 +177,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 8. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 9. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -175,7 +192,22 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 9. [MAYBE] Copeland | Data Engineer
+## 10. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+- Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
+- Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
+- Posted: Dec 15 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 34 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: statistic, fraud, healthcare, research, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Equifax is where you can power your possible. If you want to achieve your true potential, chart new paths, develop new skills, collaborate with bright minds, and make a meaningful impact, we want to hear from you. As a Data Scientist , you will have the opportunity to manipulate large data sets, integrate diverse data sources, data types and data structures into solutions under management guidance. You will build experience developing analytical approaches to meet business requirements, which involves translating requests into use cases, test cases, preparation of training data sets and iterative algorithm development. What you will do Utilize combined knowledge of data structures, analytics, algorithms/models, and strong computer science fundamentals to prepare datasets, conduct analytics, and develop deployable solutions with guidance from more senior resources Leverage knowledge of data structures and algorithms to analyze and prepare data for analysis, assembling data from standard and new data sources Able to analyze and prepare complex and new data sources and incorporate them into analytical solutions. Works on moderate complexity tasks in problems often within multiple business or analytical domains, collaborating with other teams to develop predictive models, risk assessments, fraud detection, recommendation engines, etc. Package, summarize and visualize analytical findings and results for management Evaluate the work of peer and/or junior data scientists to ensure high quality solutions What experience you need BS degree in a STEM major or equivalent discipline 2-5 years of experience in a related analytical role, including experience with the design and development of predictive models Cloud certification strongly preferred Additional role-based certifications may be required depending upon region/BU requirements ​ What could set you apart Master’s degree or higher in Mathematics, Computer Science , Engineering, Operations Research, Statistics or other related discipline a definite plus We offer comprehensive compensation and healthcare packages, 401k matching, paid time off, and organizational growth potential through our online learning platform with guided career tracks. Are you ready to power your possible? Apply today, and get started on a path toward an exciting new career at Equifax, where you can make a difference! Primary Location: USA-Atlanta JV White Function: Function - Data and Analytics Schedule: Full time
+
+---
+
+## 11. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -190,7 +222,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 10. [MAYBE] Superhuman | Data Engineer, Foundations
+## 12. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -307,7 +339,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 11. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 13. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
