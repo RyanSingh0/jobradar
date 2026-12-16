@@ -9,18 +9,20 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 4 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 5 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 6 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 7 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 8 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 9 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 10 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 11 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 12 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 13 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 14 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 15 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 16 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 17 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 6 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 16 13:26 ET |
+| 7 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 8 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 9 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 10 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 11 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 12 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 13 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 14 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 15 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 16 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 17 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 18 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 19 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -224,7 +226,22 @@ About Acrisure A global fintech leader, Acrisure empowers millions of ambitious 
 
 ---
 
-## 6. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 6. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
+- Link: https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518
+- Location: Los Angeles CA us
+- Posted: Dec 16 13:26 ET
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 16 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: dashboard, data visualization, excel, power bi, sql, statistic, healthcare, reporting, research | Lacks: alteryx  | Note: internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | The start date is June 14, 2027, and the schedule for this internship is Monday-Friday, 9:00 AM – 5:00 PM.​ Pay Rate: $19.00/Hour Here is what you will do: ​​​Conduct research on healthcare trends, population health indi
+
+### Job description
+
+​​​​We are seeking a motivated and responsible Wonderful Scholar enrolled in the College Success program for a full-time, 8-week internship. In this position, you will gain hands-on professional experience and learn how the department runs. ​In this position, you will gain hands-on professional experience in data analysis, reporting, data visualization, and research to support health and wellness initiatives. You will learn how data is used to evaluate program effectiveness, identify opportunities for improvement, and inform strategic decision-making to improve the health and well-being of the populations we serve. ​This internship also provides opportunities to develop technical skills, explore emerging technologies such as artificial intelligence (AI), and contribute to meaningful projects within Corporate Social Responsibility. ​This position is located at our Los Angeles Headquarters or our Shafter office . The start date is June 14, 2027, and the schedule for this internship is Monday-Friday, 9:00 AM – 5:00 PM.​ Pay Rate: $19.00/Hour Here is what you will do: ​​​Conduct research on healthcare trends, population health indicators, industry benchmarks, and best practices relevant to Health & Wellness programs ​Support the development and enhancement of reports, dashboards, and data visualizations by leveraging automation, AI tools, and effective prompting techniques to improve analytical workflows, research capabilities, and operational efficiency ​Learn and apply analytical tools such as Alteryx, SQL, and Power BI under the guidance of the Data Analytics team to analyze approved aggregate, publicly available, and other non-patient-level datasets, identify trends, and generate actionable insights that support Health & Wellness initiatives ​Complete an assigned internship project and present findings and recommendations to relevant stakeholders ​Administrative and other duties as assigned ​​Excellent written and verbal communication skills ​Strong analytical, critical thinking, and problem-solving skills ​Interest in healthcare, population health, wellness, or using data to solve real-world problems ​Working knowledge of Microsoft Office Suite (SharePoint, Excel, PowerPoint, and Word), with particular emphasis on Excel skills, including basic formulas, pivot tables, and data visualization ​Prior exposure to programming, data analytics, or data visualization tools is preferred but not required ​Willingness to learn new analytical tools and technologies, including Alteryx, SQL, and Power BI ​Ability to adhere to company policies regarding data privacy, confidentiality, information security, and responsible AI use ​Relevant coursework or academic project experience in data analysis, statistics, research, or data visualization is preferred.​ ​Live Scan clearance ​ Must be 18 years of age and a Wonderful Scholar active and eligible for college success scholarship ​Must upload a resume, professional reference, and cover letter with your application​ All your information will be kept confidential according to
+
+---
+
+## 7. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -239,7 +256,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 7. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 8. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -254,7 +271,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 8. [MAYBE] Clera | AI Engineer, Core Product
+## 9. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -306,7 +323,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 9. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 10. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -321,7 +338,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 10. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 11. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -336,7 +353,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 11. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 12. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -351,7 +368,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 12. [MAYBE] Copeland | Data Engineer
+## 13. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -366,7 +383,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 13. [MAYBE] Superhuman | Data Engineer, Foundations
+## 14. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -483,7 +500,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 14. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 15. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -498,7 +515,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 15. [MAYBE] HCSC | Mgr Analytics Consulting
+## 16. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -513,7 +530,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 16. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 17. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -583,7 +600,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 17. [MAYBE] Brown University Health | Sr Research Assistant
+## 18. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -595,4 +612,19 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 ### Job description
 
 SUMMARY: Under the general supervision of the Principal Investigator, and within established policies and procedures, performs scientific investigative research in biopsychosocial areas related to patient care. Researches literature in the field; participates in the design of experimental protocols and develops new procedures to carry out established research objectives. Conducts research according to established protocols; collects and analyzes data using statistical methodology. May assist in writing presentations and papers for publication based on the research performed. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus and Collaborate RESPONSIBILITIES: Conducts experiments or participant interviews according to established protocols and research methodology.Participates in the design of experimental protocols to achieve the scientific objectives to allow quantitative and qualitative evaluation and interpretation of data obtained.Gathers, tabulates, graphs develops explanatory charts, and analyzes data applying statistical methodology and using statistical and spreadsheet software applications.Participates in the interpretation of the results through conferences with supervisors and other researchers to review data compared to hypothesis and research methodology in instances of inexplicable data.Reviews literature pertaining to research being conducted in the scientific are of interest.Assists in writing presentations and paper for publication based on research performed if necessary.Performs other duties as assigned. MINIMUM QUALIFICATIONS: BASIC KNOWLEDGE:BS/BA in related field. Master’s degree desirable.EXPERIENCE:Minimum 2 years’ professional research experience. Data entry skills and PC experience required.While most duties are performed in an office environment, incumbent is exposed to patient-care environment. Any risk of exposure to contagious or noxious elements is minimized by adherence to safety procedures and protocols. Normal office environment. Requires standing, bending and sitting. Sufficient visual acuity and manual dexterity to use computer keyboard and other common office equipment. Pay Range: $48,068.80-$79,372.80
+
+---
+
+## 19. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
+- Location: Brooklyn, NY, United States US
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, econometric, excel, python, sql, statistic, tableau, data quality, portfolio, quantitative, reporting, research, risk | Lacks: alteryx, databricks, sas, snowflake  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Summary You’ll join the Card Data & Analytics team, a strategic partner to the Card organization using data and analytics to accelerate growth, improve campaign performance, and deliver actionable insights. In this role, you’ll work closely with stakeholders to enable informed, data-driven decisions and continuous improvement across the Chase Card portfolio. As a Quantitative Analytics Senior Associate at JPMorganChase within the Card Data & Analytics organization, you will leverage your analytical expertise to guide strategic decisions through executive dashboards, ongoing reporting, and deep-dive analyses that address emerging business challenges. You will assess portfolio performance to uncover optimization opportunities and translate customer behavioral data—including spend, payment, and engagement patterns—into insights that shape marketing strategies and enhance card profitability through targeted campaigns and product innovations. You’ll collaborate across marketing, product, finance, and risk to turn complex analyses into clear recommendations that influence resource allocation, campaign strategy, and portfolio management. Job responsibilities Manage and analyze large, complex datasets from multiple sources to develop actionable business strategies and insights that drive measurable outcomes Apply advanced analytical and data mining techniques to identify meaningful patterns and correlations within datasets, translating findings into behavioral insights that inform business decisions Communicate complex analytical results clearly and effectively to business partners and senior leadership, tailoring presentations to diverse audiences and technical backgrounds Conduct sophisticated analysis and deliver tactical and strategic insights across marketing, finance, and business functions using modern visualization and reporting tools Serve as a subject matter expert for data-driven decision-making and opportunity identification, providing guidance on analytical approaches and methodologies Partner with internal and external clients to solve quantitative business problems, optimize performance, and deliver solutions that address critical business needs Align with data owners and department managers to contribute to the development of data models, analytics architecture, and enterprise-wide data strategies Identify opportunities for process improvement, assess data quality, recognize statistical anomalies, and connect data findings to business processes to enhance operational efficiency Execute responsibilities with a high degree of autonomy and limited oversight, independently managing programs, refining processes, and engaging stakeholders Required qualifications, capabilities and skills Bachelor’s degree in a quantitative field such as Computer Science, Operations Research, Mathematics, Engineering, Econometrics, Statistics, or related discipline with 3+ years of relevant experience, or an advanced degree with 2+ years of experience Exceptional interpersonal and collaboration skills with the ability to explain complex mathematical concepts in accessible terms and influence business partners at all levels Proven track record of delivering analytics and insights to multiple levels of management, from operational teams to senior executives Hands-on experience with data mining techniques, analytical methodologies, and translating analysis into business strategy implementation Proficiency in data analysis programming languages such as Python or SAS, with experience in Big Data technologies including Snowflake, Databricks, or equivalent platforms Strong SQL skills and demonstrated experience working with relational databases to extract, manipulate, and analyze data Experience with data visualization techniques and reporting tools such as Tableau, Alteryx, or comparable platforms to create compelling visual narratives Advanced analytical, interpretive, and problem-solving skills with the ability to tackle ambiguous business challenges and derive actionable solutions Excellent written and oral communication skills, with the ability to distill complex analytical findings into clear, concise insights for senior business leaders and non-technical audiences Preferred qualifications, capabilities and skills Experience developing executive-ready dashboards and performance measurement frameworks for marketing and portfolio analytics Demonstrated ability to influence prioritization and decisions through structured analytics storytelling and clear business recommendations Experience working with cross-functional partners in marketing, product, finance, and risk to deliver measurable business outcomes Experience identifying and scaling process improvements that enhance data quality, repeatability, and reporting efficiency   Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
 
