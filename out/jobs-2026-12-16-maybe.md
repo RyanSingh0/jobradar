@@ -5,29 +5,30 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | OpenArt AI | Data Scientist (B2B) | 80 | none found (check myvisajobs) | Dec 16 12:47 ET |
-| 2 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
-| 3 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 4 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 5 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 6 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 16 13:26 ET |
-| 7 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 8 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 9 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 10 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
-| 11 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 12 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 13 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
-| 14 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 15 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 16 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 17 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 18 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 19 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 20 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 21 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 22 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 23 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 24 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 2 | StoneX Group | Commodity Risk Management Analyst | 79 | 11 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 3 | Cotiviti | Content Enablement Analyst | 71 | 63 in data/analytics/finance occupations | new since the previous sweep (board shows no date) |
+| 4 | Intermountain Healthcare | Data Analyst - Technical Consultant | 71 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 5 | Bass Pro Shops | CLUB Data Analyst I | 70 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 6 | Acrisure | Legal AI & Automation Analyst | 67 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 7 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 16 13:26 ET |
+| 8 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 9 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 10 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 11 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
+| 12 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 13 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 14 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
+| 15 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 16 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 17 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 18 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 19 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 20 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 21 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 22 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 23 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 24 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 25 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -171,7 +172,22 @@ NICE TO HAVE
 
 ---
 
-## 2. [MAYBE] Cotiviti | Content Enablement Analyst
+## 2. [MAYBE] StoneX Group | Commodity Risk Management Analyst
+- Link: https://careers-stonex.icims.com/jobs/18185/commodity-risk-management-analyst/job
+- Location: Plymouth, MN, US
+- Posted: new since the previous sweep (board shows no date)
+- Scanner fit: ~79 | Min YOE: 0 | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, data visualization, excel, forecast, power bi, python, sql, statistic, futures, quantitative, reporting, research, risk, trading | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Overview Connecting clients to markets – and talent to opportunity. With 5,400+ employees and over 80,000 institutional, commercial, and payments clients, we operate from more than 80 offices spread across six continents. As a Fortune 100, Nasdaq-listed provider, we connect clients to the global markets – focusing on innovation, human connection, and providing world-class products and services to all types of investors. Whether you want to forge a career connecting our retail clients to potential trading opportunities, or ingrain yourself in the world of institutional investing, StoneX Group is made up of four business segments that offer endless potential for progression and growth. Commercial : With boots on the ground authenticity at the heart of everything we do, our comprehensive array of commercial products and services enable you to work directly with our clients, across hedging, risk management, execution and clearing, OTC products, commodity finance and more. Responsibilities Position Purpose The Commodity Risk Management Analyst will support commodity market research, data analysis, and risk management activities within StoneX's Commercial business. Working alongside experienced professionals, this individual will analyze commodity market trends, develop analytical tools, and provide market intelligence to support client risk management strategies. This entry-level opportunity offers hands-on exposure to commodity markets, financial analysis, and hedging strategies while building a foundation for a career in commodity risk management. Conduct research and analysis of agricultural, energy, and other commodity markets to identify pricing trends, market developments, and potential risks. Collect, organize, and analyze commodity pricing data, market fundamentals, and economic indicators to support research and forecasting. Develop and maintain financial models, analytical tools, and data visualization dashboards. Prepare daily, weekly, and monthly commodity market reports, research summaries, and presentations. Monitor market developments, supply and demand fundamentals, and other factors influencing commodity prices. Assist Risk Management Consultants with market research and analysis supporting client hedging and risk management strategies. Analyze historical pricing trends, basis relationships, and futures and options markets to support risk assessments. Collaborate with internal teams to understand analytical needs and communicate research findings. Support the maintenance and accuracy of market research databases and reporting systems. Identify opportunities to improve data analysis, reporting efficiency, and research processes. Qualifications Qualifications Bachelor's degree in Finance, Economics, Agricultural Economics, Agribusiness, Mathematics, Statistics, Business Analytics, or a related field. 0-2 years of relevant experience, including internships. Recent graduates are encouraged to apply. Must have completed degree requirements by December 2026 and be available to begin full-time employment as soon as possible. Strong analytical and quantitative skills with the ability to interpret financial and market data. Proficiency in Microsoft Excel, including working with datasets and analytical models. Demonstrated interest in commodity markets, financial markets, or risk management. Strong attention to detail, problem-solving abilities, and written and verbal communication skills. Ability to work independently and collaboratively in a fast-paced environment. Preferred Qualifications Internship or professional experience in financial analysis, market research, commodity markets, or data analytics. Experience with Power BI, Python, SQL, or other analytical and visualization tools. Familiarity with futures, options, hedging strategies, or commodity pricing. Exposure to agricultural or energy commodity markets. This onsite role in Plymouth, Minnesota offers compensation typical for entry-level financial services positions in the region.
+
+---
+
+## 3. [MAYBE] Cotiviti | Content Enablement Analyst
 - Link: https://careers-cotiviti.icims.com/jobs/27483/content-enablement-analyst/job
 - Location: Remote, UNAVAILABLE, US
 - Posted: new since the previous sweep (board shows no date)
@@ -186,7 +202,7 @@ Overview The Content Enablement Analyst works in small project teams to identify
 
 ---
 
-## 3. [MAYBE] Intermountain Healthcare | Data Analyst - Technical Consultant
+## 4. [MAYBE] Intermountain Healthcare | Data Analyst - Technical Consultant
 - Link: https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Peaks-Regional-Office/Data-Analyst---Technical-Consultant_R192460
 - Location: Peaks Regional Office ; Peaks Regional Office (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -201,7 +217,7 @@ Job Description: This role involves leading the development and deployment of da
 
 ---
 
-## 4. [MAYBE] Bass Pro Shops | CLUB Data Analyst I
+## 5. [MAYBE] Bass Pro Shops | CLUB Data Analyst I
 - Link: https://basspro.wd1.myworkdayjobs.com/careers/job/Lincoln-NE-Base-Camp/CLUB-Data-Analyst-I_R271517-1
 - Location: Lincoln, NE (Base Camp) ; Lincoln, NE (Base Camp) (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -216,7 +232,7 @@ POSITION SUMMARY: The CLUB Data Analyst I analyzes and executes cross-functional
 
 ---
 
-## 5. [MAYBE] Acrisure | Legal AI & Automation Analyst
+## 6. [MAYBE] Acrisure | Legal AI & Automation Analyst
 - Link: https://acrisure.wd1.myworkdayjobs.com/Acrisure/job/100-Ottawa-Ave-Sw----GRAND-RAPIDS-MI/Legal-AI---Automation-Analyst_JR114527
 - Location: 100 Ottawa Ave Sw - GRAND RAPIDS, MI ; 100 Ottawa Ave Sw - GRAND RAPIDS, MI (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -231,7 +247,7 @@ About Acrisure A global fintech leader, Acrisure empowers millions of ambitious 
 
 ---
 
-## 6. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
+## 7. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
 - Link: https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518
 - Location: Los Angeles CA us
 - Posted: Dec 16 13:26 ET
@@ -246,7 +262,7 @@ About Acrisure A global fintech leader, Acrisure empowers millions of ambitious 
 
 ---
 
-## 7. [MAYBE] Cleveland-Cliffs | Commercial Analyst
+## 8. [MAYBE] Cleveland-Cliffs | Commercial Analyst
 - Link: https://aksteel.wd1.myworkdayjobs.com/careers/job/Ferrous-Processing-and-Trading-Shelbyville/Commercial-Analyst_R14281
 - Location: Ferrous Processing and Trading Shelbyville ; Ferrous Processing and Trading Shelbyville (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -261,7 +277,7 @@ Location: Shelbyville, TN Ferrous Processing and Trading (FPT) is one of North A
 
 ---
 
-## 8. [MAYBE] Analytical Mechanics Associates | Data Analyst
+## 9. [MAYBE] Analytical Mechanics Associates | Data Analyst
 - Link: https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886
 - Location: Remote - Indiana ; Remote - Indiana (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -276,7 +292,7 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 9. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 10. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -291,7 +307,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 10. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
+## 11. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
 - Link: https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007
 - Location: St. Louis, MO
 - Posted: Dec 16 15:42 ET
@@ -306,7 +322,7 @@ Freedom Technology Solutions Group is seeking a Data Scientist that combines str
 
 ---
 
-## 11. [MAYBE] Clera | AI Engineer, Core Product
+## 12. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -358,7 +374,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 12. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 13. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -373,7 +389,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 13. [MAYBE] Nexxen | Data Engineer 
+## 14. [MAYBE] Nexxen | Data Engineer 
 - Link: https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f
 - Location: Bellevue, WA United States
 - Posted: Dec 16 14:21 ET
@@ -488,7 +504,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 14. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 15. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -503,7 +519,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 15. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 16. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -518,7 +534,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 16. [MAYBE] Copeland | Data Engineer
+## 17. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -533,7 +549,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 17. [MAYBE] Superhuman | Data Engineer, Foundations
+## 18. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -650,7 +666,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 18. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 19. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -665,7 +681,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 19. [MAYBE] HCSC | Mgr Analytics Consulting
+## 20. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -680,7 +696,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 20. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
+## 21. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8736
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -695,7 +711,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 21. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 22. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -765,7 +781,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 22. [MAYBE] Brown University Health | Sr Research Assistant
+## 23. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -780,7 +796,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 23. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 24. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -795,7 +811,7 @@ Job Summary You’ll join the Card Data & Analytics team, a strategic partner to
 
 ---
 
-## 24. [MAYBE] Honeywell | Data Scientist II
+## 25. [MAYBE] Honeywell | Data Scientist II
 - Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
 - Location: Charlotte, NC, United States US
 - Posted: Dec 16 (board gives the date only)
