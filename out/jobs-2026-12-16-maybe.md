@@ -13,18 +13,21 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 7 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 | 8 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
 | 9 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 10 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 11 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 12 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
-| 13 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 14 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 15 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 16 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 17 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 18 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 19 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 20 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 21 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 10 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
+| 11 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 12 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 13 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
+| 14 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 15 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 16 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 17 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 18 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 19 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 20 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 21 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 22 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 23 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 24 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -288,7 +291,22 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 10. [MAYBE] Clera | AI Engineer, Core Product
+## 10. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
+- Link: https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007
+- Location: St. Louis, MO
+- Posted: Dec 16 15:42 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, aws, data visualization, etl, excel, hypothesis test, machine learning, pandas, power bi, probability, python, regression, spark, sql | Lacks: azure, hadoop, scala  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | The Benefits You Get with Freedom Amazing benefits including matching 401k, fully paid medical, and more Generous paid time off – including paid site closure days Competitive salary offerings Paid training and tuition re
+
+### Job description
+
+Freedom Technology Solutions Group is seeking a Data Scientist that combines strong technical expertise with analytical rigor and business acumen to transform data into actionable insights. Proficient in programming languages such as Python and SQL, they are skilled in data wrangling, statistical analysis, and machine learning techniques to build and evaluate predictive models. They possess a deep understanding of probability, experimentation, and model performance, enabling them to select appropriate methods and ensure reliable results. Beyond technical capabilities, they excel at problem framing, critical thinking, and translating complex findings into clear, impactful narratives for stakeholders. With an awareness of data pipelines, cloud environments, and scalable architectures, they operate effectively within modern data ecosystems, ultimately driving informed decision-making and measurable organizational value.&nbsp; Responsibilities:&nbsp; Reports to a manager or head of a unit/department on a weekly basis. Management of data processes and procedures for the team. Providing metrics, reports, and presentations as requested by the government lead and PM Work to improve efficiency with team processes Contribute to team discussions and recommend improvements. Guides and supports junior level personnel Conduct root cause problem analysis and develop technical solutions to problems Microsoft Word, PowerPoint and Excel Knowledge of supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model evaluation (precision, recall, F1, ROC-AUC), feature engineering, and overfitting vs underfitting. Knowledge of probability &amp; distributions, hypothesis testing (A/B testing), regression (linear, logistic), Bayesian thinking, and experimental design. Data Wrangling and Feature Engineering Data Visualization and storytelling (Tableau, Matplotlib, Power BI Knowledge of ETL processes, data pipelines and APIs/data integration Cloud platforms (AWS, Azure, Google Cloud) Understanding services (e.g., EC2, Lambda, S3, Kubernetes Services) DevSecOps &amp; Automation Understanding of GitLab CI/CD, Databases (joins aggregations, performance tuning), Big data tools (Spark, Hadoop), Data manipulation (Pandas, NumPy), and programming. Agile, DevSecOps, &amp; Development Lifecycle Tools&nbsp; Required Qualifications: TS/SCI (eligible for CI Poly) Bachelor’s required; Master's degree or PhD (preferred) in Data Science, Physics, Engineering, Mathematics or related quantitative science field.&nbsp; &nbsp; 3- 8 years of experience Ability to develop and use more complex concepts and processes Significant applied knowledge of Data Engineering. Strong understanding of the systems engineering lifecycle to include independent testing and data verification. Ability to lead/manage any data-related project with no supervision. Familiarity with testing AI models including computer vision and generative models. Strong written and oral communication skills to include briefing and creation of presentations. Ability to visualize results and explain problem solving steps to increase understanding to all levels Ability to develop algorithm description documentation for software development. Simulation and modeling experience. Working knowledge and practical application of data wrangling (handling missing data, data cleaning and normalization, transforming raw data into usable features, and working with structured + unstructured data. Self-starter with the ability to learn, research, and solve problems on their own accord. Works highly independent&nbsp;&nbsp; Desired Qualifications: Knowledge of secure coding best practices and compliance standards (NIST, FedRAMP, etc.) Knowledge of Cloud Platforms (AWS, Azure) Experience with modern software development practices Experience with navigating organizational security processes. Experience developing and delivering contract deliverables&nbsp;&nbsp; &nbsp; What’s in It for You? Flexible work environment A team mentality – work with friendly, like-minded professionals Work with innovative, cutting edge technologies Enjoy extremely competitive compensation and benefits A work-life balance you can count on Opportunities to grow and advance your career on our dime &nbsp; The Benefits You Get with Freedom Amazing benefits including matching 401k, fully paid medical, and more Generous paid time off – including paid site closure days Competitive salary offerings Paid training and tuition reimbursement Referral bonuses Fully paid life and disability Annual logo wear allowance Company sponsored events (game nights, holiday party, summer party, happy hours) Interested in learning more about Freedom and our culture?&nbsp; Contact us today!&nbsp; We’re constantly hosting hiring events in our office and elsewhere, to help you get a sense of what life is like at Freedom before joining the team. &nbsp; As an
+
+---
+
+## 11. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -340,7 +358,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 11. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 12. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -355,7 +373,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 12. [MAYBE] Nexxen | Data Engineer 
+## 13. [MAYBE] Nexxen | Data Engineer 
 - Link: https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f
 - Location: Bellevue, WA United States
 - Posted: Dec 16 14:21 ET
@@ -470,7 +488,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 13. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 14. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -485,7 +503,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 14. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 15. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -500,7 +518,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 15. [MAYBE] Copeland | Data Engineer
+## 16. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -515,7 +533,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 16. [MAYBE] Superhuman | Data Engineer, Foundations
+## 17. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -632,7 +650,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 17. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 18. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -647,7 +665,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 18. [MAYBE] HCSC | Mgr Analytics Consulting
+## 19. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -662,7 +680,22 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 19. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 20. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8736
+- Location: San Antonio, TX, United States US
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: part-time (20 h/week stated)
+- Title scope: core | Has: excel, healthcare, research | Lacks: -  | Note: no H-1B filings found for this employer part-time: confirm 20+ h/week and E-Verify (STEM OPT minimum)
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Under general supervision, provides routine technical assistance in performing assigned and delegated tasks in support of research projects. Responsibilities include assisting or conducting a variety of scientific experiments and research projects of limited complexity, collecting, evaluating and interpreting data for clinical and diagnostic research. Provides routine technical assistance in performing assigned and delegated tasks in support of research projects. Performs assigned clerical and technical duties in a research or clinical lab setting. Assists investigator or higher level technician with research studies, experiments and assays including collection of data, preparation of solutions and set-up and maintenance of equipment. Performs routine tests with direction from supervisor, manager or higher level technician. Assists in conducting a variety of scientific experiments and research projects of limited complexity, collecting, evaluating, and interpreting data. Carries out general laboratory maintenance. Performs all other duties as assigned. Attention to detail by achieving thoroughness and accuracy when accomplishing a task through concern for all the areas involved. Ability to organize and coordinate work within schedule constraints and handle emergent requirements in a timely manner. Ability to monitor important and complex projects concurrently within a research environment or laboratory schedule. Ability to effectively communicate orally and in writing, to include writing and preparing memorandums, letters, and other official correspondence. Knowledge of Microsoft Word, Excel, PowerPoint, and Lotus Notes/other e-mail software. EDUCATION: Bachelor's Degree in a basic science or engineering is required. Engineering degree is preferred. The University of Texas at San Antonio (UT San Antonio) is a nationally recognized, top-tier public research university that unites the power of higher education, biomedical discovery and healthcare within one visionary institution. As the third-largest research university in Texas and a Carnegie R1-designated institution, UT San Antonio is a model of access and excellence — advancing knowledge, social mobility and public health across South Texas and beyond. UT San Antonio serves approximately 42,000 students in 320 academic programs spanning science, engineering, medicine, health, liberal arts, AI, cybersecurity, business, education and more. With 17,000 faculty and staff, UT San Antonio has been recognized by Forbes as one of America’s Best Employers for Company Culture . Benefits Overview UT Health San Antonio offers an excellent benefits package for its employees. Employees who work at least 20 hours a week, with an appointment of at least 4.5 months, are eligible for benefits. Medical - UT SELECT Medical insurance is offered free for employees and administered by Blue Cross and Blue Shield of Texas. Family members can be added to the plan through payroll deduction. Employees and their dependents can also receive discounted copays and coinsurance when using UT Health Physicians, a network of 800 premier physicians including more than 100 specialists. Employees receive $50,000 of group term life insurance and $50,000 of basic accidental death and dismemberment insurance for free, with options to purchase additional employee and dependent coverage for both at group rates. Dental - Three dental insurance plan options are available for employees and their families through Delta Dental Insurance Company, two PPOs and one dental HMO plan. Both PPO plans allow employees to choose any licensed dentist. Vision - Fully insured Vision Care benefits are offered by Superior Vision Services. Two vision plan options that offer either standard or enhanced vision benefits. Disability - Employees can enroll in the Disability Insurance which provides income if a non-work related illness or injury prevents you from working. FSAs - Employees can enroll in flexible spending accounts (FSAs) to set aside money from earnings before taxes for qualifying dependent day care expenses or out-of-pocket health care expenses. Retirement - Employees are eligible for either the Teacher Retirement System (TRS) or the Optional Retirement Plan (ORP). TRS is a defined benefit retirement plan which UT Health matches employee contributions. ORP is for eligible faculty staff employees. Voluntary retirement programs are also available to invest before- or after-tax dollars with the choice of five quality retirement plan providers. Time Off - A generous leave program offers multiple paid leave options: Front-loaded Paid Time Off: 128 to 208 hours (16 to 26 days) of Paid Time Off based on years of service, given at the start of each fiscal year. PTO may be prorated in year one based on date of hire. Extended Illness Bank: 8 hours (1 day) accrued per month which can be used for illness or injury after one day of Paid Time Off is taken. Paid Family Leave: Up to 240 hours (6 weeks) to care for a spouse, child, or parent after 6 months of consecutive employment. Holidays: 12 set paid holidays each year. Discounts - Employees enjoy a range of discounts on services, tickets, and gym membership.
+
+---
+
+## 21. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -732,7 +765,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 20. [MAYBE] Brown University Health | Sr Research Assistant
+## 22. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -747,7 +780,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 21. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 23. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -759,4 +792,19 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 ### Job description
 
 Job Summary You’ll join the Card Data & Analytics team, a strategic partner to the Card organization using data and analytics to accelerate growth, improve campaign performance, and deliver actionable insights. In this role, you’ll work closely with stakeholders to enable informed, data-driven decisions and continuous improvement across the Chase Card portfolio. As a Quantitative Analytics Senior Associate at JPMorganChase within the Card Data & Analytics organization, you will leverage your analytical expertise to guide strategic decisions through executive dashboards, ongoing reporting, and deep-dive analyses that address emerging business challenges. You will assess portfolio performance to uncover optimization opportunities and translate customer behavioral data—including spend, payment, and engagement patterns—into insights that shape marketing strategies and enhance card profitability through targeted campaigns and product innovations. You’ll collaborate across marketing, product, finance, and risk to turn complex analyses into clear recommendations that influence resource allocation, campaign strategy, and portfolio management. Job responsibilities Manage and analyze large, complex datasets from multiple sources to develop actionable business strategies and insights that drive measurable outcomes Apply advanced analytical and data mining techniques to identify meaningful patterns and correlations within datasets, translating findings into behavioral insights that inform business decisions Communicate complex analytical results clearly and effectively to business partners and senior leadership, tailoring presentations to diverse audiences and technical backgrounds Conduct sophisticated analysis and deliver tactical and strategic insights across marketing, finance, and business functions using modern visualization and reporting tools Serve as a subject matter expert for data-driven decision-making and opportunity identification, providing guidance on analytical approaches and methodologies Partner with internal and external clients to solve quantitative business problems, optimize performance, and deliver solutions that address critical business needs Align with data owners and department managers to contribute to the development of data models, analytics architecture, and enterprise-wide data strategies Identify opportunities for process improvement, assess data quality, recognize statistical anomalies, and connect data findings to business processes to enhance operational efficiency Execute responsibilities with a high degree of autonomy and limited oversight, independently managing programs, refining processes, and engaging stakeholders Required qualifications, capabilities and skills Bachelor’s degree in a quantitative field such as Computer Science, Operations Research, Mathematics, Engineering, Econometrics, Statistics, or related discipline with 3+ years of relevant experience, or an advanced degree with 2+ years of experience Exceptional interpersonal and collaboration skills with the ability to explain complex mathematical concepts in accessible terms and influence business partners at all levels Proven track record of delivering analytics and insights to multiple levels of management, from operational teams to senior executives Hands-on experience with data mining techniques, analytical methodologies, and translating analysis into business strategy implementation Proficiency in data analysis programming languages such as Python or SAS, with experience in Big Data technologies including Snowflake, Databricks, or equivalent platforms Strong SQL skills and demonstrated experience working with relational databases to extract, manipulate, and analyze data Experience with data visualization techniques and reporting tools such as Tableau, Alteryx, or comparable platforms to create compelling visual narratives Advanced analytical, interpretive, and problem-solving skills with the ability to tackle ambiguous business challenges and derive actionable solutions Excellent written and oral communication skills, with the ability to distill complex analytical findings into clear, concise insights for senior business leaders and non-technical audiences Preferred qualifications, capabilities and skills Experience developing executive-ready dashboards and performance measurement frameworks for marketing and portfolio analytics Demonstrated ability to influence prioritization and decisions through structured analytics storytelling and clear business recommendations Experience working with cross-functional partners in marketing, product, finance, and risk to deliver measurable business outcomes Experience identifying and scaling process improvements that enhance data quality, repeatability, and reporting efficiency   Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
+---
+
+## 24. [MAYBE] Honeywell | Data Scientist II
+- Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
+- Location: Charlotte, NC, United States US
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 15 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: data visualization, etl, llm, machine learning, nlp, python, regression, spark, sql, classification, fraud, pipeline, portfolio, reporting | Lacks: azure, databricks, snowflake  | Note: title says Senior/II: asks 3 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+As a Data Scientist II here at Honeywell, you will leverage your expertise in audit analytics, data engineering, risk and fraud analytics, predictive modeling, and advanced AI technologies to drive impactful data science initiatives aligned with regulatory compliance and business objectives. You will report directly to the Director of IT and Cybersecurity Audit and you’ll work out of our Charlotte HQ on a Full-Time / Hybrid work schedule. In this role, you will impact the development and deployment of advanced analytics and machine learning models that support audit, risk management, cybersecurity and fraud detection efforts, while ensuring compliance with industry regulations and enhancing operational efficiency. Key Responsibilities Lead audit analytics initiatives aligned with SOX, GDPR, NIST, and PCI DSS frameworks, including scoping, probabilistic modeling, testing, and reporting. Design, develop, and maintain robust ETL pipelines and data warehouses using Snowflake and Databricks. Design, develop, and maintain enterprise risk and fraud analytics models focusing on KRIs, risk scoring, anomaly detection, and fraud prevention while leveraging data visualization tools, such as PowerBI. Build and optimize predictive models for classification and regression tasks. Utilize SHAP and LIME techniques to interpret and explain model predictions. Monitor model performance, detect drift, and retrain models as necessary to maintain accuracy. Leverage Spark for large-scale data processing and analytics. Implement CI/CD pipelines for analytics and machine learning workflows to ensure seamless deployment and integration. Utilize security tools such as Splunk, Defender, SentinelOne, and Qualys to support data security and compliance. Apply generative and agentic AI technologies for audit use cases, integrating platforms like ServiceNow, Azure AI, large language models (LLMs), and natural language processing (NLP) for data summarization and insights. YOU MUST HAVE 5+ years of experience in data science, audit analytics, risk analytics, fraud analytics, or a related field. 3+ years of experience developing and implementing predictive or machine learning models, including classification, regression, anomaly detection, or risk scoring. 3+ years of experience developing data pipelines, ETL processes, business intelligence /data visualization or data warehouse solutions using technologies such as PowerBI, Snowflake, Databricks, or Spark. 3+ years of experience applying data analytics to Enterprise Risk Management, business, risk, audit, compliance, cybersecurity, or fraud-related problems. WE VALUE Intrapreneurial growth mindset—demonstrated ability to proactively identify opportunities, challenge existing approaches, experiment responsibly, learn from feedback, and take ownership of innovative solutions that create measurable business value. Experience managing projects and communicating with senior stakeholders. Strong analytical skills with the ability to translate complex data into actionable insights. Ability to collaborate effectively across technical and business teams in a fast-paced environment. Bachelor’s or Master’s degree in Data Science, Computer Science, Engineering, or a related field. Experience applying analytics to audit, risk management, cybersecurity, fraud detection, or regulatory compliance use cases. Experience with audit analytics aligned to frameworks such as SOX, GDPR, NIST, or PCI DSS. Proficiency in programming languages such as Python and SQL. Experience with explainable AI techniques such as SHAP or LIME. Experience monitoring model performance, detecting model drift, and retraining machine learning models. Experience implementing CI/CD pipelines for analytics or machine learning workflows. Experience with generative AI, agentic AI, large language models (LLMs), natural language processing (NLP), or AI-enabled data summarization. Experience using security and cybersecurity tools such as Splunk, Microsoft Defender, SentinelOne, Tanium or Qualys. Experience with cloud platforms and machine learning lifecycle management. BENEFITS OF WORKING FOR HONEYWELL In addition to a competitive salary, leading-edge work, and developing solutions side-by-side with dedicated experts in their fields, Honeywell employees are eligible for a comprehensive benefits package. This package includes employer subsidized Medical, Dental, Vision, and Life Insurance; Short-Term and Long-Term Disability; 401(k) match, Flexible Spending Accounts, Health Savings Accounts, EAP, and Educational Assistance; Parental Leave, Paid Time Off (for vacation, personal business, sick time, and parental leave), and 12 Paid Holidays. Learn more (https://benefits.honeywell.com/) The application period for the job is estimated to be 40 days from the job posting date; however, this may be shortened or extended depending on business needs and the availability of qualified candidates. Job posted 9/14/2026 ABOUT HONEYWELL TECHNOLOGIES Honeywell Technologies is a global, pure-play automation company with a legacy of innovating to help solve the world’s most mission-critical challenges, enhancing the quality of life for people and communities around the world. We serve the building, industrial, and process sectors with a broad portfolio of services, solutions, and products, underpinned by our Honeywell Technologies Accelerator operating system and Honeywell Technologies Forge intelligence layer. By combining the deep domain expertise of our more than 50,000 employees with decades of data from our global installed base, we are uniquely positioned to lead the industrial sector’s transition from automation to autonomy. Learn more (https://www.honeywell.com/us/en) Honeywell Technologies is a global, pure-play automation company with a legacy of innovating to help solve the world’s most mission-critical challenges, enhancing the quality of life for people and communities around the world. We serve the building, industrial and process sectors with a broad portfolio of services, solutions and products, underpinned by our Honeywell Technologies Accelerator operating system and Honeywell Technologies Forge intelligence layer. By combining the deep domain expertise of our more than 50,000 employees with decades of data from our global installed base, we are uniquely positioned to lead the industrial sector’s transition from automation to autonomy.
 
