@@ -21,19 +21,20 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 15 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
 | 16 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
 | 17 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
-| 18 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 19 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 20 | Equifax | Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 21 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 22 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 23 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 24 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 25 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 26 | UTHealth Houston | Research Associate | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 27 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 28 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 29 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 30 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 18 | JeffreyM Consulting | Applied AI Engineer (Forward Deployed) | 54 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 19 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 20 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 21 | Equifax | Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 22 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 23 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 24 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 25 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 26 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 27 | UTHealth Houston | Research Associate | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 28 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 29 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 30 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 31 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -742,7 +743,22 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 18. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 18. [MAYBE] JeffreyM Consulting | Applied AI Engineer (Forward Deployed)
+- Link: https://apply.workable.com/j/992F511F7E
+- Location: San Francisco California United States
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, postgres, python, ai agent | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+***This is a full-time W2 position with our client - fully onsite in San Francisco, CA*** Position: Applied AI Engineer (Forward Deployed) Location: San Francisco, CA | In-person Employment: Full-time Experience: 1 to 6 years About the Client Company The company builds AI agents that do the paperwork between a prescription and a patient's first dose of specialty therapy: referral intake, benefits checks, prior authorization and appeals. Work that took two weeks now takes minutes. Customers are infusion centers and specialty pharmacies, expanding into health systems and specialty clinics. About the Role As the technical owner of the client customers, you will build AI agents that get patients from referral to specialty therapy in minutes instead of weeks. The work happens inside customers' EHRs and payer portals, on a stack of Python or Go, full-stack, Postgres, and LLMs and agent frameworks. This role is in person in San Francisco, 5 days a week, with regular customer-site travel. What You'll Own Own customer accounts end to end, from kickoff through go-live and expansion Build production and computer-use agents inside EHRs and payer portals for intake, benefits, prior authorization and appeals, with evals Reach first production value in about 4 to 6 weeks, then keep raising accuracy and coverage Turn field learnings into product Support pre-sales scoping and demos Requirements Owned deep technical work end to end and can speak to every decision Solid CS fundamentals without AI, plus fluent everyday use of AI coding tools Explains complex ideas clearly to engineers, operators and executives High agency: fixes problems unprompted, works well with ambiguity and little direction Benefits Daily meals in the office Medical, dental and vision Flexible PTO and sick time Team offsites Salary: 150,000–300,000 Equity: 0.1%–1.5%
+
+---
+
+## 19. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -757,7 +773,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 19. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 20. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -772,7 +788,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 20. [MAYBE] Equifax | Data Scientist - Intermediate
+## 21. [MAYBE] Equifax | Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/Data-Scientist---Intermediate_J00180797
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -787,7 +803,7 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 21. [MAYBE] Copeland | Data Engineer
+## 22. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -802,7 +818,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 22. [MAYBE] Superhuman | Data Engineer, Foundations
+## 23. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -919,7 +935,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 23. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 24. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -934,7 +950,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 24. [MAYBE] HCSC | Mgr Analytics Consulting
+## 25. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -949,7 +965,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 25. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
+## 26. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8736
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -964,7 +980,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 26. [MAYBE] UTHealth Houston | Research Associate
+## 27. [MAYBE] UTHealth Houston | Research Associate
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8738
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -979,7 +995,7 @@ Under general supervision, responsible for performing technical or narrative res
 
 ---
 
-## 27. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 28. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -1049,7 +1065,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 28. [MAYBE] Brown University Health | Sr Research Assistant
+## 29. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -1064,7 +1080,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 29. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 30. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -1079,7 +1095,7 @@ Job Summary You’ll join the Card Data & Analytics team, a strategic partner to
 
 ---
 
-## 30. [MAYBE] Honeywell | Data Scientist II
+## 31. [MAYBE] Honeywell | Data Scientist II
 - Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
 - Location: Charlotte, NC, United States US
 - Posted: Dec 16 (board gives the date only)
