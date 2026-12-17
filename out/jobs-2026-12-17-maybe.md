@@ -5,15 +5,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Embedding VC | Data Scientist (B2B) | 80 | none found (check myvisajobs) | Dec 17 09:08 ET |
-| 2 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 3 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
-| 4 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 5 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 6 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 7 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 8 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 9 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 10 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 2 | UCSF | Research Data Analyst | 73 | none found (check myvisajobs) | Dec 17 (board gives the date only) |
+| 3 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 4 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
+| 5 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 6 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 7 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 8 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
+| 9 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 10 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 11 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 12 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
@@ -157,7 +159,22 @@ NICE TO HAVE
 
 ---
 
-## 2. [MAYBE] CareBridge | AI Engineer
+## 2. [MAYBE] UCSF | Research Data Analyst
+- Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360
+- Location: San Francisco, CA, United States US
+- Posted: Dec 17 (board gives the date only)
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, r, sql, statistic, data cleaning, data quality, git, reporting, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Under direct supervision, perform basic data analysis, data preparation, report generation, and data visualization for Multitudes. Much of the work supports implementation and the reporting of key metrics to senior team members; research requests primarily involve preparing datasets for specific analyses. Use R and SQL to extract, join, transform, clean, and summarize data from relational databases and other data sources, following established methods and agreed specifications. Prepare and maintain recurring and ad hoc reports, summary tables, and visualizations that communicate Multitudes implementation metrics to senior team members. Check outputs for accuracy and consistency and submit them for review. Apply descriptive statistical methods and data quality checks to investigate missing values, duplicate records, inconsistent formats, and discrepancies between data sources or analytical outputs. Document findings, make corrections within established guidelines, and refer unresolved issues to senior team members. Prepare analysis-ready datasets for specific research requests by combining data sources, applying selection criteria, and creating specified variables under direct supervision. Assist with writing, testing, troubleshooting, and documenting data cleaning scripts in R and SQL to support the creation of an analytics database, with guidance from senior team members. Use Git/GitHub to maintain version-controlled scripts and documentation, incorporate reviewed changes, and support collaborative, reproducible analytical workflows. Document data sources, variable and metric definitions, data cleaning steps, and reporting procedures so that datasets, analyses, and reports can be reproduced, reviewed, and updated. Use AI-assisted coding and writing tools responsibly to support analysis code development and report preparation, consistent with applicable institutional policies and team guidance. Review and test generated code, verify report content against analytical outputs, and protect confidential or restricted data. Manage assigned tasks and defined project components, communicate progress and data issues, incorporate feedback, and complete work by agreed deadlines. Support implementation and research through shared data preparation, analysis, and reporting workflows, with assignments reflecting team needs and the analyst’s skills and interests. Department Overview The UCSF Dyslexia Center works to eliminate the debilitating effects of developmental dyslexia while preserving and enhancing each individual’s strengths. Multitudes, part of the UCSF Dyslexia Center, develops and implements a digital screening platform to help educators identify children at risk for reading difficulties, including dyslexia, in kindergarten through second grade. Developed with and for California schoolchildren, Multitudes translates research on reading development, dyslexia, and multilingualism into practical tools that support early identification and informed instructional decisions. The platform combines screening in English and Spanish with additional assessment tasks, reporting dashboards, educator training, and instructional resources. These tools help educators understand students’ strengths and learning needs, interpret screening results, and identify appropriate instructional next steps for monolingual and multilingual learners. In collaboration with schools and educators across California, the Multitudes team supports implementation and conducts ongoing research to refine its assessments and procedures. This work aims to improve the accuracy, efficiency, and fairness of early literacy screening and help schools connect screening results to timely, targeted support. % of time Essential Function (Yes/No ) Key Responsibilities 10 Yes Under direct supervision, perform basic statistical and descriptive analyses in R and SQL to support Multitudes implementation and related research data requests. 40 Yes Prepare and maintain reports, tables, and visualizations using established specifications to communicate key implementation metrics to senior team members. 10 Yes Extract, combine, and clean data; investigate missing values, duplicates, and inconsistencies using established checks, referring unresolved issues for review. 10 Yes Assist with writing, testing, and documenting R and SQL data cleaning scripts for the creation of an analytics database. 10 Yes Prepare datasets for specific research analyses by applying provided selection criteria, merging sources, deriving specified variables, and checking longitudinal record linkages where applicable. 10 Yes Maintain scripts and documentation in Git/GitHub to support reproducible workflows; communicate progress, incorporate feedback, and complete assigned tasks by agreed deadlines. 100% Required Qualifications Bachelor's degree in related area and / or equivalent experience / training. Ability to follow established specifications to prepare datasets for analysis, including combining data sources, applying selection criteria, and creating specified variables under direct supervision. Ability to assist with writing, testing, and documenting data cleaning scripts in R and SQL to support the creation of an analytics database, with guidance from senior team members. Ability to prepare and maintain reports, summary tables, and visualizations that support Multitudes implementation and communicate key metrics to senior team members. Foundational Skills in using AI/coding agents responsibly for the purpose of analysis code and report writing. Ability to manage assigned tasks, incorporate feedback, and complete defined project components by agreed deadlines. Working proficiency in R for data cleaning, manipulation, basic statistical analysis, and data visualization. Preferred Qualifications Bachelor's degree in data science, statistics, psychology Working proficiency in SQL for extracting, joining, transforming, and summarizing data from relational databases. Working proficiency in version control with Git/GitHub and reproducible research practices Working knowledge of descriptive statistics and data quality assessment, including the ability to investigate missing values, duplicate records, inconsistent formats, and discrepancies between data sources or analytical outputs.
+
+---
+
+## 3. [MAYBE] CareBridge | AI Engineer
 - Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR214922
 - Location: 3 Locations ; GA-ATLANTA, 740 W PEACHTREE ST NW ; VA-RICHMOND, 2015 STAPLES MILL RD, ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -172,7 +189,7 @@ Anticipated End Date: 2026-12-24 Position Title: AI Engineer Job Description: AI
 
 ---
 
-## 3. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 4. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505086
 - Location: New York NY us
 - Posted: Dec 17 06:38 ET
@@ -187,7 +204,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 4. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
+## 5. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505176
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -202,7 +219,7 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 5. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 6. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -315,7 +332,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 6. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 7. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -330,7 +347,60 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 7. [MAYBE] City of New York | Data Engineering Developer
+## 8. [MAYBE] Clera | Founding Applied AI Engineer
+- Link: https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66
+- Location: San Francisco United States
+- Posted: Dec 17 12:02 ET
+- Scanner fit: ~45 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, python, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: OK | Visa sponsorship is available.
+
+### Job description
+
+ABOUT THE ROLE
+
+Join a growing AI startup as its first senior AI hire, owning the quality and intelligence of production marketing agents. You will shape the agent architecture, evaluation systems, and learning loops, while helping build the AI team.
+
+
+WHAT YOU'LL DO
+
+ - Improve agent output and content quality across social platforms and article writing, using evaluation systems to measure results.
+
+ - Improve search engine optimization and generative engine optimization performance.
+
+ - Build feedback loops that help agents learn from real-world outcomes and performance signals at scale.
+
+ - Own and improve AI infrastructure, agent architecture, model strategy, and supporting data pipelines.
+
+ - Help hire and lead the AI team as the organization grows.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - At least 3 years of experience building production ML or AI systems, including recent hands-on work shipping LLM products or agents.
+
+ - Experience designing evaluations and using outcome signals at scale in search, ranking, recommendations, or related domains.
+
+ - Proficiency in TypeScript, including Next.js, and Python for data analysis, evaluations, and model work, with the ability to ship end to end.
+
+ - Experience building feedback loops, improving production AI systems, and taking ownership in a startup or small-team environment.
+
+ - Search, ranking, or AI answer engine experience, particularly with Google, is valuable. Recommendation systems, algorithms, or reinforcement learning experience is also relevant; marketing experience is a plus, not a requirement.
+
+
+COMPENSATION & BENEFITS
+
+Annual base compensation is $180,000 to $230,000 USD. Visa sponsorship is available.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 9. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -345,7 +415,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 8. [MAYBE] Merck | Sr. Specialist, Data Science
+## 10. [MAYBE] Merck | Sr. Specialist, Data Science
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/Sr-Specialist--Data-Science_R432472
 - Location: 2 Locations ; USA - New Jersey - Rahway ; USA - Pennsylvania - Upper Gwynedd (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -360,7 +430,7 @@ Job Description Senior Data Scientist Clinical Data Science Realization Team | R
 
 ---
 
-## 9. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
+## 11. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist----Alternative-Data-Strategy_R1004239-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -375,7 +445,7 @@ Senior Associate, Data Scientist - Alternative Data Strategy Data is at the cent
 
 ---
 
-## 10. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 12. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET
