@@ -1,7 +1,8 @@
-# Sweep 2026-12-17 17:46 ET: 4651 boards, 1 new matches, 0 kept, 3043 board errors, 911s
+# Sweep 2026-12-17 18:08 ET: 4651 boards, 2 new matches, 0 kept, 3043 board errors, 916s
 
 Alert inbox: no new relevant alert postings
-- [SKIP] Veracyte Inc. | Data Governance Analyst | fit~- | https://veracyte.com/job-detail?gh_jid=5313545007 | asks 5+ years
+- [SKIP] Nexxen | Senior Data Scientist | fit~- | https://jobs.ashbyhq.com/nexxen/0240fa9a-f638-4870-9566-e3d0c812bbe1 | asks 5+ years
+- [SKIP] TRM Labs | Senior AI Automation Engineer - Talent  | fit~- | https://jobs.ashbyhq.com/trm-labs/23198e82-f48b-4157-a55c-1eb2c6a91dce | not a W-2 job he can take (fee, corp-to-corp or 1099): "...ted to unsolicited resumes and will not pay fees to any third-party agency or..."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
