@@ -9,13 +9,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
 | 4 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
 | 5 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 6 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 7 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 8 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
-| 9 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 10 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 11 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 12 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 6 | The Allen Institute for AI | Research Scientist, Scientific Discovery | 50 | none found (check myvisajobs) | Dec 17 13:33 ET |
+| 7 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 8 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 9 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
+| 10 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 11 | Testlio | Data Quality Analyst, Measurement Operations | 40 | none found (check myvisajobs) | Dec 17 13:14 ET |
+| 12 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 13 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 14 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
@@ -219,7 +221,22 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 6. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 6. [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery
+- Link: https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865
+- Location: Seattle, WA
+- Posted: Dec 17 13:33 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: nlp, healthcare, publication, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | If E-Verify cannot confirm that you are authorized to work, this employer is required to give you written instructions and an opportunity to contact the Department of Homeland Security (DHS) or Social Security Administra
+
+### Job description
+
+Persons in these roles are expected to work from our offices in Seattle. On-site requirements vary based on position and team. If you have questions about on-site work arrangements for this role, please ask your recruiter. Our base salary range is $167,030 - $260,570, and in addition we have generous bonus plans to provide a competitive compensation package. Who You Are: Are you passionate about AI, and its potential to help accelerate science?&nbsp; Ai2's Asta Project ( https://allenai.org/asta ) aims to rapidly advance science, developing solutions in the areas of AI research assistants for scientists, literature understanding and synthesis, end-to-end discovery, human-AI interaction and intelligent interfaces, data-driven discovery, agents that can learn over time, methods for training agentic models, and the evaluation and benchmarking of agents. Our work is helping scientists discover new hypotheses, theories, and mechanisms in a variety of disciplines ranging from oncology and neuroscience to hydrology and social science, with active partner institutes all over the world.&nbsp; We are looking for ambitious, motivated candidates, ready to take on a complex challenge with huge potential impact for the future of AI, in particular with skills and interest in the following&nbsp; focus areas within the realm of automated and AI-assisted scientific discovery : Open-ended discovery, creativity, and curiosity Long-horizon research, memory, and context management Data-driven discovery, experiment design, and data search/synthesis Agentic planning, reasoning, and evaluation for science Scientific world models Continual learning, test-time adaptation for accelerated discovery Post-training, distillation, and specialization for scientific applications (order does not reflect our priority) See our publications for examples of our work.&nbsp; https://allenai.org/papers?tags=Aristo https://allenai.org/papers?tags=Asta &nbsp; Who We Are:&nbsp; The Asta Research Team (Aristo and Semantic Scholar based in Seattle) at the Allen Institute for AI (Ai2) is an interdisciplinary research team focused on AI, ML, NLP, and HCI in support of our mission of accelerating science with intelligent and interactive research assistants. We regularly publish in high-profile conferences in ML (e.g., NeurIPS, ICML, ICLR, COLM), NLP (e.g., ACL, EMNLP), HCI (e.g., CHI, UIST, CSCW), IR (e.g., SIGIR), and Accessibility (ASSETS), with recent publications in science journals (e.g., Nature). Your Next Challenge: At Ai2, you will be working with world-class AI researchers and talented software engineers. We perform team-based, ambitious research, with a mandate to strive for big breakthroughs, not just incremental progress, in an exciting and interactive workplace. What You’ll Need: Qualifications: You are an energetic, inspired individual with a passion for AI. You have a PhD (or are nearing PhD completion) with research experience in Computer Science or related field. You have a strong publication record in AI-related areas, in particular in the areas of interest listed above.&nbsp; Example venues include ACL, ICLR, EMNLP, NeurIPS, ICML, and NAACL.&nbsp; Contributions to research communities (e.g. workshop organization, tutorials) are a plus. You have strong software engineering skills. Physical Demands and Work Environment: The physical demands described here are representative of those that must be met by a team member to successfully perform the essential functions of this position.
+
+---
+
+## 7. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -332,7 +349,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 7. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 8. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -347,7 +364,7 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 8. [MAYBE] Clera | Founding Applied AI Engineer
+## 9. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66
 - Location: San Francisco United States
 - Posted: Dec 17 12:02 ET
@@ -400,7 +417,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 9. [MAYBE] City of New York | Data Engineering Developer
+## 10. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -415,7 +432,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 10. [MAYBE] Merck | Sr. Specialist, Data Science
+## 11. [MAYBE] Testlio | Data Quality Analyst, Measurement Operations
+- Link: https://job-boards.greenhouse.io/testlio/jobs/8471257
+- Location: Remote in AMER
+- Posted: Dec 17 13:14 ET
+- Scanner fit: ~40 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data quality, git, reporting, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Location: This is a 100% remote, full-time contract role through December 31, 2027, with possible extension. It's open to candidates based in the US, Canada, or Latin America who can work US business hours (any US time zone). About the job&nbsp; Testlio helps companies ship better software, faster. Our fully managed crowdsourced testing platform, powered by our proprietary intelligence technology, LeoAI EngineTM, brings expert, on-demand testers into our clients’ release processes, with global coverage across 600,000+ devices, 800+ payment methods, 150+ countries, and 100+ languages. To learn more, visit testlio.com .&nbsp;&nbsp; We are hiring a Data Quality Analyst to join the Measurement Operations team of a major media and entertainment client whose streaming and digital products reach audiences worldwide. You'll make sure the analytics and measurement data behind the client's key business decisions is accurate, complete, and trustworthy, catching issues before they reach a report. This is a future opportunity: we're building a pool of candidates for upcoming openings on this team, and we'll reach out as roles open. What would your day look like? Validate analytics and measurement implementations across web, mobile, and connected TV, so every event the client relies on is captured correctly Inspect network traffic and API calls with Charles Proxy, Postman, and browser dev tools to confirm events, parameters, and payloads fire as specified Analyze logs and session-level data to find gaps, duplicates, and anomalies, and trace each one to its root cause Document defects with reproducible steps, evidence, and expected vs. actual behavior, then work with engineering, product, and analytics teams to retest each fix through release Build and improve test plans, validation checklists, and data quality reporting, using automation and AI tools to make validation faster What do you need to succeed? Technical Skills You have 2+ years of experience in QA, data validation, or analytics operations, working with QA, product, and engineering teams You've done hands-on API testing with Charles Proxy, Postman, or similar tools, and you're comfortable analyzing network traffic and call-response data You've analyzed raw logs or session-level data to find and explain data discrepancies You've used AI tools to speed up your testing or analysis work You have your own 2023 or newer MacBook, plus a test device for your project, such as a Chromecast, iPhone, or Android phone (ideally an iPhone 15 or newer, or a 2023 or newer Android) Human Skills You write bug reports that an engineer can reproduce without follow-up questions You explain technical data issues clearly in written and spoken English to QA, product, and engineering stakeholders You keep digging into a discrepancy until you find the root cause, not just the symptom You manage your own priorities on a remote team and flag blockers as soon as you see them You suggest and try out changes that make the team's validation work faster or more reliable Why will you love this job? Your work protects the measurement data a global media company uses to make product, content, and advertising decisions You'll test analytics on high-visibility streaming products across web, mobile, and connected TV You'll be encouraged to bring AI and automation into the validation process and help shape how the team works Why will you love being a part of Testlio? Great Culture : Testlio is a female-founded company, and half of our team identifies as women. We’re proud of our inclusive, purpose-driven culture where people genuinely enjoy collaborating. As part of our team (we call ourselves TestLions), you’ll help create exceptional digital experiences for our customers, while also contributing to our freelance network. Remote Work : Our culture is built around remote work. We’ve created systems to allow us to successfully work together asynchronously as a fully remote and globally distributed team . Testlio provides the tools and guidance for everyone to succeed in their careers in a fully remote setting. Our working style encourages everyone to make decisions, communicate effectively, and work at a sustainable pace.&nbsp; Investment in You : Your growth and well-being matter to us. You’ll have flexible paid time off—including national holidays, personal days, and sick days—plus stock options so you can grow with Testlio. We will also provide an annual learning stipend to support your personal and professional development. Winning Business : Testlio is growing, profitable, and cash-strong. We are leading our industry with exceptional clients who provide us with a high NPS score and a 4.7 rating on G2. Our business model is global, enterprise, and subscription-based. Several of our largest clients have been with us for 7+ years, and many spend $500K+/year with Testlio.&nbsp;&nbsp; What is the application process? At Testlio, we aim to hire individuals who are excited about their role, thrive in a fully remote environment, and have strong long-term potential with our team. Because we are a fully distributed company, our interview process includes conversations with several team members so you can get a well-rounded understanding of the role, the people you’ll work with, and how we collaborate. As a result, our interview process typically takes 3–4 weeks to complete.&nbsp; Interview Process: Application Recruiter interview Hiring Manager Interview Stakeholder Interview&nbsp; Reference checks&nbsp; Offer &amp; background check Diversity and Inclusion Testlio is an equal-opportunity employer deeply committed to creating an inclusive environment for people of all backgrounds and identities. We are female-founded, and 46% of our team members identify as women. For more information, see the DEI section of our website.
+
+---
+
+## 12. [MAYBE] Merck | Sr. Specialist, Data Science
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/Sr-Specialist--Data-Science_R432472
 - Location: 2 Locations ; USA - New Jersey - Rahway ; USA - Pennsylvania - Upper Gwynedd (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -430,7 +462,7 @@ Job Description Senior Data Scientist Clinical Data Science Realization Team | R
 
 ---
 
-## 11. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
+## 13. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist----Alternative-Data-Strategy_R1004239-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -445,7 +477,7 @@ Senior Associate, Data Scientist - Alternative Data Strategy Data is at the cent
 
 ---
 
-## 12. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 14. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET

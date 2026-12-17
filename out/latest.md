@@ -1,8 +1,15 @@
-# Sweep 2026-12-17 13:08 ET: 4651 boards, 2 new matches, 0 kept, 3042 board errors, 912s
+# Sweep 2026-12-17 14:08 ET: 4651 boards, 8 new matches, 2 kept, 3043 board errors, 913s
 
 Alert inbox: no new relevant alert postings
-- [LOW] Samsara | Senior Applied Scientist | fit~50 | https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045 | senior title below the bar
-- [SKIP] Stripe | Finance & Strategy Analyst Rotational Program | fit~- | https://stripe.com/jobs/search?gh_jid=8325189 | needs current enrollment: "...not a requirement. Minimum requirements Currently enrolled at an accredited university pursuing a ..."
+Internships this sweep: 1 new, 0 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery | fit~50 | https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865 | no H-1B filings found for this employer
+- [MAYBE] Testlio | Data Quality Analyst, Measurement Operations | fit~40 | https://job-boards.greenhouse.io/testlio/jobs/8471257 | no H-1B filings found for this employer
+- [LOW] Triumph | Senior Data Engineer | fit~47 | https://jobs.ashbyhq.com/triumph-arcade/2e01a5e1-f0e7-4e51-b4e5-cacbbc975dfe | senior title below the bar
+- [LOW] Triumph | Data Engineer | fit~31 | https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88
+- [SKIP] Adyen | Know Your Customer Associate | fit~- | https://job-boards.greenhouse.io/adyen/jobs/8471454 | eligibility: "Work Eligibility You must be work authorized in the United States without the need for new visa sponsorship."
+- [SKIP] BGE | CHARLOTTE - Land/Site Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5513959008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
+- [SKIP] Planet |  Intern, GTM Business Systems & Automation | fit~- | https://job-boards.greenhouse.io/planetlabs/jobs/8448331 | eligibility: "EAR/ITAR Requirements: This position requires access to export-controlled information, and as such, employment (or hiring of a contractor) is contingent upon the candidate’s ability to access all applicable export-contro"
+- [SKIP] SpaceX | Legal and Compliance Analyst, Litigation | fit~- | https://boards.greenhouse.io/spacex/jobs/8986202002?gh_jid=8986202002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
