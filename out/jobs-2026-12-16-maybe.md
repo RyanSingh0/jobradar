@@ -14,24 +14,26 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 8 | Cleveland-Cliffs | Commercial Analyst | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 | 9 | City of Austin | Risk Control Analyst (Middle Office) - Austin Energy | 62 | 1 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 | 10 | Analytical Mechanics Associates | Data Analyst | 60 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 11 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
-| 12 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
-| 13 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | 55 | none found (check myvisajobs) | Dec 16 16:57 ET |
-| 14 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
-| 15 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 16 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
-| 17 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 18 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
-| 19 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
-| 20 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
-| 21 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
-| 22 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 23 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 24 | UTHealth Houston | Research Associate | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 25 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
-| 26 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
-| 27 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 28 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 11 | Handshake | Economist, Atlas Benchmarks | 60 | none found (check myvisajobs) | Dec 16 20:36 ET |
+| 12 | ALTEN Technology | Fleet Operations Data Analyst | 55 | none found (check myvisajobs) | Dec 15 23:12 ET |
+| 13 | Freedom Technology Solutions Group | Data Scientist 822 | 55 | none found (check myvisajobs) | Dec 16 15:42 ET |
+| 14 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | 55 | none found (check myvisajobs) | Dec 16 16:57 ET |
+| 15 | Clera | AI Engineer, Core Product | 54 | none found (check myvisajobs) | Dec 16 06:14 ET |
+| 16 | Highmark Health | Associate Strategy Analyst - Engen | 54 | 11 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 17 | Nexxen | Data Engineer  | 54 | 1 in data/analytics/finance occupations | Dec 16 14:21 ET |
+| 18 | General Motors | Warranty & Quality Analytics Engineer | 53 | 22 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 19 | Equifax | P2-ANSA-100 - Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 15 (board gives the date only) |
+| 20 | Equifax | Data Scientist - Intermediate | 50 | 34 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 21 | Copeland | Data Engineer | 48 | none found (check myvisajobs) | Dec 15 (board gives the date only) |
+| 22 | Superhuman | Data Engineer, Foundations | 43 | 2 in data/analytics/finance occupations | Dec 15 19:46 ET |
+| 23 | Roblox Corporation | [2027] Machine Learning Engineer, Early Career | 42 | 37 in data/analytics/finance occupations | Dec 15 18:18 ET |
+| 24 | HCSC | Mgr Analytics Consulting | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 25 | UTHealth Houston | Research Assistant (Dental Materials - Part-Time) | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 26 | UTHealth Houston | Research Associate | 40 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 27 | Nexxen | Senior Software Engineer, ML & Real-Time Systems | 65 | 1 in data/analytics/finance occupations | Dec 16 11:12 ET |
+| 28 | Brown University Health | Sr Research Assistant | 57 | cap-exempt employer | Dec 16 (board gives the date only) |
+| 29 | JP Morgan Chase | Quant Analytics Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 30 | Honeywell | Data Scientist II | 55 | 15 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
 
 ---
 
@@ -310,7 +312,122 @@ Job Description: Job Description: AMA seeks to hire a data analyst to provide sc
 
 ---
 
-## 11. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
+## 11. [MAYBE] Handshake | Economist, Atlas Benchmarks
+- Link: https://jobs.ashbyhq.com/handshake/415c73ab-57ea-4cca-b503-5641e31d084a
+- Location: San Francisco, CA United States New York, NY
+- Posted: Dec 16 20:36 ET
+- Scanner fit: ~60 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: python, r, sql, ai agent, publication, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT HANDSHAKE
+
+Handshake was founded on a simple belief that everyone deserves a path to a great career, regardless of where they went to school or who they know. Today, we power 25 million job seekers, 1 million+ employers, and 1,600 educational institutions.
+
+In 2025, we started Handshake AI and built the fastest-growing AI data business in history. We work directly with frontier AI lab researchers to create evaluations, publish benchmarks, and push the boundary of data. We’ve grown from $0 to ~$1B run rate and pay ~$60M to over 30K individuals every month.
+
+Why join Handshake now:
+
+ - Shape how every career evolves in the AI economy, at global scale, with impact your friends, family and peers can see and feel
+
+ - Partner hand-in-hand with world-class AI labs, Fortune 500 partners and the world’s top educational institutions
+
+ - Work together with engineers, scientists, operators, and more from Palantir, Meta, Scale AI, and former YC founders
+
+ - Build a massive, fast-growing business with billions in revenue
+
+About Handshake AI
+
+Human data is the core infrastructure to AI advancement. Frontier AI labs currently improve model capabilities with various data-intensive post-training techniques. We believe that data spend for AI training will increase by 3-5x in the next few years and continue for much longer as models take on new domains. Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.
+
+ 
+
+The Role
+As Lead Economist for ATLAS, Handshake AI's benchmarks on professional work, you’ll shape what we measure and ensure our benchmarks reflect economically valuable work.
+
+You’ll report to Handshake AI’s Chief Strategy & Innovation Officer and partner with the ATLAS team to build and launch benchmarks across industries. This is a senior, high-ownership role for someone who brings an economist’s rigor, a strategist’s vision, and an operator’s speed.
+
+What you'll do:
+
+ - Map industries and their work. Develop reports for each profession outlining their core workflows, breaking down those workflows into component steps, and highlighting where AI can have the greatest impact
+
+ - Define how we assess workflows. Build a consistent framework to evaluate their economic value, suitability for AI, and real-world complexity - and importantly, use it to guide benchmark development
+
+ - Translate workflows into operating procedures. Break down the workflows in each domain into step-by-step processes to help identify AI disruption opportunities
+
+ - Shape the benchmark roadmap. Research upcoming domains while current benchmarks are in production, informing which benchmark we should build
+
+ - Measure real-world impact. Develop measures to assess how benchmark performance translates to practical value
+
+ - Publish and present findings. Produce reports, abstracts, and launch materials that bring ATLAS to frontier AI researchers, and present findings to research and executive audiences
+
+You Have
+
+ - A PhD or master's degree in economics.
+
+ - 2+ years of professional experience, with at least one of these backgrounds:
+   
+   - Private equity due diligence at a top consulting firm, such as Bain's Private Equity Group
+   
+   - Deployment strategist or forward-deployed work at an AI or software company, after time in management consulting
+
+ - A track record of industry research that decision-makers acted on: diligence reports, industry studies, or published economic research.
+
+ - Forms a defensible point of view on an unfamiliar industry in days, with incomplete data.
+
+ - Builds frameworks that other people can apply consistently across domains.
+
+ - Writes publication-quality reports for technical and executive readers.
+
+ - Builds trusted relationships with senior stakeholders, including AI researchers, executives, and investors.
+
+ - Uses AI agents or code (Python, R, Stata, or SQL) in day-to-day work.
+
+Bonus Points
+
+ - Research in labor economics, productivity, or the economics of AI and automation
+
+ - Experience mapping occupations to tasks with labor market data, such as O*NET or job postings
+
+ - Exposure to AI benchmarks, model evaluation, or AI data
+
+ - Published papers, reports, or commentary that give the work outside credibility
+
+ - Experience managing consultants, contractors, or a research team
+
+ 
+
+
+PERKS 
+
+Handshake delivers benefits that help you feel supported—and thrive at work and in life.
+
+The below benefits are for full-time US employees.
+
+🎯 Ownership: Equity in a fast-growing company
+
+💰 Financial Wellness: 401(k) match, competitive compensation, financial coaching
+
+🍼 Family Support: Paid parental leave, fertility benefits, parental coaching
+
+💝 Wellbeing: Medical, dental, and vision, mental health support, wellness stipend
+
+📚 Growth: Learning stipend, ongoing development
+
+💻 Remote & Office: Internet, commuting, and free lunch/gym in our SF office
+
+🏝 Time Off: Flexible PTO, 15 holidays + 2 flex days
+
+🤝 Connection: Team outings & referral bonuses
+
+Explore our mission, values, and comprehensive US benefits at joinhandshake.com/careers http://joinhandshake.com/careers.
+
+---
+
+## 12. [MAYBE] ALTEN Technology | Fleet Operations Data Analyst
 - Link: https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007
 - Location: Foster City, California, United States
 - Posted: Dec 15 23:12 ET
@@ -325,7 +442,7 @@ We’re ALTEN Technology USA, an engineering company helping clients bring groun
 
 ---
 
-## 12. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
+## 13. [MAYBE] Freedom Technology Solutions Group | Data Scientist 822
 - Link: https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007
 - Location: St. Louis, MO
 - Posted: Dec 16 15:42 ET
@@ -340,7 +457,7 @@ Freedom Technology Solutions Group is seeking a Data Scientist that combines str
 
 ---
 
-## 13. [MAYBE] Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML
+## 14. [MAYBE] Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML
 - Link: https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56
 - Location: Sunnyvale, CA United States remote
 - Posted: Dec 16 16:57 ET
@@ -443,7 +560,7 @@ Cerebras Systems is committed to creating an equal and diverse environment and i
 
 ---
 
-## 14. [MAYBE] Clera | AI Engineer, Core Product
+## 15. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954
 - Location: San Francisco United States
 - Posted: Dec 16 06:14 ET
@@ -495,7 +612,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 15. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
+## 16. [MAYBE] Highmark Health | Associate Strategy Analyst - Engen
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836
 - Location: Pittsburgh PA, 15222, PAP, Penn Avenue Place ; Pittsburgh PA, 15222, PAP, Penn Avenue Place (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -510,7 +627,7 @@ Company : enGen Job Description : JOB SUMMARY The Associate Strategy Analyst sup
 
 ---
 
-## 16. [MAYBE] Nexxen | Data Engineer 
+## 17. [MAYBE] Nexxen | Data Engineer 
 - Link: https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f
 - Location: Bellevue, WA United States
 - Posted: Dec 16 14:21 ET
@@ -625,7 +742,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 17. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
+## 18. [MAYBE] General Motors | Warranty & Quality Analytics Engineer
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Quality-Lead---Global-Vehicle-Hardware-Engineering_JR-202623783
 - Location: Warren, Michigan, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -640,7 +757,7 @@ Job Description The Role As the Warranty & Quality Analytics Engineer , you will
 
 ---
 
-## 18. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
+## 19. [MAYBE] Equifax | P2-ANSA-100 - Data Scientist - Intermediate
 - Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/P2-ANSA-100---Data-Scientist---Intermediate_J00180560
 - Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -655,7 +772,22 @@ Equifax is where you can power your possible. If you want to achieve your true p
 
 ---
 
-## 19. [MAYBE] Copeland | Data Engineer
+## 20. [MAYBE] Equifax | Data Scientist - Intermediate
+- Link: https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/Data-Scientist---Intermediate_J00180797
+- Location: USA - Georgia - Alpharetta - 30005 ; USA - Georgia - Alpharetta - 30005 (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 34 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: statistic, fraud, healthcare, research, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Equifax is where you can power your possible. If you want to achieve your true potential, chart new paths, develop new skills, collaborate with bright minds, and make a meaningful impact, we want to hear from you. As a Data Scientist , you will have the opportunity to manipulate large data sets, integrate diverse data sources, data types and data structures into solutions under management guidance. You will build experience developing analytical approaches to meet business requirements, which involves translating requests into use cases, test cases, preparation of training data sets and iterative algorithm development. What you will do Utilize combined knowledge of data structures, analytics, algorithms/models, and strong computer science fundamentals to prepare datasets, conduct analytics, and develop deployable solutions with guidance from more senior resources Leverage knowledge of data structures and algorithms to analyze and prepare data for analysis, assembling data from standard and new data sources Able to analyze and prepare complex and new data sources and incorporate them into analytical solutions. Works on moderate complexity tasks in problems often within multiple business or analytical domains, collaborating with other teams to develop predictive models, risk assessments, fraud detection, recommendation engines, etc. Package, summarize and visualize analytical findings and results for management Evaluate the work of peer and/or junior data scientists to ensure high quality solutions What experience you need BS degree in a STEM major or equivalent discipline 2-5 years of experience in a related analytical role, including experience with the design and development of predictive models Cloud certification strongly preferred Additional role-based certifications may be required depending upon region/BU requirements ​ What could set you apart Master’s degree or higher in Mathematics, Computer Science , Engineering, Operations Research, Statistics or other related discipline a definite plus We offer comprehensive compensation and healthcare packages, 401k matching, paid time off, and organizational growth potential through our online learning platform with guided career tracks. Are you ready to power your possible? Apply today, and get started on a path toward an exciting new career at Equifax, where you can make a difference! Primary Location: USA-Atlanta JV White Function: Function - Data and Analytics Schedule: Full time
+
+---
+
+## 21. [MAYBE] Copeland | Data Engineer
 - Link: https://copeland.wd5.myworkdayjobs.com/copeland_external_careers_page/job/Mohali-India/Data-Engineer_JR120319
 - Location: 2 Locations ; Mohali, India ; Pune, India (United States of America)
 - Posted: Dec 15 (board gives the date only)
@@ -670,7 +802,7 @@ About Us We are a global climate technologies company engineered for sustainabil
 
 ---
 
-## 20. [MAYBE] Superhuman | Data Engineer, Foundations
+## 22. [MAYBE] Superhuman | Data Engineer, Foundations
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/18537659-6a5f-447f-8f77-77f16ee1e7f0
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 15 19:46 ET
@@ -787,7 +919,7 @@ Superhuman takes a market-based approach to compensation, so base pay may vary b
 
 ---
 
-## 21. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
+## 23. [MAYBE] Roblox Corporation | [2027] Machine Learning Engineer, Early Career
 - Link: https://careers.roblox.com/jobs/8486186?gh_jid=8486186
 - Location: San Mateo, CA, United States
 - Posted: Dec 15 18:18 ET
@@ -802,7 +934,7 @@ Every day, tens of millions of people come to Roblox to explore, create, play, l
 
 ---
 
-## 22. [MAYBE] HCSC | Mgr Analytics Consulting
+## 24. [MAYBE] HCSC | Mgr Analytics Consulting
 - Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Mgr-Analytics-Consulting_R0056817-1
 - Location: 2 Locations ; TX - Richardson ; IL - Chicago (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -817,7 +949,7 @@ At HCSC, our employees are the cornerstone of our business and the foundation to
 
 ---
 
-## 23. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
+## 25. [MAYBE] UTHealth Houston | Research Assistant (Dental Materials - Part-Time)
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8736
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -832,7 +964,7 @@ Under general supervision, provides routine technical assistance in performing a
 
 ---
 
-## 24. [MAYBE] UTHealth Houston | Research Associate
+## 26. [MAYBE] UTHealth Houston | Research Associate
 - Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8738
 - Location: San Antonio, TX, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -847,7 +979,7 @@ Under general supervision, responsible for performing technical or narrative res
 
 ---
 
-## 25. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
+## 27. [MAYBE] Nexxen | Senior Software Engineer, ML & Real-Time Systems
 - Link: https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4
 - Location: Bellevue, WA United States
 - Posted: Dec 16 11:12 ET
@@ -917,7 +1049,7 @@ Nexxen Fraud Alert and Notice: Protect Yourself from Impersonation and Fraudulen
 
 ---
 
-## 26. [MAYBE] Brown University Health | Sr Research Assistant
+## 28. [MAYBE] Brown University Health | Sr Research Assistant
 - Link: https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/The-Miriam-Hospital/Sr-Research-Assistant_JR-117491
 - Location: The Miriam Hospital ; The Miriam Hospital (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -932,7 +1064,7 @@ SUMMARY: Under the general supervision of the Principal Investigator, and within
 
 ---
 
-## 27. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
+## 29. [MAYBE] JP Morgan Chase | Quant Analytics Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760883
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 16 (board gives the date only)
@@ -947,7 +1079,7 @@ Job Summary You’ll join the Card Data & Analytics team, a strategic partner to
 
 ---
 
-## 28. [MAYBE] Honeywell | Data Scientist II
+## 30. [MAYBE] Honeywell | Data Scientist II
 - Link: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157694
 - Location: Charlotte, NC, United States US
 - Posted: Dec 16 (board gives the date only)
