@@ -1,12 +1,7 @@
-# Sweep 2026-12-17 17:08 ET: 4651 boards, 5 new matches, 0 kept, 3043 board errors, 911s
+# Sweep 2026-12-17 17:46 ET: 4651 boards, 1 new matches, 0 kept, 3043 board errors, 911s
 
 Alert inbox: no new relevant alert postings
-Internships this sweep: 1 new, 0 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [LOW] Prophet | Software Engineer Intern — AI Foundry & Digital Growth | fit~55 | https://job-boards.greenhouse.io/prophet/jobs/4765482005
-- [LOW] Lucid Motors | Delivery Associate | fit~36 | https://lucidmotors.com/careers/search/5329314007?gh_jid=5329314007
-- [SKIP] Lambda | Senior FP&A Analyst - Engineering & Product | fit~- | https://jobs.ashbyhq.com/Lambda/e3bf45bc-c78f-435c-922e-e24831d59670 | asks 4+ years
-- [SKIP] Garner Health | Senior Machine Learning Operations Engineer | fit~- | https://job-boards.greenhouse.io/garnerhealth/jobs/6296867004 | asks 5+ years
-- [SKIP] Prophet | Digital & Content Strategist (Search and AI Visibility) | fit~- | https://job-boards.greenhouse.io/prophet/jobs/4765506005 | asks 5+ years
+- [SKIP] Veracyte Inc. | Data Governance Analyst | fit~- | https://veracyte.com/job-detail?gh_jid=5313545007 | asks 5+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
