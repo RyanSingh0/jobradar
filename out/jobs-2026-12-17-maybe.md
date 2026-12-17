@@ -7,18 +7,20 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Embedding VC | Data Scientist (B2B) | 80 | none found (check myvisajobs) | Dec 17 09:08 ET |
 | 2 | UCSF | Research Data Analyst | 73 | none found (check myvisajobs) | Dec 17 (board gives the date only) |
 | 3 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 4 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
-| 5 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 6 | The Allen Institute for AI | Research Scientist, Scientific Discovery | 50 | none found (check myvisajobs) | Dec 17 13:33 ET |
-| 7 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 8 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 9 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
-| 10 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 11 | Testlio | Data Quality Analyst, Measurement Operations | 40 | none found (check myvisajobs) | Dec 17 13:14 ET |
-| 12 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 13 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 14 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
-| 15 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 4 | Goaly | AI Infra Engineer -- Early Career | 62 | none found (check myvisajobs) | Dec 17 15:55 ET |
+| 5 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
+| 6 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 7 | The Allen Institute for AI | Research Scientist, Scientific Discovery | 50 | none found (check myvisajobs) | Dec 17 13:33 ET |
+| 8 | Axle | Research Analyst | 50 | none found (check myvisajobs) | Dec 17 15:41 ET |
+| 9 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 10 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 11 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
+| 12 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 13 | Testlio | Data Quality Analyst, Measurement Operations | 40 | none found (check myvisajobs) | Dec 17 13:14 ET |
+| 14 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 15 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 16 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 17 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
@@ -192,7 +194,116 @@ Anticipated End Date: 2026-12-24 Position Title: AI Engineer Job Description: AI
 
 ---
 
-## 4. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 4. [MAYBE] Goaly | AI Infra Engineer -- Early Career
+- Link: https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265
+- Location: Palo Alto, CA, USA United States
+- Posted: Dec 17 15:55 ET
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, llm, machine learning, python, pytorch, regression, kubernetes, quantitative, research | Lacks: c++  | Note: no H-1B filings found for this employer early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT US
+
+We’re building toward a world where every company can become its own AI lab.
+Goaly is a stealth AI startup founded by ex-Meta MSL engineers and researchers. Our mission is to dramatically lower the cost, time, and talent barriers to building proprietary AI — and make each generation of models faster and cheaper to build than the last.
+
+Backed by leading AI investors and endorsed by frontier AI researchers and builders, we’re looking for exceptional new grads who want to work on hard, foundational AI systems problems with outsized ownership from day one.
+
+ 
+
+
+ABOUT THE ROLE
+
+Running modern AI workloads at scale creates systems problems that rarely fit within a single layer of the stack. A slowdown that appears in a training job may originate in a GPU kernel, collective communication, data movement, container runtime, storage path, scheduler, or interaction between model architecture and hardware topology.
+
+You will identify these bottlenecks and build systems that improve the throughput, efficiency, and robustness of our largest distributed workloads. Your scope will span post-training, agentic reinforcement learning, model training, rollout inference, and the GPU cluster platform beneath them. You will work closely with researchers and systems engineers, develop a quantitative understanding of performance, and turn one-off investigations into durable infrastructure improvements.
+
+This role is a strong fit for an exceptional systems or performance engineer who wants to work on frontier AI infrastructure. Deep ML experience is valuable but not required; we care most about a track record of solving difficult systems problems at scale and the ability to become fluent in new parts of the ML stack quickly.
+
+ 
+
+
+WHAT YOU'LL DO
+
+ - Profile end-to-end AI workloads and identify limiting resources across model code, GPU kernels, memory, collective communication, networking, storage, orchestration, and environment execution.
+
+ - Build low-latency, high-throughput sampling and inference systems for large language models, including batching, scheduling, caching, load balancing, and efficient weight updates.
+
+ - Optimize GPU execution through kernel and graph profiling, memory-layout improvements, reduced-precision computation, communication overlap, compilation, and targeted CUDA or Triton work.
+
+ - Improve distributed training and reinforcement-learning performance across heterogeneous GPU and CPU workloads, variable-length rollouts, complex network topologies, and changing model architectures.
+
+ - Design quantitative performance and capacity models that predict bottlenecks, explain scaling behavior, guide hardware and topology choices, and prioritize engineering work.
+
+ - Build scheduling and load-balancing mechanisms that improve accelerator utilization while respecting memory, locality, topology, latency, and fault-domain constraints.
+
+ - Design fault-tolerant distributed systems that detect failures early, isolate their impact, recover efficiently, and preserve correctness during long-running jobs.
+
+ - Investigate difficult production issues such as kernel-level stalls, network-latency spikes, collective timeouts, memory fragmentation, stragglers, and performance regressions in containerized environments.
+
+ - Develop benchmarks, profiling tools, performance dashboards, and regression tests that make system behavior visible and allow improvements to be measured under realistic workloads.
+
+ - Partner with researchers to understand new models and algorithms, remove infrastructure constraints from the experimental loop, and translate successful optimizations into reusable platform capabilities.
+   
+    
+
+
+WHAT SUCCESS LOOKS LIKE
+
+ - Within your first three months, you have built a quantitative understanding of at least one critical workload, identified its dominant bottlenecks, and shipped a measurable performance or reliability improvement.
+
+ - Within six to twelve months, you have delivered sustained gains in throughput, accelerator utilization, latency, scaling efficiency, or cost across real training, rollout, or inference workloads.
+
+ - Performance investigations become faster and more rigorous because the team has better benchmarks, models, profiles, and observability—not just undocumented fixes.
+
+ - Large distributed jobs run predictably across complex hardware and network topologies, and failures or regressions can be detected, explained, and recovered from with minimal researcher intervention.
+   
+    
+
+
+YOU MAY BE A GOOD FIT IF YOU HAVE
+
+ - Significant software-engineering, distributed-systems, high-performance-computing, or ML-infrastructure experience, particularly with performance-critical systems operating at large scale.
+
+ - Exceptional programming and debugging ability in Python and at least one systems language such as C++, Rust, or Go.
+
+ - Strong systems fundamentals, including operating systems, concurrency, memory, networking, storage, scheduling, containerization, and failure handling.
+
+ - A track record of using measurement to solve ambiguous performance problems: forming hypotheses, designing representative benchmarks, reading profiles and traces, identifying root causes, and validating improvements under production conditions.
+
+ - The ability to reason across abstraction boundaries, from model architecture and framework execution to accelerator behavior, distributed runtimes, cluster topology, and infrastructure services.
+
+ - A results-oriented mindset, flexibility about where in the stack to work, and a willingness to take ownership beyond a narrowly defined job description.
+
+ - Strong communication and collaboration skills, including the ability to work directly with researchers, explain complex systems behavior clearly, and turn repeated investigations into maintainable tools and abstractions.
+
+ - Interest in developing deep expertise in machine learning systems, even if your prior work has been primarily in distributed systems, HPC, operating systems, compilers, databases, or networking.
+   
+    
+
+
+STRONG PLUSES
+
+ - Experience building or operating high-performance, large-scale ML training, post-training, or inference systems.
+
+ - Experience with GPU or accelerator programming, including CUDA, Triton, custom kernels, low-precision computation, memory optimization, or compiler stacks.
+
+ - Familiarity with ML framework internals and distributed stacks such as PyTorch, JAX, torch.distributed, FSDP, Megatron, DeepSpeed, Ray, vLLM, SGLang, or TensorRT-LLM.
+
+ - Knowledge of NCCL or RCCL, RDMA, InfiniBand, RoCE, NVLink, collective algorithms, network topology, or topology-aware workload placement.
+
+ - Experience with Linux or operating-system internals, container runtimes, Kubernetes, cluster schedulers, storage systems, or production observability.
+
+ - Familiarity with transformer architectures, language-model training, reinforcement learning, online sampling, or the performance characteristics of mixture-of-experts models.
+
+ - Meaningful contributi [...]
+
+---
+
+## 5. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505086
 - Location: New York NY us
 - Posted: Dec 17 06:38 ET
@@ -207,7 +318,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 5. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
+## 6. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505176
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -222,7 +333,7 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 6. [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery
+## 7. [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery
 - Link: https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865
 - Location: Seattle, WA
 - Posted: Dec 17 13:33 ET
@@ -237,7 +348,22 @@ Persons in these roles are expected to work from our offices in Seattle. On-site
 
 ---
 
-## 7. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 8. [MAYBE] Axle | Research Analyst
+- Link: https://job-boards.greenhouse.io/axle/jobs/5330484007
+- Location: Bethesda, MD
+- Posted: Dec 17 15:41 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, machine learning, python, statistic, healthcare, publication, reporting, research | Lacks: matlab, sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+(ID: 2026-4224) Axle is a bioscience and information technology company that offers advancements in translational research, biomedical informatics, and data science applications to research centers and healthcare organizations nationally and abroad. With experts in biomedical science, software engineering, and program management, we focus on developing and applying research tools and techniques to empower decision-making and accelerate research discoveries. We work with some of the top research organizations and facilities in the country including multiple institutes at the National Institutes of Health (NIH). Axle is seeking a Research Analyst to join our vibrant team at the National Institutes of Health (NIH) supporting the National Institute of Neurological Disorders and Stroke (NINDS) located in Bethesda, MD. Benefits We Offer: 100% Medical, Dental &amp; Vision Coverage for Employees Paid Time Off and Paid Holidays 401K match up to 5% Educational Benefits for Career Growth Employee Referral Bonus Flexible Spending Accounts: Healthcare (FSA) Parking Reimbursement Account (PRK) Dependent Care Assistant Program (DCAP) Transportation Reimbursement Account (TRN) Position Information: &nbsp; The purpose of this position is to support the EMG Section's research on high resolution ultrasound imaging and computational analysis of the peripheral nervous system by developing and implementing machine learning algorithms to identify peripheral nerves and fascicles, analyzing data, producing publication quality graphics, reviewing literature, and preparing reports and presentations. &nbsp; Additional Qualifications: &nbsp; Certifications &amp; Licenses Master's degree &nbsp; Field of Study Biological Engineering Computer Science &nbsp; Software Statistical Analysis System (SAS) Proficiency in medical image analysis Proficiency in Matlab Adobe Acrobat Python &nbsp; Skills Experience in biomedical signa/image analysis Clinical research Data analysis Manuscripts Scientific &nbsp; Deliverables: &nbsp; Meet with lab members to present updates - Bi-Weekly &nbsp; Statement of Work Details: &nbsp; Collaborate with staff on scientific and technical research needs and requirements relating to program planning, analysis, communications and reporting functions. - 1 Identify data gaps and inconsistencies and analyze data to identify reasons for differences and recommend solutions. - 2 Produce publication quality, informative graphical representations of images from research studies. - 3 Research both computerized and non-computerized medical and public health literature in major national and international databases and academic journals. - 4 Work with staff in preparing written reports pertaining to research progress and performance, or to operational, financial or other issues. - 5 Provides technical experience needed to assist in analyzing scientific and technical research projects. Provide both technical recommendations on software usage and scientific advice about methods including data processing, heavy-atom searching, phasing, model building, and refinement. Prepares various reports and presentations detailing analyses of data. Performs basic research of various forms of scientific and technical literature and prepares summaries and in-depth reviews. Coordinates with staff in order to communicate research progress and results. Recommend changes and improvements in research processes and procedures. Design and present variety of standardized scientific, technical, operational and performance summaries, reports and dashboards. Disclaimer: The above description is meant to illustrate the general nature of work and level of effort being performed by individuals assigned to this position or job description. This is not restricted as a complete list of all skills, responsibilities, duties, and/or assignments required. Individuals may be required to perform duties outside of their position, job description or responsibilities as needed. The diversity of Axle’s employees is a tremendous asset. We are firmly committed to providing equal opportunity in all aspects of employment and will not tolerate any illegal discrimination or harassment based on age, race, gender, religion, national origin, disability, marital status, covered veteran status, sexual orientation, status with respect to public assistance, and other characteristics protected under state, federal, or local law and to deter those who aid, abet, or induce discrimination or coerce others to discriminate. Accessibility: If you need an accommodation as part of the employment process please contact: careers@axleinfo.com This role has a market-competitive salary with an anticipated base compensation range listed below. Actual salaries will vary depending on a candidate’s experience, qualifications, skills, and location. Salary Range $75,000 &mdash; $85,000 USD
+
+---
+
+## 9. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -350,7 +476,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 8. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 10. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -365,7 +491,7 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 9. [MAYBE] Clera | Founding Applied AI Engineer
+## 11. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66
 - Location: San Francisco United States
 - Posted: Dec 17 12:02 ET
@@ -418,7 +544,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 10. [MAYBE] City of New York | Data Engineering Developer
+## 12. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -433,7 +559,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 11. [MAYBE] Testlio | Data Quality Analyst, Measurement Operations
+## 13. [MAYBE] Testlio | Data Quality Analyst, Measurement Operations
 - Link: https://job-boards.greenhouse.io/testlio/jobs/8471257
 - Location: Remote in AMER
 - Posted: Dec 17 13:14 ET
@@ -448,7 +574,7 @@ Location: This is a 100% remote, full-time contract role through December 31, 20
 
 ---
 
-## 12. [MAYBE] Merck | Sr. Specialist, Data Science
+## 14. [MAYBE] Merck | Sr. Specialist, Data Science
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/Sr-Specialist--Data-Science_R432472
 - Location: 2 Locations ; USA - New Jersey - Rahway ; USA - Pennsylvania - Upper Gwynedd (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -463,7 +589,7 @@ Job Description Senior Data Scientist Clinical Data Science Realization Team | R
 
 ---
 
-## 13. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
+## 15. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist----Alternative-Data-Strategy_R1004239-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -478,7 +604,7 @@ Senior Associate, Data Scientist - Alternative Data Strategy Data is at the cent
 
 ---
 
-## 14. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 16. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET
@@ -493,7 +619,7 @@ This is an exciting opportunity for a senior biostatistician to participate in t
 
 ---
 
-## 15. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 17. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6291448004
 - Location: US Remote
 - Posted: Dec 17 07:51 ET

@@ -1,13 +1,16 @@
-# Sweep 2026-12-17 15:08 ET: 4651 boards, 7 new matches, 1 kept, 3043 board errors, 913s
+# Sweep 2026-12-17 16:08 ET: 4651 boards, 9 new matches, 2 kept, 3043 board errors, 907s
 
 Alert inbox: no new relevant alert postings
-- [MAYBE] Natera | Senior Biostatistician (IVD Analytical) | fit~68 | https://job-boards.greenhouse.io/natera/jobs/6291448004 | title says Senior/II: asks 2 years
-- [LOW] Appian | Solution Engineering Analyst (Dec 2026 Grads) | fit~45 | https://job-boards.greenhouse.io/appian/jobs/8458492
-- [SKIP] Atoms | HRIS Configuration Analyst - Workday HCM | fit~- | https://job-boards.greenhouse.io/cssmerge/jobs/8991353002 | asks 5+ years
-- [SKIP] BGE | NASHVILLE - Land/Site Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5514048008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
-- [SKIP] BGE | North Austin - Public Works, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5514080008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
-- [SKIP] BGE | Raleigh - Land/Site Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5514105008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
-- [SKIP] SpaceX | Legal and Compliance Analyst, Litigation | fit~- | https://boards.greenhouse.io/spacex/jobs/8986198002?gh_jid=8986198002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+Internships this sweep: 2 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [MAYBE] Goaly | AI Infra Engineer -- Early Career | fit~62 | https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265 | no H-1B filings found for this employer early-talent program
+- [MAYBE] Axle | Research Analyst | fit~50 | https://job-boards.greenhouse.io/axle/jobs/5330484007 | no H-1B filings found for this employer
+- [LOW] DoorDash | Senior Implementation Associate | fit~45 | https://job-boards.greenhouse.io/doordashusa/jobs/8499229 | senior title below the bar
+- [LOW] Rho | Associate Product Designer | fit~33 | https://jobs.ashbyhq.com/rho/eff06462-986b-417f-b47c-aabaa170284f
+- [SKIP] OpenAI | AI Support Engineer, Ads - San Francisco | fit~- | https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819 | asks 8+ years
+- [SKIP] Plaid | Senior Data Scientist | fit~- | https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b | asks 7+ years
+- [SKIP] Planet | Intern, Edge AI | fit~- | https://job-boards.greenhouse.io/planetlabs/jobs/8458821 | eligibility: "EAR/ITAR Requirements: This position requires access to export-controlled information, and as such, employment (or hiring of a contractor) is contingent upon the candidate’s ability to access all applicable export-contro"
+- [SKIP] Schonfeld | 2027 Quantitative Research Intern | fit~- | https://job-boards.greenhouse.io/schonfeld/jobs/8498386 | student-only internship: "...; &nbsp; What You’ll Bring&nbsp; &nbsp; Pursuing a Bachelor’s, Master's or PhD in a quantitative field. &nbsp; Strong c..."
+- [SKIP] Woolpert | Business Intelligence Developer  | fit~- | https://job-boards.greenhouse.io/woolpert/jobs/4541376009 | eligibility: "We are unable to provide visa sponsorship for this position."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
