@@ -4,16 +4,32 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
-| 2 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 3 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 4 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 5 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 6 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 1 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 2 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
+| 3 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 4 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 5 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 6 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 7 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
-## 1. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 1. [MAYBE] CareBridge | AI Engineer
+- Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR214922
+- Location: 3 Locations ; GA-ATLANTA, 740 W PEACHTREE ST NW ; VA-RICHMOND, 2015 STAPLES MILL RD, ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, statistic, git, healthcare, quantitative, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Anticipated End Date: 2026-12-24 Position Title: AI Engineer Job Description: AI Engineer Location: This role requires associates to be in-office 1 - 2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Ideal candidates will be able to report to one of our Pulse Point locations in Atlanta, GA, Norfolk, VA or Richmond, VA . Alternate locations may be considered if candidates reside within a commuting distance from an office. Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law. The AI Engineer is responsible for analyzing and modeling organizational data for the Artificial Intelligence (AI) function to draw business insights, which can be used to make business decisions. How you will make an impact: Applies data extraction, transformation and loading techniques in order to connect large data sets from a variety of sources. Minimum Requirements: Requires a Bachelor’s degree in a highly quantitative field (Computer Science, Machine Learning, Operational Research, Statistics, Mathematics, etc.) or equivalent degree and 4 or more years of experience; or any combination of education and experience in configuration management, which would provide an equivalent background. Preferred Skills, Capabilities and Experiences: Experience in AI strategy, emerging technology research, and market analysis highly preferred. Experience developing and implementing agentic AI models, proofs of concept (POCs), and pilot programs highly preferred. Experience leveraging AI technologies within customer service and telephony environments preferred. Healthcare industry experience, particularly within Service, GMA, and IDR functions preferred. For candidates working in person or virtually in the below location(s), the salary* range for this specific position is $128,160 to $192,240 Location: Virginia In addition to your salary, Elevance Health offers benefits such as a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). The salary offered for this specific position is based on a number of legitimate, non-discriminatory factors set by the Company. The Company is fully committed to ensuring equal pay opportunities for equal work regardless of gender, race, or any other category protected by federal, state, and local pay equity laws . * The salary range is the range Elevance Health in good faith believes is the range of possible compensation for this role at the time of this posting. This range may be modified in the future and actual compensation may vary from posting based on geographic location, work experience, education and/or skill level. Even within the range, the actual compensation will vary depending on the above factors as well as market/business considerations. No amount is considered to be wages or compensation until such amount is earned, vested, and determinable under the terms and conditions of the applicable policies and plans. The amount and availability of any bonus, commission, benefits, paid time off, stock, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law. Job Level: Non-Management Exempt Workshift: 1st Shift (United States of America) Job Family: IFT > Artificial Intelligence Please be advised that Elevance Health only accepts resumes for compensation from agencies that have a signed agreement with Elevance Health. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of Elevance Health. Who We Are Elevance Health is a health company dedicated to improving lives and communities – and making healthcare simpler. We are a Fortune 25 company with a longstanding history in the healthcare industry, looking for leaders at all levels of the organization who are passionate about making an impact on our members and the communities we serve. How We Work At Elevance Health, we are creating a culture that is designed to advance our strategy but will also lead to personal and professional growth for our associates. Our values and behaviors are the root of our culture. They are how we achieve our strategy, power our business outcomes and drive our shared success - for our consumers, our associates, our communities and our business. We offer a range of market-competitive total rewards that include merit increases, paid holidays, Paid Time Off, and incentive bonus programs (unless covered by a collective bargaining agreement), medical, dental, vision, short and long term disability benefits, 401(k) +match, stock purchase plan, life insurance, wellness programs and financial education resources, to name a few. Elevance Health operates in a Hybrid Workforce Strategy. Unless specified as primarily virtual by the hiring manager, associates are required to work at an Elevance Health location at least once per week, and potentially several times per week. Specific requirements and expectations for time onsite will be discussed as part of the hiring process. The health of our associates and communities is a top priority for Elevance Health. We require all new candidates in certain patient/member-facing roles to become vaccinated against COVID-19 and Influenza. If you are not vaccinated, your offer will be rescinded unless you provide an acceptable explanation. Elevance Health will also follow all relevant federal, state and local laws. Elevance Health
+
+---
+
+## 2. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505086
 - Location: New York NY us
 - Posted: Dec 17 06:38 ET
@@ -28,7 +44,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 2. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
+## 3. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505176
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -43,7 +59,7 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 3. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 4. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -156,7 +172,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 4. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 5. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -171,7 +187,7 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 5. [MAYBE] City of New York | Data Engineering Developer
+## 6. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -186,7 +202,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 6. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 7. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET
