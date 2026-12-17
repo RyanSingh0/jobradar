@@ -4,17 +4,159 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
-| 2 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
-| 3 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 4 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 5 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 6 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 7 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 1 | Embedding VC | Data Scientist (B2B) | 80 | none found (check myvisajobs) | Dec 17 09:08 ET |
+| 2 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
+| 3 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
+| 4 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 5 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 6 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 7 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 8 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 9 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
-## 1. [MAYBE] CareBridge | AI Engineer
+## 1. [MAYBE] Embedding VC | Data Scientist (B2B)
+- Link: https://jobs.ashbyhq.com/embedding-vc/7e070354-747c-44f1-9490-aa231cdb7530
+- Location: San Carlos, CA USA remote
+- Posted: Dec 17 09:08 ET
+- Scanner fit: ~80 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, bigquery, dashboard, excel, forecast, gcp, hypothesis test, pandas, python, pytorch, scikit, sql, statistic, calibration | Lacks: salesforce  | Note: no H-1B filings found for this employer
+- Eligibility: OK | - Visa sponsorship available
+
+### Job description
+
+DATA SCIENTIST (B2B)
+
+
+
+🎨 ABOUT OPENART
+
+OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
+
+Our enterprise platform helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the 2026 Disney Accelerator and recognized by Notable Capital's Prosumer AI 40 as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
+
+ 
+
+
+🚀 WHY JOIN OPENART
+
+ - Ride an inflection point. OpenArt has grown 7–10X in revenue over the past 2 years, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
+
+ - Own the analytics engine behind B2B growth — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
+
+ - Direct impact on revenue. The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
+
+ - Meaningful equity, real upside at an early-stage company with strong momentum.
+
+ - Cross-functional partnership with Sales, B2B Marketing, Product, Finance, and the Data team.
+
+ - Build from 0 → 1. B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
+
+ - High ownership, low process, fast iteration environment.
+
+
+🎯 ABOUT THE ROLE
+
+We're looking for a B2B Data Scientist to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
+
+This role sits at the intersection of predictive modeling, experimentation, and B2B growth strategy. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
+
+You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
+
+ 
+
+
+🛠 WHAT YOU’LL DO
+
+
+PROPENSITY, PQL/MQL & LTV MODELING (PRIMARY)
+
+ - Build and own PQL (Product-Qualified Lead) models — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
+
+ - Build and own MQL (Marketing-Qualified Lead) scoring — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
+
+ - Build LTV models at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
+
+ - Develop look-alike and segmentation models to find new high-intent prospects based on the signals of our best B2B customers.
+
+ - Build expansion and churn-risk models for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
+
+ - Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
+
+
+B2B GROWTH, RETENTION & FUNNEL INSIGHTS
+
+ - Deep-dive analyses on the B2B funnel: self-serve signup → team expansion → paid conversion → retention → expansion.
+
+ - Own onboarding deep-dives — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
+
+ - Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
+
+ - Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
+
+
+EXPERIMENTATION
+
+ - Design, run, and analyze A/B tests and causal experiments across B2B signup, onboarding, pricing, and in-product expansion surfaces.
+
+ - Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
+
+ - Set the bar for experimental rigor on the B2B side.
+
+
+FORECASTING, PLANNING & ANOMALY DETECTION
+
+ - Build revenue and pipeline forecasts that feed quarterly and annual B2B goaling.
+
+ - Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
+
+ - Build and monitor fraud and anomaly detection signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
+
+
+COMMUNICATION & INFLUENCE
+
+ - Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
+
+ - Own the metric definitions and dashboards the B2B leadership team relies on.
+
+ 
+
+
+🧑‍💻 WHAT WE’RE LOOKING FOR
+
+
+CORE REQUIREMENTS
+
+ - 3–6 years of experience in data science or analytics (level and title flex based on candidate strength).
+
+ - Solid statistical modeling background. You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when not to use a model.
+
+ - Strong SQL and Python — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
+
+ - Solid experimentation foundation — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
+
+ - Product and business intuition — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
+
+ - Excellent communication — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
+
+ - High ownership and comfort in ambiguity. You can scope the work and go.
+
+
+NICE TO HAVE
+
+ - Experience supporting a B2B, SaaS, or enterprise motion — PLG, outbound sales, CS, or revenue analytics.
+
+ - Prior experience building PQL, MQL, lead scoring, LTV, or propensity models that fed into sales or marketing workflows.
+
+ - Experience with revenue forecasting, pipeline modeling, or financial planning.
+
+ - Experience wit [...]
+
+---
+
+## 2. [MAYBE] CareBridge | AI Engineer
 - Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/AI-Engineer_JR214922
 - Location: 3 Locations ; GA-ATLANTA, 740 W PEACHTREE ST NW ; VA-RICHMOND, 2015 STAPLES MILL RD, ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -29,7 +171,7 @@ Anticipated End Date: 2026-12-24 Position Title: AI Engineer Job Description: AI
 
 ---
 
-## 2. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 3. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505086
 - Location: New York NY us
 - Posted: Dec 17 06:38 ET
@@ -44,7 +186,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 3. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
+## 4. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505176
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -59,7 +201,7 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 4. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 5. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -172,7 +314,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 5. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 6. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -187,7 +329,7 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 6. [MAYBE] City of New York | Data Engineering Developer
+## 7. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -202,7 +344,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 7. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 8. [MAYBE] Merck | Sr. Specialist, Data Science
+- Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/Sr-Specialist--Data-Science_R432472
+- Location: 2 Locations ; USA - New Jersey - Rahway ; USA - Pennsylvania - Upper Gwynedd (United States of America)
+- Posted: Dec 16 (board gives the date only)
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 71 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, data visualization, excel, hypothesis test, machine learning, probability, python, r, regression, statistic, healthcare, portfolio, quantitative, research | Lacks: scala  | Note: title says Senior/II: no years stated, check the level
+- Eligibility: CHECK | Employee Status: Regular Relocation: VISA Sponsorship: Travel Requirements: Flexible Work Arrangements: Not Applicable Shift: Valid Driving License: Hazardous Material(s): Job Posting End Date: 01/7/2027 *A job posting i
+
+### Job description
+
+Job Description Senior Data Scientist Clinical Data Science Realization Team | Rahway, New Jersey About Us We are a global healthcare leader with a diversified portfolio of medicines, vaccines, and animal health products. Our Information Technology division partners with colleagues across the business to advance medical innovation through technology. The Clinical Data Science Realization Team (DSRT), part of Data Science and Scientific Informatics (DSSI) within our Research & Development Division IT, develops scalable data science and AI solutions supporting clinical research and operations. We combine statistics, machine learning, and technology to translate complex business challenges into practical analytical solutions. About the Role We are a data science team within our Company's Research & Development Division IT, developing practical and scalable data science and AI solutions to support clinical research and operations. We are looking for someone with strong mathematical and statistical foundations who also enjoys communicating and working with people. We particularly welcome candidates with backgrounds in statistics, biostatistics, applied mathematics, statistical learning, or related quantitative disciplines who want to apply their expertise to a broader range of data science and AI challenges. You don't need to be an expert in AI, clinical research, or software engineering. These skills can be developed on the job. What matters most is your ability to think statistically, solve problems rigorously, and communicate effectively. This is a hands-on data science role based in Rahway, combining analytical work with direct engagement with US-based stakeholders. You will collaborate closely with teammates and your manager based in Prague. What You Will Do Apply statistical thinking: Translate clinical and operational challenges into analytical problems, select appropriate methods, and critically evaluate results. Develop predictive models: Analyze complex datasets and apply statistical and machine learning techniques to generate reliable insights. Communicate findings: Explain analytical approaches, results, assumptions, and limitations clearly to technical and non-technical audiences. Collaborate with stakeholders: Understand business needs, facilitate discussions, and translate opportunities into concrete data science activities. Deliver practical solutions: Work with data science, AI, and engineering colleagues to develop solutions that can be used in everyday business operations. Continue learning: Expand your expertise in math, AI, machine learning, clinical research, and modern data science technologies. What We Are Looking For Strong mathematical and statistical foundations, including probability, statistical inference, hypothesis testing, regression, and survival analysis. Excellent analytical and problem-solving skills, with the ability to select appropriate statistical methods, question assumptions, critically evaluate results, and recognize methodological limitations. Strong communication and interpersonal skills, including the ability to explain complex analytical concepts to non-technical audiences and engage confidently with business stakeholders. Curiosity and willingness to learn, particularly in machine learning, AI, clinical research, and modern data science technologies. Ability to work independently and collaboratively, taking ownership of activities while working effectively with an international, geographically distributed team. Working proficiency in Python or R for statistical analysis and data manipulation, with experience working with real-world datasets. Experience with advanced AI frameworks, cloud platforms, or production machine learning systems is welcome but not required. Education and Experience PhD (completed or nearing completion) in statistics, biostatistics, mathematics, data science, computer science, or a related quantitative discipline. Master's degree in a relevant quantitative discipline with at least three years of professional experience. Why Join Us? This is an opportunity to apply your statistical expertise to real-world problems while expanding into modern data science and AI. You will join an international, collaborative team, work directly with business stakeholders, and contribute to analytical solutions that support clinical research and operations. If you enjoy statistics, solving challenging problems, and working with people, we would love to hear from you. Required Skills: Artificial Intelligence (AI), Biostatistics, Business Intelligence (BI), Data Analysis, Database Design, Data Engineering, Data Manipulation, Data Modeling, Data Science, Data Visualization, Engineering Principle, Machine Learning (ML), Predictive Modeling, Statistical Data Analysis, Statistical Machine Learning Preferred Skills: Current Employees apply HERE Current Contingent Workers apply HERE US and Puerto Rico Residents Only: Our company is committed to inclusion, ensuring that candidates can engage in a hiring process that exhibits their true capabilities. Please click here if you need an accommodation during the application or hiring process. As an Equal Employment Opportunity Employer, we provide equal opportunities to all employees and applicants for employment and prohibit discrimination on the basis of race, color, age, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability status, or other applicable legally protected characteristics. As a federal contractor, we comply with all affirmative action requirements for protected veterans and individuals with disabilities. For more information about personal rights under the U.S. Equal Opportunity Employment laws, visit: EEOC
+
+---
+
+## 9. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET
