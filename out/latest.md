@@ -1,23 +1,12 @@
-# Sweep 2026-12-18 16:08 ET: 4651 boards, 16 new matches, 3 kept, 3043 board errors, 910s
+# Sweep 2026-12-18 16:55 ET: 4651 boards, 6 new matches, 0 kept, 3043 board errors, 916s
 
 Alert inbox: no new relevant alert postings
-Internships this sweep: 1 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [HOT] Cook Systems | Product Analytics Analyst, Insights & Visualizations | fit~79 | https://job-boards.greenhouse.io/cooksys/jobs/5515699008
-- [HOT] Flatiron Health | Applied AI Data Scientist | fit~55 | https://flatiron.com/careers/open-positions/job?gh_jid=8499582
-- [MAYBE] Axle | Researcher - Quantitative High-Content Image Analysis | fit~56 | https://job-boards.greenhouse.io/axle/jobs/5330218007 | no H-1B filings found for this employer
-- [LOW] Anduril | Financial Analyst II, Production | fit~57 | https://boards.greenhouse.io/andurilindustries/jobs/5330726007?gh_jid=5330726007 | senior title below the bar
-- [LOW] Oscar Health | Senior Data Scientist I, Marketing | fit~55 | https://oscarhealth.com/careers/jobs?gh_jid=8474778 | senior title below the bar
-- [LOW] Gusto | Credit Operations Analyst | fit~54 | https://job-boards.greenhouse.io/gusto/jobs/8477513
-- [LOW] Mechanical Licensing Collective | Royalty Finance  Analyst | fit~50 | https://job-boards.greenhouse.io/mechanicallicensingcollective/jobs/8239043003
-- [LOW] Latitude AI | GIS Production Analyst (Contractor) | fit~45 | https://job-boards.greenhouse.io/latitude/jobs/8501793
-- [SKIP] Hippocratic AI | AI Engineer, Agents | fit~- | https://jobs.ashbyhq.com/Hippocratic%20AI/da0eeadb-b509-4598-b2c0-be6d3408785b | asks 4+ years
-- [SKIP] Insitro | Senior, LIMS Systems Analyst | fit~- | https://jobs.ashbyhq.com/insitro/1dbc8fa9-d5fd-437e-bfa6-de18e06496c7 | asks 4+ years
-- [SKIP] OpenAI | AI Support Engineer, Ads - San Francisco (Weekend Shift) | fit~- | https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd | asks 8+ years
-- [SKIP] BGE | FRISCO - Land Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5515512008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
-- [SKIP] BGE | FRISCO - Land/Site Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5515570008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
-- [SKIP] Eulerity | Forward Deployed Engineer Intern | fit~- | https://job-boards.greenhouse.io/eulerity/jobs/4737533006 | student-only internship: "...eam-first attitude Graduated in 2026 or graduating by May 2027 with a Bachelor's or Master's degree in Computer Science or..."
-- [SKIP] Figure | Draw Analyst Construction | fit~- | https://job-boards.greenhouse.io/figure/jobs/8993326002 | eligibility: "Figure will not sponsor work visas for this position."
-- [SKIP] SpaceX | Automation & Controls Engineer, Insource Manufacturing (Starlink) | fit~- | https://boards.greenhouse.io/spacex/jobs/8991917002?gh_jid=8991917002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [LOW] Scout Motors | Analyst, Order Management-Reporting | fit~47 | https://job-boards.greenhouse.io/scoutmotors/jobs/5331080007
+- [LOW] Greenhouse | Senior Deal Desk Analyst | fit~31 | https://job-boards.greenhouse.io/greenhouse/jobs/8476440?gh_jid=8476440 | senior title below the bar
+- [LOW] Cortica | Board Certified Behavior Analyst (BCBA) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993120002
+- [SKIP] Jerry | Senior Data Scientist (growth-stage startup)  | fit~- | https://jobs.ashbyhq.com/Jerry.ai/0b5be0d0-640f-4ab4-bd71-8ecf4e20eff5 | asks 4+ years
+- [SKIP] OpenAI | Machine Learning Engineer, Growth | fit~- | https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917 | asks 5+ years
+- [SKIP] Accenture | Senior Digital Transformation Engineer | fit~- | https://boards.greenhouse.io/accenturefederalservices/jobs/4737552006?gh_jid=4737552006 | eligibility: "Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the United States."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
