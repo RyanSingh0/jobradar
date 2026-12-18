@@ -1,26 +1,18 @@
-# Sweep 2026-12-18 13:05 ET: 4651 boards, 20 new matches, 4 kept, 3043 board errors, 918s
+# Sweep 2026-12-18 14:08 ET: 4651 boards, 11 new matches, 2 kept, 3043 board errors, 910s
 
 Alert inbox: no new relevant alert postings
-- [HOT] ibotta | Decision Scientist | fit~64 | https://jobs.ashbyhq.com/ibotta/1e13de02-5768-4d2d-9491-2aaab29197e9
-- [MAYBE] Clera | Clinical Data Engineer | fit~73 | https://jobs.ashbyhq.com/Clera/9ad0aa6e-84e1-41f3-a917-0d38af26911f | no H-1B filings found for this employer
-- [MAYBE] Clera | Data Scientist | fit~55 | https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d | no H-1B filings found for this employer
-- [MAYBE] Blueprint Technologies | Data Engineer | fit~50 | https://job-boards.greenhouse.io/bpcs/jobs/8501071 | no H-1B filings found for this employer
-- [LOW] Clera | Forward Deployed Engineer | fit~54 | https://jobs.ashbyhq.com/Clera/ec366354-c985-4231-9d61-4329f30e6b92
-- [LOW] DoorDash | Fraud Insights Operations Analyst | fit~54 | https://job-boards.greenhouse.io/doordashusa/jobs/8500901
-- [LOW] Pathward | Financial Crimes Quality Assurance (QA) Analyst II | fit~54 | https://job-boards.greenhouse.io/pathward/jobs/6296858004 | senior title below the bar
-- [LOW] Duolingo | Senior AI Research Engineer, Chess | fit~47 | https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002 | senior title below the bar
-- [LOW] Cortica | Remote Licensed Behavior Analyst (BCBA) | fit~45 | https://job-boards.greenhouse.io/allcareers/jobs/8993103002
-- [LOW] OpenLoop | Formulary & Systems Analyst II | fit~33 | https://jobs.ashbyhq.com/openloophealth/4e95c647-7ca4-4c60-a6fa-118410dc0737 | senior title below the bar
-- [LOW] Mitratech | Legal AI Deployment Strategist  | fit~33 | https://job-boards.greenhouse.io/mitratech/jobs/8473647
-- [LOW] Cortica | Board Certified Behavior Analyst (BCBA) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993060002
-- [LOW] Cortica | Board Certified Behavior Analyst - Hybrid | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993077002
-- [LOW] Cortica | Board Certified Behavior Analyst with $10,000 first year bonus! | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993118002
-- [SKIP] 1X | Inventory Control Analyst  | fit~- | https://jobs.ashbyhq.com/1x/a0eb8115-7c42-4f60-99c6-5144547a88de | asks 5+ years
-- [SKIP] ibotta | Senior Decision Scientist | fit~- | https://jobs.ashbyhq.com/ibotta/ae2d0532-1d10-42dd-9daf-b564d8198c86 | asks 5+ years
-- [SKIP] Accenture | Project Accounting Sr. Analyst | fit~- | https://boards.greenhouse.io/accenturefederalservices/jobs/4737122006?gh_jid=4737122006 | eligibility: "What you need (with a degree) US Citizenship required 1-2 years of experience reading and interpreting government contracts (FFP, T&amp;M, and Cost Type) 1 year of Deltek Costpoint, providing project setup/accounting sup"
-- [SKIP] Anthropic | Associate Applied AI, Rotational Program | fit~- | https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | eligibility: "However, we aren't able to successfully sponsor visas for every role and every candidate."
-- [SKIP] DoorDash | Marketing Web Developer, Organic Search & AI Discovery (Senior Associate) | fit~- | https://job-boards.greenhouse.io/doordashusa/jobs/8500235 | asks 4+ years
-- [SKIP] HeartFlow | Sr. Product Security Risk Analyst | fit~- | https://job-boards.greenhouse.io/heartflowinc/jobs/6292881004 | asks 5+ years
+Internships this sweep: 1 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
+- [HOT] Flatiron Health | Research Scientist, Statistical Programming | fit~70 | https://flatiron.com/careers/open-positions/job?gh_jid=8414316
+- [MAYBE] Toast | Product Analyst | fit~48 | https://careers.toasttab.com/jobs?gh_jid=8494905
+- [LOW] PerfectServe | Senior Financial Analyst - US Remote | fit~55 | https://job-boards.greenhouse.io/perfectserve/jobs/6298685004 | senior title below the bar
+- [LOW] Toast | Senior Product Analyst | fit~48 | https://careers.toasttab.com/jobs?gh_jid=8498587 | senior title below the bar
+- [LOW] Appian | Business Technology Analyst II | fit~45 | https://job-boards.greenhouse.io/appian/jobs/8499570 | senior title below the bar
+- [LOW] Toast | Senior Analytics Engineer, Product Analytics  | fit~40 | https://careers.toasttab.com/jobs?gh_jid=8494903 | senior title below the bar
+- [LOW] OpenArt AI | Forward Deployed Creatives | fit~33 | https://jobs.ashbyhq.com/openart/8b5db90f-5593-464b-a501-e10cebd9d1d0
+- [LOW] Cortica | Board Certified Behavior Analyst (BCBA) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8992950002
+- [LOW] Cortica | Board Certified Behavior Analyst (Remote Hybrid) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993119002
+- [SKIP] Kira | AI Research Engineering Intern (Summer '27) | fit~- | https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e | student-only internship: "...s.           WHAT WE’RE LOOKING FOR   - Currently pursuing an undergraduate degree in computer science, statistics, en..."
+- [SKIP] Fin | Senior AI Deployment Consultant | fit~- | https://job-boards.greenhouse.io/intercom/jobs/8501626 | asks 5+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
