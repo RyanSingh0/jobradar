@@ -1,12 +1,9 @@
-# Sweep 2026-12-18 16:55 ET: 4651 boards, 6 new matches, 0 kept, 3043 board errors, 916s
+# Sweep 2026-12-18 18:08 ET: 4651 boards, 3 new matches, 1 kept, 3043 board errors, 915s
 
 Alert inbox: no new relevant alert postings
-- [LOW] Scout Motors | Analyst, Order Management-Reporting | fit~47 | https://job-boards.greenhouse.io/scoutmotors/jobs/5331080007
-- [LOW] Greenhouse | Senior Deal Desk Analyst | fit~31 | https://job-boards.greenhouse.io/greenhouse/jobs/8476440?gh_jid=8476440 | senior title below the bar
-- [LOW] Cortica | Board Certified Behavior Analyst (BCBA) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993120002
-- [SKIP] Jerry | Senior Data Scientist (growth-stage startup)  | fit~- | https://jobs.ashbyhq.com/Jerry.ai/0b5be0d0-640f-4ab4-bd71-8ecf4e20eff5 | asks 4+ years
-- [SKIP] OpenAI | Machine Learning Engineer, Growth | fit~- | https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917 | asks 5+ years
-- [SKIP] Accenture | Senior Digital Transformation Engineer | fit~- | https://boards.greenhouse.io/accenturefederalservices/jobs/4737552006?gh_jid=4737552006 | eligibility: "Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the United States."
+- [MAYBE] UnitX | Machine Learning Engineer  | fit~75 | https://jobs.ashbyhq.com/unitxlabs/57b8f961-2d2a-4f7b-b47f-a132dbef96b1 | no H-1B filings found for this employer
+- [SKIP] Range | Investment Analyst | fit~- | https://jobs.ashbyhq.com/range/2fc080bb-7dad-4b97-9745-7614ce4f6192 | asks 5+ years
+- [SKIP] Cohere Health | Sr. Data Scientist | fit~- | https://job-boards.greenhouse.io/coherehealth/jobs/8239054003 | asks 5+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached

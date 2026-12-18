@@ -4,16 +4,84 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Clera | Clinical Data Engineer | 73 | none found (check myvisajobs) | Dec 18 12:04 ET |
-| 2 | Axle | Researcher - Quantitative High-Content Image Analysis | 56 | none found (check myvisajobs) | Dec 18 14:36 ET |
-| 3 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 18 12:03 ET |
-| 4 | ARQ | Quantitative Trader | 54 | none found (check myvisajobs) | Dec 18 08:18 ET |
-| 5 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 18 11:37 ET |
-| 6 | Toast | Product Analyst | 48 | 5 in data/analytics/finance occupations | Dec 18 13:54 ET |
+| 1 | UnitX | Machine Learning Engineer  | 75 | none found (check myvisajobs) | Dec 18 18:02 ET |
+| 2 | Clera | Clinical Data Engineer | 73 | none found (check myvisajobs) | Dec 18 12:04 ET |
+| 3 | Axle | Researcher - Quantitative High-Content Image Analysis | 56 | none found (check myvisajobs) | Dec 18 14:36 ET |
+| 4 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 18 12:03 ET |
+| 5 | ARQ | Quantitative Trader | 54 | none found (check myvisajobs) | Dec 18 08:18 ET |
+| 6 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 18 11:37 ET |
+| 7 | Toast | Product Analyst | 48 | 5 in data/analytics/finance occupations | Dec 18 13:54 ET |
 
 ---
 
-## 1. [MAYBE] Clera | Clinical Data Engineer
+## 1. [MAYBE] UnitX | Machine Learning Engineer 
+- Link: https://jobs.ashbyhq.com/unitxlabs/57b8f961-2d2a-4f7b-b47f-a132dbef96b1
+- Location: Milpitas, CA - HQ United States
+- Posted: Dec 18 18:02 ET
+- Scanner fit: ~75 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, llm, machine learning, python, pytorch, tensorflow, ai agent, deep learning, research, segmentation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT US:
+
+At UnitX, we're at the forefront of accelerating human productivity by introducing robotics into aspects of manufacturing still dominated by people. We harness AI-based image processing to unlock product quality and production efficiency improvements for blue-chip manufacturing companies globally. Our cutting-edge models enable a wide range of applications, from defect recognition, to visual understanding, powering innovation across industries like automotive manufacturing, the AI data center value chain , medical devices, and more. As a Series B startup, we have deployed 3,000+ 24/7/365 production systems across 230 manufacturing customers worldwide. Additionally, we have raised $59M from top investors including UP Partners and SE Ventures. We are gearing up for our next growth phase. Join us in driving the future of AI and advanced quality management.
+
+
+
+
+WHAT YOU'LL DO:
+
+ - You will develop new algorithms that consume raw sensor data input to detect defect segmentation and location information on high-resolution images or 3D inputs, with pixel-level precision.
+
+ - You will engineer software that runs on the production line 24/7 to efficiently execute our algorithms in real time with each decision made under 20ms.
+
+ - You will develop metrics and tools to evaluate various model performance and improve visibility and interpretation of our system.
+
+ - You will explore new AI solutions and push the boundaries of the field including using Diffusion models,  foundation models and develop AI agents to build applications for critical missions in the manufacturing fields.
+   
+   
+
+
+WHO YOU ARE:
+
+ - Bachelor's degree in Computer Science, Mathematics, Physics, or a relevant technical field, or equivalent practical experience. Solid AI foundational and applied math knowledge.
+
+ - experiences in MLLM, VLM, generative models research or working experiences
+
+ - Strong theoretical background and practical experience in Deep Learning, with proficiency in PyTorch/Tensorflow/JAX. Excellent Python skills for writing efficient and maintainable solutions in large code bases.
+
+ - Strong communication and decision-making skills. Ability to explain the rationale behind experiments and make decisions to balance exploration and exploitation.
+
+ - Resilience in uncertain and complex environments.
+   
+   
+
+
+PREFERRED QUALIFICATIONS:
+
+ - Master’s degree in Computer Science, Mathematics, Physics, or a relevant technical field.
+
+ - Experience with edge training/inference optimization
+
+ - Published papers or patents in AI/Robotics fields
+   
+   
+
+
+WHY JOIN UNITX
+
+This role offers the opportunity to accelerate human productivity through robotics in manufacturing. You get to define how a differentiated AI-vision platform enters some of the world’s fastest-growing and most strategically important manufacturing markets. You will work directly with company leadership, influence product and market strategy, and build relationships that can become significant global accounts.
+
+
+
+UnitXis proud to be an
+
+---
+
+## 2. [MAYBE] Clera | Clinical Data Engineer
 - Link: https://jobs.ashbyhq.com/Clera/9ad0aa6e-84e1-41f3-a917-0d38af26911f
 - Location: San Francisco United States
 - Posted: Dec 18 12:04 ET
@@ -69,7 +137,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 2. [MAYBE] Axle | Researcher - Quantitative High-Content Image Analysis
+## 3. [MAYBE] Axle | Researcher - Quantitative High-Content Image Analysis
 - Link: https://job-boards.greenhouse.io/axle/jobs/5330218007
 - Location: Frederick, MD
 - Posted: Dec 18 14:36 ET
@@ -84,7 +152,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 3. [MAYBE] Clera | Data Scientist
+## 4. [MAYBE] Clera | Data Scientist
 - Link: https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d
 - Location: San Francisco United States
 - Posted: Dec 18 12:03 ET
@@ -138,7 +206,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 4. [MAYBE] ARQ | Quantitative Trader
+## 5. [MAYBE] ARQ | Quantitative Trader
 - Link: https://jobs.ashbyhq.com/ARQ/16d61b15-6b21-4382-bf24-28bf626d56df
 - Location: New York United States Mexico City Buenos Aires Bogota São Paulo remote
 - Posted: Dec 18 08:18 ET
@@ -227,7 +295,7 @@ BENEFITS
 
 ---
 
-## 5. [MAYBE] Blueprint Technologies | Data Engineer
+## 6. [MAYBE] Blueprint Technologies | Data Engineer
 - Link: https://job-boards.greenhouse.io/bpcs/jobs/8501071
 - Location: Remote
 - Posted: Dec 18 11:37 ET
@@ -242,7 +310,7 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 6. [MAYBE] Toast | Product Analyst
+## 7. [MAYBE] Toast | Product Analyst
 - Link: https://careers.toasttab.com/jobs?gh_jid=8494905
 - Location: Remote, US
 - Posted: Dec 18 13:54 ET
