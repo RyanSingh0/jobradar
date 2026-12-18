@@ -5,10 +5,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Clera | Clinical Data Engineer | 73 | none found (check myvisajobs) | Dec 18 12:04 ET |
-| 2 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 18 12:03 ET |
-| 3 | ARQ | Quantitative Trader | 54 | none found (check myvisajobs) | Dec 18 08:18 ET |
-| 4 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 18 11:37 ET |
-| 5 | Toast | Product Analyst | 48 | 5 in data/analytics/finance occupations | Dec 18 13:54 ET |
+| 2 | Axle | Researcher - Quantitative High-Content Image Analysis | 56 | none found (check myvisajobs) | Dec 18 14:36 ET |
+| 3 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 18 12:03 ET |
+| 4 | ARQ | Quantitative Trader | 54 | none found (check myvisajobs) | Dec 18 08:18 ET |
+| 5 | Blueprint Technologies | Data Engineer | 50 | none found (check myvisajobs) | Dec 18 11:37 ET |
+| 6 | Toast | Product Analyst | 48 | 5 in data/analytics/finance occupations | Dec 18 13:54 ET |
 
 ---
 
@@ -68,7 +69,22 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 2. [MAYBE] Clera | Data Scientist
+## 2. [MAYBE] Axle | Researcher - Quantitative High-Content Image Analysis
+- Link: https://job-boards.greenhouse.io/axle/jobs/5330218007
+- Location: Frederick, MD
+- Posted: Dec 18 14:36 ET
+- Scanner fit: ~56 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: data visualization, excel, machine learning, python, r, statistic, deep learning, docker, healthcare, pipeline, quantitative, research, segmentation | Lacks: c++, java, matlab  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+(ID: 2026-4280) Axle is a bioscience and information technology company that offers advancements in translational research, biomedical informatics, and data science applications to research centers and healthcare organizations nationally and abroad. With experts in biomedical science, software engineering, and program management, we focus on developing and applying research tools and techniques to empower decision-making and accelerate research discoveries. We work with some of the top research organizations and facilities in the country including multiple institutes at the National Institutes of Health (NIH). Benefits We Offer: 100% Medical, Dental &amp; Vision Coverage for Employees Paid Time Off and Paid Holidays 401K match up to 5% Educational Benefits for Career Growth Employee Referral Bonus Flexible Spending Accounts: Healthcare (FSA) Parking Reimbursement Account (PRK) Dependent Care Assistant Program (DCAP) Transportation Reimbursement Account (TRN) &nbsp; Position Overview The Researcher will develop and apply quantitative image analysis methods to characterize how organoid models differentiate, mature, and respond to compound perturbation, linking image-derived cellular phenotypes to molecular state. The work pairs high-content fluorescence microscopy with single-cell transcriptomics and Raman spectroscopy to build predictive models of organoid maturation, functional competence, and drug-induced hepatotoxicity. &nbsp; &nbsp; KEY RESPONSIBILITIES Image analysis pipelines.&nbsp; Develop and benchmark batch image analysis pipelines – registration, segmentation, and tracking – for 3D time-lapse organoid imaging acquired on the Opera Phenix, including quantitative evaluation against expert-annotated ground truth. Predictive modeling.&nbsp; Build machine learning, deep learning, and modern statistical models that relate image-derived features to molecular state and functional readouts and characterize what those models learn. Multimodal integration.&nbsp; Integrate imaging measurements with single-cell transcriptomics and Raman spectroscopy to test how image-derived phenotypes predict organoid maturation state and hepatotoxic response, using clustering, correlative, and predictive modeling approaches. Open code.&nbsp; Release analysis code and reusable tooling openly, in a form that other projects in the group and the wider community can adopt. Reusable tooling.&nbsp; Adapt existing and newly developed analysis solutions to a containerized plugin architecture for incorporation into a central tool repository, so that tools built for one project can be readily applied to a different but similar problem. Data access.&nbsp; Provide high-level queries, access, and views of complex biological data organized in large relational and/or graph databases. Visualization.&nbsp; Develop visualizations that make image-derived and molecular measurements interpretable to collaborating bench scientists and program leadership. Team coordination.&nbsp; Coordinate analysis efforts within the broader interdisciplinary team and serve as a technical and scientific resource for software development staff and non-technical scientific staff. &nbsp; REQUIRED QUALIFICATIONS A PhD degree or equivalent in bioengineering, computer science, statistics, physics, life sciences, or related fields. Demonstrated experience in automated biomedical image analysis. Strong programming ability in Python; published and/or significant publicly available code using one or all the following languages: Python, MATLAB, C++, R, and/or Java. Excellent oral and written communication skills in English, and record keeping skills. Strong interest in contributing to biological and clinical research, and in working directly with bench scientists. A high level of attention to detail, a strong work ethic, and the ability to design projects within diverse research areas and datasets. Ability to coordinate efforts within a broader team of scientists, engineers, and analysts. &nbsp; PREFERRED QUALIFICATIONS Experience in image analysis batch processing methods (registration, segmentation, and/or tracking) for data sets acquired with fluorescence microscopy-based imaging modalities, though experience with other imaging data set types will be considered. Experience with large data sets (&gt;1 TB) and deep learning. Experience with molecular biology laboratory techniques and informatics methods, though any biomedical research experience will be considered. Experience querying and modeling data organized in large relational and/or graph databases. Experience implementing systems and supporting non-technical scientific staff. Experience with containerization (e.g., Docker, Singularity) and with packaging analysis code as reusable, shareable tools. Experience with data visualization and with modern statistical modeling techniques applied to imaging or multi-omic data. Experience analyzing and adapting existing solutions written in Python, MATLAB, R, and/or Java. &nbsp; &nbsp; Disclaimer: The above description is meant to illustrate the general nature of work and level of effort being performed by individuals assigned to this position or job description. This is not restricted as a complete list of all skills, responsibilities, duties, and/or assignments required. Individuals may be required to perform duties outside of their position, job description or responsibilities as needed. The diversity of Axle’s employees is a tremendous asset. We are firmly committed to providing equal opportunity in all aspects of employment and will not tolerate any illegal discrimination or harassment based on age, race, gender, religion, national origin, disability, marital status, covered veteran status, sexual orientation, status with respect to public assistance, and other characteristics protected under state, federal, or local law and to deter those who aid, abet, or induce discrimination or coerce others to discriminate. Accessibility: If you need an accommodation as part of the employment process please contact: careers@axleinfo.com This role has a market-competitive salary with an anticipated base compensation range listed below. Actual salaries will vary depending on a candidate’s experience, qualifications, skills, and location. #IND Salary Range $95,000 &mdash; $100,000 USD
+
+---
+
+## 3. [MAYBE] Clera | Data Scientist
 - Link: https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d
 - Location: San Francisco United States
 - Posted: Dec 18 12:03 ET
@@ -122,7 +138,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 3. [MAYBE] ARQ | Quantitative Trader
+## 4. [MAYBE] ARQ | Quantitative Trader
 - Link: https://jobs.ashbyhq.com/ARQ/16d61b15-6b21-4382-bf24-28bf626d56df
 - Location: New York United States Mexico City Buenos Aires Bogota São Paulo remote
 - Posted: Dec 18 08:18 ET
@@ -211,7 +227,7 @@ BENEFITS
 
 ---
 
-## 4. [MAYBE] Blueprint Technologies | Data Engineer
+## 5. [MAYBE] Blueprint Technologies | Data Engineer
 - Link: https://job-boards.greenhouse.io/bpcs/jobs/8501071
 - Location: Remote
 - Posted: Dec 18 11:37 ET
@@ -226,7 +242,7 @@ About Blueprint Blueprint is a technology solutions firm headquartered in Bellev
 
 ---
 
-## 5. [MAYBE] Toast | Product Analyst
+## 6. [MAYBE] Toast | Product Analyst
 - Link: https://careers.toasttab.com/jobs?gh_jid=8494905
 - Location: Remote, US
 - Posted: Dec 18 13:54 ET

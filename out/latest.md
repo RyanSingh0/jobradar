@@ -1,18 +1,23 @@
-# Sweep 2026-12-18 14:08 ET: 4651 boards, 11 new matches, 2 kept, 3043 board errors, 910s
+# Sweep 2026-12-18 16:08 ET: 4651 boards, 16 new matches, 3 kept, 3043 board errors, 910s
 
 Alert inbox: no new relevant alert postings
 Internships this sweep: 1 new, 1 student-only (SKIP), 0 kept as HOT or MAYBE.
-- [HOT] Flatiron Health | Research Scientist, Statistical Programming | fit~70 | https://flatiron.com/careers/open-positions/job?gh_jid=8414316
-- [MAYBE] Toast | Product Analyst | fit~48 | https://careers.toasttab.com/jobs?gh_jid=8494905
-- [LOW] PerfectServe | Senior Financial Analyst - US Remote | fit~55 | https://job-boards.greenhouse.io/perfectserve/jobs/6298685004 | senior title below the bar
-- [LOW] Toast | Senior Product Analyst | fit~48 | https://careers.toasttab.com/jobs?gh_jid=8498587 | senior title below the bar
-- [LOW] Appian | Business Technology Analyst II | fit~45 | https://job-boards.greenhouse.io/appian/jobs/8499570 | senior title below the bar
-- [LOW] Toast | Senior Analytics Engineer, Product Analytics  | fit~40 | https://careers.toasttab.com/jobs?gh_jid=8494903 | senior title below the bar
-- [LOW] OpenArt AI | Forward Deployed Creatives | fit~33 | https://jobs.ashbyhq.com/openart/8b5db90f-5593-464b-a501-e10cebd9d1d0
-- [LOW] Cortica | Board Certified Behavior Analyst (BCBA) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8992950002
-- [LOW] Cortica | Board Certified Behavior Analyst (Remote Hybrid) | fit~25 | https://job-boards.greenhouse.io/allcareers/jobs/8993119002
-- [SKIP] Kira | AI Research Engineering Intern (Summer '27) | fit~- | https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e | student-only internship: "...s.           WHAT WE’RE LOOKING FOR   - Currently pursuing an undergraduate degree in computer science, statistics, en..."
-- [SKIP] Fin | Senior AI Deployment Consultant | fit~- | https://job-boards.greenhouse.io/intercom/jobs/8501626 | asks 5+ years
+- [HOT] Cook Systems | Product Analytics Analyst, Insights & Visualizations | fit~79 | https://job-boards.greenhouse.io/cooksys/jobs/5515699008
+- [HOT] Flatiron Health | Applied AI Data Scientist | fit~55 | https://flatiron.com/careers/open-positions/job?gh_jid=8499582
+- [MAYBE] Axle | Researcher - Quantitative High-Content Image Analysis | fit~56 | https://job-boards.greenhouse.io/axle/jobs/5330218007 | no H-1B filings found for this employer
+- [LOW] Anduril | Financial Analyst II, Production | fit~57 | https://boards.greenhouse.io/andurilindustries/jobs/5330726007?gh_jid=5330726007 | senior title below the bar
+- [LOW] Oscar Health | Senior Data Scientist I, Marketing | fit~55 | https://oscarhealth.com/careers/jobs?gh_jid=8474778 | senior title below the bar
+- [LOW] Gusto | Credit Operations Analyst | fit~54 | https://job-boards.greenhouse.io/gusto/jobs/8477513
+- [LOW] Mechanical Licensing Collective | Royalty Finance  Analyst | fit~50 | https://job-boards.greenhouse.io/mechanicallicensingcollective/jobs/8239043003
+- [LOW] Latitude AI | GIS Production Analyst (Contractor) | fit~45 | https://job-boards.greenhouse.io/latitude/jobs/8501793
+- [SKIP] Hippocratic AI | AI Engineer, Agents | fit~- | https://jobs.ashbyhq.com/Hippocratic%20AI/da0eeadb-b509-4598-b2c0-be6d3408785b | asks 4+ years
+- [SKIP] Insitro | Senior, LIMS Systems Analyst | fit~- | https://jobs.ashbyhq.com/insitro/1dbc8fa9-d5fd-437e-bfa6-de18e06496c7 | asks 4+ years
+- [SKIP] OpenAI | AI Support Engineer, Ads - San Francisco (Weekend Shift) | fit~- | https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd | asks 8+ years
+- [SKIP] BGE | FRISCO - Land Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5515512008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
+- [SKIP] BGE | FRISCO - Land/Site Development, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5515570008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
+- [SKIP] Eulerity | Forward Deployed Engineer Intern | fit~- | https://job-boards.greenhouse.io/eulerity/jobs/4737533006 | student-only internship: "...eam-first attitude Graduated in 2026 or graduating by May 2027 with a Bachelor's or Master's degree in Computer Science or..."
+- [SKIP] Figure | Draw Analyst Construction | fit~- | https://job-boards.greenhouse.io/figure/jobs/8993326002 | eligibility: "Figure will not sponsor work visas for this position."
+- [SKIP] SpaceX | Automation & Controls Engineer, Insource Manufacturing (Starlink) | fit~- | https://boards.greenhouse.io/spacex/jobs/8991917002?gh_jid=8991917002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
