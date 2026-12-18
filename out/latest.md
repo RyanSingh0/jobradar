@@ -1,8 +1,19 @@
-# Sweep 2026-12-17 18:08 ET: 4651 boards, 2 new matches, 0 kept, 3043 board errors, 916s
+# Sweep 2026-12-17 21:13 ET: 4651 boards, 12 new matches, 2 kept, 3043 board errors, 911s
 
 Alert inbox: no new relevant alert postings
-- [SKIP] Nexxen | Senior Data Scientist | fit~- | https://jobs.ashbyhq.com/nexxen/0240fa9a-f638-4870-9566-e3d0c812bbe1 | asks 5+ years
-- [SKIP] TRM Labs | Senior AI Automation Engineer - Talent  | fit~- | https://jobs.ashbyhq.com/trm-labs/23198e82-f48b-4157-a55c-1eb2c6a91dce | not a W-2 job he can take (fee, corp-to-corp or 1099): "...ted to unsolicited resumes and will not pay fees to any third-party agency or..."
+Internships this sweep: 2 new, 1 student-only (SKIP), 1 kept as HOT or MAYBE.
+- [MAYBE] Pika | Growth Analytics Intern, Applied AI | fit~60 | https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153 | no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- [MAYBE] Hinge Health | Health Economist | fit~53 | https://jobs.ashbyhq.com/hinge-health/b6cc665c-5412-4ed1-b61f-4b823ecab7f3
+- [LOW] NewsBreak | Trust & Safety Specialist, Short Drama & AI-Generated Content | fit~54 | https://job-boards.greenhouse.io/newsbreak/jobs/4737355006
+- [LOW] Adaptive Security | Data Annotation Analyst | fit~40 | https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480
+- [LOW] Benchling | AI Data Partnerships | fit~40 | https://jobs.ashbyhq.com/benchling/9237ae3a-a25e-443b-b4f4-d40c40d6cb78
+- [SKIP] Crusoe | Senior Financial Analyst, Cloud Product Finance | fit~- | https://jobs.ashbyhq.com/Crusoe/361a5ead-f053-41f5-b233-428ba80cb17b | asks 4+ years
+- [SKIP] Insitro | Senior Forward Deployed Engineer, Internal AI Systems | fit~- | https://jobs.ashbyhq.com/insitro/4a51fc33-8153-408e-aa48-05fef4afd7b2 | asks 5+ years
+- [SKIP] Niantic Spatial | Senior Computer Vision Engineer, Embodied AI | fit~- | https://jobs.ashbyhq.com/niantic-spatial/4a5e4e01-f1fd-4014-a496-edcb6093a9dd | eligibility: "We can't guarantee sponsorship for every role or every candidate, but if we make you an offer, we'll make a reasonable effort to support your work authorization."
+- [SKIP] Roblox Corporation | [2027] Analytics Data Product Intern | fit~- | https://careers.roblox.com/jobs/8347779?gh_jid=8347779 | student-only internship: "...initiatives. You Have: Possess or&nbsp; pursuing a Bachelor's or Master's degree in Computer Science, Statistics, Data ..."
+- [SKIP] SpaceX | Analyst II, Legal Operations (Law Enforcement Response Team) | fit~- | https://boards.greenhouse.io/spacex/jobs/8987147002?gh_jid=8987147002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
+- [SKIP] True Anomaly | Senior Structural Analyst, Thruster Components  | fit~- | https://job-boards.greenhouse.io/trueanomalyinc/jobs/5330617007 | eligibility: "Citizenship required due to government contracts."
+- [SKIP] Varda Space | Senior Automation and Controls Engineer, Beckhoff & Python | fit~- | https://job-boards.greenhouse.io/vardaspace/jobs/8238332003?gh_jid=8238332003 | eligibility: "ITAR Requirements Varda, like all employers, must ensure that its employees working in the United States are lawfully authorized to work in the U.S."
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached

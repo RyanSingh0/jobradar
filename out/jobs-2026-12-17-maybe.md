@@ -8,19 +8,21 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | UCSF | Research Data Analyst | 73 | none found (check myvisajobs) | Dec 17 (board gives the date only) |
 | 3 | CareBridge | AI Engineer | 62 | none found (check myvisajobs) | Dec 16 (board gives the date only) |
 | 4 | Goaly | AI Infra Engineer -- Early Career | 62 | none found (check myvisajobs) | Dec 17 15:55 ET |
-| 5 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
-| 6 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 7 | The Allen Institute for AI | Research Scientist, Scientific Discovery | 50 | none found (check myvisajobs) | Dec 17 13:33 ET |
-| 8 | Axle | Research Analyst | 50 | none found (check myvisajobs) | Dec 17 15:41 ET |
-| 9 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
-| 10 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 11 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
-| 12 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
-| 13 | Testlio | Data Quality Analyst, Measurement Operations | 40 | none found (check myvisajobs) | Dec 17 13:14 ET |
-| 14 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 15 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
-| 16 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
-| 17 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 5 | Pika | Growth Analytics Intern, Applied AI | 60 | none found (check myvisajobs) | Dec 17 20:30 ET |
+| 6 | City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA) | 55 | none found (check myvisajobs) | Dec 17 06:38 ET |
+| 7 | City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions | 53 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 8 | Hinge Health | Health Economist | 53 | 5 in data/analytics/finance occupations | Dec 17 18:15 ET |
+| 9 | The Allen Institute for AI | Research Scientist, Scientific Discovery | 50 | none found (check myvisajobs) | Dec 17 13:33 ET |
+| 10 | Axle | Research Analyst | 50 | none found (check myvisajobs) | Dec 17 15:41 ET |
+| 11 | Superhuman | Data Engineer, Business Units - Go | 46 | 2 in data/analytics/finance occupations | Dec 16 21:41 ET |
+| 12 | City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering | 45 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 13 | Clera | Founding Applied AI Engineer | 45 | none found (check myvisajobs) | Dec 17 12:02 ET |
+| 14 | City of New York | Data Engineering Developer | 40 | none found (check myvisajobs) | Dec 17 06:39 ET |
+| 15 | Testlio | Data Quality Analyst, Measurement Operations | 40 | none found (check myvisajobs) | Dec 17 13:14 ET |
+| 16 | Merck | Sr. Specialist, Data Science | 73 | 71 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 17 | Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy | 73 | 458 in data/analytics/finance occupations | Dec 16 (board gives the date only) |
+| 18 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
+| 19 | Natera | Senior Biostatistician (IVD Analytical) | 68 | 28 in data/analytics/finance occupations | Dec 17 07:51 ET |
 
 ---
 
@@ -303,7 +305,105 @@ STRONG PLUSES
 
 ---
 
-## 5. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
+## 5. [MAYBE] Pika | Growth Analytics Intern, Applied AI
+- Link: https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153
+- Location: Palo Alto HQ United States
+- Posted: Dec 17 20:30 ET
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship (30 h/week stated)
+- Title scope: core | Has: a/b test, python, sql, statistic, quantitative | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Internship only · Creative & Growth · Palo Alto, CA on-site preferred, or remote in US time zones · 30–40 hrs/week preferred (15 hrs minimum) · Starting January 2027 (flexible length)
+
+
+
+About Pika
+Pika is a creative AI company building video and image generation tools at the frontier of generative media, used by solo creators, marketing teams, and developers around the world. We ship constantly, which means there is always a fresh question in the data and a direct line from analysis to action.
+
+
+
+About the Role
+We grow through paid ads, search, landing pages, and product launches, and each one leaves a trail in the numbers. Your job is to read that trail, figure out what is actually working, and recommend what we should do next.
+
+You'll work directly with our Growth team alongside Creative, Product, and Engineering. Much of the team comes from creative and product backgrounds, so you'll bring the quantitative rigor. We expect end-to-end ownership: frame the question, pull and verify the data, run the analysis, make a clear recommendation, and track whether it worked.
+
+AI tools can accelerate parts of this work, but they can't replace judgment. We expect you to use tools like Claude and ChatGPT to move fast—and then apply your own scrutiny. No unverified AI output: if you share a number or recommendation, you've checked it, understand it, and stand behind it.
+
+Ads run every day and launches move fast, so expect a regular cadence of performance reviews alongside quick-turn launch reads. We're flexible on hours and care most about output, as long as you have enough time each week to finish what you pick up while it still matters.
+
+
+What You'll Do
+
+ - Measure growth ROI: Follow each ad and launch post from click to sign-up to paying user, calculate return across efforts, and recommend where budget should go next.
+
+ - Diagnose ad performance: Separate the pull of the creative from the landing page it leads to, and from whether the product delivers on what the ad promised.
+
+ - Study the market: Use public ad libraries, search data, and traffic estimates to see what is working for other AI video products and where we have gaps.
+
+ - Improve discovery and conversion: Benchmark our landing pages, SEO, and visibility in AI assistants against the best in the category, then design and test targeted improvements.
+
+ - Audit the numbers: Check whether A/B test math holds up, catch broken tracking or data bugs, and communicate how confident we should be in a result.
+
+ - Automate repeat work: Build lightweight scripts and AI workflows that monitor campaigns and flag what needs human attention.
+
+ - Make decisions easy: Turn your findings into short recaps with clear charts and concrete recommendations, and present them to the team.
+
+
+What We're Looking For
+
+ - Strong quantitative foundation: Studying data science, statistics, math, computer science, economics, or another quantitative field (or equivalent hands-on experience).
+
+ - High attention to detail: You verify the source, definition, and date range before sharing a number—and you've caught metrics that looked right but weren't. You can trace the user journey end to end to spot funnel leakage.
+
+ - High ownership: You finish what you take on, flag issues early, and fix your own mistakes.
+
+ - Critical AI judgment: You use AI tools daily and can explain and defend anything they helped you produce. You pressure-test results, separate signal from noise, and don't confuse correlation with causation.
+
+ - Action-oriented thinking: You turn analysis into a prioritized plan—what to change in ads or web strategy, what to tackle first, and how to measure whether it worked.
+
+ - Clear communication: You write crisply and can explain your reasoning and recommendations to teammates who won't read the underlying analysis.
+
+
+Nice to Have
+
+ - Hands-on experience with SQL and Python on real-world datasets
+
+ - Experience with product or web analytics tools such as PostHog, Similarweb, or Google Analytics
+
+ - Experience with Meta Ads, Google Ads, or A/B testing
+
+ - Something you've built or grown yourself (an app, newsletter, channel, etc.)
+
+ - A habit of making things with AI video or image tools
+
+
+What You'll Get
+
+ - Real, high-stakes questions—your work will directly shape what we launch, how we launch it, and where we spend.
+
+ - A seat next to the people building, launching, and marketing the product.
+
+ - A front-row view of how one of the fastest-moving categories in AI grows.
+
+
+How We Hire
+
+ 1. A short intro call.
+
+ 2. A short take-home project: analyze a product's web traffic using outside data and recommend how to improve it.
+
+ 3. A walkthrough conversation covering your report and how you verified your numbers.
+
+
+How to Apply
+Send your resume along with a few sentences about a time you questioned a number—and what you found.
+
+---
+
+## 6. [MAYBE] City of New York | DEPUTY COMMISSIONER, OFFICE OF PERFORMANCE MANAGEMENT AND DATA ANALYTICS (OPMDA)
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505086
 - Location: New York NY us
 - Posted: Dec 17 06:38 ET
@@ -318,7 +418,7 @@ The Department of Social Services (DSS) is comprised of the administrative units
 
 ---
 
-## 6. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
+## 7. [MAYBE] City of New York | IT Product Specialist Research Assistant, Bureau of Enterprise Technology Business Solutions
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505176
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -333,7 +433,135 @@ The NYC Department of Health's Division of Information Technology (DIT) manages 
 
 ---
 
-## 7. [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery
+## 8. [MAYBE] Hinge Health | Health Economist
+- Link: https://jobs.ashbyhq.com/hinge-health/b6cc665c-5412-4ed1-b61f-4b823ecab7f3
+- Location: San Francisco-HQ US remote
+- Posted: Dec 17 18:15 ET
+- Scanner fit: ~53 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: econometric, python, r, sql, statistic, fraud, git, healthcare, pipeline, publication, quantitative, research | Lacks: actuar, databricks, snowflake
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+THE OPPORTUNITY
+
+Healthcare costs are rising, and employers and health plans need proof that digital MSK solutions deliver measurable savings. As a Health Economist at Hinge Health, you'll be the analytical engine behind our commercial success—designing and executing rigorous ROI studies that demonstrate how our platform transforms member outcomes while reducing costs for over 20 million lives. You'll translate complex claims data into compelling narratives that close deals, inform product strategy, and publish groundbreaking research that positions Hinge Health as the evidence-based leader in digital MSK care.
+
+ 
+
+
+WHAT YOU'LL ACCOMPLISH
+
+In your first 3 months, you will:
+
+ - Build relationships with Client Success, Marketing, and Commercial teams to understand their analytical needs and prioritize high-impact ROI studies
+
+ - Audit existing health economics methodologies and identify opportunities to streamline study designs while maintaining rigor
+
+ - Complete your first client-facing cost analysis, presenting preliminary findings to internal stakeholders
+
+In your first 6 months, you will:
+
+ - Lead end-to-end execution of claims-based ROI studies, including vendor coordination for data acquisition, data transformation in SQL/Python, and analysis using advanced econometric methods
+
+ - Partner with Client Success teams to present study results to external clients (health plan analysts, actuaries), translating technical findings into actionable insights
+
+ - Contribute to clinical study design by identifying key health economics endpoints and measurement strategies
+
+In your first year, you will:
+
+ - Own the health economics research agenda for a specific MSK condition or product line (e.g., chronic back pain, women's pelvic health), acting as the go-to expert for commercial teams
+
+ - Publish at least one peer-reviewed manuscript or conference presentation that elevates Hinge Health's thought leadership in digital health economics
+
+ - Build reusable data pipelines from Hinge Health's claims and EHR warehouse (Databricks) that reduce study turnaround time by 30%
+
+ 
+
+
+WHO YOU ARE
+
+A Learn-it-all: You stay on the cutting edge of MSK and digital health research, constantly refining your methods and bringing new ideas to the team.
+
+You don't just replicate studies—you improve them.
+
+A Translator: You fluently speak both "data science" and "business," effortlessly moving between technical discussions with actuaries and strategic conversations with commercial leaders.
+
+You know when to prioritize speed over perfection to meet commercial deadlines.
+
+Accountable: You balance multiple competing priorities—ad hoc client requests, long-term research projects, and internal cross-functional needs—without dropping the ball.
+
+You meet commitments and communicate proactively when timelines shift.
+
+Hustler with Rigor: You find creative solutions to data limitations and study design challenges, always delivering defensible, high-quality results that can withstand external scrutiny.
+
+ 
+
+
+BASIC REQUIREMENTS
+
+ - Graduate degree (Master's or PhD) in health economics, health services research, epidemiology, or a related quantitative field
+
+ - 3-5 years of experience using applied econometric methods (e.g., casual inference, cost-effectiveness analysis, budget impact modeling) to address healthcare cost questions
+
+ - 3-5 years of hands-on experience working with large-scale commercial, Medicare, or Medicaid claims databases, including understanding of medical billing practices and health insurance structures
+
+ - Fluent programming skills in R, SQL, and/or Python for data manipulation, statistical analysis, and visualization
+
+ 
+
+
+PREFERRED REQUIREMENTS
+
+ - PhD in health economics or health services research
+
+ - 2-5 years of experience with Databricks, Snowflake, or similar cloud-based data platforms
+
+ - Prior publication record in peer-reviewed journals (e.g., Health Affairs, Medical Care, JAMA) or experience presenting at academic/industry conferences
+
+ - Experience in digital health or MSK care, including familiarity with value-based care models and population health analytics
+
+ - Familiarity with AI tools (e.g., Claude, GitHub Copilot) for accelerating code development and data analysis
+   
+    
+
+
+WORKING CONDITIONS
+
+Hinge Health Hybrid Model
+
+We believe that remote work and in-person work have their own advantages and disadvantages, and we want to be able to leverage the best of both worlds. Employees in hybrid roles are required to be in the office 3 days per week, for the full 8 hours of a typical business day. The San Francisco office has a dog-friendly workplace program.
+
+
+
+
+
+ABOUT HINGE HEALTH
+
+At Hinge Health, we're using technology to scale and automate the delivery of healthcare – starting with musculoskeletal (MSK) conditions, which affect over 1.7 billion people worldwide. With an AI-powered human-centered care model, Hinge Health leverages cutting-edge technology to improve outcomes, experiences and costs to help people move beyond their pain. The platform addresses a broad spectrum of MSK care – from acute injury, to chronic pain, to post-surgical rehabilitation – through personalized, evidence-based care. As the preferred partner to 50+ health plans, PBMs and other ecosystem partners, Hinge Health is available to over 20 million people across more than 2,550 employers. The company is headquartered in San Francisco with additional offices in Montreal and Bangalore. Learn more at  http://www.hingehealth.com http://www.hingehealth.com
+
+ 
+
+
+WHAT YOU'LL LOVE ABOUT US
+
+ - Inclusive healthcare and benefits: On top of comprehensive medical, dental, and vision coverage, we offer employees and their family members help with gender-affirming care, tools for family and fertility planning, and travel reimbursements if healthcare isn't available where you live.
+
+ - Planning for the future: Start saving for the future with our traditional or Roth 401k retirement plan options which include a 2% company match.
+
+ - Modern life stipends: Manage your own learning and development
+
+ 
+
+
+CULTURE & ENGAGEMENT
+
+Hinge Health
+
+---
+
+## 9. [MAYBE] The Allen Institute for AI | Research Scientist, Scientific Discovery
 - Link: https://job-boards.greenhouse.io/thealleninstitute/jobs/8464865
 - Location: Seattle, WA
 - Posted: Dec 17 13:33 ET
@@ -348,7 +576,7 @@ Persons in these roles are expected to work from our offices in Seattle. On-site
 
 ---
 
-## 8. [MAYBE] Axle | Research Analyst
+## 10. [MAYBE] Axle | Research Analyst
 - Link: https://job-boards.greenhouse.io/axle/jobs/5330484007
 - Location: Bethesda, MD
 - Posted: Dec 17 15:41 ET
@@ -363,7 +591,7 @@ Persons in these roles are expected to work from our offices in Seattle. On-site
 
 ---
 
-## 9. [MAYBE] Superhuman | Data Engineer, Business Units - Go
+## 11. [MAYBE] Superhuman | Data Engineer, Business Units - Go
 - Link: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525
 - Location: Hub - San Francisco United States Hub - Seattle remote
 - Posted: Dec 16 21:41 ET
@@ -476,7 +704,7 @@ Base pay may vary considerably depending on job-related knowledge, skills, and e
 
 ---
 
-## 10. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
+## 12. [MAYBE] City of New York | IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505111
 - Location: Long Island City NY us
 - Posted: Dec 17 06:39 ET
@@ -491,7 +719,7 @@ The NYC Department of Health's Division of Information Technology (DIT) builds a
 
 ---
 
-## 11. [MAYBE] Clera | Founding Applied AI Engineer
+## 13. [MAYBE] Clera | Founding Applied AI Engineer
 - Link: https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66
 - Location: San Francisco United States
 - Posted: Dec 17 12:02 ET
@@ -544,7 +772,7 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 12. [MAYBE] City of New York | Data Engineering Developer
+## 14. [MAYBE] City of New York | Data Engineering Developer
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017505196
 - Location: Queens NY us
 - Posted: Dec 17 06:39 ET
@@ -559,7 +787,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 13. [MAYBE] Testlio | Data Quality Analyst, Measurement Operations
+## 15. [MAYBE] Testlio | Data Quality Analyst, Measurement Operations
 - Link: https://job-boards.greenhouse.io/testlio/jobs/8471257
 - Location: Remote in AMER
 - Posted: Dec 17 13:14 ET
@@ -574,7 +802,7 @@ Location: This is a 100% remote, full-time contract role through December 31, 20
 
 ---
 
-## 14. [MAYBE] Merck | Sr. Specialist, Data Science
+## 16. [MAYBE] Merck | Sr. Specialist, Data Science
 - Link: https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/Sr-Specialist--Data-Science_R432472
 - Location: 2 Locations ; USA - New Jersey - Rahway ; USA - Pennsylvania - Upper Gwynedd (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -589,7 +817,7 @@ Job Description Senior Data Scientist Clinical Data Science Realization Team | R
 
 ---
 
-## 15. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
+## 17. [MAYBE] Capital One | Senior Associate, Data Scientist -  Alternative Data Strategy
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist----Alternative-Data-Strategy_R1004239-1
 - Location: 2 Locations ; McLean, VA ; New York, NY (United States of America)
 - Posted: Dec 16 (board gives the date only)
@@ -604,7 +832,7 @@ Senior Associate, Data Scientist - Alternative Data Strategy Data is at the cent
 
 ---
 
-## 16. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 18. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6296009004
 - Location: San Carlos, CA
 - Posted: Dec 17 07:51 ET
@@ -619,7 +847,7 @@ This is an exciting opportunity for a senior biostatistician to participate in t
 
 ---
 
-## 17. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
+## 19. [MAYBE] Natera | Senior Biostatistician (IVD Analytical)
 - Link: https://job-boards.greenhouse.io/natera/jobs/6291448004
 - Location: US Remote
 - Posted: Dec 17 07:51 ET
