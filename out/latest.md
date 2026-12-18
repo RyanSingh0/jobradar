@@ -1,10 +1,11 @@
-# Sweep 2026-12-18 10:08 ET: 4651 boards, 4 new matches, 0 kept, 3043 board errors, 915s
+# Sweep 2026-12-18 11:08 ET: 4651 boards, 5 new matches, 0 kept, 3043 board errors, 903s
 
 Alert inbox: no new relevant alert postings
-- [LOW] Meriton | Business Analyst, IT Finance & Operations | fit~62 | https://job-boards.greenhouse.io/meriton/jobs/5514980008
-- [LOW] Fanatics | Generative Video Specialist, AI - US (remote) | fit~60 | https://job-boards.greenhouse.io/fanaticsfbg/jobs/4559756009
-- [LOW] Meriton | Senior Financial Analyst | fit~55 | https://job-boards.greenhouse.io/meriton/jobs/5514960008 | senior title below the bar
-- [SKIP] BGE | SAN ANTONIO - Public Works, New Grad | fit~- | https://job-boards.greenhouse.io/bgeinc/jobs/5514955008 | eligibility: "NO SPONSORSHIP NO AGENCIES &nbsp;"
+- [LOW] CLEAR | Program Analyst, PreCheck | fit~57 | https://job-boards.greenhouse.io/clear/jobs/8498468
+- [LOW] Cook Systems | Travel & Expense Analyst | fit~36 | https://job-boards.greenhouse.io/cooksys/jobs/5515048008
+- [SKIP] Cloudflare | Data Scientist, Web Security | fit~- | https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455 | eligibility: "export laws without sponsorship for an export license."
+- [SKIP] Scout Motors | Specialist, Automation -Body Shop | fit~- | https://job-boards.greenhouse.io/scoutmotors/jobs/5326280007 | asks 4+ years
+- [SKIP] Two Six Technologies | Senior Analyst | fit~- | https://job-boards.greenhouse.io/twosixtechnologies/jobs/6298679004 | asks 5+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
