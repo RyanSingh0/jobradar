@@ -1,7 +1,7 @@
-# Sweep 2026-12-18 08:08 ET: 4651 boards, 1 new matches, 0 kept, 3043 board errors, 904s
+# Sweep 2026-12-18 08:45 ET: 4651 boards, 1 new matches, 1 kept, 3043 board errors, 919s
 
 Alert inbox: no new relevant alert postings
-- [LOW] Ultima Genomics | Field Service Engineer I, Development Program | fit~50 | https://job-boards.greenhouse.io/ultimagenomics/jobs/6299874004
+- [MAYBE] ARQ | Quantitative Trader | fit~54 | https://jobs.ashbyhq.com/ARQ/16d61b15-6b21-4382-bf24-28bf626d56df | no H-1B filings found for this employer
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
