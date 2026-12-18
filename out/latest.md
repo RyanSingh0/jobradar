@@ -1,7 +1,6 @@
-# Sweep 2026-12-18 08:45 ET: 4651 boards, 1 new matches, 1 kept, 3043 board errors, 919s
+# Sweep 2026-12-18 09:08 ET: 4651 boards, 0 new matches, 0 kept, 3043 board errors, 906s
 
 Alert inbox: no new relevant alert postings
-- [MAYBE] ARQ | Quantitative Trader | fit~54 | https://jobs.ashbyhq.com/ARQ/16d61b15-6b21-4382-bf24-28bf626d56df | no H-1B filings found for this employer
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
