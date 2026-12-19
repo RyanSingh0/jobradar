@@ -1,9 +1,8 @@
-# Sweep 2026-12-18 18:08 ET: 4651 boards, 3 new matches, 1 kept, 3043 board errors, 915s
+# Sweep 2026-12-18 20:14 ET: 4651 boards, 2 new matches, 0 kept, 3043 board errors, 913s
 
 Alert inbox: no new relevant alert postings
-- [MAYBE] UnitX | Machine Learning Engineer  | fit~75 | https://jobs.ashbyhq.com/unitxlabs/57b8f961-2d2a-4f7b-b47f-a132dbef96b1 | no H-1B filings found for this employer
-- [SKIP] Range | Investment Analyst | fit~- | https://jobs.ashbyhq.com/range/2fc080bb-7dad-4b97-9745-7614ce4f6192 | asks 5+ years
-- [SKIP] Cohere Health | Sr. Data Scientist | fit~- | https://job-boards.greenhouse.io/coherehealth/jobs/8239054003 | asks 5+ years
+- [LOW] Kroll Bond Rating Agency | CMBS / CRE - Adjacent Credit Ratings Analyst (NY) | fit~45 | https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985516002
+- [SKIP] Jerry | Senior Data Scientist (growth-stage startup) | fit~- | https://jobs.ashbyhq.com/Jerry.ai/b6cc5744-e9c4-491b-aee7-f71df8270d8f | asks 4+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): stage deadline reached
