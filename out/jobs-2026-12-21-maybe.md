@@ -15,9 +15,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 9 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
 | 10 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
 | 11 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 12 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 13 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 14 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
+| 12 | Clearwater Analytics | Implementation Associate | 54 | 9 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 13 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 14 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 15 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
 
 ---
 
@@ -228,7 +229,22 @@ WHO WE ARE We’re not in the wing business. We’re in the flavor business. It�
 
 ---
 
-## 12. [MAYBE] Greenwood Village South | Data Engineering Associate
+## 12. [MAYBE] Clearwater Analytics | Implementation Associate
+- Link: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Implementation-Associate_R12716
+- Location: Office - Boise ; Office - Boise (United States of America)
+- Posted: Dec 21 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 9 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, sql, derivatives, reporting, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Summary: Implementation Analysts are responsible for aiding the onboarding process for new clients onto the company's SaaS platform and service model. They collaborate with both clients and various Clearwater teams to assess requirements and customize solutions. These solutions are tailored to fulfill the client's accounting, compliance monitoring, performance measurement, risk analysis, and reporting necessities. Responsibilities: Demonstrates a deep understanding of Clearwater's core value proposition and effectively communicates its value to clients. Takes charge of the onboarding process for clients onto Clearwater's platform. Conducts comprehensive training sessions for Clearwater's clients, ensuring they become proficient in using the Clearwater platform. Communicates project status, issues, and risks in an effective and transparent manner. Skillfully troubleshoots and resolves customer issues that may arise during the implementation phase. Manages client and internal stakeholder relationships adeptly throughout the entire implementation process. Provides valuable consultancy services to clients, ensuring that their goals align with the established project plans and objectives . Identifies and promptly escalates any identified risks and issues to the Project Manager for appropriate action . Applies acquired skills, procedures, and best practices in decision-making to successfully complete various tasks. Earns trust by consistently delivering accurate , timely , and comprehensive responses to routine inquiries, both in written and verbal contexts. Required Skills: Understanding of TVOM, duration, yield, returns, and risk exposures. Intermediate Technical Skills in Excel (basic formulas and formatting) . Knowledge of investment accounting policies and procedures preferred. Securities or financial markets experience, especially involving derivatives, alternatives, structured products, and/or fixed income preferred. Project management skills preferred. Strong computer skills, including proficiency in Microsoft Office. Excellent attention to detail and strong documentation skills. Outstanding verbal and written communication skills. Strong organizational and interpersonal skills. Exceptional problem-solving abilities. Education and Experience: Bachelor's degree in related field . 2 + years of relevant experience . Experience with relational database principles and SQL querying.
+
+---
+
+## 13. [MAYBE] Greenwood Village South | Data Engineering Associate
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985
 - Location: Des Moines, IA, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -243,7 +259,7 @@ The Data Engineering Associate provides entry level data engineering, applicatio
 
 ---
 
-## 13. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
+## 14. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -258,7 +274,7 @@ Sr. Data Analyst - Retail Bank At Capital One, data is at the center of everythi
 
 ---
 
-## 14. [MAYBE] Socure | Data Scientist II, Client Analysis
+## 15. [MAYBE] Socure | Data Scientist II, Client Analysis
 - Link: https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576
 - Location: Hub - New York United States Hub - San Francisco Hub - Miami Hub - Washington DC Hub - Seattle remote
 - Posted: Dec 21 16:28 ET
