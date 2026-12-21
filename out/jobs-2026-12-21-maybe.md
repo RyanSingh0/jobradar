@@ -9,14 +9,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 21 12:05 ET |
 | 4 | Axos Bank | Portfolio Analyst l | 62 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
 | 5 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 21 14:30 ET |
-| 6 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | 59 | none found (check myvisajobs) | Dec 21 14:25 ET |
-| 7 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
-| 8 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
-| 9 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
-| 10 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 11 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 12 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 13 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
+| 6 | King & Spalding | Business Analytics Developer | 62 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 7 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | 59 | none found (check myvisajobs) | Dec 21 14:25 ET |
+| 8 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
+| 9 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
+| 10 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
+| 11 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 12 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 13 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 14 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
 
 ---
 
@@ -137,7 +138,22 @@ Axos Bank Target Range: $22.00/Hr. - $28.00/Hr. Actual starting pay will vary ba
 
 ---
 
-## 6. [MAYBE] Latitude AI | Machine Learning Engineer, Perception and Autonomy
+## 6. [MAYBE] King & Spalding | Business Analytics Developer
+- Link: https://kslaw.wd1.myworkdayjobs.com/careers/job/Atlanta-Georgia/Business-Analytics-Developer_R604
+- Location: Atlanta, Georgia ; Atlanta, Georgia (United States of America)
+- Posted: Dec 21 (board gives the date only)
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, etl, excel, power bi, sql, data quality, dimensional model, reporting | Lacks: azure  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+King & Spalding is a leading global law firm with a commitment to excellence, innovation, and the seamless delivery of legal services. We harness innovative technology and exceptional talent to meet the complex needs of our clients in a fast-paced and dynamic legal landscape. The Business Analytics Developer will partner with business stakeholders to translate reporting and analytical requirements into practical solutions using Microsoft Fabric, Power BI and AI-enabled capabilities. The role spans solution selection, data modeling, data engineering and delivery of reports, dashboards, data agents and other analytical tools for Business Services and client analytics requests from partners. Working within IT, this position will establish reusable analytics templates and reporting standards, build reliable data assets and support governed, secure access to firm data. KEY RESPONSIBILITIES: Gather, clarify and translate business requirements into well-defined analytical solutions in collaboration with business stakeholders and subject-matter experts. Evaluate business needs and select the appropriate delivery approach, including Power BI reports or dashboards, data agents, and other analytical capabilities. Design and build the required tables and data models across the bronze, silver and gold layers of the Microsoft Fabric Lakehouse medallion architecture. Develop, automate, test and maintain ETL/ELT processes that ingest and transform data between Lakehouse layers. Design, develop and maintain Power BI semantic models, reports and dashboards that consume curated data and provide actionable business insights. Create reusable analytical templates and reporting standards for Business Services; support partner requests for client analytics. Apply appropriate data quality, security and governance practices throughout development and delivery. QUALIFICATIONS: Experience gathering business requirements and delivering end-to-end business intelligence and analytical solutions. Hands-on experience with Microsoft Power BI, including data modeling, DAX and report/dashboard development. Experience with Microsoft Fabric or comparable Azure data platforms, Lakehouse architectures and ETL/ELT development. Proficiency in SQL and familiarity with dimensional modeling and data quality practices. Ability to work effectively with business stakeholders and technical teams and communicate analytical findings clearly. Experience with AI-enabled analytics or data agents is desirable. The firm offers a generous total compensation package with bonuses and raises awarded in recognition of individual merit-based performance. All full-time Business Services employees may participate in King & Spalding’s comprehensive benefit program including health and wellness plan, life and disability insurance, flexible spending accounts and a health savings account, a 401(k) plan, profit sharing plan, and a substantial Paid Time Off (PTO) program. King & Spalding LLP (K&S) is committed to providing equal employment opportunity to all applicants and employees in full compliance with all state, federal, and local laws prohibiting discrimination on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, genetic information, age, disability or any other status protected by applicable law. We are proud of our remarkably cohesive culture, which now encompasses more than 2,500 lawyers and business professionals worldwide. We seek to attract and develop the very best talent to work with us.
+
+---
+
+## 7. [MAYBE] Latitude AI | Machine Learning Engineer, Perception and Autonomy
 - Link: https://job-boards.greenhouse.io/latitude/jobs/8506487
 - Location: Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote
 - Posted: Dec 21 14:25 ET
@@ -152,7 +168,7 @@ Latitude AI ( lat.ai ) is building the future of Ford’s autonomy roadmap to ma
 
 ---
 
-## 7. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
+## 8. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
 - Link: https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Data-Analyst---Employee-Benefits_JR100968
 - Location: Hunt Valley MD ; Hunt Valley MD (United States of America)
 - Posted: Dec 20 (board gives the date only)
@@ -167,7 +183,7 @@ Grow With Us! At Hilb Group, we recognize that our associates are our greatest a
 
 ---
 
-## 8. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
+## 9. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017567256
 - Location: El Paso TX us
 - Posted: Dec 21 14:08 ET
@@ -182,7 +198,7 @@ SOS International LLC (SOSi) is seeking a Business Intelligence / Dashboard Deve
 
 ---
 
-## 9. [MAYBE] Perry Ellis International | AI & Automation Engineer
+## 10. [MAYBE] Perry Ellis International | AI & Automation Engineer
 - Link: https://job-boards.greenhouse.io/perryellisinternational/jobs/4734438006
 - Location: Miami, Florida, United States
 - Posted: Dec 21 11:43 ET
@@ -197,7 +213,7 @@ Company Overview Perry Ellis International, Inc. represents a diverse portfolio 
 
 ---
 
-## 10. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
+## 11. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
 - Link: https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop/job/1179
 - Location: Dallas, TX, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -212,7 +228,7 @@ WHO WE ARE We’re not in the wing business. We’re in the flavor business. It�
 
 ---
 
-## 11. [MAYBE] Greenwood Village South | Data Engineering Associate
+## 12. [MAYBE] Greenwood Village South | Data Engineering Associate
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985
 - Location: Des Moines, IA, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -227,7 +243,7 @@ The Data Engineering Associate provides entry level data engineering, applicatio
 
 ---
 
-## 12. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
+## 13. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -242,7 +258,7 @@ Sr. Data Analyst - Retail Bank At Capital One, data is at the center of everythi
 
 ---
 
-## 13. [MAYBE] Socure | Data Scientist II, Client Analysis
+## 14. [MAYBE] Socure | Data Scientist II, Client Analysis
 - Link: https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576
 - Location: Hub - New York United States Hub - San Francisco Hub - Miami Hub - Washington DC Hub - Seattle remote
 - Posted: Dec 21 16:28 ET
