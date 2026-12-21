@@ -16,6 +16,7 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 10 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
 | 11 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
 | 12 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 13 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
 
 ---
 
@@ -238,4 +239,106 @@ The Data Engineering Associate provides entry level data engineering, applicatio
 ### Job description
 
 Sr. Data Analyst - Retail Bank At Capital One, data is at the center of everything we do. When we launched as a startup we disrupted the credit card industry by individually personalizing every credit card offer using statistical modeling and the relational database, cutting edge technology in 1988! Fast-forward a few years, and this little innovation and our passion for data has skyrocketed us to a Fortune 200 company and a leader in the world of data-driven decision-making. As a Data Analyst at Capital One you will leverage analytic and technical skills to innovate, build, and maintain well-managed data solutions and capabilities to tackle business problems. On any given day you will be challenged by three types of work – Innovation, Business Intelligence and Data Management: Innovation Use Open Source/Digital technologies to mine complex, voluminous, and different varieties of data sources and platforms Build well-managed data solutions, tools, and capabilities to enable self-service frameworks for data consumers Demonstrate ability to explore and quickly grasp new technologies to progress varied initiatives Business Intelligence Partner with the business to provide consultancy and translate the business needs to design and develop tools, techniques, metrics, and dashboards for insights and data visualization Drive analysis that provides meaningful insights on business strategies Data Management Drive an understanding and adherence to the principles of data quality management including metadata, lineage, and business definitions Work collaboratively with appropriate Tech teams to manage security mechanisms and data access governance Build and execute tools to monitor and report on data quality Our ideal candidate will have: Degree specialized in a Science, Technology, Engineering, Mathematics discipline Scripting experience in (Python, R, Spark, and SQL) Strong desire and experience with data in various forms (data warehouses/SQL, unstructured data) Experience utilizing and developing within Snowflake services Basic Qualifications: Currently has, or is in the process of obtaining a Bachelor’s Degree in quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Computer Science or a related quantitative field) plus at least 2 years of experience performing data analytics, or currently has, or is in the process of obtaining a Master’s Degree with an expectation that required degree will be obtained on or before the scheduled start date. At least 1 year of experience working with at least one scripting language At least 1 year of experience utilizing business intelligence visualization tool At least 1 year of experience querying, analyzing and working with data languages and platforms Preferred Qualifications: Master’s Degree in a Science, Technology, Engineering, Mathematics discipline At least 2 years of experience coding in Python, R, Spark, or SQL At least 2 years of experience working within process management and improvement methodologies – Agile, Lean, Six Sigma, etc. At least 1 year of experience utilizing and developing within AWS services At least 1 year of experience working with and demonstrating knowledge of data governance, data quality management concepts and data quality tools (i.e. Informatica DQ) Capital One will consider sponsoring a new qualified applicant for employment authorization for this position. This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location. The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. McLean, VA: $111,200 - $126,900 for Sr. Data Analyst Richmond, VA: $101,100 - $115,400 for Sr. Data Analyst Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. This role is also eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). Incentives could be discretionary or non discretionary depending on the plan. Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. Learn more at the Capital One Careers website . Eligibility varies based on full or part-time status, exempt or non-exempt status, and management level. This role is expected to accept applications for a minimum of 5 business days. No agencies please. Capital One
+
+---
+
+## 13. [MAYBE] Socure | Data Scientist II, Client Analysis
+- Link: https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576
+- Location: Hub - New York United States Hub - San Francisco Hub - Miami Hub - Washington DC Hub - Seattle remote
+- Posted: Dec 21 16:28 ET
+- Scanner fit: ~60 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, excel, gcp, llm, machine learning, pandas, python, spark, sql, tableau, ai agent, backtest, fraud | Lacks: airflow, azure, databricks, looker, snowflake  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+WHY SOCURE?
+
+Trust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.  Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.
+
+We hire people who want high ownership and real impact. You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for itself. If you want predictability or narrow scope, this won’t be your place. If you want to help build the trust layer for humans and AI agents alike—keep reading.
+
+
+
+Data Scientist, Client Analysis (DS-II)
+
+
+
+About the role:
+
+We are currently looking for a Data Scientist (DS-II) to join our Data Science, Client Analysis team to be based remotely in the USA.
+
+In this unique role as Data Scientist, you will leverage your experience developing algorithms and analyzing massive data sets to tell compelling data stories while also working in partnership with the go-to-market team to drive revenue generation for Socure by ensuring that potential and existing customers can understand - through deep analysis - the benefit and value of Socure’s products throughout the pre and post sales cycle.
+
+This is an excellent opportunity for a Data Scientist who thrives when they're able to communicate a data story to an audience (tech and non-tech), and who is not satisfied only working behind the scenes. Data Scientists on the Client Analysis team are compensated for their part in driving new business with a generous incentive bonus opportunity on top of competitive base salary.
+
+Responsibilities:
+
+ - Analyze massive customer data sets, come up with actionable insights, and explain how our models perform and how we can help our customers build optimal risk management policies
+
+ - Act as a Data Science advocate: deeply understand Socure’s solutions (products, models and algorithms) and customers’ risk challenges to educate and influence from a scientific perspective
+
+ - Create convincing data stories to showcase how we can help our customers eliminate identity fraud, streamline their end-user experience, and support their risk management efforts holistically
+
+ - Provide thought leadership and be the customer’s voice for building the next generation of Socure’s core models and product
+
+ - Create tools and automated workflows to improve the speed, accuracy, and reproducibility of our analysis
+
+ - Partner closely with GTM teams (Sales, Solution Consultants, Account Managers and Technical Account Managers) to derive creative ways of analysis and identify opportunities for upsell and product optimization
+
+ - Build ML models when it is advantageous to explore different approaches over the established models in production
+
+Qualifications:
+
+ - You have a degree in a quantitative field, or equivalent work experience - advanced degree is preferred.
+
+ - You have 2+ years experience in data science, data analysis, or analytics engineering
+
+ - You have extensive theoretical and practical understanding of state-of-the-art supervised and unsupervised machine learning methods
+
+ - You know how to write clean, performant code in Python, and have 2+ years experience working with massive real-life datasets
+
+ - You have experience querying relational databases with SQL
+
+ - You have experience working with cloud tools and technologies in AWS, Azure, Databricks, or GCP
+
+ - You know how to tell compelling stories with data (dashboarding, building interactive data stories and actionable presentations)
+
+ - You are able to explain very complex algorithms such as ML/AI models, and analyses to non-technical audiences
+
+ - You are an excellent verbal and written communicator and are comfortable delivering presentations with clear, complete messages
+
+ - You thrive in a remote startup work environment and are excellent at setting clear goals and holding yourself accountable
+
+ - You have experience in identity verification and fraud prevention (strongly preferred)
+
+
+TECHNOLOGIES WE USE
+
+The Data Science Client analysis team works across customer data, fraud and identity analytics, model evaluation optimizing workflows, monitoring/alerts, reporting and more. An ideal candidate will have experience with several of the technologies below and be excited to learn the rest.
+
+ - Python ecosystem: PySpark, Pandas, NumPy, H2O, SHAP, Seaborn, Jupyter, and related data-science libraries
+
+ - SQL and data warehouses: SQL, Redshift, Snowflake, and S3
+
+ - Data processing: Databricks, Apache Spark, Apache Arrow, and Amazon EMR
+
+ - Data pipelines and automation: Airflow, batch processing, SFTP/PGP, webhook data, and automated daily/weekly reporting
+
+ - Model evaluation and risk analytics: backtesting, train/holdout/OOT analysis, performance monitoring, threshold tuning, and model/rule QA
+
+ - Visualization and storytelling: Tableau, Looker, dashboards, and interactive presentations
+
+ - ML/AI workflows: supervised and unsupervised learning, transformers, clustering, graph analytics, explainability, and LLM/agentic workflows
+
+ - Engineering and analytical practices: Git-based version control, production-quality and reproducible analysis, automated data-quality and validation testing, API integrations, and working with structured data formats such as JSON.
+
+
+
+
+
+
+
+Socure
 
