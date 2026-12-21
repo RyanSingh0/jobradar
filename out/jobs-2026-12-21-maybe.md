@@ -8,12 +8,14 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | Harbor | Artificial Intelligence (AI) Engineer  | 71 | 2 in data/analytics/finance occupations | Dec 21 13:40 ET |
 | 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 21 12:05 ET |
 | 4 | Axos Bank | Portfolio Analyst l | 62 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 5 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
-| 6 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
-| 7 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
-| 8 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 9 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 10 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 5 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 21 14:30 ET |
+| 6 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | 59 | none found (check myvisajobs) | Dec 21 14:25 ET |
+| 7 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
+| 8 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
+| 9 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
+| 10 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 11 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 12 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
 
 ---
 
@@ -119,7 +121,37 @@ Axos Bank Target Range: $22.00/Hr. - $28.00/Hr. Actual starting pay will vary ba
 
 ---
 
-## 5. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
+## 5. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
+- Link: https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968
+- Location: Los Angeles CA us
+- Posted: Dec 21 14:30 ET
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 16 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: dashboard, data visualization, excel, power bi, sql, statistic, healthcare, reporting, research | Lacks: alteryx  | Note: internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: CHECK | The start date is June 14, 2027, and the schedule for this internship is Monday-Friday, 9:00 AM – 5:00 PM.​ Pay Rate: $19.00/Hour Here is what you will do: ​​​Conduct research on healthcare trends, population health indi
+
+### Job description
+
+​​​​We are seeking a motivated and responsible Wonderful Scholar enrolled in the College Success program for a full-time, 8-week internship. In this position, you will gain hands-on professional experience and learn how the department runs. ​In this position, you will gain hands-on professional experience in data analysis, reporting, data visualization, and research to support health and wellness initiatives. You will learn how data is used to evaluate program effectiveness, identify opportunities for improvement, and inform strategic decision-making to improve the health and well-being of the populations we serve. ​This internship also provides opportunities to develop technical skills, explore emerging technologies such as artificial intelligence (AI), and contribute to meaningful projects within Corporate Social Responsibility. ​This position is located at our Los Angeles Headquarters or our Shafter office . The start date is June 14, 2027, and the schedule for this internship is Monday-Friday, 9:00 AM – 5:00 PM.​ Pay Rate: $19.00/Hour Here is what you will do: ​​​Conduct research on healthcare trends, population health indicators, industry benchmarks, and best practices relevant to Health & Wellness programs ​Support the development and enhancement of reports, dashboards, and data visualizations by leveraging automation, AI tools, and effective prompting techniques to improve analytical workflows, research capabilities, and operational efficiency ​Learn and apply analytical tools such as Alteryx, SQL, and Power BI under the guidance of the Data Analytics team to analyze approved aggregate, publicly available, and other non-patient-level datasets, identify trends, and generate actionable insights that support Health & Wellness initiatives ​Complete an assigned internship project and present findings and recommendations to relevant stakeholders ​Administrative and other duties as assigned Must be 18 years of age and a Wonderful Scholar active and eligible for college success scholarship ​Must upload a resume, professional reference, and cover letter with your application​ ​​Excellent written and verbal communication skills ​Strong analytical, critical thinking, and problem-solving skills ​Interest in healthcare, population health, wellness, or using data to solve real-world problems ​Working knowledge of Microsoft Office Suite (SharePoint, Excel, PowerPoint, and Word), with particular emphasis on Excel skills, including basic formulas, pivot tables, and data visualization ​Prior exposure to programming, data analytics, or data visualization tools is preferred but not required ​Willingness to learn new analytical tools and technologies, including Alteryx, SQL, and Power BI ​Ability to adhere to company policies regarding data privacy, confidentiality, information security, and responsible AI use ​Relevant coursework or academic project experience in data analysis, statistics, research, or data visualization is preferred.​ ​Live Scan clearance All your information will be kept confidential according to
+
+---
+
+## 6. [MAYBE] Latitude AI | Machine Learning Engineer, Perception and Autonomy
+- Link: https://job-boards.greenhouse.io/latitude/jobs/8506487
+- Location: Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote
+- Posted: Dec 21 14:25 ET
+- Scanner fit: ~59 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: machine learning, python, pytorch, tensorflow, classification, deep learning, healthcare, research, segmentation | Lacks: c++  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Candidates for positions with Latitude AI must be legally authorized to work in the United States on a permanent basis. / Visa sponsorship is available for this position.
+
+### Job description
+
+Latitude AI ( lat.ai ) is building the future of Ford’s autonomy roadmap to make travel safer, less stressful, and more enjoyable for everyone. Bringing this vision to scale, our fully in-house developed hands-free ADAS platform will debut on the all-new Ford Fathom in 2027.&nbsp; When you join the Latitude team, you’ll work alongside leading experts across machine learning and robotics, cloud platforms, mapping, sensors and compute systems, test operations, systems and safety engineering – all dedicated to redefining the relationship between people and their vehicles for millions of customers. As a Ford Motor Company subsidiary, we operate independently to develop automated driving technology at the speed of a technology startup. Latitude is headquartered in Pittsburgh with engineering centers in Dearborn, Mich., and Palo Alto, Calif. Meet the team: Our perception and autonomy teams are made up of experienced professionals who specialize in computer vision, machine learning, and robotics. Together, we develop models and tools that help vehicles understand the world around them and support a variety of autonomy and ADAS features. We stay up to date with the latest research and develop practical solutions that can be deployed at scale. We are dedicated to building models and software that help vehicles reason about the world around them. We are looking for machine learning engineers across experience levels, with a primary focus on Senior and above. Depending on your experience and interests, you may work with one of the following teams: Unified Modeling: The Unified Model development team creates compute-efficient, multi-view, multi-sensor deep learning models that generate representations of static and dynamic actors. These representations are used by all downstream autonomy consumers including prediction, planning, and application teams. Key domains include 3D object detection, lane line detection, state estimation, and keypoint detection. Perception Applications : The Perception Applications team develops models that directly support customer-facing features, such as perception of traffic signs and lights, auto high beams, sensor obstruction detection, etc. Key domains include 3D and 2D object detection, classification models, and semantic segmentation. Offboard Models: The Offboard Models team develops large deep learning models for auto-labeling, data mining, and sensor simulation for perception and mapping. The team also distills these into stronger student models deployed on-vehicle. Key domains span perception tasks (3D object detection, lane line detection, scene segmentation, anomaly detection) and sensor simulation tasks (dynamic scene reconstruction and manipulation). Latitude has office locations in Pittsburgh, PA, Dearborn, MI, and Palo Alto, CA. Our roles are hybrid and remote-friendly. What you’ll do:&nbsp; Develop machine learning models and systems for perception, sensor fusion, segmentation, auto-labeling, data augmentation, and related autonomy applications. Read literature, analyze raw data, and design state-of-the-art solutions. Collaborate with perception experts and experienced roboticists on algorithm design, prototyping, testing, deployment, and productization. Transition solutions from research to production, including cloud deployment or testing on vehicles, depending on the team. Develop clean and efficient software that interfaces with other perception and autonomy modules. Build and maintain industry-leading software practices and principles. Show initiative and be a valued team member in a fast-paced, innovative, and entrepreneurial environment. At senior and above levels, help drive technical direction, lead projects, and mentor other engineers. What you'll need to succeed: Core Qualifications (All Levels) Bachelor's degree in Computer Engineering, Computer Science, Electrical Engineering, Robotics or a related field, Master's degree, or PhD. Knowledge and experience in machine learning, including developing deep learning solutions using PyTorch, TensorFlow, or similar frameworks. Experience in one or more areas such as computer vision, perception, robotics, sensor fusion, point cloud processing, or generative modeling. Development experience in Python and/or C++ environments. Ability to analyze data, design experiments, and evaluate model performance. Strong communication and collaboration skills. &nbsp; Level-Specific Qualifications Software Engineer II:&nbsp; Bachelor’s degree + 2 years experience, Master’s degree, or PhD Demonstrated ability to design, implement, and test well-scoped features and services within an existing architecture Experience debugging production issues, participating in code reviews, and collaborating effectively across engineering teams&nbsp; Senior Software Engineer:&nbsp; Bachelor’s degree + 4 years experience, Master’s degree + 2 years experience, or PhD Proven track record of leading complex technical projects end-to-end and driving architectural decisions at the team level Experience mentoring engineers, elevating code quality standards, and partnering with cross-functional stakeholders to define technical requirements Staff Software Engineer: Bachelor’s Degree + 7 years experience; Master’s degree + 5 years experience, or PhD + 2 years experience Track record of setting long-term technical strategy, architecting cross-team systems, and resolving ambiguous, high-impact engineering challenges Proven ability to drive engineering alignment across multiple teams and influence organizational technical standards We welcome candidates across experience levels. For senior and above roles, we are looking for a proven track record of developing and delivering machine learning solutions and contributing to technical direction. Final level placement and offer compensation are determined by relevant experience, technical scope, and interview performance. Nice to have: &nbsp; Experience developing perception systems using sensors such as camera, radar, and LiDAR. Experience shipping computer vision or machine learning software products to industry or consumers. Experience developing and deploying temporal computer vision models, for instance using multiple frames to improve results on perception tasks. Experience optimizing models for real-time or onboard performance. Experience developing auto-labeling or data augmentation solutions. Experience developing or fine-tuning transformer models, diffusion models, or vision-language models. Experience developing NeRF and/or Gaussian splatting-based 3D scene reconstruction and manipulation systems. Experience leading technical projects or mentoring engineers. What we offer you: Competitive compensation packages High-quality individual and family medical, dental, and vision insurance Health savings account with available employer match Employer-matched 401(k) retirement plan with immediate vesting Employer-paid group term life insurance and the option to elect voluntary life [...]
+
+---
+
+## 7. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
 - Link: https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Data-Analyst---Employee-Benefits_JR100968
 - Location: Hunt Valley MD ; Hunt Valley MD (United States of America)
 - Posted: Dec 20 (board gives the date only)
@@ -134,7 +166,7 @@ Grow With Us! At Hilb Group, we recognize that our associates are our greatest a
 
 ---
 
-## 6. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
+## 8. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017567256
 - Location: El Paso TX us
 - Posted: Dec 21 14:08 ET
@@ -149,7 +181,7 @@ SOS International LLC (SOSi) is seeking a Business Intelligence / Dashboard Deve
 
 ---
 
-## 7. [MAYBE] Perry Ellis International | AI & Automation Engineer
+## 9. [MAYBE] Perry Ellis International | AI & Automation Engineer
 - Link: https://job-boards.greenhouse.io/perryellisinternational/jobs/4734438006
 - Location: Miami, Florida, United States
 - Posted: Dec 21 11:43 ET
@@ -164,7 +196,7 @@ Company Overview Perry Ellis International, Inc. represents a diverse portfolio 
 
 ---
 
-## 8. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
+## 10. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
 - Link: https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop/job/1179
 - Location: Dallas, TX, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -179,7 +211,7 @@ WHO WE ARE We’re not in the wing business. We’re in the flavor business. It�
 
 ---
 
-## 9. [MAYBE] Greenwood Village South | Data Engineering Associate
+## 11. [MAYBE] Greenwood Village South | Data Engineering Associate
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985
 - Location: Des Moines, IA, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -194,7 +226,7 @@ The Data Engineering Associate provides entry level data engineering, applicatio
 
 ---
 
-## 10. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
+## 12. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 21 (board gives the date only)
