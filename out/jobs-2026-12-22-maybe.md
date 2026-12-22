@@ -9,9 +9,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | LG Electronics | Korean Bilingual Financial Analyst (FP&A) | 64 | 5 in data/analytics/finance occupations | Dec 22 12:02 ET |
 | 4 | Fiserv | Business Process Analyst, Communications | 62 | 52 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
 | 5 | CVS Health | Mgr,Business Analytics | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
-| 6 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 7 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
-| 8 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 6 | CareBridge | Provider Data Analyst | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 7 | Mercor | Business Intelligence Engineer, Product | 45 | 1 in data/analytics/finance occupations | Dec 22 16:29 ET |
+| 8 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 9 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 10 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -90,7 +92,161 @@ We’re reimagining health care, making it more affordable, accessible, and conn
 
 ---
 
-## 6. [MAYBE] Arch Capital Group | Senior Data Analyst
+## 6. [MAYBE] CareBridge | Provider Data Analyst
+- Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Provider-Data-Analyst_JR208483
+- Location: 8 Locations ; VA-RICHMOND, 2015 STAPLES MILL RD, ; GA-ATLANTA, 740 W PEACHTREE ST NW ; NY-LATHAM, 15 PLAZA DR ; MD-HANOVER, 7550 TEAGUE RD, STE 500 ; NY-NEW YORK, ONE PENN PLAZA, 35TH & 36TH FL ; MA-WOBURN, 500 UNICORN PARK DR ; IL-CHICAGO, 233 S WACKER DR, STE 3700 ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
+- Posted: Dec 22 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, git, healthcare, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Anticipated End Date: 2026-12-30 Position Title: Provider Data Analyst Job Description: Provider Data Analyst Location : Hybrid1: This role requires associates be in the office 1-2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered. Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law. The Provider Data Analyst analyzes, researches, coordinates and reports on provider file data to support both internal and/or external request. How you will make an impact: Generates provider data reports and analyses to support internal client needs including network management, sales, account management, and other key functions. Performs provider data analysis and reporting in response to external request from providers and/or regulatory agencies. Serves as a technical data expert and liaison between the provider database organization, and other functional areas to support data requests and ensure uniform and consistent data and data flow. Acts as a liaison with the assigned analyst completing the report and the requesting department and/or provider, clarifies report to ensure that it meets the client's needs and helps to clarify additional required information or data needs. Ensures the quality and accuracy of all reports. Perform provider data support, data/file analysis, network analysis, surveys, reporting (including creating and publishing), and other ad hoc data requests. May be responsible for enhancements and testing. Minimum Requirements: Requires a BA/BS degree in a related field and a minimum of 3 year of data file/reporting experience, and experience using analytics and/or relational databases; or any combination of education and experience, which would provide an equivalent background. Preferred Skills, Capabilities, and Experiences: Highly experienced in Provider Data STRONGLY PREFERRED Great communication skills with different levels Self-motivation is highly preferred Ability to move between projects For candidates working in person or virtually in the below location(s), the salary* range for this specific position is $67,600 to $121,680 Locations: ( note: only include the actual jurisdiction(s) where the job is posted) Illinois; Maryland; Massachusetts; New York; Virginia In addition to your salary, Elevance Health offers benefits such as a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). The salary offered for this specific position is based on a number of legitimate, non-discriminatory factors set by the Company. The Company is fully committed to ensuring equal pay opportunities for equal work regardless of gender, race, or any other category protected by federal, state, and local pay equity laws . *The salary range is the range Elevance Health in good faith believes is the range of possible compensation for this role at the time of this posting. This range may be modified in the future and actual compensation may vary from posting based on geographic location, work experience, education and/or skill level. Even within the range, the actual compensation will vary depending on the above factors as well as market/business considerations. No amount is considered to be wages or compensation until such amount is earned, vested, and determinable under the terms and conditions of the applicable policies and plans. The amount and availability of any bonus, commission, benefits, paid time off, stock, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law. Job Level: Non-Management Exempt Workshift: Job Family: PND > Data Mgmt Please be advised that Elevance Health only accepts resumes for compensation from agencies that have a signed agreement with Elevance Health. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of Elevance Health. Who We Are Elevance Health is a health company dedicated to improving lives and communities – and making healthcare simpler. We are a Fortune 25 company with a longstanding history in the healthcare industry, looking for leaders at all levels of the organization who are passionate about making an impact on our members and the communities we serve. How We Work At Elevance Health, we are creating a culture that is designed to advance our strategy but will also lead to personal and professional growth for our associates. Our values and behaviors are the root of our culture. They are how we achieve our strategy, power our business outcomes and drive our shared success - for our consumers, our associates, our communities and our business. We offer a range of market-competitive total rewards that include merit increases, paid holidays, Paid Time Off, and incentive bonus programs (unless covered by a collective bargaining agreement), medical, dental, vision, short and long term disability benefits, 401(k) +match, stock purchase plan, life insurance, wellness programs and financial education resources, to name a few. Elevance Health operates in a Hybrid Workforce Strategy. Unless specified as primarily virtual by the hiring manager, associates are required to work at an Elevance Health location at least once per week, and potentially several times per week. Specific requirements and expectations for time onsite will be discussed as part of the hiring process. The health of our associates and communities is a top priority for Elevance Health. We require all new candidates in certain patient/member-facing roles to become vaccinated against COVID-19 and Influenza. If you are not vaccinated, your offer will be rescinded unless you provide an acceptable explanation. Elevance Health will also follow all relevant federal, state and local laws. Elevance Health
+
+---
+
+## 7. [MAYBE] Mercor | Business Intelligence Engineer, Product
+- Link: https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a
+- Location: New York City United States
+- Posted: Dec 22 16:29 ET
+- Scanner fit: ~45 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, excel, python, sql, credit, dimensional model, git, portfolio, reporting | Lacks: airflow, dbt, scala, snowflake
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT MERCOR
+
+
+
+Mercor’s mission is to organize human intelligence for the AI economy. We build the infrastructure that enables frontier AI labs and enterprises to train, evaluate, and improve AI on real-world professional work. More than five million experts have joined our network, and we pay out over $5 million daily for their knowledge and expertise.
+
+We built our training and evaluation infrastructure alongside the world’s leading AI labs. Now, we’re bringing those capabilities to enterprises across industries, enabling them to train, evaluate, and improve AI using their own expertise and standards. Our APEX benchmarks measure how AI performs on economically valuable work, while our enterprise evaluations and post-training capabilities turn those insights into measurable improvements across real-world workflows.
+
+Our work sits at the intersection of frontier AI, human expertise, and real-world application. We’re solving problems few companies have encountered, with the opportunity to influence what the world’s most advanced AI systems become capable of doing. We’re looking for people who bring different perspectives, take ownership, exercise sound judgment, and hold themselves to an exceptionally high standard. You’ll have the opportunity to do consequential work alongside talented colleagues who challenge one another, collaborate openly, and share a commitment to excellence.
+
+Mercor is profitable and recently raised a $750 million Series D at a $20 billion valuation. We work in person five days a week in San Francisco, New York, and London.
+
+
+
+
+ABOUT THE ROLE
+
+We are looking for a Business Intelligence (BI) Engineer to own the dashboards that leaders use to run Mercor. You build each dashboard, engineer dbt models in Snowflake, pick the right metric for each question, and ship the dashboard that people open every day.
+
+This is a high-ownership role. You work directly with business leaders to find the question behind each request, and build the metrics and analytics layer product and data consume. The business is growing fast and metrics haven’t caught up.
+
+We want someone with strong SQL, good visual judgment, and a bias for action. You use AI coding agents to multiply your output while maintaining exceptionally high reporting standards.
+
+ 
+
+
+WHAT YOU’LL DO
+
+ - Own dashboards end to end: Take a vague business question, find the decision behind it, and ship a dashboard that is correct, fast, and readable in under a minute.
+
+ - Own the data models behind them: Build and maintain the dbt models for Mercor’s product data, tested, documented, and in version control.
+
+ - Define and publish core metrics: Collaborate with data science to define and publish source of truth definitions for metrics.
+
+ - Partner with leaders: Work with operations, finance, product, and go-to-market leads to set your own roadmap, and push back when a dashboard isn’t the right answer.
+
+ - Define Metrics: set the standards and brainstorm metrics that help us keep pulse on the rapidly changing business.
+
+ - Keep reporting healthy: Monitor freshness, test failures, and query cost. Track who opens each dashboard, retire the ones nobody uses, and merge duplicates.
+
+ - Use AI to multiply output: Use AI coding agents to build, test, and review faster, and structure your models so data scientist, PM and their agents can consume metrics scalably.
+
+
+WHAT WE’RE LOOKING FOR
+
+ - 3+ years in business intelligence, analytics engineering, or a related technical role.
+
+ - Expert SQL on a cloud data warehouse.
+
+ - Hands-on dbt or airflow experience: you have designed dimensional models, written tests and documentation, and run them in production.
+
+ - A portfolio of dashboards that people used to make decisions, and the models behind them. Be ready to walk us through two of them, from source data to chart.
+
+ - Strong visual judgment: you know when a line chart beats a table, and you write titles that state the point.
+
+ - Working Python for analysis, data pulls, and light automation.
+
+ - Clear communication with senior stakeholders. You turn an unclear request into a short, testable spec.
+
+ - AI fluency: you use AI coding agents in your daily work and can show how they changed your output.
+
+ - A track record of shipping fast with high quality in a demanding environment.
+
+
+NICE TO HAVE
+
+ - Experience with Hex, including Hex apps built on SQL and Python cells.
+
+ - Experience with a semantic layer or metrics layer.
+
+ - Experience modeling product analytics event data, such as PostHog.
+
+ - Experience in a marketplace, staffing, or AI data business.
+
+ - Experience setting dashboard and modeling standards for a team: naming, chart style, and code review.
+
+
+OUR STACK
+
+ - Warehouse: Snowflake
+
+ - Transformation: dbt
+
+ - Dashboards and notebooks: Hex
+
+ - Languages: SQL, Python
+
+ - Product analytics: PostHog
+
+ - Monitoring: Datadog
+
+ - Code: GitHub
+
+ - Development: AI coding agents, such as Claude Code
+
+ 
+
+
+BENEFITS:
+
+ - Generous equity grant vested over 4 years
+
+ - Health, dental, and vision insurance
+
+ - 401(k) with company match
+
+ - Unlimited paid vacation and sick days
+
+ - Parental leave for birthing and non-birthing parents
+
+ - Free mental health services
+
+ - $200 monthly wellness reimbursement
+
+ - $1.5K monthly meal stipend
+
+ - $200 monthly laundry reimbursement
+
+ - Free Equinox membership
+
+ - Up to $15K relocation bonus
+   
+    
+
+Mercor
+
+---
+
+## 8. [MAYBE] Arch Capital Group | Senior Data Analyst
 - Link: https://archgroup.wd1.myworkdayjobs.com/careers/job/Washington-DC-United-States-of-America/Senior-Data-Analyst_R26_1438
 - Location: Washington, DC United States of America ; Washington, DC United States of America (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -105,7 +261,7 @@ With a company culture rooted in collaboration, expertise and innovation, we aim
 
 ---
 
-## 7. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
+## 9. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813559
 - Location: Wilmington, DE, United States US
 - Posted: Dec 22 (board gives the date only)
@@ -120,7 +276,7 @@ As a Quantitative Analytics Senior Associate at JPMorganChase within Card Data &
 
 ---
 
-## 8. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
+## 10. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Senior-Machine-Learning-Engineer---Mapping_JR-202620459-1
 - Location: 4 Locations ; Sunnyvale, California, United States of America ; Austin, Texas, United States of America ; Mountain View, California, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 22 (board gives the date only)
