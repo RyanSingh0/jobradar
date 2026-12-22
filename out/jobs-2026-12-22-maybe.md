@@ -6,14 +6,15 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of New York | Data Analyst | 68 | none found (check myvisajobs) | Dec 22 06:35 ET |
 | 2 | Oportun | AI Conversation Specialist (R14410) | 67 | 12 in data/analytics/finance occupations | Dec 22 13:21 ET |
-| 3 | LG Electronics | Korean Bilingual Financial Analyst (FP&A) | 64 | 5 in data/analytics/finance occupations | Dec 22 12:02 ET |
-| 4 | Fiserv | Business Process Analyst, Communications | 62 | 52 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 5 | CVS Health | Mgr,Business Analytics | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
-| 6 | CareBridge | Provider Data Analyst | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
-| 7 | Mercor | Business Intelligence Engineer, Product | 45 | 1 in data/analytics/finance occupations | Dec 22 16:29 ET |
-| 8 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 9 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
-| 10 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 3 | WPP Media | Analyst, Marketing Science & Analytics | 67 | none found (check myvisajobs) | Dec 22 17:48 ET |
+| 4 | LG Electronics | Korean Bilingual Financial Analyst (FP&A) | 64 | 5 in data/analytics/finance occupations | Dec 22 12:02 ET |
+| 5 | Fiserv | Business Process Analyst, Communications | 62 | 52 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 6 | CVS Health | Mgr,Business Analytics | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 7 | CareBridge | Provider Data Analyst | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 8 | Mercor | Business Intelligence Engineer, Product | 45 | 1 in data/analytics/finance occupations | Dec 22 16:29 ET |
+| 9 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 10 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 11 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -47,7 +48,22 @@ Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company
 
 ---
 
-## 3. [MAYBE] LG Electronics | Korean Bilingual Financial Analyst (FP&A)
+## 3. [MAYBE] WPP Media | Analyst, Marketing Science & Analytics
+- Link: https://job-boards.greenhouse.io/wppmedia/jobs/5171231008
+- Location: New York, United States
+- Posted: Dec 22 17:48 ET
+- Scanner fit: ~67 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, power bi, sql, statistic, tableau, data quality, git, reporting, risk | Lacks: looker  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About WPP Media WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working. For more information, visit wppmedia.com . Role Summary and Impact As an Analyst, Marketing Science and Analytics, you’ll support campaign performance tracking, data preparation, dashboard development, and quality assurance across multiple clients. You’ll organize data, identify meaningful trends, and deliver accurate reporting that helps teams understand results and make informed decisions. This is an excellent opportunity to build a strong foundation in marketing analytics within a collaborative media environment. You’ll gain hands-on experience with measurement platforms, data visualization, and data storytelling while strengthening your analytical and problem-solving skills. As you grow, you’ll take on more independent analysis and contribute to presentations and recommendations that help clients optimize their marketing efforts. Track campaign pacing and performance across multiple clients, channels, and reporting periods. Pull, organize, and validate data from digital advertising and measurement platforms. Build and maintain dashboards and recurring reports using tools such as Datorama, Tableau, or Power BI. Perform data quality assurance to validate campaign data, tags, metrics, and reporting outputs. Investigate data discrepancies and performance issues, clearly documenting findings and escalating questions when needed. Identify trends, gaps, and opportunities within campaign data to inform optimization recommendations. Support senior team members with data preparation and analysis across multiple client accounts. Contribute to insights presentations and data storytelling that translate findings into clear takeaways for internal stakeholders. Manage reporting timelines and proactively communicate progress, questions, and potential risks. Skills and Experience Bachelor’s degree in Marketing, Advertising, Economics, Computer Science, Information Systems, Business Analytics, or a related field, or equivalent professional experience. Strong proficiency in Microsoft Excel, including formulas, pivot tables, data manipulation, and analysis. Strong attention to detail and the ability to validate data accurately and consistently. Ability to identify, explain, and help resolve data discrepancies and performance questions. Foundational understanding of dashboards, data visualization, and campaign performance reporting. Clear written and verbal communication skills, with the ability to ask thoughtful questions and explain your approach. Strong organizational skills and the ability to manage multiple tasks and deadlines in a fast-paced environment. Experience with SQL is preferred. Exposure to Tableau, Power BI, Datorama, Looker, or another data visualization platform is a plus. Internship, coursework, or project experience in digital marketing, media, advertising, analytics, statistics, or a related field is a bonus. Life at WPP Media &amp; Benefits Our passion for shaping the next era of media is powered by our commitment to Be Extraordinary, investing in our employees to inspire transformational creativity. We also Lead Optimistically, firmly believing in and Championing Growth and Development for every individual. This commitment allows WPP Media employees to leverage the extensive global WPP Media &amp; WPP networks to pursue their passions, build vital professional connections, and learn at the cutting edge of marketing and advertising. We Create an Open environment built on trust and respect, where everyone feels they belong and has opportunities to progress. This inclusive culture is fostered through a variety of employee resource groups and frequent in-office events showcasing team wins, sharing thought leadership, and celebrating holidays and milestone events. Our comprehensive benefits package reflects this commitment, including competitive medical, group retirement plans, vision, and dental insurance, significant paid time off, preferential partner discounts, and employee mental health awareness days. WPP Media
+
+---
+
+## 4. [MAYBE] LG Electronics | Korean Bilingual Financial Analyst (FP&A)
 - Link: https://job-boards.greenhouse.io/lgelectronics/jobs/5518582008
 - Location: Huntsville, AL
 - Posted: Dec 22 12:02 ET
@@ -62,7 +78,7 @@ Step into the innovative world of LG Electronics. As a global leader in technolo
 
 ---
 
-## 4. [MAYBE] Fiserv | Business Process Analyst, Communications
+## 5. [MAYBE] Fiserv | Business Process Analyst, Communications
 - Link: https://fiserv.wd5.myworkdayjobs.com/ext/job/Marietta-Georgia/Business-Process-Analyst--Communications_R-10408706
 - Location: 2 Locations ; Marietta, Georgia ; Coral Springs, Florida (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -77,7 +93,7 @@ Calling all innovators – find your future at Fiserv. We’re Fiserv, a global 
 
 ---
 
-## 5. [MAYBE] CVS Health | Mgr,Business Analytics
+## 6. [MAYBE] CVS Health | Mgr,Business Analytics
 - Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Work-from-home/Mgr-Business-Analytics_R1133879
 - Location: TX - Work from home ; TX - Work from home (United States of America)
 - Posted: Dec 22 (board gives the date only)
@@ -92,7 +108,7 @@ We’re reimagining health care, making it more affordable, accessible, and conn
 
 ---
 
-## 6. [MAYBE] CareBridge | Provider Data Analyst
+## 7. [MAYBE] CareBridge | Provider Data Analyst
 - Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Provider-Data-Analyst_JR208483
 - Location: 8 Locations ; VA-RICHMOND, 2015 STAPLES MILL RD, ; GA-ATLANTA, 740 W PEACHTREE ST NW ; NY-LATHAM, 15 PLAZA DR ; MD-HANOVER, 7550 TEAGUE RD, STE 500 ; NY-NEW YORK, ONE PENN PLAZA, 35TH & 36TH FL ; MA-WOBURN, 500 UNICORN PARK DR ; IL-CHICAGO, 233 S WACKER DR, STE 3700 ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
 - Posted: Dec 22 (board gives the date only)
@@ -107,7 +123,7 @@ Anticipated End Date: 2026-12-30 Position Title: Provider Data Analyst Job Descr
 
 ---
 
-## 7. [MAYBE] Mercor | Business Intelligence Engineer, Product
+## 8. [MAYBE] Mercor | Business Intelligence Engineer, Product
 - Link: https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a
 - Location: New York City United States
 - Posted: Dec 22 16:29 ET
@@ -246,7 +262,7 @@ Mercor
 
 ---
 
-## 8. [MAYBE] Arch Capital Group | Senior Data Analyst
+## 9. [MAYBE] Arch Capital Group | Senior Data Analyst
 - Link: https://archgroup.wd1.myworkdayjobs.com/careers/job/Washington-DC-United-States-of-America/Senior-Data-Analyst_R26_1438
 - Location: Washington, DC United States of America ; Washington, DC United States of America (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -261,7 +277,7 @@ With a company culture rooted in collaboration, expertise and innovation, we aim
 
 ---
 
-## 9. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
+## 10. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813559
 - Location: Wilmington, DE, United States US
 - Posted: Dec 22 (board gives the date only)
@@ -276,7 +292,7 @@ As a Quantitative Analytics Senior Associate at JPMorganChase within Card Data &
 
 ---
 
-## 10. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
+## 11. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Senior-Machine-Learning-Engineer---Mapping_JR-202620459-1
 - Location: 4 Locations ; Sunnyvale, California, United States of America ; Austin, Texas, United States of America ; Mountain View, California, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 22 (board gives the date only)
