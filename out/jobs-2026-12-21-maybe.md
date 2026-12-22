@@ -6,19 +6,22 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of Aurora | Water Pricing Analyst | 73 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
 | 2 | Harbor | Artificial Intelligence (AI) Engineer  | 71 | 2 in data/analytics/finance occupations | Dec 21 13:40 ET |
-| 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 21 12:05 ET |
-| 4 | Axos Bank | Portfolio Analyst l | 62 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 5 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 21 14:30 ET |
-| 6 | King & Spalding | Business Analytics Developer | 62 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 7 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | 59 | none found (check myvisajobs) | Dec 21 14:25 ET |
-| 8 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
-| 9 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
-| 10 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
-| 11 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 12 | Clearwater Analytics | Implementation Associate | 54 | 9 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 13 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
-| 14 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 15 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
+| 3 | Robert Bosch Venture Capital | AI/ML: Foundation Models - Intern | 71 | none found (check myvisajobs) | Dec 21 19:13 ET |
+| 4 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 21 12:05 ET |
+| 5 | Axos Bank | Portfolio Analyst l | 62 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 6 | The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics | 62 | 16 in data/analytics/finance occupations | Dec 21 14:30 ET |
+| 7 | King & Spalding | Business Analytics Developer | 62 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 8 | Latitude AI | Machine Learning Engineer, Perception and Autonomy | 59 | none found (check myvisajobs) | Dec 21 14:25 ET |
+| 9 | Hilb Group | Data Analyst - Employee Benefits | 57 | none found (check myvisajobs) | Dec 20 (board gives the date only) |
+| 10 | SOSi | Business Intelligence / Dashboard Developer | 55 | none found (check myvisajobs) | Dec 21 14:08 ET |
+| 11 | GuideWell Mutual | Data Scientist | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 12 | Perry Ellis International | AI & Automation Engineer | 54 | none found (check myvisajobs) | Dec 21 11:43 ET |
+| 13 | Wingstop Restaurants | Restaurant and Franchisee Insights Analyst | 54 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 14 | Clearwater Analytics | Implementation Associate | 54 | 9 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 15 | Toyota Research Institute | Research Scientist, Agentic Robot Learning | 53 | 2 in data/analytics/finance occupations | Dec 21 18:07 ET |
+| 16 | Greenwood Village South | Data Engineering Associate | 51 | none found (check myvisajobs) | Dec 21 (board gives the date only) |
+| 17 | Capital One | Sr. Data Analyst - Retail Bank | 64 | 458 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 18 | Socure | Data Scientist II, Client Analysis | 60 | 5 in data/analytics/finance occupations | Dec 21 16:28 ET |
 
 ---
 
@@ -52,7 +55,22 @@ EMPLOYER: Harbor Employees LLC &nbsp; POSITION: Artificial Intelligence (AI) Eng
 
 ---
 
-## 3. [MAYBE] Clera | Founding AI/ML Engineer
+## 3. [MAYBE] Robert Bosch Venture Capital | AI/ML: Foundation Models - Intern
+- Link: https://jobs.smartrecruiters.com/BoschGroup/744000168328399
+- Location: Sunnyvale CA us
+- Posted: Dec 21 19:13 ET
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: aws, machine learning, python, pytorch, statistic, time series, deep learning, publication, research | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+During this internship, you will conduct research and engineering in AI and machine learning, with a particular focus on Foundation Models and Data-centric AI . This includes specialized areas like Foundation Model AI tooling, spatiotemporal machine learning, time series learning, and general representation learning. Applications span Bosch's AIoT (AI+IoT) business domains such as ADAS, connected vehicles, Industry 4.0, IoT, and car multimedia. A few of your additional responsibilities will include: Implement research results to solve real-world challenges, ensuring high-quality system integration within Bosch's existing platforms. Document and disseminate research findings through high-caliber publications and/or patent submissions. Required Qualifications: Bachelor's Degree in Computer Science Research experience, or an equivalent graduate research background, primarily in AI technologies including Foundation Models and Data-centric AI. Publications in premier machine learning, deep learning, and computer vision journals and conferences. Proficiency in one or more programming languages commonly used in machine learning (e.g., Python). Minimum GPA of 3.0 Desired Qualifications: Knowledge in machine learning and deep learning, notably in Foundation Model AI tooling, ADAS, spatiotemporal machine learning, deep graph learning, general representation learning, model distillation, and related areas. Familiar with major machine learning platforms like PyTorch. Experience in vision and multimodality foundation models (e.g., SAM, CLIP, LLaVA) and AI-based ADAS solutions is a plus. Strong background in math and statistics is a plus. Strong interpersonal, communication, and teamwork capabilities.
+
+---
+
+## 4. [MAYBE] Clera | Founding AI/ML Engineer
 - Link: https://jobs.ashbyhq.com/Clera/7e64d5cf-d4c5-4aa7-8c0f-1a145f7abf2f
 - Location: San Jose United States remote
 - Posted: Dec 21 12:05 ET
@@ -109,7 +127,7 @@ Hybrid in San Jose, California, United States.
 
 ---
 
-## 4. [MAYBE] Axos Bank | Portfolio Analyst l
+## 5. [MAYBE] Axos Bank | Portfolio Analyst l
 - Link: https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Portfolio-Analyst-l_JR6186
 - Location: HQ - San Diego, CA ; HQ - San Diego, CA (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -124,7 +142,7 @@ Axos Bank Target Range: $22.00/Hr. - $28.00/Hr. Actual starting pay will vary ba
 
 ---
 
-## 5. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
+## 6. [MAYBE] The Wonderful Company | Wonderful CSR Internship, Health and Wellness Data and Analytics
 - Link: https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968
 - Location: Los Angeles CA us
 - Posted: Dec 21 14:30 ET
@@ -139,7 +157,7 @@ Axos Bank Target Range: $22.00/Hr. - $28.00/Hr. Actual starting pay will vary ba
 
 ---
 
-## 6. [MAYBE] King & Spalding | Business Analytics Developer
+## 7. [MAYBE] King & Spalding | Business Analytics Developer
 - Link: https://kslaw.wd1.myworkdayjobs.com/careers/job/Atlanta-Georgia/Business-Analytics-Developer_R604
 - Location: Atlanta, Georgia ; Atlanta, Georgia (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -154,7 +172,7 @@ King & Spalding is a leading global law firm with a commitment to excellence, in
 
 ---
 
-## 7. [MAYBE] Latitude AI | Machine Learning Engineer, Perception and Autonomy
+## 8. [MAYBE] Latitude AI | Machine Learning Engineer, Perception and Autonomy
 - Link: https://job-boards.greenhouse.io/latitude/jobs/8506487
 - Location: Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote
 - Posted: Dec 21 14:25 ET
@@ -169,7 +187,7 @@ Latitude AI ( lat.ai ) is building the future of Ford’s autonomy roadmap to ma
 
 ---
 
-## 8. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
+## 9. [MAYBE] Hilb Group | Data Analyst - Employee Benefits
 - Link: https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Data-Analyst---Employee-Benefits_JR100968
 - Location: Hunt Valley MD ; Hunt Valley MD (United States of America)
 - Posted: Dec 20 (board gives the date only)
@@ -184,7 +202,7 @@ Grow With Us! At Hilb Group, we recognize that our associates are our greatest a
 
 ---
 
-## 9. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
+## 10. [MAYBE] SOSi | Business Intelligence / Dashboard Developer
 - Link: https://jobs.smartrecruiters.com/SOSi1/3743990017567256
 - Location: El Paso TX us
 - Posted: Dec 21 14:08 ET
@@ -199,7 +217,22 @@ SOS International LLC (SOSi) is seeking a Business Intelligence / Dashboard Deve
 
 ---
 
-## 10. [MAYBE] Perry Ellis International | AI & Automation Engineer
+## 11. [MAYBE] GuideWell Mutual | Data Scientist
+- Link: https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42365
+- Location: United States US
+- Posted: Dec 22 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, power bi, python, r, sql, statistic, tableau, git, healthcare, publication, reporting, research, validation | Lacks: hadoop, java, sas, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+All of our team members and contributors are expected to deliver results with accountability while collaborating seamlessly across boundaries. They embrace change with resilience, staying curious and learning continuously in a rapidly evolving landscape. Grounded in business understanding and comfortable with AI and digital tools, they solve problems with critical thinking and creativity. Above all, they are driven to serve—ensuring their work creates meaningful impact for members and the community we support. For leadership roles, we seek individuals who think critically, embrace a future-focused mindset, and bring intentional perspective to their work —whether managing people, leading projects, or guiding teams. Our ideal candidates operate across matrix environments, applying systems thinking and evidence-based decision-making to drive sustainable results with economic discipline. We value those who lead change with courage and conviction, building trust across teams, and orchestrating both human and AI capabilities to amplify impact. Across all roles - managing direct reports, leading projects, or advancing individual expertise - they cultivate resources, strengthen capabilities, and create conditions for people and work to thrive. Above all, they are committed to building durable value—decisions and actions today that compound organizational strength tomorrow. Job Summary: Data Scientists produce innovative solutions driven by exploratory data analysis from complex and high-dimensional datasets. Apply knowledge of statistics, data modeling, machine learning and advanced mathematics to recognize patterns, identify opportunities, pose business questions, and make valuable discoveries. Use a flexible, analytical approach to design, develop, and evaluate predictive models. Generate and test hypotheses. The Data Scientist proactively seeks to develop their skillsets and provide value-added support within the Data Science team. Essential Functions: The essential functions listed represent the major duties of this role, additional duties may be assigned. Communication & Project Ownership Manage projects in their entirety and requires minimal direction and receive guidance when needed Partner with senior team members to assess customer needs and define business questions and derive solutions. Communicate results and insights, both verbally and written (including visual graphics), in a clear and concise manner to analytical and non-technical business partners. Identify and communicate roadblocks. Work on multiple concurrent projects and accommodate frequent interruptions and changing priorities Effectively participate in meetings with customers and emerging ability to guide discussion and decision making. Data Analysis Acquire and bring structure to data so that it can be used in existing and new data systems. Build tools that help you and the other Data Scientists translate insights into action at scale. Identify, define and translate business needs/problems into analytical questions by understanding organizational strategy and objectives. Design and execute experiments, models, algorithms, and visualizations Understand data sources and limitations, warehousing system and the impact of the data on business decisions. Research and evaluate statistical and computational methodologies to provide actionable insights and identify opportunities that optimize quality, consumer experience, and healthcare costs and propose solutions. Develop scalable, efficient, and automated processes for large scale data analyses and model development, validation, and implementation. Reporting & Other Contribute to technical reports, white papers, and publications. Stay current on new processes and technology in Data Science and communicate findings to team Perform all other tasks as assigned Leadership Emerging ability to mentor junior team members Required Experience: 3+ years related work experience. Experience Details: Advanced analytics or similar role Related Bachelor’s degree or additional related equivalent work experience Data Science, Applied Mathematics, Computer science (e.g. specialization: Machine learning/Artificial Intelligence /Visualization, databases, and Big Data), Statistics, Epidemiology, Health Services Research, or closely related field with Data Science specialization Requires experience with Object oriented programming such as Python or Java. and statistical packages – 1 yr of R or Python. Requires expert proficiency in SQL Requires experience with visual analytical packages such as Tableau or Microsoft Power BI Strong analytical and problem solving skills Experience in supporting large projects, and manage smaller projects in their entirety Ability to partner with senior team members to assess customer needs and define business questions. Emerging ability to influence customers to take action on analytical insights. Ability to communicate results and insights, both verbally and written (including visual graphics), in a clear and concise manner to a non-technical audience. Must have applied experience with advanced analytics e.g. predictive analytics models Must have applied experience in Machine Learning Preferred Qualifications: Experience in Big Data - e.g. Hadoop Business Intelligence tool development Other programming experience - Java, Perl, Python, UNIX/Linux scripting Healthcare, medical, or pharmaceutical work experience Experience with analysis around quality, consumer experience, and healthcare costs Experience in consumer analytics Experience in business analytics 3 years of SAS, SAS EG, and SAS EM Master’s degree Applied Mathematics, Computer science (e.g. specialization: Machine learning/Artificial Intelligence /Visualization, databases, and Big Data), Statistics, Epidemiology, Health Services Research, or closely related field with Data Science specialization General Physical Demands: Sedentary work: Exerting up to 10 pounds of force occasionally to move objects. Jobs are sedentary if traversing activities are required only occasionally. What We Offer: As a Florida Blue employee, you will be at the heart of GuideWell’s vision – to lead the nation in transforming health through compassionate, connected, and technology-enabled care that delivers personalized value and empowered living. To support your wellbeing, comprehensive benefits are offered. As an employee, you will have access to: Medical, dental, vision, life and global travel health insurance; Income protection benefits: life insurance, short- and long-term disability programs; Leave programs to support personal circumstances; Retirement Savings Plan including employer match; Paid time off, volunteer time off, 10 holidays and 2 well-being days; Additional voluntary benefits available; and A comprehensive wellness program Employee benefits are designed to align with federal and state employment laws. Benefits may vary based on the state in which work is performed. Benefits for intern, part-time and [...]
+
+---
+
+## 12. [MAYBE] Perry Ellis International | AI & Automation Engineer
 - Link: https://job-boards.greenhouse.io/perryellisinternational/jobs/4734438006
 - Location: Miami, Florida, United States
 - Posted: Dec 21 11:43 ET
@@ -214,7 +247,7 @@ Company Overview Perry Ellis International, Inc. represents a diverse portfolio 
 
 ---
 
-## 11. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
+## 13. [MAYBE] Wingstop Restaurants | Restaurant and Franchisee Insights Analyst
 - Link: https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop/job/1179
 - Location: Dallas, TX, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -229,7 +262,7 @@ WHO WE ARE We’re not in the wing business. We’re in the flavor business. It�
 
 ---
 
-## 12. [MAYBE] Clearwater Analytics | Implementation Associate
+## 14. [MAYBE] Clearwater Analytics | Implementation Associate
 - Link: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Implementation-Associate_R12716
 - Location: Office - Boise ; Office - Boise (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -244,7 +277,41 @@ Job Summary: Implementation Analysts are responsible for aiding the onboarding p
 
 ---
 
-## 13. [MAYBE] Greenwood Village South | Data Engineering Associate
+## 15. [MAYBE] Toyota Research Institute | Research Scientist, Agentic Robot Learning
+- Link: https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85
+- Location: Cambridge, MA Cambridge, MA US
+- Posted: Dec 21 18:07 ET
+- Scanner fit: ~53 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 2 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, pytorch, deep learning, pipeline, publication, research | Lacks: scala
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Toyota Research Institute (TRI), we envision a future where technology helps humanity thrive. Our world-class teams work across disciplines and collaborate with leading universities to advance research in AI, human happiness, robotics, driving, and materials science, helping shape the future of mobility, amplify human ability, and make our lives safer and more sustainable.
+
+
+The Vision
+We envision a future with robots that help people in our real environments through interactions that allow robots to understand, adapt, and grow with us. We believe that robots should and will work well alongside people: helping where wanted, and ultimately enabling people to spend more time on the activities they enjoy most. To achieve this, robots need to be able to operate reliably in messy, unstructured environments. We must also create robots that people can understand, collaborate with, and rely on.  Our goal is to revolutionize the field of robotics, using agentic approaches that enable robots to develop new skills and to improve their performance over time in diverse, real-world environments with people.
+ 
+The Team
+Our team has deep cross-functional expertise across hardware, simulation, perception, controls, machine learning, and human-robot interaction. We measure our success in terms of the development of fundamental capabilities, as well as research impact through open-source software and publications. Come join us in developing technologies that help people thrive!
+ 
+The Opportunity
+We are seeking a creative and technically strong researcher to advance agentic approaches to robotics, blending traditional, data-driven, and agentic approaches for challenging human-interactive tasks.
+You will develop algorithms and frameworks for how robots can perform difficult tasks in human-populated settings, improving their performance over time after deployment.
+ Design and implement methods for challenging robotic tasks such as mobile manipulation in cluttered and dynamic environments, leveraging coding agents that can develop software pipelines that blend traditional and modern techniques. Develop methods that enable agentic robot policies to emerge and improve through ongoing interaction with people and the environment, using signals such as demonstrations, interventions, preference feedback, learned rewards, and other human-driven signals. Develop agentic learning and exploration strategies that enable robots to efficiently and safely gather useful experience and build skills, based on real-world interactions that involve human collaborators, striving for life-long autonomy. Collaborate across teams in perception, control, foundation models, and ML infrastructure to deploy scalable and reproducible research systems. Publish research outcomes and contribute to the open robotics and embodied AI communities. Ph.D. or M.S. in Robotics, Machine Learning, Computer Vision, or a related field, or equivalent applied research experience. Strong background in traditional robotics, agentic robotics, or robot-learning methods. Strong proficiency with deep learning frameworks such as PyTorch or JAX and robotics simulation environments such as IsaacLab or MuJoCo. Strong coding and experimental skills with an emphasis on reproducibility and rigorous evaluation. Experience with using agents for robotic software development Prior robotics experience with real-world hardware and ML-based robot deployments. Publications in top-tier conferences such as CoRL, RSS, NeurIPS, ICLR, ICML, ICRA, or CVPR. Prior work on agentic robotic approaches (such as PaLM-SayCan or Code-as-policies) Familiarity with real-world robot platforms such as YAMs, Franka, Kinova, humanoids, or mobile manipulators. Experience with Real2Sim2Real pipelines tested on real robots using agents. The pay range for this position at commencement of employment is expected to be between $158,400  and $213,840 /year for Massachusetts-based roles. Base pay offered will depend on multiple individualized factors, including, but not limited to, a candidate's experience, skills, job-related knowledge, and market location. TRI offers a generous benefits package including medical, dental, and vision insurance, 401(k) eligibility, paid time off benefits (including vacation, sick time, and parental leave), and an annual cash bonus structure. Additional details regarding these benefit plans will be provided if an employee receives an offer of employment.
+
+
+Please reference this Candidate Privacy Notice to inform you of the categories of personal information that we collect from individuals who inquire about and/or apply to work for Toyota Research Institute, Inc. or its subsidiaries, including Toyota A.I. Ventures GP, L.P., and the purposes for which we use such personal information.
+ 
+TRI is fueled by a diverse and inclusive community of people with unique backgrounds, education and life experiences. We are dedicated to fostering an innovative and collaborative environment by living the values that are an essential part of our culture. We believe diversity makes us stronger and are proud to provide Equal Employment Opportunity for all, without regard to an applicant’s race, color, creed, gender, gender identity or expression, sexual orientation, national origin, age, physical or mental disability, medical condition, religion, marital status, genetic information, veteran status, or any other status protected under federal, state or local laws.
+ 
+It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. Pursuant to the San Francisco Fair Chance Ordinance, we will consider qualified applicants with arrest and conviction records for employment.
+
+---
+
+## 16. [MAYBE] Greenwood Village South | Data Engineering Associate
 - Link: https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985
 - Location: Des Moines, IA, United States US
 - Posted: Dec 21 (board gives the date only)
@@ -259,7 +326,7 @@ The Data Engineering Associate provides entry level data engineering, applicatio
 
 ---
 
-## 14. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
+## 17. [MAYBE] Capital One | Sr. Data Analyst - Retail Bank
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1
 - Location: 2 Locations ; McLean, VA ; Richmond, VA (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -274,7 +341,7 @@ Sr. Data Analyst - Retail Bank At Capital One, data is at the center of everythi
 
 ---
 
-## 15. [MAYBE] Socure | Data Scientist II, Client Analysis
+## 18. [MAYBE] Socure | Data Scientist II, Client Analysis
 - Link: https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576
 - Location: Hub - New York United States Hub - San Francisco Hub - Miami Hub - Washington DC Hub - Seattle remote
 - Posted: Dec 21 16:28 ET
