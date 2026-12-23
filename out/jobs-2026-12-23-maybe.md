@@ -7,16 +7,19 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | HCSC | Analytics Consultant | 73 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
 | 3 | Schonfeld | Business Analyst | 70 | 15 in data/analytics/finance occupations | Dec 23 09:55 ET |
-| 4 | 10a Labs | Misalignment Investigator – Agentic AI Safety  | 62 | none found (check myvisajobs) | Dec 23 11:47 ET |
-| 5 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
-| 6 | Qube Research & Technologies | 2027 - Internship, Quantitative Research | 59 | none found (check myvisajobs) | Dec 23 10:45 ET |
-| 7 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
-| 8 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | 50 | 5 in data/analytics/finance occupations | Dec 23 12:30 ET |
-| 9 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
-| 10 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | 42 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
-| 11 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
-| 12 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
-| 13 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 4 | Citi | AI Developer/ AI Engineer | 68 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 5 | 10a Labs | Misalignment Investigator – Agentic AI Safety  | 62 | none found (check myvisajobs) | Dec 23 11:47 ET |
+| 6 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
+| 7 | Standard Subsea | Growth Analyst | 60 | none found (check myvisajobs) | Dec 23 14:21 ET |
+| 8 | Qube Research & Technologies | 2027 - Internship, Quantitative Research | 59 | none found (check myvisajobs) | Dec 23 10:45 ET |
+| 9 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
+| 10 | Helmerich & Payne | Pricing Analyst | 54 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 11 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | 50 | 5 in data/analytics/finance occupations | Dec 23 12:30 ET |
+| 12 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
+| 13 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | 42 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 14 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
+| 15 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
+| 16 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -65,7 +68,22 @@ About Investment Sciences Investment Sciences aims to be one of the industry’s
 
 ---
 
-## 4. [MAYBE] 10a Labs | Misalignment Investigator – Agentic AI Safety 
+## 4. [MAYBE] Citi | AI Developer/ AI Engineer
+- Link: https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/AI-Developer--AI-Engineer_261016616
+- Location: Irving Texas United States ; Irving Texas United States (United States of America)
+- Posted: Dec 23 (board gives the date only)
+- Scanner fit: ~68 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, bigquery, excel, gcp, llm, python, docker, git, healthcare, kubernetes, model risk, pipeline, risk | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+As an AI Developer/ AI Engineer at Citi, you will design, build, and deploy multi-agent applications that bring generative AI capabilities into production across the business. You will integrate foundation models such as Gemini and Claude into scalable, secure systems, working closely with product and business teams to turn complex requirements into technical solutions that shape how Citi applies generative AI at scale. Responsibilities Design, build, and deploy multi-agent applications using Google Agent Development Kit (ADK) Build custom tools, function-calling interfaces, and RAG pipelines integrated with Citi ecosystem Integrate foundation models (Gemini, Claude, open-source LLMs) into production systems Optimize prompts, token usage, latency, and cost across LLM workflows Architect scalable, secure GenAI services and APIs on cloud infrastructure Build evaluation, observability, and guardrail mechanisms for agent monitoring Integrate vector databases for retrieval-augmented generation use cases Implement CI/CD pipelines for AI application lifecycle management Apply responsible AI practices (bias mitigation, hallucination reduction, content filtering) Collaborate with product and business teams to translate requirements into technical designs Required Qualifications 7+ years in software engineering, including 2+ years in GenAI/LLM application development Hands-on experience building agents with Google Agent Development Kit (ADK) Strong Python proficiency Practical experience with Gemini API, OpenAI API, LangChain/LangGraph, or similar frameworks Working knowledge of GCP (Vertex AI, Cloud Run, Cloud Functions, BigQuery) Experience with Docker/Kubernetes containerization Experience building RAG pipelines and working with vector databases/embeddings Strong background in REST/gRPC API design and third-party integrations Solid grasp of Git, testing practices, and CI/CD Preferred Qualifications Experience with multi-agent frameworks beyond ADK (e.g., AutoGen, CrewAI) Familiarity with AI governance, model risk management, or responsible AI tooling Exposure to MLOps/LLMOps (model monitoring, A/B testing, drift detection) Experience in regulated industries (financial services, healthcare) Open-source contributions to AI/agent frameworks Google Cloud ML Engineer or Generative AI certifications Core Competencies Strong analytical and systems-thinking problem-solving skills Excellent written and verbal communication Ability to work independently in a fast-paced, evolving environment Commitment to staying current with evolving GenAI tools and best practices What We Offer At Citi, you will work alongside a global technology team shaping the future of generative AI within financial services, with the support and resources to grow your expertise and see your work make a lasting impact. Work in a hybrid model with 3 days in the office and 2 days working remotely each week. Collaborate with technologists across a global organization on large-scale, high-impact AI initiatives. Access ongoing learning and development opportunities to deepen your expertise in generative AI and cloud technologies. Take on complex, real-world engineering challenges that sharpen your technical and problem-solving skills. Benefit from wellbeing support and resources designed to help you manage both your professional and personal life. Participate in financial wellbeing programs that support your long-term goals. Apply today to help build Citi's next generation of generative AI solutions. ------------------------------------------------------ Job Family Group: Technology ------------------------------------------------------ Job Family: Applications Development ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Primary Location: Irving Texas United States ------------------------------------------------------ Primary Location Full Time Salary Range: $125,760.00 - $188,640.00 In addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire. ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Anticipated Posting Close Date: Dec 30, 2026 ------------------------------------------------------ Automated Processing and AI We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi. Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details. Illinois residents – AI Notice and Right ------------------------------------------------------ Citi
+
+---
+
+## 5. [MAYBE] 10a Labs | Misalignment Investigator – Agentic AI Safety 
 - Link: https://job-boards.greenhouse.io/10alabs/jobs/4567181009
 - Location: Washington DC, San Francisco, New York
 - Posted: Dec 23 11:47 ET
@@ -80,7 +98,7 @@ About 10a Labs: 10a Labs is the safety and threat-intelligence layer trusted by 
 
 ---
 
-## 5. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
+## 6. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
 - Link: https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008
 - Location: Boston, MA, USA
 - Posted: Dec 23 08:17 ET
@@ -95,7 +113,64 @@ Applied AI Engineer-Intern Role Overview &nbsp; QuEra is standing up a new AI En
 
 ---
 
-## 6. [MAYBE] Qube Research & Technologies | 2027 - Internship, Quantitative Research
+## 7. [MAYBE] Standard Subsea | Growth Analyst
+- Link: https://jobs.ashbyhq.com/standardsubsea/a1d1504c-34b3-4348-af2e-9b8e1fc32c40
+- Location: El Segundo, CA
+- Posted: Dec 23 14:21 ET
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, forecast, python, sql, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Standard Subsea
+
+Standard Subsea is building an autonomous construction company for the ocean. We’re developing a fleet of autonomous workboats to radically reduce the cost of offshore construction and make it economically viable to build entire industries at sea.
+
+The Role
+
+You will help us decide which survey and inspection markets to pursue. You will study how infrastructure owners buy work, what they have paid for it, and when the next opportunity is likely to appear. Your analysis will help the growth team decide whether a specific market can support a vessel and which contracts are worth pursuing.
+
+Responsibilities:
+
+ - Track public procurement notices, contract awards, renewal dates, and buyer forecasts
+
+ - Read solicitations for scope, eligibility, deadlines, and how the buyer will score bids
+
+ - Estimate annual demand from asset counts, inspection intervals, and past purchases
+
+ - Compare providers, award values, vessel requirements, and how customers buy services
+
+ - Model vessel days, mobilization costs, utilization, and margin for a potential regional market
+
+ - Write bid recommendations and cite the evidence and assumptions behind each estimate
+
+Qualifications:
+
+ - Experience analyzing markets, procurement records, or commercial opportunities
+
+ - Strong Excel skills, including the ability to build and check financial and sensitivity models
+
+ - Ability to reconcile inconsistent sources and distinguish measured values from estimates
+
+ - Experience reading detailed requirements and identifying issues that affect a bid decision
+
+ - Clear writing that connects research findings to a specific business decision
+
+Bonus Points:
+
+ - Experience researching government contracts or public infrastructure spending
+
+ - Familiarity with hydrographic surveys, offshore energy, ports, or subsea infrastructure
+
+ - Experience working with geographic data to estimate demand within a service area
+
+ - Use of SQL or Python to clean and compare award histories across buyers
+
+---
+
+## 8. [MAYBE] Qube Research & Technologies | 2027 - Internship, Quantitative Research
 - Link: https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002
 - Location: Houston
 - Posted: Dec 23 10:45 ET
@@ -110,7 +185,7 @@ Q-Tx LLC, based in Houston, Texas, is an independent commodities trading busines
 
 ---
 
-## 7. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
+## 9. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
 - Link: https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993691002?gh_jid=8993691002
 - Location: Cambridge, MA USA
 - Posted: Dec 22 20:12 ET
@@ -125,7 +200,22 @@ What if… you could join an organization that creates, resources, and builds li
 
 ---
 
-## 8. [MAYBE] Cognitiv | Machine Learning Engineer, Features: New Grad (2027)
+## 10. [MAYBE] Helmerich & Payne | Pricing Analyst
+- Link: https://hpinc.wd5.myworkdayjobs.com/hpinc/job/Tulsa-OK-USA/Pricing-Analyst_REQ-3131
+- Location: Tulsa-OK-USA ; Tulsa-OK-USA (United States of America)
+- Posted: Dec 23 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, forecast, quantitative, reporting, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At H&P, our people are our strength. Since 1920, Helmerich and Payne has been the industry’s most trusted partner in drilling productivity and reliability. As the world changes, so does our approach. We are changing the landscape of drilling by using cutting-edge rig technologies and drilling solutions to build upon a century of success, all while continuing to deliver better outcomes for our customers. At H&P, our people are our strength. We strive to continually lead with our Core Values that enable employees to develop on their H&P Journey. We believe that doing the right thing means creating a more diverse, equitable, and inclusive workplace that empowers our people to bring their authentic selves to work every day. Some companies offer career paths. We offer a Journey of a Lifetime. Let's go far, together. Hear directly from our employees, and leaders about their unique journeys at Helmerich and Payne . At a Glance: The Senior Pricing Analyst provides financial analysis, revenue forecasting, pricing recommendations, and commercial decision support for North America Solutions to optimize revenue, profitability, and contract performance. This position develops and maintains financial models, evaluates contract economics, monitors pricing and term coverage, and identifies financial risks and opportunities across North America Solutions commercial activities. Working closely with Sales, Operations, Finance, and Commercial leadership, the role supports contract negotiations, revenue planning, financial performance analysis, and data-driven recommendations that balance competitive market conditions, operational requirements, and company profitability objectives. Location: Tulsa, OK Work Type: On-Site #LI-On-Site What you will do: Develop and enhance pricing models and analytical tools to evaluate new and existing North America Solutions contract structures, including market conditions, operating costs, customer requirements, escalation provisions, operational commitments, and profitability risks; provide scenario-based pricing recommendations to support customer proposals, negotiations, and commercial decisions. Develop, maintain, and analyze monthly, quarterly, and annual revenue forecasts for North America Solutions, incorporating contract pricing, customer activity, rig utilization, operational assumptions, and anticipated changes in commercial activity. Monitor revenue performance against forecasts and budgets, identify material variances, evaluate underlying drivers, and provide forward-looking financial insights and recommendations. Analyze and monitor North America Solutions term contract coverage, including contract expirations, extensions, renewals, and anticipated rig availability, to support commercial planning and revenue visibility. Evaluate pricing and profitability across day rates, personnel, rental equipment, drill pipe, technology, and other ancillary products and services to identify opportunities for revenue and margin improvement. Prepare and maintain inflationary cost analyses and reporting, evaluating changes in operating costs and their implications for contract pricing, cost recovery, and profitability. Develop executive-level reporting and commercial performance analyses for North America Solutions, communicating key financial trends, risks, opportunities, and recommendations to support management decisions. Support CRM governance and commercial data integrity, working with Sales and Contracts to maintain accurate pricing information, contract records, approval documentation, and commercial performance data. Collaborate with Sales, Operations, Finance, Accounting, Contracts, and other stakeholders to validate commercial assumptions, resolve pricing and billing discrepancies, and ensure accurate application of contractual pricing terms. What you will need: Bachelor's degree in Finance, Economics, Business Administration/Management, Supply Chain, Engineering, or a related quantitative or business discipline. Three or more years of relevant experience in pricing, commercial finance, financial planning and analysis, contract evaluation, or related analytical roles. Experience in drilling, oilfield services, energy, or a related industrial sector preferred; familiarity with North American land drilling commercial practices is advantageous. Advanced financial modeling, forecasting, and analytical judgment, including the ability to develop and interpret pricing and profitability models, analyze performance against budgets and operational assumptions, challenge inputs, and independently identify and explain material variances. Strong understanding of pricing methodologies, commercial economics, and contract provisions, with the ability to evaluate revenue drivers, quantify financial risks and opportunities, and translate market and contractual analysis into actionable pricing recommendations. Knowledge of drilling operations and oilfield services economics, including rig utilization, dayrate structures, personnel costs, ancillary services, and operational factors affecting revenue and profitability. Advanced proficiency in Microsoft Excel, including complex formulas, financial modeling, data manipulation, and analytical reporting. Excellent communication and cross-functional collaboration skills, including the ability to explain complex financial analyses and recommendations to management and work effectively with Sales, Operations, Finance, Accounting, and Contracts to balance commercial, operational, and financial objectives. Strong attention to detail, data integrity, and financial accuracy, including the ability to validate assumptions, reconcile information across systems, and maintain reliable analytical documentation. Ability to manage multiple priorities, work independently, and meet recurring forecasting, reporting, and commercial deadlines in a dynamic business environment. Experience with financial reporting, CRM, and business intelligence tools preferred, including the ability to extract, analyze, and reconcile information from multiple data sources. What we offer: At H&P, our commitment to our people is at the forefront, and that includes benefits that provide employees a sense of health and financial security. We know that life continues outside of employment and actively caring of our people is our priority. Comprehensive medical, dental, vision, and life insurance Flexible Spending or Health Savings Accounts 401k match Paid Leave Plans Parental & Adoption Benefits Disability Coverage Employee Assistance Program Educational Assistance Learning & Development Opportunities Flex-scheduling available for qualifying positions to achieve work-life integration The job level and associated compensation for this position will be determined based on the candidate’s experience, qualifications, and alignment with the role’s requirements. Final compensation for this role may vary depending on individual factors. H&P is committed to employing a diver [...]
+
+---
+
+## 11. [MAYBE] Cognitiv | Machine Learning Engineer, Features: New Grad (2027)
 - Link: https://job-boards.greenhouse.io/cognitiv/jobs/4567394009
 - Location: San Mateo
 - Posted: Dec 23 12:30 ET
@@ -140,7 +230,7 @@ Are you ready to revolutionize the advertising industry?&nbsp; &nbsp; At Cogniti
 
 ---
 
-## 9. [MAYBE] Veracyte Inc. | Research Associate
+## 12. [MAYBE] Veracyte Inc. | Research Associate
 - Link: https://veracyte.com/job-detail?gh_jid=5326025007
 - Location: South San Francisco, California, United States
 - Posted: Dec 23 11:36 ET
@@ -155,7 +245,7 @@ At Veracyte, we offer exciting career opportunities for those interested in join
 
 ---
 
-## 10. [MAYBE] DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads)
+## 13. [MAYBE] DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads)
 - Link: https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959
 - Location: Boston, MA ; Boston, MA (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -170,7 +260,7 @@ At DraftKings, AI is becoming an integral part of both our present and future, p
 
 ---
 
-## 11. [MAYBE] Albany Medical College | Research Associate
+## 14. [MAYBE] Albany Medical College | Research Associate
 - Link: https://albanymed.wd5.myworkdayjobs.com/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Research-Associate_72612
 - Location: 43 New Scotland Avenue Albany, NY 12208 ; 43 New Scotland Avenue Albany, NY 12208 (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -185,7 +275,7 @@ Department/Unit: Immunology & Microbial Disease Work Shift: Day (United States o
 
 ---
 
-## 12. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
+## 15. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204367
 - Location: Manhasset, Nassau, United States US
 - Posted: Dec 23 (board gives the date only)
@@ -200,7 +290,7 @@ Job Description Extracting, analyzing, and interpreting revenue cycle data acros
 
 ---
 
-## 13. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
+## 16. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
 - Link: https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Senior-Quant-Analyst---Fixed-Income-Risk_R76316
 - Location: Cincinnati, OH ; Cincinnati, OH (United States of America)
 - Posted: Dec 22 (board gives the date only)
