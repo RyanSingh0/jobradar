@@ -4,13 +4,29 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
-| 2 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
-| 3 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
+| 1 | HCSC | Analytics Consultant | 73 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
+| 3 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
+| 4 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
 
 ---
 
-## 1. [MAYBE] City of New York | Financial Reporting Analyst
+## 1. [MAYBE] HCSC | Analytics Consultant
+- Link: https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Analytics-Consultant_R0057038-1
+- Location: National Remote ; National Remote (United States of America)
+- Posted: Dec 22 (board gives the date only)
+- Scanner fit: ~73 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, data visualization, excel, forecast, power bi, python, r, sql, statistic, tableau, git, healthcare, reporting, research | Lacks: alteryx  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At HCSC, our employees are the cornerstone of our business and the foundation to our success. We empower employees with curated development plans that foster growth and promote rewarding, fulfilling careers. Join HCSC and be part of a purpose-driven company that will invest in your professional development. Job Summary This Position Is Responsible For Constructing Forecasts, Recommendations And Strategic/Tactical Plans Based On Business Data And Market Knowledge. Creates Specifications For Reports And Analysis Based On Business Needs And Required Or Available Data Elements. May Provide Consultation To Users And Lead Cross-Functional Teams To Address Business Issues. Produces Datasets And Reports For Analysis Using System Reporting Tools. May Perform Research And Assists In Analyzing Financial And Health Data, Including Medical Algorithms To Determine Health Care Expenditures, Medical And Economic Outcomes, And Cost Containment Strategies. Analyzes Complex Business Problems And Issues Using Data From Internal And External Sources To Provide Insight To Decision-Makers. Identifies And Interprets Trends And Patterns In Datasets To Locate Influences. HET: The Consultant’s primary responsibility is to leverage strong technical skills (SQL, R, Python, and Tableau) and healthcare industry knowledge (payor, provider, pharmacy, public health, epidemiology, etc.) to support and enhance client-facing engagements with HCSC’s largest Commercial customers. They will be accountable for the analytic support and consultancy for HCSCs largest Commercial Clients and advisory for internal senior-leader stakeholders related to population health and insurance. BI Solutions: The Consultant’s primary responsibility is to leverage strong technical skills (SQL, R, Python, and Tableau) and healthcare industry knowledge (payor, provider, pharmacy, public health, epidemiology, etc.) to support clinical and business stakeholders. They will be accountable for they analytical support and consultancy of internal clients and advisory service for internal senior leaders. Required Job Qualifications: Bachelor's degree and 2 years of experience in health care services, statistical analysis, or insurance industry economics or related field OR Master’s degree in related field OR 6 years of experience in health care services, statistical analysis, or insurance industry economics or related field Understanding, and being highly proficient at querying a wide variety of internal and external data sources to get meaningful insights. Performance excellence in computer languages, such as SQL, R, Python. Ability to create a dynamic and visually engaging dashboard leveraging data visualization tools such as Tableau or Power BI. High degree of business intelligence and understanding how to take a business case from inception to customer or partner execution. Excellent communication and presentation skills. Ability to work independently and as part of a team. Performance excellence in championing initiatives and collaborating with multiple stakeholders to bring the initiative to life. Preferred Job Qualifications: Experience with project management methodologies. Experience of Healthcare industry - payor, provider, pharmacy, public health, epidemiology, etc. Experience with version control/collaborative tools, such as GitHub Experience with automation tools, such as Alteryx. #LI-AK2 #LI-Hybrid Are you being referred to one of our roles? If so, ask your connection at HCSC about our Employee Referral process! Pay Transparency Statement: At Health Care Service Corporation, you will be part of an organization committed to offering meaningful benefits to our employees to support their life outside of work. From health and wellness benefits, 401(k) savings plan, pension plan, paid time off, paid parental leave, disability insurance, supplemental life insurance, employee assistance program, paid holidays, tuition reimbursement, plus other incentives, we offer a robust total rewards package for employees. Learn more about our benefit offerings by visiting https://careers.hcsc.com/totalrewards . The compensation offered will vary depending on your job-related skills, education, knowledge, and experience. This role aligns with an annual incentive bonus plan subject to the terms and the conditions of the plan. This position may be performed remotely from anywhere within the continental United States, excluding California, New York, Alaska, and Hawaii . HCSC Employment Statement:
+
+---
+
+## 2. [MAYBE] City of New York | Financial Reporting Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017603896
 - Location: Queens NY us
 - Posted: Dec 23 06:36 ET
@@ -25,7 +41,7 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 2. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
+## 3. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
 - Link: https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008
 - Location: Boston, MA, USA
 - Posted: Dec 23 08:17 ET
@@ -40,7 +56,7 @@ Applied AI Engineer-Intern Role Overview &nbsp; QuEra is standing up a new AI En
 
 ---
 
-## 3. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
+## 4. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
 - Link: https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993691002?gh_jid=8993691002
 - Location: Cambridge, MA USA
 - Posted: Dec 22 20:12 ET
