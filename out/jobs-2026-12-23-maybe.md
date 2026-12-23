@@ -11,10 +11,12 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 5 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
 | 6 | Qube Research & Technologies | 2027 - Internship, Quantitative Research | 59 | none found (check myvisajobs) | Dec 23 10:45 ET |
 | 7 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
-| 8 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
-| 9 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
-| 10 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
-| 11 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 8 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | 50 | 5 in data/analytics/finance occupations | Dec 23 12:30 ET |
+| 9 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
+| 10 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | 42 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 11 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
+| 12 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
+| 13 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -123,7 +125,22 @@ What if… you could join an organization that creates, resources, and builds li
 
 ---
 
-## 8. [MAYBE] Veracyte Inc. | Research Associate
+## 8. [MAYBE] Cognitiv | Machine Learning Engineer, Features: New Grad (2027)
+- Link: https://job-boards.greenhouse.io/cognitiv/jobs/4567394009
+- Location: San Mateo
+- Posted: Dec 23 12:30 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, pytorch, spark, deep learning, kubernetes, pipeline, reporting, research | Lacks: java, kafka, scala  | Note: early-talent program
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Are you ready to revolutionize the advertising industry?&nbsp; &nbsp; At Cognitiv, we are not just another AdTech company—we are industry trailblazers redefining media buying with our Deep Learning Advertising Platform. Since 2015, we have harnessed the power of cutting-edge deep learning technology and data science to transform how brands connect with their customers. Our mission? To bring intelligence to advertising and deliver unparalleled precision, relevance, and impact at scale.&nbsp; &nbsp; With our innovative platform, advertisers enjoy unprecedented flexibility—whether it is activating Dynamic Deals through their preferred DSP, leveraging our managed service DSP, or utilizing our industry-first ContextGPT product. As a part of Cognitiv, you will be at the forefront of AI-driven advertising solutions, driving change and achieving remarkable growth in a rapidly evolving industry. &nbsp; Now, we’re growing! The Role Cognitiv's ad models make millions of real-time bidding decisions, and every one of them depends on the features behind it. As a new grad Machine Learning Engineer on our Features team, you will help build the feature pipelines and training data that power those models, working directly with our Science team from your first week.&nbsp;This role is for a recent or upcoming graduate with strong engineering fundamentals and a real interest in ML systems. You will work closely with the hiring manager, who will mentor you, ship code to production early, and take on more ownership as you grow. This position is based in San Mateo, CA, with a hybrid schedule of 3 days in office (Monday, Tuesday and Wednesday) and 2 days remote (Thursday and Friday). What You'll Do Build feature pipelines: help develop and maintain batch and streaming pipelines that feed our real-time bidding models. Work with Science: partner with Modeling and Data Science to turn new signals into features and test how they affect model performance. Improve training workflows: help make our ad model training pipelines faster and more efficient. Write production-quality code: write tested, well-structured code and learn our standards for monitoring, CI/CD and reliability. Grow fast: learn how large-scale ML systems are designed and run, and take ownership of a pipeline or component within your first months. Who You Are Must haves: A BS, MS or PhD in Computer Science, Computer Engineering or a related technical field, graduating between December 2026 and summer 2027 (or graduated within the last year). Strong programming skills in Python, Java or Scala. Strong computer science fundamentals, including data structures, algorithms and systems. Hands-on experience building something real with data or ML, through an internship, research or a substantial project. Curiosity, coachability and a habit of learning quickly. Willing to work onsite Monday, Tuesday and Wednesday in San Mateo, CA. Nice to haves: Internship experience in ML engineering, data engineering or backend infrastructure. Exposure to Spark, Flink, Kafka or another distributed data framework. Coursework or projects in machine learning, recommendation systems or ranking. Experience with PyTorch. A competitive programming background, such as OI (Olympiad in Informatics) or ACM/ICPC. Tech Stack: Python, Java, Kafka, Flink, Spark, PyTorch, Kubernetes, AWS Salary : $145,000 - $175,000 Base Salary and Equity Base salary will be determined based on the candidate’s experience, qualifications, and level of expertise. &nbsp; What We Offer Compensation is based on experience, skills, and other factors. Base salary is just one part of your total rewards at Cognitiv—you’ll also receive equity and a comprehensive benefits package. &nbsp; Highlights include: Medical, Dental and Vision plan for US employees &amp; Extended Health Benefits for Canadian employees 12 weeks paid parental leave + 4 weeks WFH Unlimited PTO + Work-From-Anywhere August Career development with clear advancement paths Equity for all employees Hybrid work model &amp; daily team lunch Health &amp; wellness stipend + cell phone reimbursement 401(k) &amp; RRSP with employer match Parking (CA, WA, Vancouver offices) &amp; pre-tax commuter benefits Employee Assistance Program Comprehensive onboarding (Cognitiv University) …and more! What You’ll Find at Cognitiv Festiv – We make work fun with cross-team games, events, and creative team bonding. Responsiv – You’ll be close to clients and leadership, influencing real outcomes. Inclusiv – Diversity and individuality are celebrated across all levels. Inventiv – We reward curiosity and embrace bold ideas. Transformativ – We support your growth with training, mentorship, and flexibility. Collaborativ – We operate across coasts, connected by purpose and teamwork. Cognitiv is proud to be an
+
+---
+
+## 9. [MAYBE] Veracyte Inc. | Research Associate
 - Link: https://veracyte.com/job-detail?gh_jid=5326025007
 - Location: South San Francisco, California, United States
 - Posted: Dec 23 11:36 ET
@@ -138,7 +155,22 @@ At Veracyte, we offer exciting career opportunities for those interested in join
 
 ---
 
-## 9. [MAYBE] Albany Medical College | Research Associate
+## 10. [MAYBE] DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads)
+- Link: https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959
+- Location: Boston, MA ; Boston, MA (United States of America)
+- Posted: Dec 23 (board gives the date only)
+- Scanner fit: ~42 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, machine learning, python, spark, docker, kubernetes, pipeline | Lacks: airflow, databricks, scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At DraftKings, AI is becoming an integral part of both our present and future, powering how work gets done today, guiding smarter decisions, and sparking bold ideas. It’s transforming how we enhance customer experiences, streamline operations, and unlock new possibilities. Our teams are energized by innovation and readily embrace emerging technology. We’re not waiting for the future to arrive. We’re shaping it, one bold step at a time. To those who see AI as a driver of progress, come build the future together. The Crown Is Yours As a Machine Learning Engineer, you’ll join a high-impact team building and scaling machine learning solutions across sports and entertainment. Working alongside Data Scientists, software engineers, and cross-functional partners, you’ll help transform innovative models and algorithms into reliable, production-ready systems that power our platforms and enhance the customer experience. You’ll play a key role in developing scalable machine learning infrastructure, optimizing model deployment, and building automated workflows that support the full machine learning lifecycle. In this role, you’ll help bridge the gap between experimentation and production, bringing cutting-edge technology to life at scale. What You’ll Do Design, develop, and maintain end-to-end machine learning pipelines, supporting the full lifecycle from model development and experimentation through deployment and production monitoring. Implement and manage CI/CD pipelines for machine learning models, leveraging technologies such as Kubernetes, Docker, and orchestration frameworks to automate workflows and streamline deployments. Apply MLOps best practices to deploy, monitor, maintain, and optimize machine learning models in production environments. Build and optimize scalable infrastructure and automated workflows that support model training, testing, serving, and continuous integration. Collaborate with Data Scientists, software engineers, and cross-functional stakeholders to translate machine learning models and business requirements into scalable, production-ready solutions. Monitor model performance, reliability, and scalability, identifying opportunities to improve efficiency, system performance, and overall model effectiveness. Contribute to the continuous improvement of machine learning infrastructure, tools, and processes to support evolving business and product needs. What You’ll Bring Bachelor’s degree or advanced degree in Computer Science, Data Science, Engineering, or a related technical field. Proficiency in Python and experience developing software or data-driven applications. Experience working with data engineering and analytics platforms such as Databricks, including building and managing data pipelines. Strong understanding of MLOps principles and practices, including model deployment, monitoring, versioning, and lifecycle management. Hands-on experience with CI/CD pipelines, containerization technologies (Docker), and orchestration frameworks such as Kubernetes and Airflow. Familiarity with machine learning model serving and deployment tools such as AWS SageMaker or Seldon. Strong problem-solving skills and the ability to collaborate with technical and non-technical partners to deliver scalable solutions. Join Our Team We’re a publicly traded (NASDAQ: DKNG) technology company headquartered in Boston. As a regulated gaming company, you may be required to obtain a gaming license issued by the appropriate state agency as a condition of employment. Don’t worry, we’ll guide you through the process if this is relevant to your role.
+
+---
+
+## 11. [MAYBE] Albany Medical College | Research Associate
 - Link: https://albanymed.wd5.myworkdayjobs.com/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Research-Associate_72612
 - Location: 43 New Scotland Avenue Albany, NY 12208 ; 43 New Scotland Avenue Albany, NY 12208 (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -153,7 +185,7 @@ Department/Unit: Immunology & Microbial Disease Work Shift: Day (United States o
 
 ---
 
-## 10. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
+## 12. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204367
 - Location: Manhasset, Nassau, United States US
 - Posted: Dec 23 (board gives the date only)
@@ -168,7 +200,7 @@ Job Description Extracting, analyzing, and interpreting revenue cycle data acros
 
 ---
 
-## 11. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
+## 13. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
 - Link: https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Senior-Quant-Analyst---Fixed-Income-Risk_R76316
 - Location: Cincinnati, OH ; Cincinnati, OH (United States of America)
 - Posted: Dec 22 (board gives the date only)
