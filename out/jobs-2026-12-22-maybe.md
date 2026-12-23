@@ -7,14 +7,16 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | City of New York | Data Analyst | 68 | none found (check myvisajobs) | Dec 22 06:35 ET |
 | 2 | Oportun | AI Conversation Specialist (R14410) | 67 | 12 in data/analytics/finance occupations | Dec 22 13:21 ET |
 | 3 | WPP Media | Analyst, Marketing Science & Analytics | 67 | none found (check myvisajobs) | Dec 22 17:48 ET |
-| 4 | LG Electronics | Korean Bilingual Financial Analyst (FP&A) | 64 | 5 in data/analytics/finance occupations | Dec 22 12:02 ET |
-| 5 | Fiserv | Business Process Analyst, Communications | 62 | 52 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 6 | CVS Health | Mgr,Business Analytics | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
-| 7 | CareBridge | Provider Data Analyst | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
-| 8 | Mercor | Business Intelligence Engineer, Product | 45 | 1 in data/analytics/finance occupations | Dec 22 16:29 ET |
-| 9 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
-| 10 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
-| 11 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 4 | Cardinal Health | Analyst, Inventory Management, Rx | 67 | 28 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 5 | LG Electronics | Korean Bilingual Financial Analyst (FP&A) | 64 | 5 in data/analytics/finance occupations | Dec 22 12:02 ET |
+| 6 | Fiserv | Business Process Analyst, Communications | 62 | 52 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 7 | CVS Health | Mgr,Business Analytics | 55 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 8 | CareBridge | Provider Data Analyst | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 9 | UTHealth Houston | Research Associate | 50 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
+| 10 | Mercor | Business Intelligence Engineer, Product | 45 | 1 in data/analytics/finance occupations | Dec 22 16:29 ET |
+| 11 | Arch Capital Group | Senior Data Analyst | 55 | 6 in data/analytics/finance occupations | Dec 21 (board gives the date only) |
+| 12 | JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics | 55 | 1098 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 13 | General Motors | Senior Machine Learning Engineer - Mapping | 55 | 22 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -63,7 +65,22 @@ About WPP Media WPP is the trusted growth partner for the world’s leading bran
 
 ---
 
-## 4. [MAYBE] LG Electronics | Korean Bilingual Financial Analyst (FP&A)
+## 4. [MAYBE] Cardinal Health | Analyst, Inventory Management, Rx
+- Link: https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/PR-Guaynabo-Bldg-10/Analyst--Inventory-Management--Rx_20193075
+- Location: PR-Guaynabo-Bldg 10 ; PR-Guaynabo-Bldg 10 (United States of America)
+- Posted: Dec 22 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 28 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: dashboard, data visualization, excel, forecast, llm, power bi | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+What Inventory Management contributes to Cardinal Health Operations is responsible for materials handling and product distribution in a distribution or manufacturing environment. Includes warehousing and fulfillment of materials and products, transportation, inventory management as well as demand, supply and manufacturing planning. Inventory Management is accountable for the design and execution of demand planning and customer forecasting systems, supply planning, product deployment and expediting processes, and the development and implementation of a stocking optimization model to minimize costs and inventory while delivering on service requirements. Job Summary The Sr Analyst, Inventory Mgmt is responsible for analyzing product characteristics, inventory demand, and warehouse operations to determine optimal product placement and storage configurations. This role ensures accurate product profiling, including dimensions, weights, storage requirements, and product attributes, while utilizing data analysis and warehouse management tools to support inventory accuracy and operational efficiency. The Sr Analyst, Inventory Mgmt evaluates product movement, forecasts, and warehouse capacity to optimize storage locations, improve picking rates, maximize space utilization, and promote safe, ergonomic warehouse operations. Through continuous analysis of inventory trends and operational performance, this position identifies opportunities to improve product accessibility, streamline warehouse processes, and support overall distribution efficiency. Responsibilities Analyze new product information, including physical characteristics, storage requirements, anticipated demand, and inventory forecasts, to determine the appropriate warehouse facility (Pharmaceutical or Medical) and storage location needed. Enter and maintain accurate product attributes and profiling information Evaluate available warehouse capacity, storage configurations, and operational requirements to determine optimal product placement before initial inventory receipt. Conduct physical warehouse assessments to identify suitable storage areas and verify space availability. Independently evaluate and recommend initial product placement based on capacity constraints, product velocity, handling requirements, and projected operational impact. Develop and maintain data-quality exception reports; prioritize corrections to master data that affect receiving, storage, replenishment, and picking. Support inventory accuracy and investigate inventory discrepancies as applicable. Analize and assign the proper warehouse site location for new products (Medical or Pharma Site) Ensure assigned picking locations are accessible, unobstructed, and appropriately configured to support safe and efficient order fulfillment. Develop data-driven slotting recommendations using ABC analysis, product velocity, travel distance, picking frequency, and available capacity; document assumptions and expected operational benefits. Lead or coordinate approved continuous slotting improvement initiatives, assess results against baseline performance, and recommend corrective actions. Partner with Receiving, Inventory Control, Warehouse Operations, and other stakeholders to evaluate trade-offs and communicate proposed storage changes before implementation. Define and monitor relevant measures, such as profiling accuracy, new-SKU setup lead time, location accuracy, space utilization, and slotting-related picking productivity; report trends and improvement opportunities. Follow established quality, safety, and operational procedures. Perform other duties as assigned. Qualifications Bachelor’s degree in industrial engineering, supply chain, operations management or related field. 1-4 years of experience, previous Coop experience will be considered. Previous warehouse, inventory control, receiving, or WMS experience is preferred. Advanced Excel analytical capabilities required; experience with Power BI, dashboards, or comparable data visualization tools preferred. Ability to present analytical findings, operational trade-offs, and recommendations to cross-functional stakeholders. Bilingual in English and Spanish, verbal and written is required. Strong attention to detail and problem-solving skills. Must be able to walk, stand, and move throughout the warehouse for extended periods as required to perform inventory profiling activities. Ability to work with limited/moderate supervision while following established procedures. What is expected of you and others at this level Applies basic concepts, principles and technical capabilities to perform routine tasks Works on projects of limited scope and complexity Follows established procedures to resolve readily identifiable technical problems Works under direct supervision and receives detailed instructions Develops competence by performing structured work assignments Cardinal Health supports an inclusive workplace that values diversity of thought, experience and background. We celebrate the power of our differences to create better solutions for our customers by ensuring employees can be their authentic selves each day. Cardinal Health
+
+---
+
+## 5. [MAYBE] LG Electronics | Korean Bilingual Financial Analyst (FP&A)
 - Link: https://job-boards.greenhouse.io/lgelectronics/jobs/5518582008
 - Location: Huntsville, AL
 - Posted: Dec 22 12:02 ET
@@ -78,7 +95,7 @@ Step into the innovative world of LG Electronics. As a global leader in technolo
 
 ---
 
-## 5. [MAYBE] Fiserv | Business Process Analyst, Communications
+## 6. [MAYBE] Fiserv | Business Process Analyst, Communications
 - Link: https://fiserv.wd5.myworkdayjobs.com/ext/job/Marietta-Georgia/Business-Process-Analyst--Communications_R-10408706
 - Location: 2 Locations ; Marietta, Georgia ; Coral Springs, Florida (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -93,7 +110,7 @@ Calling all innovators – find your future at Fiserv. We’re Fiserv, a global 
 
 ---
 
-## 6. [MAYBE] CVS Health | Mgr,Business Analytics
+## 7. [MAYBE] CVS Health | Mgr,Business Analytics
 - Link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Work-from-home/Mgr-Business-Analytics_R1133879
 - Location: TX - Work from home ; TX - Work from home (United States of America)
 - Posted: Dec 22 (board gives the date only)
@@ -108,7 +125,7 @@ We’re reimagining health care, making it more affordable, accessible, and conn
 
 ---
 
-## 7. [MAYBE] CareBridge | Provider Data Analyst
+## 8. [MAYBE] CareBridge | Provider Data Analyst
 - Link: https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Provider-Data-Analyst_JR208483
 - Location: 8 Locations ; VA-RICHMOND, 2015 STAPLES MILL RD, ; GA-ATLANTA, 740 W PEACHTREE ST NW ; NY-LATHAM, 15 PLAZA DR ; MD-HANOVER, 7550 TEAGUE RD, STE 500 ; NY-NEW YORK, ONE PENN PLAZA, 35TH & 36TH FL ; MA-WOBURN, 500 UNICORN PARK DR ; IL-CHICAGO, 233 S WACKER DR, STE 3700 ; VA-NORFOLK, 5800 NORTHAMPTON BLVD (United States of America)
 - Posted: Dec 22 (board gives the date only)
@@ -123,7 +140,22 @@ Anticipated End Date: 2026-12-30 Position Title: Provider Data Analyst Job Descr
 
 ---
 
-## 8. [MAYBE] Mercor | Business Intelligence Engineer, Product
+## 9. [MAYBE] UTHealth Houston | Research Associate
+- Link: https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8777
+- Location: San Antonio, TX, United States US
+- Posted: Dec 22 (board gives the date only)
+- Scanner fit: ~50 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time (20 h/week stated)
+- Title scope: core | Has: excel, healthcare, publication, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Applications are invited for a Research Associate position at the University of Texas Health San Antonio, in the Department of Biochemistry and Structural Biology, working in the laboratory of Asst. Prof. Kevin Koronowski. Candidates should have experience in molecular or cell biology (or related field) and be excited by the opportunity to significantly contribute to the lab’s research program. The Koronowski laboratory aims to identify mechanisms of circadian regulation, with a focus on peripheral tissues like the liver, muscle, and adipose, and determine how they influence disease risk associated with metabolism and aging. Lab projects are rooted in molecular biology, utilize cell and animal models, and typically have a translational component. For an example of our work, please see our recent publication in Nature Communications : https://pubmed.ncbi.nlm.nih.gov/42230628/ Lab Website: https://labs.uthscsa.edu/koronowski2/ Education and Experience needed: Highschool Diploma or GED AND 8 Years of Related experience OR Bachelors Degree and 4 Years of Experience OR Master's Degree and 2 years of experience Job duties include: Contribute to a vibrant and collaborative lab culture Pursue semi-independent research projects Generate data to publish papers and aid in lab grant applications Working with mice and mouse colony maintenance Ordering and laboratory organization Biochemistry and Structural Biology is a rapidly expanding Department and features leading researchers in many areas including structural biology, DNA repair, cancer, as well as a burgeoning interest in metabolism and aging. State-of-the-art core facilities are located throughout campus. The laboratory features new, open space located in the Sam and Ann Barshop Institute for Longevity and Aging Studies. Demonstrated ability to organize and coordinate work within schedule constraints and handle emergent requirements in a timely manner. Demonstrated ability to monitor important and complex projects concurrently. Knowledge of Microsoft Word, Excel, PowerPoint, and Lotus Notes/other email software. Demonstrated ability to effectively communicate verbally and in writing, to include writing and preparing memorandums, letters, and other official correspondence. The University of Texas at San Antonio (UT San Antonio) is a nationally recognized, top-tier public research university that unites the power of higher education, biomedical discovery and healthcare within one visionary institution. As the third-largest research university in Texas and a Carnegie R1-designated institution, UT San Antonio is a model of access and excellence — advancing knowledge, social mobility and public health across South Texas and beyond. UT San Antonio serves approximately 42,000 students in 320 academic programs spanning science, engineering, medicine, health, liberal arts, AI, cybersecurity, business, education and more. With 17,000 faculty and staff, UT San Antonio has been recognized by Forbes as one of America’s Best Employers for Company Culture . Benefits Overview UT Health San Antonio offers an excellent benefits package for its employees. Employees who work at least 20 hours a week, with an appointment of at least 4.5 months, are eligible for benefits. Medical - UT SELECT Medical insurance is offered free for employees and administered by Blue Cross and Blue Shield of Texas. Family members can be added to the plan through payroll deduction. Employees and their dependents can also receive discounted copays and coinsurance when using UT Health Physicians, a network of 800 premier physicians including more than 100 specialists. Employees receive $50,000 of group term life insurance and $50,000 of basic accidental death and dismemberment insurance for free, with options to purchase additional employee and dependent coverage for both at group rates. Dental - Three dental insurance plan options are available for employees and their families through Delta Dental Insurance Company, two PPOs and one dental HMO plan. Both PPO plans allow employees to choose any licensed dentist. Vision - Fully insured Vision Care benefits are offered by Superior Vision Services. Two vision plan options that offer either standard or enhanced vision benefits. Disability - Employees can enroll in the Disability Insurance which provides income if a non-work related illness or injury prevents you from working. FSAs - Employees can enroll in flexible spending accounts (FSAs) to set aside money from earnings before taxes for qualifying dependent day care expenses or out-of-pocket health care expenses. Retirement - Employees are eligible for either the Teacher Retirement System (TRS) or the Optional Retirement Plan (ORP). TRS is a defined benefit retirement plan which UT Health matches employee contributions. ORP is for eligible faculty staff employees. Voluntary retirement programs are also available to invest before- or after-tax dollars with the choice of five quality retirement plan providers. Time Off - A generous leave program offers multiple paid leave options: Front-loaded Paid Time Off: 128 to 208 hours (16 to 26 days) of Paid Time Off based on years of service, given at the start of each fiscal year. PTO may be prorated in year one based on date of hire. Extended Illness Bank: 8 hours (1 day) accrued per month which can be used for illness or injury after one day of Paid Time Off is taken. Paid Family Leave: Up to 240 hours (6 weeks) to care for a spouse, child, or parent after 6 months of consecutive employment. Holidays: 12 set paid holidays each year. Discounts - Employees enjoy a range of discounts on services, tickets, and gym membership.
+
+---
+
+## 10. [MAYBE] Mercor | Business Intelligence Engineer, Product
 - Link: https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a
 - Location: New York City United States
 - Posted: Dec 22 16:29 ET
@@ -262,7 +294,7 @@ Mercor
 
 ---
 
-## 9. [MAYBE] Arch Capital Group | Senior Data Analyst
+## 11. [MAYBE] Arch Capital Group | Senior Data Analyst
 - Link: https://archgroup.wd1.myworkdayjobs.com/careers/job/Washington-DC-United-States-of-America/Senior-Data-Analyst_R26_1438
 - Location: Washington, DC United States of America ; Washington, DC United States of America (United States of America)
 - Posted: Dec 21 (board gives the date only)
@@ -277,7 +309,7 @@ With a company culture rooted in collaboration, expertise and innovation, we aim
 
 ---
 
-## 10. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
+## 12. [MAYBE] JP Morgan Chase | Quant Analytics Senior associate - Card Data Analytics
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813559
 - Location: Wilmington, DE, United States US
 - Posted: Dec 22 (board gives the date only)
@@ -292,7 +324,7 @@ As a Quantitative Analytics Senior Associate at JPMorganChase within Card Data &
 
 ---
 
-## 11. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
+## 13. [MAYBE] General Motors | Senior Machine Learning Engineer - Mapping
 - Link: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Senior-Machine-Learning-Engineer---Mapping_JR-202620459-1
 - Location: 4 Locations ; Sunnyvale, California, United States of America ; Austin, Texas, United States of America ; Mountain View, California, United States of America ; Warren, Michigan, United States of America (United States of America)
 - Posted: Dec 22 (board gives the date only)
