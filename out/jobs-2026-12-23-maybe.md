@@ -7,19 +7,20 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | HCSC | Analytics Consultant | 73 | none found (check myvisajobs) | Dec 22 (board gives the date only) |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
 | 3 | Schonfeld | Business Analyst | 70 | 15 in data/analytics/finance occupations | Dec 23 09:55 ET |
-| 4 | Citi | AI Developer/ AI Engineer | 68 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
-| 5 | 10a Labs | Misalignment Investigator – Agentic AI Safety  | 62 | none found (check myvisajobs) | Dec 23 11:47 ET |
-| 6 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
-| 7 | Standard Subsea | Growth Analyst | 60 | none found (check myvisajobs) | Dec 23 14:21 ET |
-| 8 | Qube Research & Technologies | 2027 - Internship, Quantitative Research | 59 | none found (check myvisajobs) | Dec 23 10:45 ET |
-| 9 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
-| 10 | Helmerich & Payne | Pricing Analyst | 54 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
-| 11 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | 50 | 5 in data/analytics/finance occupations | Dec 23 12:30 ET |
-| 12 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
-| 13 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | 42 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
-| 14 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
-| 15 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
-| 16 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
+| 4 | OpenAI | Technical Intelligence Analyst, Data | 70 | 30 in data/analytics/finance occupations | Dec 23 16:13 ET |
+| 5 | Citi | AI Developer/ AI Engineer | 68 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 6 | 10a Labs | Misalignment Investigator – Agentic AI Safety  | 62 | none found (check myvisajobs) | Dec 23 11:47 ET |
+| 7 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
+| 8 | Standard Subsea | Growth Analyst | 60 | none found (check myvisajobs) | Dec 23 14:21 ET |
+| 9 | Qube Research & Technologies | 2027 - Internship, Quantitative Research | 59 | none found (check myvisajobs) | Dec 23 10:45 ET |
+| 10 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
+| 11 | Helmerich & Payne | Pricing Analyst | 54 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 12 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | 50 | 5 in data/analytics/finance occupations | Dec 23 12:30 ET |
+| 13 | Veracyte Inc. | Research Associate | 45 | 1 in data/analytics/finance occupations | Dec 23 11:36 ET |
+| 14 | DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads) | 42 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 15 | Albany Medical College | Research Associate | 40 | cap-exempt employer | Dec 23 (board gives the date only) |
+| 16 | Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week) | 74 | 14 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
+| 17 | Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk | 60 | 32 in data/analytics/finance occupations | Dec 22 (board gives the date only) |
 
 ---
 
@@ -68,7 +69,66 @@ About Investment Sciences Investment Sciences aims to be one of the industry’s
 
 ---
 
-## 4. [MAYBE] Citi | AI Developer/ AI Engineer
+## 4. [MAYBE] OpenAI | Technical Intelligence Analyst, Data
+- Link: https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083
+- Location: San Francisco United States New York City remote
+- Posted: Dec 23 16:13 ET
+- Scanner fit: ~70 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 30 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, dashboard, forecast, python, sql, git, pipeline, research, risk | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About the Team
+
+The Intelligence and Investigations team seeks to rapidly identify and mitigate abuse and strategic risks to ensure a safe online ecosystem. We are dedicated to identifying emerging abuse trends, analyzing risks, and working with our internal and external partners to implement effective mitigation strategies to protect against misuse. Our efforts contribute to OpenAI's overarching goal of developing AI that benefits humanity.
+
+The Strategic Intelligence & Analysis (SIA) team provides safety intelligence for OpenAI’s products by monitoring, analyzing, and forecasting real-world abuse, geopolitical risks, and strategic threats. Our work informs safety mitigations, product decisions, and partnerships, ensuring OpenAI’s tools are deployed securely and responsibly across critical sectors.
+
+About the Role
+
+As a Technical Intelligence Analyst, Data, you’ll maintain data-sharing processes, turn recurring analytical needs into reusable tools and AI workflows, and support the databases and applications behind our internal sites and dashboards. You’ll work with analysts, researchers and engineers to improve existing workflows and build practical solutions others can reuse. This is a hands-on role for someone strong in SQL and Python who enjoys making data useful and keeping tools reliable. 
+
+This full-time role is based in New York or San Francisco.
+
+In this role, you will:
+
+ - Maintain data-sharing workflows. Use SQL and Python to combine records from multiple sources, check which cases are ready to share and explain gaps between submitted, reviewed and export-ready data.
+
+ - Keep scheduled imports, exports and refreshes running reliably. Investigate missing or duplicate records, recover missed runs and verify fixes with source data.
+
+ - Build reusable notebooks, scripts and AI workflows for tasks such as extracting information, scoring cases and preparing reports. Test results with analysts and improve the tools based on their feedback.
+
+ - Support internal sites and dashboards by maintaining the tables, queries and data feeds behind them. Work with engineers to troubleshoot integrations and document how the pieces fit together.
+
+You might thrive in this role if you have:
+
+ - Are strong in SQL and Python, including querying, joining, enriching, and transforming complex datasets from multiple sources. 
+
+ - Have familiarity with system design for data pipelines and internal applications, including how components connect, handle larger workloads and balance performance, reliability and cost.
+
+ - Experience building and maintaining data workflows or tools used by other people.
+
+ - Know how to deploy, schedule, monitor and troubleshoot recurring jobs.
+
+ - Understand database relationships and schemas, APIs and structured formats such as JSON.
+
+ - Use Git and are comfortable with code review, testing and deployment in a shared repository.
+
+ - Document your work clearly, investigate problems independently and communicate when you need help.
+
+ - Enjoy working with analysts to turn recurring needs into reliable tools.
+
+
+
+About OpenAI
+
+OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.
+
+---
+
+## 5. [MAYBE] Citi | AI Developer/ AI Engineer
 - Link: https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/AI-Developer--AI-Engineer_261016616
 - Location: Irving Texas United States ; Irving Texas United States (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -83,7 +143,7 @@ As an AI Developer/ AI Engineer at Citi, you will design, build, and deploy mult
 
 ---
 
-## 5. [MAYBE] 10a Labs | Misalignment Investigator – Agentic AI Safety 
+## 6. [MAYBE] 10a Labs | Misalignment Investigator – Agentic AI Safety 
 - Link: https://job-boards.greenhouse.io/10alabs/jobs/4567181009
 - Location: Washington DC, San Francisco, New York
 - Posted: Dec 23 11:47 ET
@@ -98,7 +158,7 @@ About 10a Labs: 10a Labs is the safety and threat-intelligence layer trusted by 
 
 ---
 
-## 6. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
+## 7. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
 - Link: https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008
 - Location: Boston, MA, USA
 - Posted: Dec 23 08:17 ET
@@ -113,7 +173,7 @@ Applied AI Engineer-Intern Role Overview &nbsp; QuEra is standing up a new AI En
 
 ---
 
-## 7. [MAYBE] Standard Subsea | Growth Analyst
+## 8. [MAYBE] Standard Subsea | Growth Analyst
 - Link: https://jobs.ashbyhq.com/standardsubsea/a1d1504c-34b3-4348-af2e-9b8e1fc32c40
 - Location: El Segundo, CA
 - Posted: Dec 23 14:21 ET
@@ -170,7 +230,7 @@ Bonus Points:
 
 ---
 
-## 8. [MAYBE] Qube Research & Technologies | 2027 - Internship, Quantitative Research
+## 9. [MAYBE] Qube Research & Technologies | 2027 - Internship, Quantitative Research
 - Link: https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002
 - Location: Houston
 - Posted: Dec 23 10:45 ET
@@ -185,7 +245,7 @@ Q-Tx LLC, based in Houston, Texas, is an independent commodities trading busines
 
 ---
 
-## 9. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
+## 10. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
 - Link: https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993691002?gh_jid=8993691002
 - Location: Cambridge, MA USA
 - Posted: Dec 22 20:12 ET
@@ -200,7 +260,7 @@ What if… you could join an organization that creates, resources, and builds li
 
 ---
 
-## 10. [MAYBE] Helmerich & Payne | Pricing Analyst
+## 11. [MAYBE] Helmerich & Payne | Pricing Analyst
 - Link: https://hpinc.wd5.myworkdayjobs.com/hpinc/job/Tulsa-OK-USA/Pricing-Analyst_REQ-3131
 - Location: Tulsa-OK-USA ; Tulsa-OK-USA (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -215,7 +275,7 @@ At H&P, our people are our strength. Since 1920, Helmerich and Payne has been th
 
 ---
 
-## 11. [MAYBE] Cognitiv | Machine Learning Engineer, Features: New Grad (2027)
+## 12. [MAYBE] Cognitiv | Machine Learning Engineer, Features: New Grad (2027)
 - Link: https://job-boards.greenhouse.io/cognitiv/jobs/4567394009
 - Location: San Mateo
 - Posted: Dec 23 12:30 ET
@@ -230,7 +290,7 @@ Are you ready to revolutionize the advertising industry?&nbsp; &nbsp; At Cogniti
 
 ---
 
-## 12. [MAYBE] Veracyte Inc. | Research Associate
+## 13. [MAYBE] Veracyte Inc. | Research Associate
 - Link: https://veracyte.com/job-detail?gh_jid=5326025007
 - Location: South San Francisco, California, United States
 - Posted: Dec 23 11:36 ET
@@ -245,7 +305,7 @@ At Veracyte, we offer exciting career opportunities for those interested in join
 
 ---
 
-## 13. [MAYBE] DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads)
+## 14. [MAYBE] DraftKings | Machine Learning Engineer (May 2026 & December 2026 Grads)
 - Link: https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959
 - Location: Boston, MA ; Boston, MA (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -260,7 +320,7 @@ At DraftKings, AI is becoming an integral part of both our present and future, p
 
 ---
 
-## 14. [MAYBE] Albany Medical College | Research Associate
+## 15. [MAYBE] Albany Medical College | Research Associate
 - Link: https://albanymed.wd5.myworkdayjobs.com/albany_med/job/43-New-Scotland-Avenue-Albany-NY-12208/Research-Associate_72612
 - Location: 43 New Scotland Avenue Albany, NY 12208 ; 43 New Scotland Avenue Albany, NY 12208 (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -275,7 +335,7 @@ Department/Unit: Immunology & Microbial Disease Work Shift: Day (United States o
 
 ---
 
-## 15. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
+## 16. [MAYBE] Northwell Health | Revenue Cycle Data Analyst - Hybrid (Onsite 1-2+ days per week)
 - Link: https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204367
 - Location: Manhasset, Nassau, United States US
 - Posted: Dec 23 (board gives the date only)
@@ -290,7 +350,7 @@ Job Description Extracting, analyzing, and interpreting revenue cycle data acros
 
 ---
 
-## 16. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
+## 17. [MAYBE] Fifth Third Bank | Senior Quant Analyst - Fixed Income Risk
 - Link: https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Senior-Quant-Analyst---Fixed-Income-Risk_R76316
 - Location: Cincinnati, OH ; Cincinnati, OH (United States of America)
 - Posted: Dec 22 (board gives the date only)
