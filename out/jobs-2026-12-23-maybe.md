@@ -4,11 +4,27 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
+| 1 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
+| 2 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
 
 ---
 
-## 1. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
+## 1. [MAYBE] City of New York | Financial Reporting Analyst
+- Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017603896
+- Location: Queens NY us
+- Posted: Dec 23 06:36 ET
+- Scanner fit: ~71 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, forecast, power bi, sql, credit, reporting, research, risk, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The New York City Department of Correction (DOC) is an integral part of the City’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. The selected candidate will support the agency’s financial operations and executive oversight through the analysis and monitoring of Expense and Capital Budgets, facility cash operations, payment activities, and bank reconciliations. This position is responsible for consolidating, analyzing, and reporting financial and workforce data from multiple sources to support executive decision-making. The ideal candidate will have strong analytical skills, advanced proficiency in Microsoft Excel, and experience developing reports, analyzing data, and improving reporting processes. Familiarity with SQL, Power BI, or other reporting and visualization tools is desirable but not required. The duties and responsibilities of this position include, but are not limited to, the following: - Serve as the primary reporting liaison among Finance and Budget units, coordinating the collection and validation of financial data. - Analyze and monitor the agency’s Expense Budget (OTPS and PS) and Capital Budget, identifying trends, variances, and potential risks. - Track and analyze facility cash operations, banking activity, payment processing, and bank reconciliations. - Maintain and reconcile financial spreadsheets, databases, and internal reporting tools. - Collect and analyze workforce and headcount data, including employee names, titles, ranks, assignments, and personnel movements. - Prepare recurring and ad hoc financial and operational reports, dashboards, and presentations for senior leadership. - Assist with financial projections, budget forecasts, and spending analyses. - Identify opportunities to improve reporting accuracy, data integrity, workflow efficiency, and internal controls. - Perform related duties as assigned. CITY RESEARCH SCIENTIST - 21744 1. For Assignment Level I (only physical, biological and environmental sciences and public health) A master's degree from an accredited college or university with a specialization in an appropriate field of physical, biological or environmental science or in public health. To be appointed to Assignment Level II and above, candidates must have: 1. A doctorate degree from an accredited college or university with specialization in an appropriate field of physical, biological, environmental or social science and one year of full-time experience in a responsible supervisory, administrative or research capacity in the appropriate field of specialization; or 2. A master's degree from an accredited college or university with specialization in an appropriate field of physical, biological, environmental or social science and three years of responsible full-time research experience in the appropriate field of specialization; or 3. Education and/or experience which is equivalent to "1" or "2" above. However, all candidates must have at least a master's degree in an appropriate field of specialization and at least two years of experience described in "2" above. Two years as a City Research Scientist Level I can be substituted for the experience required in "1" and "2" above. NOTE: Probationary Period Appointments to this position are subject to a minimum probationary period of one year. The City of New York is an inclusive
+
+---
+
+## 2. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
 - Link: https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993691002?gh_jid=8993691002
 - Location: Cambridge, MA USA
 - Posted: Dec 22 20:12 ET
