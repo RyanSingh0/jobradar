@@ -5,7 +5,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 23 06:36 ET |
-| 2 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
+| 2 | QuEra Computing | Applied AI Engineer-Intern | 60 | none found (check myvisajobs) | Dec 23 08:17 ET |
+| 3 | Flagship Pioneering | Research Associate, Proteomics | 54 | 3 in data/analytics/finance occupations | Dec 22 20:12 ET |
 
 ---
 
@@ -24,7 +25,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 2. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
+## 2. [MAYBE] QuEra Computing | Applied AI Engineer-Intern
+- Link: https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008
+- Location: Boston, MA, USA
+- Posted: Dec 23 08:17 ET
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: internship
+- Title scope: core | Has: llm, python, pytorch, docker, kubernetes, pipeline | Lacks: -  | Note: no H-1B filings found for this employer internship that says nothing on enrollment: confirm graduates can apply, paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Applied AI Engineer-Intern Role Overview &nbsp; QuEra is standing up a new AI Engineering team to help every group in the company put AI to work. In this role, you will work within a team tasked with turning the highest-value ideas from our company-wide AI workshop into real, deployable tools, and build LLM- and agent-powered software that makes our slow, expensive, and expertise-gated steps faster, cheaper, and more accessible — from machine build and bring up to everyday engineering. A background in quantum computing is not required. Key Responsibilities &nbsp; Work within a team that builds and ships internal AI tools and features end to end — from a rough idea to a deployed and maintained product. Assist in the design and deployment of LLM and agentic systems — retrieval, tool use, orchestration, and evaluation — with sensible guardrails and humans in charge where it matters. Partner with engineering, hardware, operations, and other teams to turn their ideas into working tools they can own. Create shared components, templates, and infrastructure that let other teams build faster. Assist with the rightsizing of models and optimize for cost, latency, and reliability; instrument usage and quality. Required Qualifications &nbsp; Prior software-engineering experience (primarily Python), with prior testing, code review through coursework and/or intern/Co-Op experience. Hands-on experience building LLM-powered applications: prompt and agent design, tool/function calling and MCP-based integrations, retrieval-augmented generation, and rigorous evaluation. Prior work with agentic systems and agentic coding workflows — designing or integrating agents that take actions against real systems safely a plus. Preferred Qualifications &nbsp; LLMOps / MLOps: model serving, monitoring, evals, and cost/latency optimization (right-sizing models). Data and ML engineering: pipelines, embeddings, and vector databases; fine-tuning or adapting models. Deep-learning frameworks (e.g., PyTorch) and experience building or adapting generative models such as diffusion or image generation — useful if the team takes on more model-building work over time. Front-end / UX for internal tools (e.g., React / TypeScript). Experience with modern coding agents and the broader agent-tooling ecosystem. Kubernetes, Docker, and CI/CD tooling. Exposure to scientific, hardware, lab-automation, or other complex operational environments. &nbsp;The approximate hourly rate for this role is $40-$45/HR. We consistently monitor external market data and update base salary ranges accordingly.&nbsp; We determine base compensation decisions on several factors, including as geographic placement, role-specific knowledge, skills, and/or experience.&nbsp; In addition to our base salary offerings, we also provide equity grants for all new hires. QuEra is committed to cultivating a diverse work environment and is proud to be an
+
+---
+
+## 3. [MAYBE] Flagship Pioneering | Research Associate, Proteomics
 - Link: https://boards.greenhouse.io/flagshippioneeringinc/jobs/8993691002?gh_jid=8993691002
 - Location: Cambridge, MA USA
 - Posted: Dec 22 20:12 ET
