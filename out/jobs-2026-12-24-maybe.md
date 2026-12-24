@@ -4,12 +4,28 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 23 20:41 ET |
-| 2 | Caterpillar Inc. | Physical AI Engineer | 52 | 50 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
+| 1 | Healthfirst | Member Data Engineer — Epic Payer Platform | 61 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
+| 2 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 23 20:41 ET |
+| 3 | Caterpillar Inc. | Physical AI Engineer | 52 | 50 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
 
 ---
 
-## 1. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
+## 1. [MAYBE] Healthfirst | Member Data Engineer — Epic Payer Platform
+- Link: https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/Remote/Member-Data-Engineer---Epic-Payer-Platform_R022880
+- Location: Remote ; Remote (United States of America)
+- Posted: Dec 23 (board gives the date only)
+- Scanner fit: ~61 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, etl, llm, sql, credit, data quality, healthcare, pipeline, reporting, validation | Lacks: scala  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Member Data Engineer designs, develops, and supports data solutions for member, enrollment, eligibility, coverage, and demographic information within the Epic Payer Platform. This role ensures member data is accurately acquired, transformed, reconciled, and distributed across operational, reporting, analytics, and downstream systems. The Member Data Engineer partners with business, application, integration, data governance, and vendor teams to maintain high-quality member data throughout implementation and ongoing platform operations. Key Responsibilities Design, build, test, and maintain data pipelines supporting member enrollment, eligibility, demographics, coverage, and benefit-related data. Develop data mappings, transformation logic, validation rules, and reconciliation processes for member data. Support member-data conversion and migration activities, including source analysis, cleansing, loading, validation, and issue resolution. Integrate member data from enrollment platforms, employer groups, government programs, vendors, and other internal or external sources. Monitor data quality, identify discrepancies, and perform root-cause analysis for member, coverage, and eligibility issues. Establish controls to ensure member data is accurate, complete, timely, secure, and compliant with privacy and regulatory requirements. Resolve duplicate-member, member-matching, identifier, coverage-span, and data-synchronization issues. Partner with business and technical teams to translate member-management requirements into scalable data solutions. Maintain data dictionaries, source-to-target mappings, lineage documentation, technical specifications, and support procedures. Support testing, cutover, stabilization, production operations, upgrades, and ongoing optimization of member-data processes. Minimum Qualifications Bachelor’s degree in computer science, information technology, data engineering, analytics, or a related field, or equivalent experience. HS Diploma or GED from an Accredited Institution Experience developing and supporting enterprise data pipelines, data integrations, or data-conversion solutions. Proficiency with SQL and experience with ETL or ELT tools, relational databases, and data-quality frameworks. Experience with healthcare payer member data, including enrollment, eligibility, demographics, coverage, benefit plans, or member identifiers. Knowledge of payer enrollment formats and standards, such as X12 834 transactions, preferred. Experience with member matching, identity resolution, data reconciliation, and duplicate-record management preferred. Experience with Epic payer technologies, healthcare data models, or large-scale healthcare implementations strongly preferred. Understanding of healthcare data privacy, governance, lineage, security, and quality-management practices. Strong analytical, troubleshooting, documentation, and cross-functional communication skills. Relevant Epic, cloud, database, or data engineering certification preferred.
+
+---
+
+## 2. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
 - Link: https://job-boards.greenhouse.io/didi/jobs/8512535
 - Location: San Jose, CA
 - Posted: Dec 23 20:41 ET
@@ -24,7 +40,7 @@ About The Company DiDi's autonomous driving unit was established in 2016 with th
 
 ---
 
-## 2. [MAYBE] Caterpillar Inc. | Physical AI Engineer
+## 3. [MAYBE] Caterpillar Inc. | Physical AI Engineer
 - Link: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-Engineer_R0000410487
 - Location: Irving, Texas ; Irving, Texas (United States of America)
 - Posted: Dec 23 (board gives the date only)
