@@ -5,11 +5,12 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Healthfirst | Member Data Engineer — Epic Payer Platform | 61 | none found (check myvisajobs) | Dec 23 (board gives the date only) |
-| 2 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 23 20:41 ET |
-| 3 | Caterpillar Inc. | Physical AI Engineer | 52 | 50 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
-| 4 | Jefferies | Equity Research Associate - REITs | 44 | 114 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
-| 5 | Becton Dickinson | Senior Engineer – Applied ML/AI Algorithms R&D for Advanced Patient Monitoring | 73 | 5 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
-| 6 | Macy's | Senior, Data Scientist - Operations | 55 | 8 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
+| 2 | Global Partners | Business Intelligence Analyst | 55 | none found (check myvisajobs) | Dec 24 (board gives the date only) |
+| 3 | DiDi Global | Machine Learning Engineer - Agentic AI | 53 | none found (check myvisajobs) | Dec 23 20:41 ET |
+| 4 | Caterpillar Inc. | Physical AI Engineer | 52 | 50 in data/analytics/finance occupations | Dec 23 (board gives the date only) |
+| 5 | Jefferies | Equity Research Associate - REITs | 44 | 114 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
+| 6 | Becton Dickinson | Senior Engineer – Applied ML/AI Algorithms R&D for Advanced Patient Monitoring | 73 | 5 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
+| 7 | Macy's | Senior, Data Scientist - Operations | 55 | 8 in data/analytics/finance occupations | Dec 24 (board gives the date only) |
 
 ---
 
@@ -28,7 +29,22 @@ The Member Data Engineer designs, develops, and supports data solutions for memb
 
 ---
 
-## 2. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
+## 2. [MAYBE] Global Partners | Business Intelligence Analyst
+- Link: https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Business-Intelligence-Analyst_R0032360-1
+- Location: Newton Office ; Newton Office (United States of America)
+- Posted: Dec 24 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, dashboard, excel, power bi, python, r, sql, statistic, tableau, data quality, git, kpi, quantitative, reporting | Lacks: dbt, looker, snowflake  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job Summary: The Business Intelligence Analyst is a core member of the Retail Analytics team within Global Partners' Data, Analytics & Insights (DAI) organization, which supports our convenience stores: Alltown Fresh, XtraMart and Honey Farms. The role bridges the gap between raw data and the decisions that category managers, merchants, pricing and store operations leaders make every week, turning point-of-sale, inventory, cost, promotion and loyalty data into trusted reporting, clear analysis and recommendations they can act on. This is a business intelligence generalist role. The analyst builds and maintains Tableau dashboards and recurring reporting, writes SQL in Snowflake that blends data from multiple sources, contributes to the dbt models that keep our numbers consistent, defines and documents KPIs, and measures whether promotions, pilots and other business changes worked. Just as important is explaining the results, and how confident we can be in them, to audiences from store operations to executive leadership. Much of the team's work touches in-store pricing: how supplier cost changes flow through to retail, where our retails sit against competitors, and what promotions do to margin. Experience with or a strong interest in pricing analytics is a meaningful plus and an area this role can grow into, but it is not a requirement. If this excites you, come join our team! At Global Partners, business starts with people. Since 1933, we’ve believed in taking care of our customers, our guests, our communities, and each other—and that belief continues to guide us. The Global Spirit is how we work to fuel that long term commitment to success. As a Fortune 500 company with 90+ years of experience, we’re proud to fuel communities—responsibly and sustainably. We show up every day with grit, passion, and purpose—anticipating needs, building lasting relationships, and creating shared value. Job Description: Reporting & BI Products: Build, maintain and automate Tableau dashboards and recurring reports that track sales, margin, inventory and promotion performance across the store network; establish report and dashboard templates. Replace manual, ad hoc data pulls with reusable data products the business can use on its own; run tool demos and help users interpret what they see. Data & Modeling: Write SQL in Snowflake that blends point-of-sale, inventory, cost, promotion and loyalty data from multiple sources, and validate the results before they reach the business. Contribute to dbt models, tests and documentation, using Git-based code review, so reporting stays consistent and trusted. Analysis & Insights: Partner with category managers, merchants and operations leaders to turn business questions (“Did this promotion work?” “Which stores should carry this item?”) into focused analyses, then turn the results into clear stories and recommendations for non-technical audiences, including senior leadership. Design measurement plans for promotions, in-store pilots and other business changes (test vs. control stores, A/B tests), and state how confident we can be in each result. Data Quality & Standards: Define, document and standardize KPIs and how each is calculated; reconcile figures across sources and work with data engineering and governance to maintain a single source of truth. Champion BI best practices: documentation, quality assurance, and user acceptance testing for new dashboards and data products. Pricing Analytics (scope grows with experience and interest): Build and maintain reporting that monitors in-store pricing performance: margin by category, how supplier cost changes pass through to retail, and where our retails sit against competitors and the market. Partner with the Pricing and Category Management teams on category pricing reviews; estimate the likely impact of retail changes on units and margin, and present recommendations confidently to senior stakeholders. Collaborate with the data science team on elasticity and promotion analytics, and support automation that makes recurring pricing work faster and more accurate. Additional Job Description: 5–7 years of work experience in quantitative and qualitative analysis, including 3+ years in business intelligence or analytics. Strong SQL, including joins, aggregations and window functions, with the ability to write complex queries that blend data from multiple sources. Experience with Python or R is a plus. 3+ years of hands-on experience with Tableau, Power BI or Looker (Tableau preferred), and a proven ability to build intuitive dashboards that people at every level use to make decisions. Experience with, or a strong desire to learn, the modern data stack (dbt, Snowflake, Git, Fivetran); working knowledge of data modeling concepts (facts, dimensions, grain) and how they shape the numbers a dashboard shows. Demonstrated ability to uncover insights and turn them into clear, actionable recommendations and stories, for audiences from store operations to executive leadership. Experience with experimental design and measurement (A/B tests, test vs. control), and the ability to explain how confident we can be in a result. Knowledge of retail transaction data (point-of-sale, inventory, loyalty) and advanced analytics. Highly organized, with strong attention to detail and the ability to juggle competing priorities from several stakeholders in a fast-paced environment. Outstanding written and verbal communication, and the ability to build effective relationships across the organization and with external partners such as vendors and data providers. Intellectual curiosity and a commitment to sharing knowledge, including openness to new analytics tools such as AI-assisted analysis, with good judgment about where they help and where they fall short. Bonus: experience in retail or convenience-store pricing analytics, such as cost and retail management, competitive benchmarking, elasticity, promotion and margin analysis, or pricing platforms. Proficient with Microsoft Office (Excel, PowerPoint, Word). Bachelor's Degree with a concentration in business, economics or statistics is preferred. Pay Range: $103,000.00 - $154,600.00 The pay range for this position is outlined above. The final amount offered at the start of employment is determined based on factors including, but not limited to, experience level, knowledge, skills, abilities and geographic location, and the Company reserves the right to modify base salary at any time, including for reasons related to individual performance, Company or individual department/team performance and market factors. Our Commitments to You Coins! We offer competitive salaries and opportunities for growth. We have an amazing Talent Development Team who create trainings for growth and job development. Health & Wellness - Medical, Dental, Visions and Life Insurance. Along with additional wellness support. The Road Ahead – We offer 401k and a match component! Professional Development - We provide tuitio [...]
+
+---
+
+## 3. [MAYBE] DiDi Global | Machine Learning Engineer - Agentic AI
 - Link: https://job-boards.greenhouse.io/didi/jobs/8512535
 - Location: San Jose, CA
 - Posted: Dec 23 20:41 ET
@@ -43,7 +59,7 @@ About The Company DiDi's autonomous driving unit was established in 2016 with th
 
 ---
 
-## 3. [MAYBE] Caterpillar Inc. | Physical AI Engineer
+## 4. [MAYBE] Caterpillar Inc. | Physical AI Engineer
 - Link: https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-Engineer_R0000410487
 - Location: Irving, Texas ; Irving, Texas (United States of America)
 - Posted: Dec 23 (board gives the date only)
@@ -58,7 +74,7 @@ Career Area: Technology, Digital and Data Job Description: Your Work Shapes the 
 
 ---
 
-## 4. [MAYBE] Jefferies | Equity Research Associate - REITs
+## 5. [MAYBE] Jefferies | Equity Research Associate - REITs
 - Link: https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5242
 - Location: New York, NY, United States US
 - Posted: Dec 24 (board gives the date only)
@@ -73,7 +89,7 @@ Jefferies is seeking a Associate for its Real Estate Investments Trust (REITs) E
 
 ---
 
-## 5. [MAYBE] Becton Dickinson | Senior Engineer – Applied ML/AI Algorithms R&D for Advanced Patient Monitoring
+## 6. [MAYBE] Becton Dickinson | Senior Engineer – Applied ML/AI Algorithms R&D for Advanced Patient Monitoring
 - Link: https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---Irvine-Laguna-Canyon/Senior-Engineer---Applied-ML-AI-Algorithms-R-D-for-Advanced-Patient-Monitoring_R-562322-1
 - Location: USA CA - Irvine Laguna Canyon ; USA CA - Irvine Laguna Canyon (United States of America)
 - Posted: Dec 24 (board gives the date only)
@@ -88,7 +104,7 @@ Jefferies is seeking a Associate for its Real Estate Investments Trust (REITs) E
 
 ---
 
-## 6. [MAYBE] Macy's | Senior, Data Scientist - Operations
+## 7. [MAYBE] Macy's | Senior, Data Scientist - Operations
 - Link: https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95367
 - Location: Johns Creek, GA, United States US
 - Posted: Dec 24 (board gives the date only)
