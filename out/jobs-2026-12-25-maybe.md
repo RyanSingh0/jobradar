@@ -5,7 +5,9 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | City of New York | Business Intelligence Analyst | 76 | none found (check myvisajobs) | Dec 25 06:31 ET |
-| 2 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 25 06:04 ET |
+| 2 | Clera | Clinical Data Engineer | 74 | none found (check myvisajobs) | Dec 25 12:21 ET |
+| 3 | Clera | Data Scientist | 55 | none found (check myvisajobs) | Dec 25 12:21 ET |
+| 4 | City of New York | Data Scientist | 54 | none found (check myvisajobs) | Dec 25 06:04 ET |
 
 ---
 
@@ -24,7 +26,117 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 2. [MAYBE] City of New York | Data Scientist
+## 2. [MAYBE] Clera | Clinical Data Engineer
+- Link: https://jobs.ashbyhq.com/Clera/261db5d2-7a4b-4195-b2f5-6aca9bb24a12
+- Location: San Francisco United States
+- Posted: Dec 25 12:21 ET
+- Scanner fit: ~74 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, dashboard, machine learning, postgres, python, sql, cohort, healthcare, pipeline, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Build the clinical data layer for an AI-focused life sciences platform, turning patient-level data from healthcare and research sources into consistent, usable datasets. You will work hands-on with bioinformaticians, machine learning engineers, and data partners to prepare reliable clinical data for model training.
+
+
+WHAT YOU'LL DO
+
+ - Design and maintain clinical data schemas, migrations, constraints, and integrity tests.
+
+ - Build pipelines that map varied clinical data formats to a unified model using controlled vocabularies.
+
+ - Ingest partner data with tested, repeatable loaders, quality reports, versioned snapshots, and source lineage.
+
+ - Maintain links between clinical records and molecular data across disease areas.
+
+ - Build dashboards and data explorers for browsing cohorts and clinical variables.
+
+ - Implement tested, documented access controls that enforce data-use agreements.
+
+ - Review incoming data with partners and identify issues before they propagate.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 2 to 5 years building data pipelines or databases for clinical, health, or other sensitive data, with relevant production experience in a healthcare or biotech setting; strong clinical-data research work paired with production experience is also relevant.
+
+ - Hands-on Python and SQL skills, with experience in Postgres or a similar relational database, schema design, migrations, and testing.
+
+ - Familiarity with EHR and registry data, diagnoses, treatments, outcomes, and standards such as OMOP, FHIR, ICD, and LOINC.
+
+ - Experience with a major cloud provider, preferably AWS, and workflow or orchestration tools.
+
+ - Hands-on use of modern AI tools in data engineering, with attention to validation, human review, and patient-data protection.
+
+ - Exposure to sensitive data governed by HIPAA or GDPR, strong data-quality and documentation habits, and enough ML literacy to understand training-set needs.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 3. [MAYBE] Clera | Data Scientist
+- Link: https://jobs.ashbyhq.com/Clera/9a033205-5355-4454-9efc-4ab474d024d9
+- Location: San Francisco United States
+- Posted: Dec 25 12:21 ET
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, pandas, python, pytorch, sql, statistic, ai agent, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Join an early-stage data and AI team to turn human reaction data into reliable signals and training data. You will work across data, machine learning, and product to improve behavioral analytics models and AI agents.
+
+
+WHAT YOU'LL DO
+
+ - Build pipelines that transform video, audio, and behavioral responses into clean, labeled datasets and feedback for model training.
+
+ - Define labeling taxonomies, annotation guidelines, and quality-control processes.
+
+ - Create evaluation frameworks and metrics to measure model and agent performance against human judgment.
+
+ - Develop models that interpret non-verbal signals such as attention, emotion, and engagement, and quantify uncertainty.
+
+ - Work with enterprise customers to shape their questions into experiments and analyses.
+
+ - Partner with engineering to bring data and modeling workflows into production.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - At least 3 years of industry experience as a Data Scientist or ML Scientist.
+
+ - Hands-on experience with training-data generation, human-in-the-loop labeling, RLHF, preference data, or model evaluation.
+
+ - Experience at an AI data lab or in a comparable applied AI data environment.
+
+ - Strong Python and SQL skills, with experience using pandas, NumPy, and PyTorch or a similar ML framework.
+
+ - A solid grounding in statistics and experimental design.
+
+ - Comfort working with messy, multimodal data, including video, audio, computer vision, or behavioral signals.
+
+ - Computer vision, affective computing, behavioral or biometric signals, LLM or agent evaluations, and enterprise customer experience are beneficial.
+
+ - Comfortable taking ownership in an ambiguous startup environment and working directly with customers.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 4. [MAYBE] City of New York | Data Scientist
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017623916
 - Location: New York City NY us
 - Posted: Dec 25 06:04 ET
