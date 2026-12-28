@@ -6,9 +6,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | OpenArt AI | Product Data Scientist (Growth) | 76 | none found (check myvisajobs) | Dec 28 02:07 ET |
 | 2 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
-| 3 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
-| 4 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
-| 5 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 3 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 28 12:02 ET |
+| 4 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
+| 5 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 6 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
 
 ---
 
@@ -176,7 +177,57 @@ Company : Highmark Health Job Description : JOB SUMMARY This individual plays a 
 
 ---
 
-## 3. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+## 3. [MAYBE] Clera | AI Engineer, Core Product
+- Link: https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023
+- Location: San Francisco United States
+- Posted: Dec 28 12:02 ET
+- Scanner fit: ~60 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, machine learning, nlp, python, pipeline | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Build and operate production AI features for an AI-powered recruiting marketplace. This role spans LLM agents, retrieval and ranking, RAG, and evaluation, with work across model integration and backend infrastructure to improve how candidates and employers connect.
+
+
+WHAT YOU'LL DO
+
+ - Design and deploy LLM-powered agents for core recruiting workflows.
+
+ - Build retrieval and ranking systems that surface relevant candidate and employer matches.
+
+ - Develop and maintain RAG pipelines that ground AI outputs in reliable data.
+
+ - Evaluate model performance, track quality metrics, and iterate on results.
+
+ - Operate production systems, monitor performance, and respond to issues.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Experience building and shipping production AI systems, particularly with LLMs.
+
+ - A strong foundation in machine learning, information retrieval, or NLP.
+
+ - Proficiency in Python and familiarity with modern ML frameworks and tools.
+
+ - Hands-on experience with retrieval, ranking, and RAG systems.
+
+ - Ability to work across model development and backend systems.
+
+ - Experience evaluating AI performance and operating production systems.
+
+
+LOCATION
+
+On-site in San Francisco, California, United States.
+
+---
+
+## 4. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169121889
 - Location: Chicago IL us
 - Posted: Dec 28 09:17 ET
@@ -191,7 +242,7 @@ The Research Assistant reflects NM's mission, vision, and values, adheres to the
 
 ---
 
-## 4. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 5. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813007
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 28 (board gives the date only)
@@ -206,7 +257,7 @@ Investor confidence is built through accuracy, responsiveness, and strong contro
 
 ---
 
-## 5. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+## 6. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 28 (board gives the date only)
