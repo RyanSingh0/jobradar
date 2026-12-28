@@ -9,12 +9,13 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
 | 4 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 28 12:02 ET |
 | 5 | Robert Bosch Venture Capital | AI Research Scientist - Safety | 59 | none found (check myvisajobs) | Dec 28 12:56 ET |
-| 6 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 53 | none found (check myvisajobs) | Dec 28 15:08 ET |
-| 7 | Nourish | Provider Success Associate | 50 | 3 in data/analytics/finance occupations | Dec 28 12:29 ET |
-| 8 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
-| 9 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
-| 10 | Humana | Senior Digital Marketing Analytics Professional | 60 | 72 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
-| 11 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 6 | CNA Insurance | SIU Analytics Consultant | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
+| 7 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 53 | none found (check myvisajobs) | Dec 28 15:08 ET |
+| 8 | Nourish | Provider Success Associate | 50 | 3 in data/analytics/finance occupations | Dec 28 12:29 ET |
+| 9 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
+| 10 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 11 | Humana | Senior Digital Marketing Analytics Professional | 60 | 72 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 12 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
 
 ---
 
@@ -314,7 +315,22 @@ Lead strategic research and engineering initiatives in AI safety, alignment, and
 
 ---
 
-## 6. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+## 6. [MAYBE] CNA Insurance | SIU Analytics Consultant
+- Link: https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Downers-Grove-IL-USA/SIU-Analytics-Consultant_R-8514
+- Location: Downers Grove, IL, USA ; Downers Grove, IL, USA (United States of America)
+- Posted: Dec 28 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, r, sql, tableau, fraud, reporting, research | Lacks: sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+You have a clear vision of where your career can go. And we have the leadership to help you get there. At CNA, we strive to create a culture in which people know they matter and are part of something important, ensuring the abilities of all employees are used to their fullest potential. Applies knowledge of data analytics or intelligence gathering to support the development and implementation of analytical solutions to identify and prevent claim fraud. Provides advice, direction, and support to investigators, technical claim team, and counsel on the analysis of internal and external data sources. Creates business intelligence reports to advance fraud identification and prevention efforts. JOB DESCRIPTION: Essential Duties & Responsibilities Performs a combination of duties in accordance with departmental guidelines: Identifies and assesses suspected claim or provider fraudulent activity by following Best Practice Guidelines and conducting detailed analysis of internal and external sources of information. Recognizes patterns and trends indicative of claimant, provider, or network fraud activity by researching and evaluating information and data. Generates leads and supports investigations by completing timely and thorough data or intelligence analysis and providing insights. Develops and executes analytical strategy independently or in collaboration with others by identifying and researching information sources, providing advice and recommendations for resolution. Communicates findings, conclusions and recommendations by documenting detailed, accurate comprehensive business intelligence reports. Provides visibility to activities and trends by analyzing, summarizing, and reporting on key metrics; identifies opportunities and participates in the design and implementation of process or procedural improvements. Participates in building and enhancing organizational capabilities by developing and assisting in the delivery of fraud awareness or regulatory compliance training. Contributes to knowledge sharing with outside agencies by presenting cases of suspected claim fraud and/or testifying on behalf of the company in civil or criminal matters. Continuously develops knowledge and expertise related to insurance fraud by keeping current on related law, regulations, trends, and emerging issues and participating in insurance fraud or related professional associations. May perform additional duties as assigned. Reporting Relationship Typically Manager or Director Skills, Knowledge and Abilities Solid knowledge of property and casualty claim handling practices. Strong technical knowledge of practices, techniques, and software related to data and intelligence analysis. Strong interpersonal, oral, and written communication skills; ability to clearly communicate complex issues. Ability to interact and collaborate with internal and external business partners, including outside agencies. Ability to work independently, exercise good judgment, and make sound business decisions. Detail oriented with strong organization and time management skills. Strong ability to analyze complex problems and develop effective solutions. Proficiency with Microsoft Office applications and similar business software, and solid understanding of relational databases information querying techniques. Ability to adapt to change and value diverse opinions and ideas. Ability to manage complex, ambiguous matters. May participate in implementing long term strategies in support of the business. Ability to travel occasionally (less than 10%). Education and Experience Bachelor's degree or equivalent professional experience. Minimum of three to five years of experience in data analytics, predictive modeling, or intelligence gathering related to insurance fraud or similar field. Experience and proficiency using analytics tools (e.g., Analyst's Notebook, Excel, Tableau, NetMap, SAS, R, etc.). Experience with SQL highly desired. Professional certification or designation related to fraud investigations strongly preferred (e.g., CFE, CIFA, or similar). I n certain jurisdictions, CNA is legally required to include a reasonable estimate of the compensation for this role. In District of Columbia , California, Colorado, Connecticut, Illinois , Maryland , Massachusetts , New York and Washington, the national base pay range for this job level is $54,000 to $103,000 annually. Salary determinations are based on various factors, including but not limited to, relevant work experience, skills, certifications and location. CNA offers a comprehensive and competitive benefits package to help our employees – and their family members – achieve their physical, financial, emotional and social wellbeing goals. For a detailed look at CNA’s benefits, please visit cnabenefits.com . CNA utilizes AI-enabled technology during the recruiting process. For more information, please visit our careers page . CNA is committed to providing
+
+---
+
+## 7. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169167149
 - Location: Chicago IL us
 - Posted: Dec 28 15:08 ET
@@ -329,7 +345,7 @@ The Research Assistant reflects NM's mission, vision, and values, adheres to the
 
 ---
 
-## 7. [MAYBE] Nourish | Provider Success Associate
+## 8. [MAYBE] Nourish | Provider Success Associate
 - Link: https://job-boards.greenhouse.io/usenourish/jobs/5520628008
 - Location: New York, NY or Remote
 - Posted: Dec 28 12:29 ET
@@ -344,7 +360,7 @@ About Us Health is the most important thing in life, and the American healthcare
 
 ---
 
-## 8. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+## 9. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169121889
 - Location: Chicago IL us
 - Posted: Dec 28 09:17 ET
@@ -359,7 +375,7 @@ The Research Assistant reflects NM's mission, vision, and values, adheres to the
 
 ---
 
-## 9. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 10. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813007
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 28 (board gives the date only)
@@ -374,7 +390,7 @@ Investor confidence is built through accuracy, responsiveness, and strong contro
 
 ---
 
-## 10. [MAYBE] Humana | Senior Digital Marketing Analytics Professional
+## 11. [MAYBE] Humana | Senior Digital Marketing Analytics Professional
 - Link: https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Senior-Digital-Marketing-Analytics-Professional_R-437484
 - Location: Remote Nationwide ; Remote Nationwide (United States of America)
 - Posted: Dec 28 (board gives the date only)
@@ -389,7 +405,7 @@ Become a part of our caring community The Senior Digital Marketing Analytics Pro
 
 ---
 
-## 11. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+## 12. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 28 (board gives the date only)
