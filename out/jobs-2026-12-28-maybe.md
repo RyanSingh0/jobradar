@@ -6,7 +6,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | OpenArt AI | Product Data Scientist (Growth) | 76 | none found (check myvisajobs) | Dec 28 02:07 ET |
 | 2 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
-| 3 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 3 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
+| 4 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
 
 ---
 
@@ -174,7 +175,22 @@ Company : Highmark Health Job Description : JOB SUMMARY This individual plays a 
 
 ---
 
-## 3. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+## 3. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+- Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169121889
+- Location: Chicago IL us
+- Posted: Dec 28 09:17 ET
+- Scanner fit: ~44 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, statistic, classification, credit, research | Lacks: sas  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The Research Assistant reflects NM's mission, vision, and values, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines, and other regulatory and accreditation standards. Responsibilities: Administering a variety of instruments to evaluate functional levels of psychiatric patients. Coordinate research activities, e.g., establishes a database, schedules interview, sends mailings, conducts literature searches, retrieves journal articles and books, drafts letters, ordering materials. Collects, enters, and analyzes data. Familiar with software packages, i.e., spreadsheets (4th dimension), Endnotes, and statistical packages for the Social Sciences (SPSS, SAS, and STATVIEW), is desirable. Knowledge of Macintosh DOS, and Unix operating systems is also desirable. Tracking and follow-up of study participants when appropriate. Establishes and maintains project and subject files in paper and computer form as appropriate. Trains appropriate personnel in the protocols established for the project. Supervision and follow-up of trainees may also be required. Interfaces with individuals (teachers, case worker, social workers, psychologists, psychiatrists) and departments affected by the research projects being conducted or who may need to utilize the results of the research. Required: Bachelor’s degree in psychology Knowledgeable of statistics and research design, grant writing, intermediate to advanced computer skills. Preferred: Prefer experience interviewing patients. Northwestern Medicine is an equal opportunity employer (disability, VETS) and does not discriminate in hiring or employment on the basis of age, sex, race, color, religion, national origin, gender identity, veteran status, disability, sexual orientation or any other protected status. Background Check Northwestern Medicine conducts a background check that includes criminal history on newly hired team members and, at times, internal transfers. If you are offered a position with us, you will be required to complete an authorization and disclosure form that gives Northwestern Medicine permission to run the background check. Results are evaluated on a case-by-case basis, and we follow all local, state, and federal laws, including the Illinois Health Care Worker Background Check Act. Artificial Intelligence Disclosure Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person. Benefits We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well-being while providing protection for unexpected life events. Click on or copy and paste URL to your browser to view detailed benefits information https://jobs.nm.org/benefits Please refer to the Benefits Eligibility by Employment Classification to determine benefits eligibility for job postings. If sign-on bonus is included in a job posting eligibility is as followed: Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible.
+
+---
+
+## 4. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 28 (board gives the date only)
