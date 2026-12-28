@@ -9,10 +9,12 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
 | 4 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 28 12:02 ET |
 | 5 | Robert Bosch Venture Capital | AI Research Scientist - Safety | 59 | none found (check myvisajobs) | Dec 28 12:56 ET |
-| 6 | Nourish | Provider Success Associate | 50 | 3 in data/analytics/finance occupations | Dec 28 12:29 ET |
-| 7 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
-| 8 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
-| 9 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 6 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 53 | none found (check myvisajobs) | Dec 28 15:08 ET |
+| 7 | Nourish | Provider Success Associate | 50 | 3 in data/analytics/finance occupations | Dec 28 12:29 ET |
+| 8 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
+| 9 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 10 | Humana | Senior Digital Marketing Analytics Professional | 60 | 72 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 11 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
 
 ---
 
@@ -312,7 +314,22 @@ Lead strategic research and engineering initiatives in AI safety, alignment, and
 
 ---
 
-## 6. [MAYBE] Nourish | Provider Success Associate
+## 6. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+- Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169167149
+- Location: Chicago IL us
+- Posted: Dec 28 15:08 ET
+- Scanner fit: ~53 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, python, r, classification, credit, quantitative, research | Lacks: matlab  | Note: no H-1B filings found for this employer
+- Eligibility: CHECK | Processes reimbursements for travel expenses, monitors & distributes petty cash and coordinates fund distribution among multiple sponsors and clinical sites.
+
+### Job description
+
+The Research Assistant reflects NM's mission, vision, and values, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines, and other regulatory and accreditation standards. The Center for Circadian and Sleep Medicine conducts Sleep and Circadian research which requires research staff to work evenings, overnight, early mornings, and weekends as needed to complete multi-day subject visits that include polysomnography testing as well as multiple neurobehavioral and cognitive test batteries. Responsibilities: Recruits and schedules study participants. Reviews & obtains informed consent, Conducts interviews/collects survey data, reviews medical records, Scores test results. Consults with nurses & physicians to determine pretreatment & eligibility requirements of protocol from completion to registration of participants. Facilitates communication with key personnel & participants to maintain project study flow. Maintains detailed records of results which may include collecting, extracting & entering data; &/or preparing basic charts & graphs. Performs scientific literature searches in support of research and timely collects, inputs, organizes, and analyzes data through standardized clinical scales. Collect, input, organize, and analyze data from research participants including quantitative and qualitative data. If needed, design instruments for data solicitation. Completes portions of grant applications &/or documents associated with current local, state, & federal regulatory guidelines, requirements, laws & research protocols. Processes reimbursements for travel expenses, monitors & distributes petty cash and coordinates fund distribution among multiple sponsors and clinical sites. Performs other duties as assigned. Required: Successful completion of a full 4-year course of study in an accredited college or university leading to a bachelor's or higher degree in a major such as social or health science or related; OR appropriate combination of education and experience and 2 years' research study or other relevant experience required; Must complete NU's IRB CITI training before interacting with any participants & must re-certify every 3 years. Knowledgeable of research in human subjects. Preferred: Prefer experience interviewing research participants. Expertise in working with polysomnography equipment, including the set-up and performance of Polysomnographic studies or successful completion of a training program in Polysomnography at an allied health school Experience working overnight and irregular work hours Experience working in academia, research, or medical industry Experience coding or programming, e.g., MATLAB, Python, R, etc… Computer Proficiency in FSM/NU systems Demonstrate the ability to score and process sleep records Phlebotomy Current CPR/BLS Certification Competencies/Performance Expectations: Please refer to NMHC Performance (Standard/Leadership) Competencies. Northwestern Medicine
+
+---
+
+## 7. [MAYBE] Nourish | Provider Success Associate
 - Link: https://job-boards.greenhouse.io/usenourish/jobs/5520628008
 - Location: New York, NY or Remote
 - Posted: Dec 28 12:29 ET
@@ -327,7 +344,7 @@ About Us Health is the most important thing in life, and the American healthcare
 
 ---
 
-## 7. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+## 8. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169121889
 - Location: Chicago IL us
 - Posted: Dec 28 09:17 ET
@@ -342,7 +359,7 @@ The Research Assistant reflects NM's mission, vision, and values, adheres to the
 
 ---
 
-## 8. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 9. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813007
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 28 (board gives the date only)
@@ -357,7 +374,22 @@ Investor confidence is built through accuracy, responsiveness, and strong contro
 
 ---
 
-## 9. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+## 10. [MAYBE] Humana | Senior Digital Marketing Analytics Professional
+- Link: https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Senior-Digital-Marketing-Analytics-Professional_R-437484
+- Location: Remote Nationwide ; Remote Nationwide (United States of America)
+- Posted: Dec 28 (board gives the date only)
+- Scanner fit: ~60 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 72 in data/analytics/finance occupations
+- Type: full-time (40 h/week stated)
+- Title scope: core | Has: a/b test, dashboard, data quality, git, healthcare, reporting, risk | Lacks: -  | Note: title says Senior/II: asks 1 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Become a part of our caring community The Senior Digital Marketing Analytics Professional develops marketing strategies and delivers promotional marketing messages to consumers online with the intent of generating traffic and sales on the organization's e-commerce site through conception, coordination, and control of Internet/Digital Marketing. The Senior Digital Marketing Analytics Professional work assignments involve moderately complex to complex issues where the analysis of situations or data requires an in-depth evaluation of variable factors. Key responsibilities Business listings and local discovery · Manage and optimize location and provider listings across Google Business Profile, Google Maps, Apple Business Connect, Healthgrades, and other relevant directories, using platforms such as Yext, Reputation.com and MapLabs. · Maintain accurate names, addresses, phone numbers, hours, services, categories, and website links. Audit data quality; resolve verification, duplicate-listing, and synchronization issues; and document repeatable processes. · Coordinate listing updates for openings, acquisitions, relocations, provider changes, and closures. Publish timely holiday, weather, and temporary-closure updates in partnership with operations. · Develop useful, brand-aligned profile content, including posts, photography, and service information, to improve discovery and help consumers take the next step. Analytics, experimentation, and business impact · Analyze listing, website, competitive insights and reputation performance to identify opportunities to increase relevant inquiries, engagement, and conversion. Partner with analytics teams to connect profile activity to qualified leads and acquisition outcomes using approved measurement methods. · Design, execute, and evaluate A/B tests of content, calls to action, and connected digital experiences where supported. Use controlled location-level pilots when direct A/B testing is unavailable; define hypotheses, success measures, and comparison groups before launch. · Build clear dashboards and recommendations that distinguish visibility and engagement from lead and acquisition outcomes. Prioritize improvements based on impact, share findings, and scale successful approaches. Online reviews and consumer engagement · Monitor reviews daily during assigned coverage hours. Respond with urgency, empathy, and compliance-approved language within established service-level expectations; promptly route sensitive or urgent concerns to appropriate teams and track handoffs. · Protect patient and consumer privacy in public responses and direct individual concerns to approved private channels. Maintain response templates and review any automation for accuracy, tone, and appropriate escalation. · Develop and improve voluntary, unbiased review-generation and engagement initiatives with field teams. Use approved outreach, signage, and education without incentives, selective positive-review requests, or pressure to leave reviews. · Analyze review themes and sentiment, share actionable consumer-feedback insights, and partner with operations, customer care, and compliance on improvements. Flag policy-violating reviews through the appropriate platform process. Cross-functional and vendor coordination · Partner with internal teams and platform vendors to resolve issues, coordinate launches, and maintain reliable workflows. Communicate priorities, dependencies, and risks clearly and follow through to completion. Use your skills to make an impact Required qualifications 1+ year of experience managing online reviews, consumer feedback, or reputation management initiatives, and/or social media. 2+ years of experience in digital marketing, marketing analytics, SEO, reputation management, or related fields. 2+ years of experience analyzing digital marketing performance, including website traffic, consumer engagement, lead generation, or conversions using analytics and reporting tools. Strong written communication and collaboration skills, with the ability to explain insights clearly and follow brand, privacy, and compliance requirements. Preferred qualifications — not required Bachelor's degree in Marketing, Business, Communications, Analytics, or related field, or equivalent professional experience. 1+ year of experience conducting A/B testing, conversion optimization, or controlled marketing experiments. Experience creating or scaling online review-generation or consumer-engagement programs. Experience managing vendors, agencies, or platform providers, including deliverables and service performance. Experience in healthcare or another regulated industry, including familiarity with HIPAA and privacy-sensitive communications. Experience with Yext, MapLabs, healthcare directories, web analytics, or dashboarding tools.\ Additional Information This position operates under Eastern Standard Time (EST) hours. This position may require travel 1-2 times a year. What success looks like Accurate, reliable listings; stronger local discovery and engagement; measurable improvement in qualified inquiries or conversions where tracking is available; timely, privacy-safe review responses and escalations; and a consistent testing discipline that turns insights into repeatable improvements. Success includes authentic feedback and actionable consumer insights—not ratings alone.v Work at Home Requirements: To ensure Home or Hybrid Home/Office employees’ ability to work effectively, the self-provided internet service of Home or Hybrid Home/Office employees must meet the following criteria: At minimum, a download speed of 25 Mbps and an upload speed of 10 Mbps is required; wireless, wired cable or DSL connection is suggested. In certain roles, the minimum recommended internet speed required by Humana may not be sufficient for business needs. Humana reserves the right to require associates to upgrade their internet service if necessary. Work from a dedicated space lacking ongoing interruptions to protect member PHI / HIPAA information. Travel: While this is a remote position, occasional travel to Humana's offices for training or meetings may be required. Scheduled Weekly Hours 40 Pay Range The compensation range below reflects a good faith estimate of starting base pay for full time (40 hours per week) employment at the time of posting. The pay range may be higher or lower based on geographic location and individual pay will vary based on demonstrated job related skills, knowledge, experience, education, certifications, etc. $86,300 - $118,700 per year This job is eligible for a bonus incentive plan. This incentive opportunity is based upon company and/or individual performance. Description of Benefits Humana, Inc. and its affiliated subsidiaries (collectively, “Humana”) offers competitive benefits that support whole-person well-being. Associate benefits are designed to encourage personal wellness and smart healthcare decisions for you and your family while also knowing your  [...]
+
+---
+
+## 11. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 28 (board gives the date only)
