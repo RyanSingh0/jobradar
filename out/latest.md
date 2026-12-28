@@ -1,43 +1,47 @@
-# Sweep 2026-12-28 12:08 ET: 4651 boards, 13 new matches, 4 kept, 1993 board errors, 1246s
+# Sweep 2026-12-28 13:08 ET: 4651 boards, 12 new matches, 7 kept, 2036 board errors, 1095s
 
 Alert inbox: no new relevant alert postings
-- [HOT] Cencora | AI Engineer – GenAI Application Development | fit~61 | https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Texas/AI-Engineer---GenAI-Application-Development_R2614939
-- [CHECK] BCBST | Senior AI Workflow Engineer | fit~0 | https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Senior-AI-Workflow-Engineer_R-52284 | description not readable by the scanner; open the link
-- [CHECK] Fidelity Investments | Analyst, Corporate Actions | fit~0 | https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Jersey-City-NJ/Analyst--Corporate-Actions_2137124 | description not readable by the scanner; open the link
-- [MAYBE] Clera | AI Engineer, Core Product | fit~60 | https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023 | no H-1B filings found for this employer
-- [LOW] Staples | Sr Analyst Financial II | fit~71 | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/79068 | senior title below the bar
-- [SKIP] Clera | Data Scientist | fit~- | https://jobs.ashbyhq.com/Clera/d96bfcd4-dcb8-445f-a55f-323526b970f9 | eligibility: "Visa sponsorship is not available."
-- [SKIP] ID.me | Senior Data Scientist, Marketing Analytics | fit~- | https://job-boards.greenhouse.io/idme/jobs/8240784003 | asks 5+ years
-- [SKIP] SpaceX | Sr. Business Analyst (Starlink Platform Integrity) | fit~- | https://boards.greenhouse.io/spacex/jobs/9000803002?gh_jid=9000803002 | eligibility: "Ability to travel as needed for business (15%) This position is based in Bastrop, TX and requires being onsite—remote work not considered Must be able to work extended hours and weekends as needed ITAR REQUIREMENTS: To c"
-- [SKIP] SpaceX | Sr. Platform Integrity Analyst (Starlink) | fit~- | https://boards.greenhouse.io/spacex/jobs/9000804002?gh_jid=9000804002 | eligibility: "ITAR REQUIREMENTS: To conform to U.S."
-- [SKIP] Mayo Clinic | Senior AI/ML Engineer (Hybrid) | fit~- | https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/389294 | eligibility: "This vacancy is not eligible for sponsorship/ we will not sponsor or transfer visas for this position."
-- [SKIP] eBay | MTS 2, AI Platforms | fit~- | https://ebay.wd5.myworkdayjobs.com/apply/job/Austin/MTS-2--AI-Platforms_R0077918 | asks 8+ years
-- [SKIP] EverCommerce | GM, Insights Products | fit~- | https://evercommerce.wd1.myworkdayjobs.com/evercommerce_careers/job/Remote--US/GM--Insights-Products_R-106819 | asks 8+ years
-- [SKIP] Guidehouse | Cleared Data Analyst | fit~- | https://guidehouse.wd1.myworkdayjobs.com/external/job/US---DC-Washington/Cleared-Data-Analyst_47740 | eligibility: "Job Family : Data Science Consulting Travel Required : Up to 10% Clearance Required : Active Secret What You Will Do : Our consultants on the Defense & Security AI & Data team help clients maximize the value of their dat"
+- [HOT] Goldman Sachs | The Core Engineering, New York, Associate, Quantitative Engineering | fit~68 | https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/180216
+- [CHECK] Capital Group | Senior Product Associate | fit~0 | https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/San-Antonio/Senior-Product-Associate_JR7487 | description not readable by the scanner; open the link
+- [CHECK] Dentsu | Media Planning Analyst | fit~0 | https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Cudinamarca/Media-Planning-Analyst_R1139882-1 | description not readable by the scanner; open the link
+- [CHECK] Graco | Senior Financial Analyst | fit~0 | https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Minneapolis-Minnesota-USA-Tech-Center/Senior-Financial-Analyst_R0023006-1 | description not readable by the scanner; open the link
+- [MAYBE] Allegiant Air | Crew Pay Compliance Analyst | fit~73 | https://jobs.lever.co/allegiantair/8e4baeb7-4193-4ba2-a340-c667a850daf2 | broad title
+- [MAYBE] Robert Bosch Venture Capital | AI Research Scientist - Safety | fit~59 | https://jobs.smartrecruiters.com/BoschGroup/744000169154480 | no H-1B filings found for this employer
+- [MAYBE] Nourish | Provider Success Associate | fit~50 | https://job-boards.greenhouse.io/usenourish/jobs/5520628008
+- [LOW] Abbott | Workday Associate Analyst, Data Integrity | fit~45 | https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/Workday-Associate-Analyst--Data-Integrity_31169803-1
+- [SKIP] Clera | Senior Forward Deployed Strategist | fit~- | https://jobs.ashbyhq.com/Clera/c9f6d14e-37c2-49df-a4fa-0a89ccb8c310 | eligibility: "Visa sponsorship is not available."
+- [SKIP] Clera | Senior Forward Deployed Engineer | fit~- | https://jobs.ashbyhq.com/Clera/6ba54ea1-dd32-4986-b55d-0cac66c82349 | eligibility: "Visa sponsorship is not available."
+- [SKIP] American Express | Senior Analyst-Risk Management (Corporate Product Misuse) | fit~- | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018445 | eligibility: "is required as the company will not pursue visa sponsorship for this position."
+- [SKIP] Mirantis | Senior AI Infrastructure & Platform Operations Engineer | fit~- | https://jobs.smartrecruiters.com/Mirantis/744000169150584 | asks 7+ years
 
 ## Board errors
 - 2020 Companies (workday:2020companies.wd1:external_careers): HTTPError HTTP Error 429: Too Many Requests
-- 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 429: Too Many Requests
+- 23andMe (workday:23andme.wd5:23): HTTPError HTTP Error 403: Forbidden
 - 3PillarGlobal (lever:3pillarglobal:): HTTPError HTTP Error 404: Not Found
 - 4AG Robotics (rippling:4ag:): HTTPError HTTP Error 403: Forbidden
 - 60decibelsinc (greenhouse:60decibelsinc:): HTTPError HTTP Error 404: Not Found
 - AAA Club Alliance (workday:aaaie.wd1:csaacareers): HTTPError HTTP Error 429: Too Many Requests
-- AAA Club Alliance (workday:ace.wd5:careers): HTTPError HTTP Error 429: Too Many Requests
-- ABB (workday:abb.wd3:external_career_page): stage deadline reached
+- AAA Mountainwest Group (workday:ncnu.wd1:aaa_ncnu_careers): HTTPError HTTP Error 429: Too Many Requests
+- ABB (workday:abb.wd3:external_career_page): HTTPError HTTP Error 429: Too Many Requests
+- ABC Supply (workday:abcsupply.wd1:abcsupplycareers): stage deadline reached
 - AES (workday:aes.wd1:AES_US): stage deadline reached
 - AES (workday:aes.wd1:aes_clean_energy): stage deadline reached
 - AI Fund (lever:aifund:): HTTPError HTTP Error 404: Not Found
 - AIG (workday:aig.wd1:aig): stage deadline reached
-- AIG (workday:aig.wd1:early_careers): stage deadline reached
 - ALFA LAVAL (workday:alfalaval.wd3:Alfa_Laval_jobs): stage deadline reached
+- AMA (workday:albertamotorassociation.wd3:ama): stage deadline reached
 - AMCA (greenhouse:amca:): HTTPError HTTP Error 404: Not Found
 - AMERICAN SYSTEMS (icims:careers-americansystems.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- AMN Healthcare (workday:amn.wd1:amn_careers): stage deadline reached
 - APEX Analytix (rippling:apexanalytix-careers:): HTTPError HTTP Error 403: Forbidden
+- APM Terminals (workday:maersk.wd3:APMT_Careers): stage deadline reached
+- ARRAY Technologies (workday:arraytechinc.wd5:Array_Careers): stage deadline reached
 - ASDA (workday:asda.wd103:AsdaJobs): stage deadline reached
 - ASM Global (workday:asmglobal.wd1:careers): stage deadline reached
 - ASML (workday:asml.wd3:asmlext1): stage deadline reached
+- AT&T (workday:att.wd1:ATTGeneral): stage deadline reached
 - AT&T (workday:att.wd1:attcollege): stage deadline reached
-- ATC (workday:atcllc.wd5:atcllc): stage deadline reached
+- AVEVA (workday:aveva.wd3:AVEVA_careers): stage deadline reached
 - AVIAN (icims:careers-avian.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - AWE (workday:awepeople.wd3:Grad_Careers): stage deadline reached
 - Aalyria (rippling:aalyria-careers:): HTTPError HTTP Error 403: Forbidden
@@ -45,6 +49,8 @@ Alert inbox: no new relevant alert postings
 - Acadia Healthcare (icims:facilityjobs-acadiahealthcare.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Accenture (workday:accenture.wd103:AccentureCareers): stage deadline reached
 - Accordion Partners (greenhouse:accordion:): stage deadline reached
+- Accuray (workday:accuray.wd5:external): stage deadline reached
+- Ace Hardware (workday:acehardware.wd1:External): stage deadline reached
 - AcreTrader (rippling:acretrader-jobs:): HTTPError HTTP Error 403: Forbidden
 - Acrisure (workday:acrisure.wd1:Acrisure): stage deadline reached
 - Acuity International (workday:acuityinternational.wd5:external): stage deadline reached
@@ -52,17 +58,14 @@ Alert inbox: no new relevant alert postings
 - Acxiom (workday:acxiomllc.wd5:AcxiomUSA): stage deadline reached
 - Adelaide Metrics (rippling:adelaide:): HTTPError HTTP Error 403: Forbidden
 - Adelphi Real World (greenhouse:adelphirealworld:): HTTPError HTTP Error 404: Not Found
-- Aderant (workday:aderant.wd5:Aderant_External_Careers): stage deadline reached
 - Adient (workday:adient.wd3:External): stage deadline reached
 - Aditude (ashby:aditude:): HTTPError HTTP Error 404: Not Found
-- Adobe (workday:adobe.wd5:external_experienced): stage deadline reached
 - Adtheorant (icims:careers-cadent.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- Adtran (workday:adtran.wd3:adtran): stage deadline reached
+- Advance Auto Parts (workday:advanceauto.wd5:advanceexternalcareers): stage deadline reached
 - Advantage Solutions (icims:canadacareers-asm.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Advantage Solutions (icims:uscareers2-asm.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Advocate Technologies Inc. (rippling:advocate-technologies-inc:): HTTPError HTTP Error 403: Forbidden
 - Aegon Asset Management (workday:transamerica.wd5:AEGONAM): stage deadline reached
-- Aegon Asset Management (workday:transamerica.wd5:AUK_JobSite): stage deadline reached
 - AeroVironment (workday:avav.wd1:avav): stage deadline reached
 - Affiliated Engineers (icims:careers-aeieng.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Affinius Capital (icims:careers-affiniuscapital.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
@@ -71,26 +74,28 @@ Alert inbox: no new relevant alert postings
 - Agilent Technologies (workday:agilent.wd5:Agilent_Student_Careers): stage deadline reached
 - Agiliti (workday:agiliti.wd5:careers): stage deadline reached
 - Agility PR Solutions (rippling:agilitypr:): HTTPError HTTP Error 403: Forbidden
-- Air Liquide (workday:airliquidehr.wd3:AirLiquideExternalCareer): stage deadline reached
 - Air Products (workday:airproducts.wd5:AP0001): stage deadline reached
 - Airbus (workday:ag.wd3:Airbus): stage deadline reached
 - Aircall (lever:aircall:): HTTPError HTTP Error 404: Not Found
-- Airgas (workday:airliquidehr.wd3:airgasexternalcareer): stage deadline reached
+- Albany Medical College (workday:albanymed.wd5:albany_med): stage deadline reached
 - Alcami (icims:careers-alcami.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- Alcoa (workday:alcoa.wd5:Careers): stage deadline reached
 - Alegeus (workday:alegeus.wd1:Alegeus_External_Careers): stage deadline reached
+- Alexion (workday:astrazeneca.wd3:alexion): stage deadline reached
 - Alkegen (workday:alkegen.wd5:alkegen): stage deadline reached
-- Allegion (workday:allegion.wd5:careers): stage deadline reached
 - Alliance Laundry Systems (icims:uscareeropenings-alliancelaundry.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - AllianceBernstein (workday:abglobal.wd1:abcampuscareers): stage deadline reached
 - AllianceBernstein (workday:abglobal.wd1:alliancebernsteincareers): stage deadline reached
 - Alliant Energy (workday:alliantenergy.wd1:alliant): stage deadline reached
 - Alliaxis (workday:aliaxis.wd3:aliaxis): stage deadline reached
+- Allina Health (workday:allina.wd5:external): stage deadline reached
 - Allison Transmission (workday:allisontransmission.wd1:ATI-External): stage deadline reached
 - Alloy (greenhouse:alloy:): stage deadline reached
+- Allstate Insurance Company (workday:allstate.wd5:allstate_careers): stage deadline reached
+- Allstate Insurance Company (workday:allstate.wd5:sourcing_event): stage deadline reached
 - Ally Bank (workday:ally.wd1:ALLY): stage deadline reached
 - Alma (greenhouse:alma:): HTTPError HTTP Error 404: Not Found
 - Alston & Bird Law Firm (workday:alston.wd1:ExternalCareer): stage deadline reached
+- AltaGas (workday:wgl.wd5:altagas): stage deadline reached
 - Altasciences (workday:altasciences.wd1:Careers): stage deadline reached
 - Altera Corporation (workday:altera.wd1:altera): stage deadline reached
 - Always Compassionate Home Care (workday:alwayscompassionate.wd1:achomecare): stage deadline reached
@@ -98,28 +103,34 @@ Alert inbox: no new relevant alert postings
 - Amazon (amazon:amazon:): stage deadline reached
 - Amcor (workday:amcor.wd5:amcor_external_career_site): stage deadline reached
 - Amentum (workday:pae.wd1:amentum_careers): stage deadline reached
-- Ameren (workday:ameren.wd1:External): stage deadline reached
 - American Association of People With Disabilities (rippling:aapd-jobs:): HTTPError HTTP Error 403: Forbidden
 - American Bankers Association (workday:aba.wd1:aba): stage deadline reached
+- American Cancer Society Cancer Action Network (workday:acs.wd5:acscan): stage deadline reached
 - American Century Investments (workday:americancentury.wd5:AmericanCenturyInvestments): stage deadline reached
 - American Enterprise Institute (icims:internships-aei.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- American Family Insurance Group (workday:amfam.wd1:AmFamGroupInternCareers): stage deadline reached
 - American Family Insurance Group (workday:amfam.wd1:Careers): stage deadline reached
-- American Fidelity (workday:americanfidelity.wd5:External): stage deadline reached
 - American Heart Association (icims:careers-heart.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - American Rare Earths (rippling:usare:): HTTPError HTTP Error 403: Forbidden
+- American Red Cross (workday:americanredcross.wd1:american_red_cross_careers): stage deadline reached
 - American University (workday:american.wd1:au): stage deadline reached
-- Amerisure (workday:osv-amerisure.wd5:Amerisure): HTTPError HTTP Error 422: Unprocessable Entity
+- Ameriprise Financial (workday:ameriprise.wd5:Ameriprise): stage deadline reached
+- Amerisure (workday:osv-amerisure.wd5:Amerisure): stage deadline reached
 - Amica Insurance (workday:amica.wd503:CareersAmica): stage deadline reached
 - Amigo AI (ashby:amigo:): HTTPError HTTP Error 404: Not Found
 - Ampersand (rippling:ampersand-biomedicines:): HTTPError HTTP Error 403: Forbidden
 - Amplify (workday:amplify.wd1:Amplify_Careers): stage deadline reached
 - Ampliwork Inc (rippling:ampliwork-inc:): HTTPError HTTP Error 403: Forbidden
+- Amynta Group (workday:amynta.wd5:global): stage deadline reached
 - Analog Bits (rippling:analog-bits-inc:): HTTPError HTTP Error 403: Forbidden
 - Analog Devices (workday:analogdevices.wd1:External): stage deadline reached
 - Analysis Group (icims:analystcareers-analysisgroup.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Analytic Services Inc (greenhouse:analyticservicesinc:): stage deadline reached
+- Anglian Water (workday:awg.wd3:AW): stage deadline reached
+- Anglian Water (workday:awg.wd3:broadbean_external): stage deadline reached
+- Anheuser-Busch (workday:abinbev.wd1:USA): stage deadline reached
+- Ankura Consulting Group (workday:ankura.wd5:ankura): stage deadline reached
 - Ann & Robert H. Lurie Children’s Hospital of Chicago (workday:luriechildrens.wd1:externalportal): stage deadline reached
+- Antares Capital (workday:antares.wd5:antares): stage deadline reached
 - Anthony & Sylvan Pools (rippling:anthony-sylvan-pools:): HTTPError HTTP Error 403: Forbidden
 - Anysphere (ashby:cursor:): HTTPError HTTP Error 404: Not Found
 - Apera AI (greenhouse:aperaaiinc:): HTTPError HTTP Error 404: Not Found
@@ -127,12 +138,14 @@ Alert inbox: no new relevant alert postings
 - Apex Service Partners (icims:careers-apexservicepartners.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Apiphany (ashby:apiphany:): HTTPError HTTP Error 404: Not Found
 - Apogee Engineering (icims:careers-apogeeusa.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- Apollo Global (workday:athene.wd5:Apollo_Careers): stage deadline reached
 - Appalachian Regional Healthcare (icims:careers-arh.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- Apple Bank (workday:applebank.wd5:applebankcareers): stage deadline reached
+- Applied Information Sciences (workday:appliedis.wd5:ais_careers): stage deadline reached
 - Applied Intuition (greenhouse:appliedintuition:): HTTPError HTTP Error 404: Not Found
 - Applied Materials (workday:amat.wd1:External): stage deadline reached
 - Applied Systems Inc. (icims:careers-appliedsystems.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Aprio (lever:aprio:): HTTPError HTTP Error 404: Not Found
-- Aptiv (workday:aptiv.wd5:aptiv_careers): stage deadline reached
 - Aramsco (workday:aramsco.wd1:aramscocareers): stage deadline reached
 - Arch (ashby:arch.co:): HTTPError HTTP Error 404: Not Found
 - Arch Capital Group (workday:archgroup.wd1:careers): stage deadline reached
@@ -140,13 +153,13 @@ Alert inbox: no new relevant alert postings
 - Ardent Eagle Solutions (icims:careers-ardenteagle.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Ardian (workday:ardian.wd103:ArdianCareers): stage deadline reached
 - Ares Management (workday:aresmgmt.wd1:External): stage deadline reached
-- Argonne National Laboratory (workday:argonne.wd1:Argonne_Careers): stage deadline reached
 - Argonne National Laboratory (workday:argonne.wd1:EDU_PUB): stage deadline reached
-- AriensCo (workday:arienscompany.wd5:external): stage deadline reached
 - Arine (greenhouse:arine:): HTTPError HTTP Error 404: Not Found
 - Aristocrat Leisure (workday:aristocrat.wd3:aristocratexternalcareerssite): stage deadline reached
-- Arizona State University (workday:asuep.wd5:ASUEP): stage deadline reached
+- Arizona State University (workday:asu.wd1:ASUStaffCareers): stage deadline reached
+- Arizona State University (workday:asuep.wd5:ASUFoundation): stage deadline reached
 - Arkansas Blue Cross (workday:arkbluecross.wd1:abcbs_external_careers): stage deadline reached
+- Arkansas Children's (workday:archildrens.wd1:external_career_site): stage deadline reached
 - Arkestro (greenhouse:arkestroinc:): stage deadline reached
 - Arrow Electronics (workday:arrow.wd1:ac): stage deadline reached
 - Arrowstreet Capital (workday:arrowstreetcapital.wd5:Campus_Careers): stage deadline reached
@@ -154,16 +167,19 @@ Alert inbox: no new relevant alert postings
 - Arthrex (smartrecruiters:arthrex:): stage deadline reached
 - Ascend Performance Materials (workday:ascendperformancematerials.wd1:ascend): stage deadline reached
 - Ascentt (rippling:ascentt:): HTTPError HTTP Error 403: Forbidden
+- Aspen Dental (workday:aspendental.wd1:careers_aspen_dental): stage deadline reached
 - AspenTech (workday:aspentech.wd5:aspentech): stage deadline reached
+- AssetMark (workday:assetmark.wd5:AssetMark_Careers): stage deadline reached
 - AssetWorks (workday:volarisgroup.wd3:AssetWorks): stage deadline reached
 - AssetWorks (workday:volarisgroup.wd3:GoAssetWorks): stage deadline reached
+- Associated Bank (workday:associatedbank.wd1:external_careers): stage deadline reached
 - Association of American Medical Colleges (workday:aamc.wd5:aamc): stage deadline reached
 - Assurant (workday:assurant.wd1:Assurant_Careers): stage deadline reached
+- Assurant (workday:assurant.wd1:External_Limited_Posting): stage deadline reached
 - AstraZeneca (workday:astrazeneca.wd3:Careers): stage deadline reached
 - Astreya (workday:astreya.wd5:life-at-astreya-opportunities): stage deadline reached
 - Asurion (workday:asurion.wd5:asurioncareers_us): stage deadline reached
 - Athena Health (workday:athenahealth.wd1:External): stage deadline reached
-- Athene (workday:athene.wd5:athene_careers): stage deadline reached
 - AtkinsRéalis (workday:slihrms.wd3:careers): stage deadline reached
 - Atlas Data Storage (rippling:atlas-data-storage:): HTTPError HTTP Error 403: Forbidden
 - Atlas Energy Solutions (greenhouse:atlassand:): HTTPError HTTP Error 404: Not Found
@@ -172,14 +188,14 @@ Alert inbox: no new relevant alert postings
 - Atlassian (icims:careers-americas.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Atlassian (icims:globalcareers-atlassian.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Atomic Semi (ashby:atomicsemi:): HTTPError HTTP Error 404: Not Found
-- Atrium Hospitality (workday:atriumhospitality.wd5:atriumhospitality): stage deadline reached
 - Austal USA (workday:austalusa.wd1:austal): stage deadline reached
 - Austin Community College District (workday:austincc.wd1:external): stage deadline reached
 - Auto Club Group (workday:acg.wd1:Careers): stage deadline reached
 - Auto-Owners Insurance (workday:aoins.wd5:AutoOwners): stage deadline reached
+- AutoNation (workday:autonation.wd5:Careers): stage deadline reached
 - Autodesk (workday:autodesk.wd1:Ext): stage deadline reached
-- Autodesk (workday:autodesk.wd1:uni): stage deadline reached
 - Autoroboto (lever:autoroboto:): HTTPError HTTP Error 404: Not Found
+- Autostore (workday:autostore.wd3:autostore): stage deadline reached
 - Availity (workday:availity.wd1:availity_careers_us): stage deadline reached
 - Aviagen (workday:aviagen.wd1:aviagen-careers): stage deadline reached
 - AvicenaTech (rippling:general:): HTTPError HTTP Error 403: Forbidden
@@ -191,23 +207,25 @@ Alert inbox: no new relevant alert postings
 - Axalta (workday:axalta.wd1:axalta): stage deadline reached
 - Axcelis Technologies Inc. (workday:axcelis.wd1:axcelis): stage deadline reached
 - Axiom Space (workday:axiomspace.wd5:External_Career_Site): stage deadline reached
-- Axis Capital (workday:axiscapital.wd1:axiscareers): stage deadline reached
 - Axis Communications AB (workday:axis.wd3:external_career_site): stage deadline reached
+- Axos Bank (workday:axos.wd5:Axos): stage deadline reached
 - Axway (icims:careers-axway.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Azenta (workday:azenta.wd1:AzentaJobs): stage deadline reached
 - B&Q (icims:careers-bandq.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- BCBST (workday:bcbst.wd1:External): stage deadline reached
 - BDO Canada (workday:bdo.wd3:BDO): stage deadline reached
 - BECU (workday:becu.wd1:External): stage deadline reached
 - BJ's Wholesale Club (workday:bjswholesaleclub.wd1:BJsCareers): stage deadline reached
-- BP (workday:bpinternational.wd3:bpCareers): stage deadline reached
 - BP (workday:bpinternational.wd3:bpEarlyCareers): stage deadline reached
 - BRG (workday:thinkbrg.wd5:BRG_External_Career_Site): stage deadline reached
-- Badger Meter (workday:badgermeter.wd5:US_CareerSite): stage deadline reached
+- Bacardi (workday:bacardi.wd3:Jobs_Bacardi): stage deadline reached
 - Bain Capital (ashby:bain-capital:): HTTPError HTTP Error 404: Not Found
 - Bain Capital (workday:baincapital.wd1:External_Public): stage deadline reached
 - Baird (workday:baird.wd1:careers): stage deadline reached
 - Baker Hughes (workday:bakerhughes.wd5:BakerHughes): stage deadline reached
-- Baker Tilly (workday:bakertilly.wd5:BTCareers): stage deadline reached
+- Baldwin Group (workday:baldwin.wd1:Baldwin): stage deadline reached
+- Bank of America (workday:ghr.wd1:lateral-emea): stage deadline reached
+- Bank of America (workday:ghr.wd1:us-emplsv): stage deadline reached
 - Bank of China USA (icims:careers-bocusa.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Bank of Montreal (workday:bmo.wd3:Campus): stage deadline reached
 - Bank of Montreal (workday:bmo.wd3:External): stage deadline reached
@@ -217,10 +235,17 @@ Alert inbox: no new relevant alert postings
 - Barnard College (workday:barnard.wd1:Staff): stage deadline reached
 - Barr (workday:barr.wd1:barrcareers): stage deadline reached
 - Barrios (icims:careers-barrios.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- Barry-Wehmiller (workday:barrywehmiller.wd1:BWCareers): stage deadline reached
 - Barry-Wehmiller (workday:barrywehmiller.wd1:BWConfidential): stage deadline reached
+- Bass Pro Shops (workday:basspro.wd1:careers): stage deadline reached
+- Baxter International (workday:baxter.wd1:baxter): stage deadline reached
+- BeOne (workday:beigene.wd5:beigene): stage deadline reached
 - Beacon Software (ashby:beaconsoftware:): HTTPError HTTP Error 404: Not Found
+- Becton Dickinson (workday:bdx.wd1:EXTERNAL_CAREER_SITE_USA): stage deadline reached
 - Becton Dickinson (workday:bdx.wd1:US_EARLY_TALENT_SITE): stage deadline reached
 - BeiGene (smartrecruiters:beigene:): stage deadline reached
+- Belk (workday:belk.wd1:careers): stage deadline reached
+- Belk (workday:belk.wd1:careers-collegecampus): stage deadline reached
 - Benjamin Moore (icims:careers-benjaminmoore.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Berkshire Hathaway GUARD Insurance Companies (icims:careers-guard.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Bernhard (icims:careers-enfra.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
@@ -233,9 +258,9 @@ Alert inbox: no new relevant alert postings
 - Beyondsoft (icims:careers-beyondsoft.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - BiblioCommons (workday:volarisgroup.wd3:BiblioCommons): stage deadline reached
 - Bio-Rad Laboratories (icims:careers-biorad.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
+- Bio-Techne (workday:biotechne.wd5:Biotechne): stage deadline reached
 - Biogen (workday:biibhr.wd3:external): stage deadline reached
 - Bird Construction (workday:bird.wd3:BirdConstructionCareers): stage deadline reached
-- BlackRock (workday:blackrock.wd1:BlackRock_Early_Careers_Program): stage deadline reached
 - BlackRock (workday:blackrock.wd1:BlackRock_Professional): stage deadline reached
 - Blackberry (workday:bb.wd3:QNX): stage deadline reached
 - Blackberry (workday:bb.wd3:Student): stage deadline reached
@@ -243,6 +268,7 @@ Alert inbox: no new relevant alert postings
 - Blackhawk Network Holdings (icims:careers-blackhawknetwork.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Blackstone (workday:blackstone.wd1:Blackstone_Campus_Careers): stage deadline reached
 - Blackstone (workday:blackstone.wd1:bx_external_site): stage deadline reached
+- Bloom Energy (workday:bloomenergy.wd1:bloomenergycareers): stage deadline reached
 - Bloom Growth (rippling:bloomgrowth:): HTTPError HTTP Error 403: Forbidden
 - Bloomberg (avature:bloomberg.avature.net:): stage deadline reached
 - Bloomberg Industry Group (workday:bloomberg.wd1:Bloombergindustrygroup_External_Career_Site): stage deadline reached
@@ -263,7 +289,6 @@ Alert inbox: no new relevant alert postings
 - Bob's Discount Furniture (workday:bobsdf.wd1:bobs_careers): stage deadline reached
 - Boeing (workday:boeing.wd1:external_subsidiary): stage deadline reached
 - Bonsai Robotics (rippling:bonsairoboticsmain:): HTTPError HTTP Error 403: Forbidden
-- Bonterra (workday:bonterra.wd1:bonterratech): stage deadline reached
 - Boom Supersonic (rippling:boom-supersonic:): HTTPError HTTP Error 403: Forbidden
 - Booz Allen (workday:bah.wd1:Confidential): stage deadline reached
 - Booz Allen (workday:bah.wd1:bah_jobs): stage deadline reached
@@ -275,44 +300,18 @@ Alert inbox: no new relevant alert postings
 - Boys & Girls Clubs of America (icims:careers-bgca.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Boys Town (workday:boystown.wd1:boystowncareers): stage deadline reached
 - Brandeis University (workday:brandeis.wd5:Jobs): stage deadline reached
-- Braun Intertec (workday:braunintertec.wd5:brauninterteccareers): stage deadline reached
 - Bread Financial (workday:alliancedata.wd5:breadfinancial_us): stage deadline reached
 - Breeze Airways (greenhouse:breezeairways:): HTTPError HTTP Error 404: Not Found
+- Brevan Howard (workday:brevanhoward.wd3:BH_ExternalCareers): stage deadline reached
 - Bridger (ashby:bridger:): HTTPError HTTP Error 404: Not Found
-- Brigham Young University (workday:byu.wd1:byu-careers): stage deadline reached
 - BrightSpring Health Services (icims:careers-brightspring.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - BrightView (icims:careers-brightviewhealth.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
 - Brightstar.AI (ashby:brightstar-ai:): HTTPError HTTP Error 404: Not Found
-- Brink (workday:brinks.wd5:brinkscareersus): HTTPError HTTP Error 404: Not Found
+- Brink (workday:brinks.wd5:brinkscareersus): stage deadline reached
 - Brio Water Technology (rippling:briowt:): HTTPError HTTP Error 403: Forbidden
 - Bristol Myers Squibb (workday:bristolmyerssquibb.wd5:bms): stage deadline reached
-- Broadcom Limited (workday:broadcom.wd1:external_career): stage deadline reached
 - Broadridge (workday:broadridge.wd5:Careers): stage deadline reached
-- Broadview Federal Credit Union (workday:broadviewfcu.wd1:broadviewfcucareers): stage deadline reached
-- Brock University (workday:brocku.wd3:brocku_careers): stage deadline reached
 - Brookfield (workday:brookfield.wd5:brookfield): stage deadline reached
+- Brookhaven Lab (workday:bnl.wd1:externa): stage deadline reached
 - Brooks Automation (workday:brooksauto.wd1:Brooks_External_Site): stage deadline reached
-- Brown Brothers Harriman (workday:bbh.wd5:BBH): stage deadline reached
-- Bruker Corporation (icims:uscareers-bruker.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- Bruno Independent Living Aids (icims:careers-bruno.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- Bumble (lever:bumbleinc:): HTTPError HTTP Error 404: Not Found
-- Burlington Stores (workday:burlington.wd5:BurlingtonCareers): stage deadline reached
-- Busuu (workday:osv-chegg.wd5:Busuu): stage deadline reached
-- Buxton (rippling:buxtoncocareers:): HTTPError HTTP Error 403: Forbidden
-- Buyers Edge Platform (greenhouse:buyersedgeplatformrecruiting:): HTTPError HTTP Error 404: Not Found
-- By Light Professional IT Services (icims:jobs-bylight.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- C Spire (workday:cspire-telapex.wd12:external-careers): HTTPError HTTP Error 422: Unprocessable Entity
-- C&S Wholesale Grocers (workday:cswg.wd1:cs_careers): stage deadline reached
-- C.H. Robinson (workday:chrobinson.wd5:CHRobinson): stage deadline reached
-- CACI (workday:caci.wd1:external): stage deadline reached
-- CAI (workday:cai.wd5:computer_aid): stage deadline reached
-- CALSTART (lever:calstart:): HTTPError HTTP Error 404: Not Found
-- CAPTRUST (icims:careers-captrust.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- CCC Intelligent Solutions (workday:cccis.wd1:broadbean_external): stage deadline reached
-- CDK Global (workday:cdk.wd1:CDK): stage deadline reached
-- CDW Corporation (workday:cdw.wd5:careers): stage deadline reached
-- CFA Institute (workday:osv-cfainstitute.wd5:Careers): HTTPError HTTP Error 422: Unprocessable Entity
-- CHA Consulting (icims:jobs-challp.icims.com::sitemap): URLError <urlopen error [Errno -2] Name or service not known>
-- CLEAResult (workday:clearesult.wd1:CLEAResult_External_Careers): stage deadline reached
-- CME Group (workday:cmegroup.wd1:cme_careers): stage deadline reached
-- CNA Insurance (workday:cna.wd1:CNA_Careers): stage deadline reached
+- Brown & Brown Insurance (workday:bbinsurance.wd1:careers): stage deadline reached

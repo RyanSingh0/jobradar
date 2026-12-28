@@ -5,11 +5,14 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | OpenArt AI | Product Data Scientist (Growth) | 76 | none found (check myvisajobs) | Dec 28 02:07 ET |
-| 2 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
-| 3 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 28 12:02 ET |
-| 4 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
-| 5 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
-| 6 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 2 | Allegiant Air | Crew Pay Compliance Analyst | 73 | 6 in data/analytics/finance occupations | Dec 28 12:26 ET |
+| 3 | Highmark Health | Artificial Intelligence (AI) Consultant | 65 | 11 in data/analytics/finance occupations | Dec 27 (board gives the date only) |
+| 4 | Clera | AI Engineer, Core Product | 60 | none found (check myvisajobs) | Dec 28 12:02 ET |
+| 5 | Robert Bosch Venture Capital | AI Research Scientist - Safety | 59 | none found (check myvisajobs) | Dec 28 12:56 ET |
+| 6 | Nourish | Provider Success Associate | 50 | 3 in data/analytics/finance occupations | Dec 28 12:29 ET |
+| 7 | Northwestern Medicine | Research Assistant Neurology Full Time Days | 44 | none found (check myvisajobs) | Dec 28 09:17 ET |
+| 8 | JP Morgan Chase | Customer Success Associate | 40 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+| 9 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
 
 ---
 
@@ -162,7 +165,74 @@ BigQuery, SQL, Python, Amplitude, Metabase, Stripe, GCP
 
 ---
 
-## 2. [MAYBE] Highmark Health | Artificial Intelligence (AI) Consultant
+## 2. [MAYBE] Allegiant Air | Crew Pay Compliance Analyst
+- Link: https://jobs.lever.co/allegiantair/8e4baeb7-4193-4ba2-a340-c667a850daf2
+- Location: Las Vegas, NV Las Vegas, NV US
+- Posted: Dec 28 12:26 ET
+- Scanner fit: ~73 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 6 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, dashboard, data visualization, excel, power bi, sql, tableau, credit, research | Lacks: -  | Note: broad title
+- Eligibility: CHECK | Must be authorized to work in the US as defined by the Immigration Act of 1986. / Visa Sponsorship Available
+
+### Job description
+
+Summary
+The Crew Pay Compliance Analyst is responsible for analyzing and evaluating pay data through system exports from the Crew Management System to the Crew Payroll System. These exports are used to conduct manual audits that help identify discrepancies caused by both system automation and manual process errors across departments. The Analyst collaborates with internal teams to resolve pay issues, ensure ongoing accuracy, and support compliance with contractual agreements. Serving as a subject matter expert on organizational and collective bargaining agreement (CBA) changes, the Analyst provides guidance on how these changes impact crew pay. Additionally, the Analyst plays a critical role in maintaining the integrity of crew pay by delivering timely and proactive resolutions to crewmember submitted issues.
+Visa Sponsorship Available
+No
+Minimum Requirements
+Combination of Education and Experience will be considered. Must be authorized to work in the US as defined by the Immigration Act of 1986. Must pass a Criminal Background Check.
+Education:  Bachelor’s Degree
+Education Details:  Bachelor’s Degree or equivalent experience.
+Years of Experience:  Minimum two (2) years of experience working in Crew Scheduling, Crew Pay, or other Crew related field OR Minimum four (4) years of auditing related experience.
+Valid/Unexpired Passport Book: No
+Valid/Unexpired Driver's License: No
+
+•    While primarily administrative hours, must have the availability to work varying shifts including evenings and weekends should that be necessary.
+•    Ability to treat all individuals with fairness and respect and act in accordance with the expressed Allegiant Standards.
+•    Always uphold a high level of customer service for Allegiant’s crew members.
+•    Demonstrated ability to work independently with a high level of self-discipline and motivation while effectively interacting with personnel at all levels. Skilled in navigating challenging situations with professionalism and resolving conflicts constructively to support collaboration and positive working relationships.
+Preferred Requirements
+•    Knowledge of airline applications with an understanding of airline Collective Bargaining Agreements and related documentation.
+•    Proven ability to collect, interpret, and analyze large data sets to identify trends, discrepancies, and opportunities for process improvement. 
+•    Advanced proficiency in using tools such as Microsoft Suite and Microsoft Excel (e.g., pivot tables, VLOOKUP, formulas), SQL, or data visualization platforms (e.g., Tableau, Power BI) to support decision-making and present findings to stakeholders in a clear and actionable manner.
+•    Experience with ELP Payroll software, CAE, and/or other Crew Pay/Management Systems. 
+•    Familiarization with FAR 121 and FAR 117 operations as they pertain to crew training/scheduling operations.
+Job Duties
+•    Process accurate and timely payroll reconciliation for Pilots and Flight Attendants in accordance with Collective Bargaining Agreements (CBAs) on a semi-monthly basis.
+•    Conduct daily audits to identify and resolve system and human error driven pay discrepancies, ensuring compliance and proactive issue resolution.
+•    Deliver exceptional customer service by resolving crew member pay issues through timely responses to a high volume of phone calls, JIRA tickets, and emails.
+•    Leverage artificial intelligence (AI) tools and automation technologies to streamline payroll audits, identify recurring discrepancies, and enhance overall departmental efficiency; contribute to the evaluation and implementation of AI-driven solutions to reduce manual workload and improve accuracy in pay processing.
+•    Develop and maintain internal training documentation and procedures related to crew payroll.
+•    Facilitate ongoing crew member education on payroll rules and applications through videos, live Q&As, base visits, and classroom-style sessions during new hire and recurrent training events.
+•    Collaborate with departments including Crew Planning, Payroll, Scheduling, Inflight, Flight Operations, and Safety to ensure accurate pay, including complex pay credit authorizations.
+•    Partner with Labor and Contract Compliance to implement pay rule changes resulting from CBA updates or settlement agreements.
+•    Serve as a subject matter expert for the crew pay database, test and track logic changes, and support issue resolution.
+•    Address manual pay credit exceptions not supported by automated systems, ensuring compliance with Flight and Inflight CBA pay rules.
+•    Monitor, follow up, and process manual payroll adjustments in coordination with Crew Services.
+•    Calculate and process final pay for terminating crew members in accordance with applicable state laws through manual audits and system updates.
+•    Provide feedback to departments on recurring transaction errors to support continuous improvement and training.
+•    Conduct monthly audits to ensure accuracy of PTO, Vacation, FLEX, and Sick time balances, usage, and accruals.
+•    Manage and track employee payroll audit records, including repayment plans and pay credit hour deductions.
+•    Audit and process payroll adjustments for crew members on Leave of Absence (LOA).
+•    Review and adjust Fatigue-related pay based on decisions from Fatigue Review Committees.
+•    Conduct user acceptance testing (UAT) for system deployments and updates to Tableau dashboards, Scheduling, and Crew pay tools.
+•    Participate in regular cross-departmental meetings to implement process improvements based on data trends, events, and audit results.
+•    Support Flight Operations and Inflight management by researching and resolving disputes at the preliminary level to help mitigate formal grievance filings.
+•    Prepare for and participate in labor negotiations, mediations, arbitration sessions, and hearings, including compiling necessary documentation and supporting materials as required.
+•    Communicate updates related to system or process changes that impact crew pay in a timely and clear manner.
+•    Analyze pay data and deliver trend reports to senior leadership to reduce errors and manual intervention year over year.
+•    Support Instructor pay reconciliation and assist with automation improvements.
+•    Lead implementation of pay rules and system automation for new scheduling and payroll platforms.
+•    Attend industry conferences and travel as needed to stay aligned with industry best practices.
+•    Model Allegiant’s customer service standards through professional interactions and team collaboration.
+•    Perform other duties and special projects as assigned.
+Physical Requirements
+The Physical Demands and Work Environment described here are a representative of those that must be met by a Team Member to successfully perform the essential functions of the role.
+
+---
+
+## 3. [MAYBE] Highmark Health | Artificial Intelligence (AI) Consultant
 - Link: https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Artificial-Intelligence--AI--Consultant_J292588-1
 - Location: 51 Locations ; PA, Working at Home - Pennsylvania ; MD, Working at Home - Maryland ; WA, Working at Home - Washington ; NC, Working at Home - N Carolina ; LA, Working at Home - Louisiana ; KY, Working at Home - Kentucky ; KS, Working at Home - Kansas ; IN, Working at Home - Indiana ; IL, Working at Home - Illinois ; GA, Working at Home - Georgia ; IA, Working at Home - Iowa ; FL, Working at Home - Florida ; CO, Working at Home - Colorado ; CA, Working at Home - California ; DE, Working at Home - Delaware ; CT, Working at Home - Conneticut ; AR, Working at Home - Arkansas ; AZ, Working at Home - Arizona ; AL, Working at Home - Alabama ; AK, Working at Home - Alaska ; NV, Working at Home - Nevada ; VT, Working at Home - Vermont ; TN, Working at Home -Tennessee ; ID, Working at Home - Idaho ; OK, Working at Home - Oklahoma ; HI, Working at Home - Hawaii ; MS, Working at Home - Mississippi ; UT, Working at Home - Utah ; NH, Working at Home - New Hampshire ; NM, Working at Home - New Mexico ; WY, Working at Home - Wyoming ; ND, Working at Home - North Dakota ; SD, Working at Home-South Dakota ; RI, Working at Home - Rhode Island ; WV, Working at Home - W Virginia ; MO, Working at Home - Montana ; TX, Working at Home - Texas ; DC, Working at Home - Dist of Col ; OH, Working at Home - Ohio ; NJ, Working at Home - New Jersey ; OR, Working at Home - Oregon ; SC, Working at Home-South Carolina ; MO, Working at Home - Missouri ; VA, Working at Home - Virginia ; MA, Working at Home -Massachusetts ; NE, Working at Home - Nebraska ; MN, Working at Home - Minnesota ; MI, Working at Home - Michigan ; WI, Working at Home - Wisconsin ; NY, Working at Home - New York ; ME, Working at Home - Maine (United States of America)
 - Posted: Dec 27 (board gives the date only)
@@ -177,7 +247,7 @@ Company : Highmark Health Job Description : JOB SUMMARY This individual plays a 
 
 ---
 
-## 3. [MAYBE] Clera | AI Engineer, Core Product
+## 4. [MAYBE] Clera | AI Engineer, Core Product
 - Link: https://jobs.ashbyhq.com/Clera/1e8ec98c-cd6b-4246-b5df-06751e561023
 - Location: San Francisco United States
 - Posted: Dec 28 12:02 ET
@@ -227,7 +297,37 @@ On-site in San Francisco, California, United States.
 
 ---
 
-## 4. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
+## 5. [MAYBE] Robert Bosch Venture Capital | AI Research Scientist - Safety
+- Link: https://jobs.smartrecruiters.com/BoschGroup/744000169154480
+- Location: Sunnyvale CA us
+- Posted: Dec 28 12:56 ET
+- Scanner fit: ~59 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: machine learning, python, pytorch, deep learning, pipeline, portfolio, publication, quantitative, research, validation | Lacks: c++  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Lead strategic research and engineering initiatives in AI safety, alignment, and model reliability, with direct application to ADAS feature releases and autonomous systems. Advance generative world models, simulation frameworks, and physical reasoning techniques to evaluate complex driving edge cases and validate system behavior. Collaborate with global R&D teams to seamlessly transfer cutting-edge safety frameworks and machine learning algorithms into operational platforms and production pipelines. Implement rigorous safety validation, out-of-distribution (OOD) detection, failure mode analysis, and uncertainty estimation methods to ensure robust platform integration. Monitor emerging developments in foundation models and safety alignment, representing the organization by presenting at top-tier conferences (e.g., NeurIPS, CVPR, ICLR, ICRA) and publishing high-impact research. Provide expert technical counsel to senior leadership to guide strategic R&D roadmaps, investment decisions, and patent portfolio growth in trustworthy AI. Basic Qualifications Ph.D. in Computer Science, Machine Learning, Robotics, Artificial Intelligence, or a related quantitative field. 3+ years of dedicated research experience (academic or industry) focusing on world models, generative dynamics, self-supervised learning, or physical reasoning for autonomous systems. 2+ years of industrial R&D experience in creating, fine-tuning, and deploying large-scale machine learning models and safety-critical algorithms into production or testing environments. Hands-on engineering proficiency in Python and deep learning frameworks (PyTorch or JAX). Preferred Qualifications Deep theoretical and practical expertise in AI safety techniques, including alignment, adversarial robustness, interpretability (XAI), failure mode analysis, and uncertainty quantification. Strong low-level engineering experience with C++ and high-performance distributed training pipelines for system integration. Proven track record of peer-reviewed publications in top-tier machine learning or robotics venues (e.g., NeurIPS, CVPR, ICCV, ECCV, ICLR, ICRA). Demonstrated experience generating intellectual property and securing patent contributions in trustworthy AI or autonomous systems. We offer a competitive base salary for this position with a range in US-California of --$165,000 - $185,000 along with an annual corporate bonus, and a long-term incentive bonus designed to reward sustained impact and contribution over time. Within the salary range, the individual pay is determined based on several factors, including, but not limited to, work experience and job knowledge, complexity of the role, job location, etc. Your well-being matters at Bosch! We offer a a benefits package designed to empower you in every area of your life. This includes premium health coverage, a 401(k) with generous matching, resources for financial planning and goal setting, ample paid time off, parental leave, and comprehensive life and disability protection. Your Recruiter can share more details for this position during the interview process. Learn more about our full benefits offerings by visiting: https://www.myboschbenefits.com/public/welcome .
+
+---
+
+## 6. [MAYBE] Nourish | Provider Success Associate
+- Link: https://job-boards.greenhouse.io/usenourish/jobs/5520628008
+- Location: New York, NY or Remote
+- Posted: Dec 28 12:29 ET
+- Scanner fit: ~50 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, ai agent, git, healthcare, pipeline | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Us Health is the most important thing in life, and the American healthcare system is completely broken - poor outcomes, high cost, bad patient experience. We're building a new system from the ground up. Our mission is to improve people’s health by making it easy to live a healthy lifestyle. Nourish is the country's largest dietitian-led metabolic health clinic. We’re an AI-native digital health system matching patients with 10,000+ Registered Dietitians, physicians, medications, lab testing, and AI agents to deliver insurance-covered care across all 50 states. Founded four years ago, we've completed millions of appointments, tripled year-over-year, and partnered with health plans covering 200M+ Americans across 250+ health systems. In 2026 we raised a $100M Series C , bringing total funding to $215M. The round was led by&nbsp; Menlo Ventures , with participation from&nbsp; Thrive Capital ,&nbsp; Index Ventures ,&nbsp; J.P. Morgan Growth Equity Partners ,&nbsp; Maverick Ventures ,&nbsp; Y Combinator ,&nbsp; BoxGroup ,&nbsp; Atomico ,&nbsp; Daybreak , and&nbsp; Operator Partners . Learn more about our Series C here: Nourish Blog , Bloomberg , Fierce Healthcare , Digital Native , The Pulse Podcast . This is not a job for everyone. We hold an extremely high bar because we believe talent density is our biggest competitive advantage. We're looking for people who actively choose hard, ambiguous problems, who run toward unglamorous work, give and receive candid feedback, and bring relentless resilience without the ego. Our work is important, but we are not self-important. We do this because we’re solving one of the hardest problems in the world, and the problem matters. If that's you, we disproportionately reward it. About the Role As a Provider Success Associate , you’ll play a critical role in helping our Registered Dietitians (RDs) succeed and grow on the Nourish platform. This role sits at the intersection of customer success and sales, focused on building relationships with our providers and helping them increase their impact, earnings, and long-term success with Nourish. You’ll own a high-touch, consultative outreach motion, working directly with providers to understand their goals, identify opportunities to grow their caseload, and guide them toward actions that improve their experience and productivity. This includes everything from optimizing schedules to supporting transitions into full-time work on the platform. This work is directly tied to our mission. By helping dietitians take on more patients on Nourish, you’ll help ensure more patients are matched with providers who deliver the best outcomes, improving continuity of care and helping more people live healthier, longer lives. As one of the first hires in this function, you’ll also help shape how this motion scales. Your day-to-day conversations and insights will feed directly into how we evolve the provider experience, including our compensation and benefits model, ensuring Nourish continues to be an exceptional place for dietitians to work. This role will report into our Provider Growth Strategy &amp; Operations Lead and partner closely with cross-functional teams across Provider Strategy, Clinical Quality, CX, and Product. &nbsp; Key Responsibilities: Lead 1:1 consultative conversations to understand provider goals, identify barriers, and guide providers toward clear next steps Move providers to full-time and grow their caseloads through proactive outreach and timely follow-ups Manage a high-volume pipeline of providers, ensuring strong organization and follow-through over varying time horizons Track and analyze key metrics related to provider productivity, engagement, and conversion to inform strategy Surface insights from provider conversations to improve messaging, playbooks, and overall provider experience Make process improvements based on provider feedback and internal learnings to strengthen the overall provider success motion We’d love to hear from you if: You have 3+ years of experience in customer success, account management, or sales You are hyper-organized and skilled at managing a high-volume process, handling multiple interactions at once while ensuring no detail is overlooked You have excellent verbal and written communication skills and gain energy from engaging with providers across phone, video, email, and chat You are a strong communicator with consultative instincts , able to guide conversations and influence outcomes You’re a strong problem-solver who can think on your feet and offer creative solutions to optimize processes You are comfortable working in a metrics-driven environment , balancing quality conversations with consistent activity You’re passionate about nutrition and wellness , and motivated to help others improve their health by expanding access to high-quality care You’ve excelled in fast-paced start-ups , particularly in healthcare operations, telehealth, SaaS, or tech More Information The Nourish Bar Our Values Why Nourish Exists How We Work Comp Philosophy Benefits &nbsp;
+
+---
+
+## 7. [MAYBE] Northwestern Medicine | Research Assistant Neurology Full Time Days
 - Link: https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169121889
 - Location: Chicago IL us
 - Posted: Dec 28 09:17 ET
@@ -242,7 +342,7 @@ The Research Assistant reflects NM's mission, vision, and values, adheres to the
 
 ---
 
-## 5. [MAYBE] JP Morgan Chase | Customer Success Associate
+## 8. [MAYBE] JP Morgan Chase | Customer Success Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813007
 - Location: Brooklyn, NY, United States US
 - Posted: Dec 28 (board gives the date only)
@@ -257,7 +357,7 @@ Investor confidence is built through accuracy, responsiveness, and strong contro
 
 ---
 
-## 6. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+## 9. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
 - Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
 - Location: Jersey City, NJ, United States US
 - Posted: Dec 28 (board gives the date only)
