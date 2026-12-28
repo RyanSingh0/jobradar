@@ -1,0 +1,173 @@
+# MAYBE postings for Aryan, 2026-12-28 (JobRadar, posted in the last 24 h)
+
+Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wording was screened automatically; re-check it in Step 1.
+
+| # | Company | Title | Fit | H-1B | Posted |
+|---|---|---|---|---|---|
+| 1 | OpenArt AI | Product Data Scientist (Growth) | 76 | none found (check myvisajobs) | Dec 28 02:07 ET |
+| 2 | JP Morgan Chase | AI/ML Engineer - Senior Associate | 55 | 1098 in data/analytics/finance occupations | Dec 28 (board gives the date only) |
+
+---
+
+## 1. [MAYBE] OpenArt AI | Product Data Scientist (Growth)
+- Link: https://jobs.ashbyhq.com/openart/94da224a-3f8b-4967-86e5-4ddee078ecc9
+- Location: San Carlos, California, USA USA remote
+- Posted: Dec 28 02:07 ET
+- Scanner fit: ~76 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: a/b test, bigquery, dashboard, excel, gcp, python, sql, statistic, cohort, segmentation, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: OK | - Visa sponsorship available
+
+### Job description
+
+PRODUCT DATA SCIENTIST (GROWTH)
+🎨 ABOUT OPENART
+
+OpenArt is an AI Storytelling and Visual Creation Platform used by millions worldwide. We’re building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination. We believe the future of creativity is AI-native, and we’re shaping that future.
+
+
+🚀 WHY JOIN OPENART
+
+ - Ride an inflection point. OpenArt has grown 7–10X in revenue over the past 2 years in one of the hottest categories in tech. Every experiment you run compounds against a steep trajectory.
+
+ - Own the experimentation practice — you'll be the person who defines how OpenArt tests, learns, and ships product changes with real statistical rigor.
+
+ - Direct impact on the funnel. Your work will shape activation, conversion, monetization, and retention for millions of creators.
+
+ - Meaningful equity, real upside at an early-stage company with strong momentum.
+
+ - Cross-functional partnership with Product, Design, Engineering, and Data team.
+
+ - Build from 0 → 1. Experimentation infrastructure, growth measurement, and retention frameworks are being laid down now — you'll shape them.
+
+ - High ownership, low process, fast iteration environment.
+
+
+🎯 ABOUT THE ROLE
+
+We're looking for a Product Data Scientist focused on growth and retention to be the analytical partner PMs and engineers rely on when they ship changes to OpenArt's product experience.
+
+This role sits at the intersection of experimentation, product analytics, and growth strategy. Your primary job is to turn data into product decisions that move the funnel — activation, conversion, monetization, and retention — through rigorous A/B testing and sharp behavioral insights.
+
+You'll work closely with Product, Engineering, and Growth — designing and analyzing experiments across signup, onboarding, activation, paywall/pricing, feature adoption, and retention loops. You'll also do the deep-dive analyses that shape what teams decide to build in the first place: funnel diagnostics, cohort behavior, LTV segmentation, and retention driver analysis.
+
+
+🛠 WHAT YOU’LL DO
+
+
+EXPERIMENTATION (PRIMARY)
+
+ - Design, run, and analyze A/B tests and other causal experiments across signup, onboarding, activation, monetization, and retention surfaces.
+
+ - Set the bar for experimental rigor at OpenArt — help decide test sizing, MDE, run duration, primary/secondary metrics, and readout standards.
+
+ - Debug and resolve tricky test issues — sample ratio mismatch, novelty effects, interaction effects, multiple comparisons, segment heterogeneity.
+
+ - Build and evolve OpenArt's experimentation practice as we scale — playbooks, guardrails, and post-launch validation.
+
+
+GROWTH & RETENTION INSIGHTS
+
+ - Deep-dive analyses on the growth funnel: signup → activation → paid conversion → retention → resurrection.
+
+ - Own retention analysis — identify what drives long-term retention vs. churn, and translate that into product recommendations.
+
+ - LTV and cohort analyses that shape pricing, packaging, and monetization decisions.
+
+ - Behavioral segmentation — find the user segments that matter and what drives their behavior.
+
+ - Opportunity sizing — quantify the potential impact of proposed product changes before engineering builds them.
+
+
+METRICS & MEASUREMENT
+
+ - Define and own key product metrics (activation, engagement, retention, monetization) alongside PMs.
+
+ - Build and validate dashboards that leaders trust.
+
+ - Ensure metric definitions stay consistent across product, marketing, and finance.
+
+
+COMMUNICATION & INFLUENCE
+
+ - Translate analyses into crisp, opinionated recommendations that PMs, engineers, and execs act on.
+
+ - Push back with data when a proposed experiment is underpowered, mis-scoped, or measuring the wrong thing.
+
+
+🧑‍💻 WHAT WE’RE LOOKING FOR
+
+
+CORE REQUIREMENTS
+
+ - 3–6 years of experience in data science or analytics supporting product, growth, or lifecycle teams (level and title flex based on candidate).
+
+ - Solid A/B testing depth. You've designed, run, and analyzed a lot of experiments.
+
+ - Strong SQL and Python — comfortable working with data end-to-end without hand-holding.
+
+ - Solid statistical foundation
+
+ - Product intuition and insight-generation instinct
+
+ - Excellent communication — you can tell a clear data story to a PM, an engineer, or a CPO, and hold your own in a room with strong opinions.
+
+ - High ownership and comfort in ambiguity.
+
+
+NICE TO HAVE
+
+ - Experience as an early hire at a consumer startup.
+
+ - Experience with consumer products, marketplaces, or subscription businesses.
+
+ - Experience with experimentation platforms (in-house or vendor: Statsig, Optimizely, etc.).
+
+ - Familiarity with causal inference methods beyond A/B tests (diff-in-diff, synthetic control, propensity matching, CUPED).
+
+ - Experience with our stack: BigQuery, Amplitude, Metabase, Stripe, GCP.
+
+ - Exposure to AI/ML products or generative AI.
+
+ - Comfort working across time zones with a globally distributed team.
+
+
+⚙ TECH STACK YOU’LL WORK WITH
+
+BigQuery, SQL, Python, Amplitude, Metabase, Stripe, GCP
+
+
+
+
+💰 COMPENSATION
+
+ - Competitive base salary and bonus program
+
+ - Equity — meaningful ownership in what you build
+
+ - High autonomy, high growth environment
+
+
+🌍 WORK SETUP
+
+ - Bay Area preferred (hybrid allowed)
+
+ - Visa sponsorship available
+
+ - We’ll consider remote for exceptional candidates
+
+---
+
+## 2. [MAYBE] JP Morgan Chase | AI/ML Engineer - Senior Associate
+- Link: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573
+- Location: Jersey City, NJ, United States US
+- Posted: Dec 28 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 1098 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, excel, llm, machine learning, postgres, python, sql, statistic, kubernetes, pipeline | Lacks: azure, java, scala  | Note: title says Senior/II: asks 2 years
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+JPMC is hiring to join the growing Asset and Wealth Management AI Engineering team. We are executing like a startup and building next-generation technology that combines JPMC unique data and full-service advantage to develop high impact AI applications and platforms in the financial services industry. We are looking for a hands-on AI Engineering lead and domain expert who is excited about the opportunity to build cutting edge business solutions powered by AI. As a AI/ML Engineer- Senior Associate in our global AI team you will play a lead role as a seasoned member of our global AI team. Your responsibilities will entail hands-on development of high-impact business solutions through data analysis, developing cutting-edge ML and LLM models, and deploying these models to production environments on AWS or Azure. You’ll combine your years of proven development expertise with a never-ending quest to create innovative technology through solid engineering practices. Your passion and experience in one or more technology domains will help solve complex business problems to serve our Private Bank clients. As a constant learner and early adopter, you’re already embracing leading-edge technologies and methodologies; your example encourages others to follow suit. Job Responsibilities Collaborate with firmwide AI/ML teams, Business and Product Partners, peers in geographically dispersed teams, and colleagues across JPMorgan AWM’s lines of business and functions to drive alignment, accelerate adoption of common AI capabilities, and deliver impactful solutions Hands-on architecture and implementation of lighthouse ML and LLM-powered solutions Design and implement highly scalable and reliable data processing pipelines and deploy model inference services Experiment, develop, and productionize high-quality machine learning models, services, and platforms to make a huge technology and business impact Deploy solutions into public cloud infrastructure Required Qualifications, Capabilities, and Skills MS in Computer Science, Statistics, Mathematics, or Machine Learning and minimum 3 years of development experience, with at least 2 years working on AI solutions. Experience in using LLMs (OpenAI, Anthropic, or other models) to solve business problems, including full workflow toolset such as tracing, evaluations, and guardrails; Must have strong programming skills in Python and deep knowledge in Data Structures, Algorithms, Machine Learning, Data Mining, Information Retrieval, and Statistics Demonstrated ability to perform independent end-to-end solution design, with attention on modern architecture, scalability and security Knowledge of data management, including data model design, as well as real-time data processing on both SQL (such as Postgres) and NoSQL stores (such as OpenSearch and Redis) Proven leadership capacity, including new AI/ML idea generation and GenAI-based solutions and excellent communication skills and ability to communicate with senior technical and business partners Preferred Qualifications, Capabilities, and Skills Experience working in the financial domain with a large financial institution in Asset and Wealth Management, Brokerage, or Investment Banking will be an added advantage Understanding of LLM fine-tuning and small language model inference is a plus Ability to develop full-stack products, utilizing modern JavaScript and TypeScript frameworks, such as Next.js and Svelte Knowledge of other high-performance languages, such as Go or Rust Expert knowledge of one of the cloud computing platforms preferred: Amazon Web Services (AWS), Azure, Kubernetes   JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world’s most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management. We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success.
+
