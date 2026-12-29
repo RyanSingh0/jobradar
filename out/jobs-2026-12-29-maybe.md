@@ -6,7 +6,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of New York | Strategic Performance Analyst | 75 | none found (check myvisajobs) | Dec 29 06:06 ET |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 29 06:35 ET |
-| 3 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 3 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
+| 4 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
 
 ---
 
@@ -40,7 +41,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 3. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 3. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
+- Link: https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/HYV-US-CO-0100-Colorado-Remote/HR-Information-Systems---Reporting-Analyst_R59480
+- Location: HYV-US-CO-0100-Colorado (Remote) ; HYV-US-CO-0100-Colorado (Remote) (United States of America)
+- Posted: Dec 28 (board gives the date only)
+- Scanner fit: ~55 | Min YOE: 3 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: dashboard, excel, power bi, data quality, git, reporting, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Hyve Company Overview Hyve Solutions transforms complex engineering challenges into production reality for technology innovators building AI, cloud, and connected infrastructure. As a US-based manufacturing partner, the company rapidly delivers fast, agile execution through dep technical partnerships and co-innovation, and supply chain clarity. Hyve’s integrated ODM, CM, and SI capabilities eliminate vendor complexity while accelerating time-to-market with single-partner accountability from design through scale. The company co-innovates with deep engineering expertise, treating customer success as its own while building tomorrow's digital infrastructure. Hyve Company Overview Hyve Solutions transforms complex engineering challenges into production reality for technology innovators building AI, cloud, and connected infrastructure. As a US-based manufacturing partner, the company rapidly delivers fast, agile execution through deep technical partnerships, co-innovation, and supply chain clarity. Hyve’s integrated ODM, CM, and SI capabilities eliminate vendor complexity while accelerating time-to-market with single-partner accountability from design through scale. The company co-innovates with deep engineering expertise, treating customer success as its own while building tomorrow's digital infrastructure. Position Summary The HR Information Systems & Reporting Analyst serves as a key resource within Global HR Services, supporting the intersection of Human Resources operations, Workday functionality, and workforce reporting across Hyve Solutions' domestic and international locations. This position is responsible for maintaining accurate and reliable HR data, supporting employee lifecycle processes, troubleshooting Workday issues, testing system enhancements, and developing meaningful workforce reports that support business decisions. The HR Information Systems & Reporting Analyst partners closely with HR teams, Finance, business leaders, and HRIS partners to ensure Workday processes are efficient, accurate, and aligned with operational requirements. This role supports HR workflow improvements, system testing, data integrity, reporting accuracy, and process documentation. The ideal candidate brings a strong foundation in HR operations, hands-on Workday experience, excellent analytical skills, and the ability to translate business needs into effective HR system solutions. This individual must be comfortable working with both technical and nontechnical stakeholders while maintaining the confidentiality and integrity of employee information. Key Responsibilities HR Systems & Workday Process Support Support the daily operation and functionality of Workday, ensuring HR processes and employee transactions are completed accurately and efficiently. Develop a thorough understanding of the employee lifecycle, including hiring, onboarding, employee conversions, job changes, compensation adjustments, leaves of absence, and terminations. Assist in mapping HR business processes within Workday, identifying workflow requirements, process ownership, and approval responsibilities. Support the development, implementation, and improvement of HR workflows to ensure consistency and operational efficiency. Troubleshoot Workday transaction issues, investigate system errors, and resolve problems or escalate them to designated HRIS partners. Provide clear documentation and supporting information when escalating system issues or requesting configuration changes. Partner with HR teams to support employee conversions, onboarding processes, I-9 verification,
+
+---
+
+## 4. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
