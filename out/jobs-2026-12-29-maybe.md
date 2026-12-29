@@ -8,9 +8,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 29 06:35 ET |
 | 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
 | 4 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
-| 5 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
-| 6 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
-| 7 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 5 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 6 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 7 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
+| 8 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 9 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
 
 ---
 
@@ -116,7 +118,22 @@ Hyve Company Overview Hyve Solutions transforms complex engineering challenges i
 
 ---
 
-## 5. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 5. [MAYBE] FedEx Freight | Intern-Data Scientist
+- Link: https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660
+- Location: FXF-US/USA/FXFMHQ/Memphis Headquarters ; FXF-US/USA/FXFMHQ/Memphis Headquarters (United States of America)
+- Posted: Dec 29 (board gives the date only)
+- Scanner fit: ~54 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 11 in data/analytics/finance occupations
+- Type: internship
+- Title scope: core | Has: aws, excel, statistic, credit | Lacks: -  | Note: internship open to graduates: confirm paid, 20+ h/week, degree-related and the end date
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Starting Rate of Pay: Bachelor's: $25.00/hour, Graduate: $30.00/hour. This position will be domiciled at a FedEx Freight location in Memphis, TN. You will be required to work at a FedEx Freight Location several times per week. Individuals who relocate 50 or more miles for this position may qualify for a $2,000 relocation allowance following the start of the internship, subject to satisfying documentation requirements. POSITION OVERVIEW : Train with department management, professional and support staff in order to gain work experience. Gain a working knowledge of applications and tools related to assigned functional area; perform assigned tasks and project work with supervision; specific duties/tasks determined by department management. Assignments are directly related to Intern’s field of study. ESSENTIAL FUNCTIONS : Perform meaningful work in assigned department Participate in projects and tasks as assigned Comply with all applicable laws/regulations, as well as company policies/procedures Perform other duties as required Disclaimer : This job description is general in nature and is not designed to contain or to be interpreted as a comprehensive inventory of all duties, essential functions and qualifications required of employees assigned to the job. QUALIFICATIONS : Must have a Bachelor’s degree in Industrial Engineering, Math/Statistics or related qualitative discipline and enrolled in a related Master’s Degree Program (or have graduated within the last 12 months) at an accredited college or university A Cumulative GPA of 3.0 or above Depending on the functional area supported, additional knowledge, skills, abilities and experience may be required May require completion of courses related to specific functional department assigned Must be reliable and exhibit follow-through Must be adept in completing assignments and solving problems Good organizational and interpersonal skills Experience and ability to use Microsoft Office Software, including but not limited to: Word, Excel, and Outlook Good written and verbal communication skills Ability to work independently and as a team member PREFERRED SKILLS/KNOWLEDGE This position will be aligned to the Pricing Science & Analysis department. EST FedEx Freight, Inc FedEx Freight
+
+---
+
+## 6. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
@@ -131,7 +148,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 6. [MAYBE] Baseten | Base Labs Research Scientist
+## 7. [MAYBE] Baseten | Base Labs Research Scientist
 - Link: https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8
 - Location: San Francisco United States remote
 - Posted: Dec 29 12:10 ET
@@ -238,7 +255,7 @@ At Baseten, we are committed to fostering a diverse and inclusive workplace. We 
 
 ---
 
-## 7. [MAYBE] UCSF | Data Analyst
+## 8. [MAYBE] UCSF | Data Analyst
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
 - Location: San Francisco, CA, United States US
 - Posted: Dec 29 (board gives the date only)
@@ -250,4 +267,19 @@ At Baseten, we are committed to fostering a diverse and inclusive workplace. We 
 ### Job description
 
 Involves gathering, analyzing, and interpreting a wide variety of research data. Designs and conducts research including selecting data samples, developing research instruments, analyzing collected information according to established statistical methods, and developing recommendations based on research findings. Prepares reports, charts, tables, and other visual aids to interpret and communicate data and results. Uses skills as a seasoned, experienced research professional with a full understanding of in-depth statistical analyses and / or research software programming techniques. Demonstrates good judgment in selecting methods and techniques for obtaining solutions. Department Summary The Institute for Neurodegenerative Diseases (IND) at UCSF, founded by Nobel Laureate Stanley B. Prusiner, MD, is pursuing a cutting-edge blend of basic science and clinical medicine to provide outstanding care to those suffering from neurodegenerative diseases. Founded in 1999, the IND is committed to creating therapeutics that will halt diseases such as Alzheimer’s, Parkinson’s, Creutzfeldt-Jakob disease and dementia resulting from traumatic brain injuries. The IND is poised to make serious contributions to this struggle at the frontier of neuroscience and medicine. The mission of the Institute for Neurodegenerative Diseases is to discover causes and develop cures for these illnesses with an innovative program of basic research and clinical medicine. DUTIES & ESSENTIAL JOB FUNCTIONS Performs long-term computational data analysis for single particle cryo-electron microscopy, including the preparation and compilation of imaging data, design of computional piplines for data analysis and reconstruction. Gathers, analyzes, prepares and summarizes the collection of cryo-EM data; recommends computational and analysis approaches. Prepares data for presentation. Identifies multivariate strategies to characterize 2D and 3D heterogeneity in the data. Prepares reports of studies for internal validation and cross validation studies. Analyzes the interrelationships of data and defines logical aspects of data sets. Develops systems for organizing data to analyze, identify and report trends. Manages database of research data for projects. Reviews new software instruments and potential effects on statistical testing. May make programming modifications. Keeps abreast of technical advances in storage, documentation and dissemination of computerized data. May supervise data entry, database management and research analysis of students, support staff and / or lower level analysts. Required Qualifications Bachelor's degree or PhD in related area and / or equivalent experience / training. Thorough knowledge of cryo-EM data analysis procedures. Thorough skills associated with cryo-EM reconstruction and data validation processes and programming systems used in reconstruction procedures. Thorough skills in analysis and consultation. Skills to communicate complex information in a clear and concise manner both verbally and in writing. Preferred Qualifications Skills in project management. Research skills at a level to evaluate alternate solutions and develop recommendations.
+
+---
+
+## 9. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
+- Link: https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/Vendor-Risk-Analyst_R4272
+- Location: Albany, NY ; Albany, NY (United States of America)
+- Posted: Dec 29 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, research, risk | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+If you are ready to join a company that truly cares about its employees, our members, and our community then you have come to the right place! This is a temporary position with a 3-6 month contract. Summary of Role: Coordinate and execute the daily activities of Vendor Management department function to ensure department goals and objectives are timely and consistently met, while contributing to exemplify Vendor Management’s concierge-like role for the organization. Essential Job Functions/Responsibilities: Execute the day-to-day operations of Vendor Management ensuring that all responsibilities are completed in a timely manner, answering questions from team members, and performing additional functions as requested by the department manager. Assist in onboarding vendors and work with subject matter experts to ensure timely completion of onboarding activities. Assist with vendor monitoring activities, including but not limited to communicating with the vendors, collection of documentation, and task completion, in accordance with the schedule established by the department Maintain a thorough knowledge of all aspects associated with coordinating the daily workflow, ensuring that all responsibilities are completed according to deadlines, communicating issues and updates to the department manager, and investing in personal professional development. Analyze, identify, and consistently seek process improvements, make recommendations, and implement as needed. Ensure that all vendor management processes are followed, and all required vendor documents are obtained and retained. Provide guidance to vendor managers and stakeholders to ensure the requirements of a successful vendor management program are fully understood. Assist in ensuring oversight of all vendor risks and update vendor managers and stakeholders of existing and emerging vendor risks. Assist in developing and maintaining vendor management workflow processes and procedures to ensure vendor management controls are adequate and processes address emerging risks. Monitor vendor risk issues and vendor management compliance problems that have not been adequately addressed. Offer reasonable solutions where practical and assist vendor managers and stakeholders with efforts to come into vendor management compliance. Monitor vendor risk incidents and assist in remediation efforts including monitoring and follow-up on efforts. Maintain a high-level of product knowledge as it pertains to department processes. This includes, but is not limited to, subscribing to, and becoming familiar with regulatory requirements, adjusting policies and procedures to adhere to changes in regulation and acting as a resource for the department. Assist in any internal or external audits and program reviews as needed. This includes, but is not limited to, pulling documents for review, program, and policy explanation/demonstration, and providing reports and documentation. Minimum Job Qualifications: Bachelor’s degree in Business or related field, and a minimum of five (5) years related experience or an equivalent combination of education and experience. Experience working with vendors, contracts, or procurement preferred Excellent Organization and Communication Skills – strong in terms of both oral and written communication. Computer Skills – proficiency in Microsoft Office software including Word, Excel, Power Point, and Outlook with ability to learn other software as needed. Analytical skills – collects and researches data, uses intuition and experience to compile and analyze data, designs workflows and procedures as appropriate for department efficiency. Problem solving – identifies and resolves problems in a timely manner; gathers and analyzes information skillfully; develops alternative solutions; works well in group problem solving situations. Interpersonal skills – works well with diverse groups of people; always treats others with respect and dignity; focuses on solving conflict without hostility; works towards achievement of mutual goals. Ethics – works with integrity while maintaining confidentiality of CU records and sensitive information; upholds the values of the organization in the course of work. Adaptability – adapts to changes in the work environment; changes approach or method to best fit the situation. Exhibits strong attention to detail, project planning, and multi-tasking skills. Bilingual individuals who are fluent in a second language in addition to English are highly encouraged to apply. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other status protected by applicable law. Broadview FCU is committed to ensuring individuals with disabilities and/or those who have special needs participate in the workforce and are afforded equal opportunity to apply and compete for jobs. If you would like to contact us regarding the accessibility of our Website or need assistance completing the application process, please contact us at talentacquisition@broadviewfcu.com
 
