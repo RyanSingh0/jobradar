@@ -6,13 +6,14 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of New York | Strategic Performance Analyst | 75 | none found (check myvisajobs) | Dec 29 06:06 ET |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 29 06:35 ET |
-| 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
-| 4 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
-| 5 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
-| 6 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
-| 7 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
-| 8 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
-| 9 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 3 | Goosehead Insurance | Financial Analyst | 67 | 3 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 4 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
+| 5 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
+| 6 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 7 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 8 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
+| 9 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 10 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
 
 ---
 
@@ -46,7 +47,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 3. [MAYBE] Clera | Founding AI/ML Engineer
+## 3. [MAYBE] Goosehead Insurance | Financial Analyst
+- Link: https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Financial-Analyst_JR105090
+- Location: Westlake ; Westlake (United States of America)
+- Posted: Dec 29 (board gives the date only)
+- Scanner fit: ~67 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: aws, dashboard, data visualization, excel, forecast, power bi, sql, tableau, kpi, reporting | Lacks: cfa  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About Goosehead Goosehead Insurance has been disrupting the insurance industry by giving clients the power of choice, utilizing a smarter marketing approach, and delivering world class service. This is all powered by our focus on hiring and retaining extraordinary people. Our clients trust us with their most valuable possessions so, we’re more than just a bit selective when it comes to hiring new team members. Job Summary Goosehead Insurance is seeking a detail-oriented and analytical Financial Analyst to join our dynamic finance team. The ideal candidate will be responsible for conducting financial analysis, preparing management reporting, and providing insights to support strategic decision-making. This role requires strong analytical skills, attention to detail, and the ability to work collaboratively in a fast-paced environment. Key Responsibilities Financial Analysis: Conduct comprehensive financial analysis to support business decisions, identify trends, and make recommendations for cost optimization and revenue growth. Analyze key performance indicators (KPIs) and provide actionable insights to improve overall company performance. Reporting: Collaborate with department heads to prepare and deliver periodic management reporting, including detailed budget to actual variance analysis, profitability assessments, and financial projections. Budgeting and Forecasting: Collaborate with department heads to establish and manage the budgeting process, ensuring accurate and timely submission of budget inputs. Perform ongoing forecasting and variance analysis to provide insights into financial performance. Data Management: Collect, organize, and interpret financial data from various sources, ensuring data accuracy and integrity. Develop and maintain financial reports, dashboards, and key metrics to track financial performance against goals. Process Improvement: Identify opportunities to enhance financial planning processes, tools, and systems. Drive process improvements to increase efficiency, accuracy, and quality of financial analysis. Experience and Education Bachelor's degree in Finance, Accounting, Economics, or a related field. MBA or advanced professional certification (CFA, CPA) is a plus. 2+ years of experience in financial analysis, accounting, or a related field. Required Skills and Abilities Proficiency in financial modeling, Microsoft Excel, and financial software including SQL. Proficiency with data visualization tools (e.g., Tableau, Power BI) is also required. Strong analytical and problem-solving skills with the ability to interpret complex financial data. Highly organized with the ability to perform multiple tasks and meet agreed upon deadlines. Excellent written and verbal communication skills. Ability to communicate effectively with executives. High level of accuracy and attention to detail in financial analysis and reporting. Team Player: Ability to work collaboratively within a team and across departments. Benefits Summary High quality voluntary health, vision, disability, life, and dental insurance programs 401K Matching Plan Employee Stock Purchase Plan Paid holidays, vacation, and sick leave Corporate sponsored programs to enhance employee physical, financial, mental and emotional wellness Financial Solution Program Equal Employment Opportunity: Goosehead is an equal-opportunity employer and complies with all applicable federal, state, and local laws, rules, guidelines, and regulations. Goosehead strictly prohibits and does not tolerate unlawful discrimination against employees, applicants, or any other covered person because of race, color, religion, creed, national origin, ancestry, ethnicity, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender, gender identity, transgender status, age, physical or mental disability, veteran status, uniformed service, genetic information, or any other characteristic protected by applicable law. All applicants for employment and all Goosehead employees are given equal consideration based solely on job-related factors, such as qualifications, experience, performance, and availability. To learn more about our job opportunities, apply here. We look forward to speaking with you!
+
+---
+
+## 4. [MAYBE] Clera | Founding AI/ML Engineer
 - Link: https://jobs.ashbyhq.com/Clera/43165f41-a5d7-4804-97f5-5206a4b1e019
 - Location: San Jose United States remote
 - Posted: Dec 29 12:06 ET
@@ -103,7 +119,7 @@ Hybrid in San Jose, California.
 
 ---
 
-## 4. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
+## 5. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
 - Link: https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/HYV-US-CO-0100-Colorado-Remote/HR-Information-Systems---Reporting-Analyst_R59480
 - Location: HYV-US-CO-0100-Colorado (Remote) ; HYV-US-CO-0100-Colorado (Remote) (United States of America)
 - Posted: Dec 28 (board gives the date only)
@@ -118,7 +134,7 @@ Hyve Company Overview Hyve Solutions transforms complex engineering challenges i
 
 ---
 
-## 5. [MAYBE] FedEx Freight | Intern-Data Scientist
+## 6. [MAYBE] FedEx Freight | Intern-Data Scientist
 - Link: https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660
 - Location: FXF-US/USA/FXFMHQ/Memphis Headquarters ; FXF-US/USA/FXFMHQ/Memphis Headquarters (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -133,7 +149,7 @@ Starting Rate of Pay: Bachelor's: $25.00/hour, Graduate: $30.00/hour. This posit
 
 ---
 
-## 6. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 7. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
@@ -148,7 +164,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 7. [MAYBE] Baseten | Base Labs Research Scientist
+## 8. [MAYBE] Baseten | Base Labs Research Scientist
 - Link: https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8
 - Location: San Francisco United States remote
 - Posted: Dec 29 12:10 ET
@@ -255,7 +271,7 @@ At Baseten, we are committed to fostering a diverse and inclusive workplace. We 
 
 ---
 
-## 8. [MAYBE] UCSF | Data Analyst
+## 9. [MAYBE] UCSF | Data Analyst
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
 - Location: San Francisco, CA, United States US
 - Posted: Dec 29 (board gives the date only)
@@ -270,7 +286,7 @@ Involves gathering, analyzing, and interpreting a wide variety of research data.
 
 ---
 
-## 9. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
+## 10. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
 - Link: https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/Vendor-Risk-Analyst_R4272
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 29 (board gives the date only)
