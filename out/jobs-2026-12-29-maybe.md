@@ -9,7 +9,8 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
 | 4 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
 | 5 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
-| 6 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 6 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
+| 7 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
 
 ---
 
@@ -130,7 +131,114 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 6. [MAYBE] UCSF | Data Analyst
+## 6. [MAYBE] Baseten | Base Labs Research Scientist
+- Link: https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8
+- Location: San Francisco United States remote
+- Posted: Dec 29 12:10 ET
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 3 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, healthcare, publication, research | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT BASETEN
+
+Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in – from controls designed to protect data and secure workloads to setting boundaries for agents – Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors.
+
+THE ROLE
+
+This role sits at the frontier of our research agenda. You will pursue open problems at the intersection of post-training methodology and performant inference, and then collaborate with research engineering to translate findings into production systems.
+
+A meaningful portion of your time will be dedicated to research that deepens our understanding of how models learn, alignment, and architectural efficiency — questions that may not have immediate product application. The remainder will be directed toward research that solves concrete problems for Baseten's platform and customers, who are the fastest growing AI companies in the world like Cursor, Lovable, and Notion.
+
+We are looking for someone with sharp research taste and genuine creative instinct for problem selection. Someone who can identify questions that matter, design clean experiments to answer them, and push the state of the art. The environment here is not theoretical, but rather research that can be validated with eager customers who are serving billions of tokens a second.
+
+
+
+The Manifesto: https://labs.baseten.co/manifesto
+
+
+
+RECENT RESEARCH
+
+ - Towards infinite context windows: neural KV cache compaction https://www.baseten.co/research/towards-infinite-context-windows-neural-kv-cache-compaction/
+
+ - Dense, on-policy or both? https://www.baseten.co/research/dense-on-policy-or-both/
+
+ - Repeated kv cache for long-running agents https://www.baseten.co/research/repeated-kv-cache-for-long-running-agents/
+
+ - Distillation without the dark – replicating black-box on-policy distillation on Baseten https://www.baseten.co/research/distillation-without-the-dark/
+   
+   
+
+RESPONSIBILITIES
+
+ - Define and pursue a research agenda spanning both foundational and applied work, with the applied component connected to Baseten's platform and customer needs.
+
+ - Design and execute rigorous experiments, frequently at meaningful scale (multi-node, trillion parameter models).
+
+ - Work with customers to translate domain-specific requirements into research problems, where relevant to your agenda.
+
+ - Publish at top venues (NeurIPS, ICML, ICLR) and establish Baseten's research presence.
+
+ - Collaborate with model performance and training infrastructure teams to bridge research findings and inference production systems.
+
+ - Mentor junior researchers and shape the technical direction of the research organization as it grows.
+   
+   
+
+PREFERRED QUALIFICATIONS
+
+ - Master’s or PhD research depth in machine learning, with first-author publications at top venues
+
+ - Demonstrated ability to move from theory through implementation to empirical results — not exclusively theoretical or exclusively engineering work
+
+ - Judgment about problem selection, the ability to distinguish research that advances a metric from research that changes how systems are built
+
+ - Willingness to operate in a startup environment where the majority of research informs product decisions, with timelines measured in months rather than years
+
+ - Background spanning multiple research areas (e.g., both interpretability and RL, or both systems and training methodology)
+
+ - Track record of open-source contributions or community building in ML research
+   
+   
+
+OUR VIEW ON TALENT
+
+Many of the labs that exist today run a credentialist talent model. Concentrate the most already-legible researchers, and assume the concentration compounds. The best researchers in this field are very often not yet legible. Research engineers who have spent years inside a production stack and developed insights no PhD program teaches; PhDs working on the wrong-shaped problem at the right-shaped lab; operators who have been close to real systems long enough to see things credentialed researchers have never had to see. If you don’t have the traditional qualifications and are doing exceptional work, we’d love to chat.
+
+BENEFITS
+
+ - Healthcare coverage for you and your dependents, including no-cost options and mental health support
+
+ - Fully paid parental leave and family planning benefits
+
+ - Life and disability insurance
+
+ - Retirement savings plan
+
+ - Paid time off to rest and recharge
+
+ - Team offsites twice a year
+
+ - Lunch and snacks in the office
+
+ - Competitive salary and meaningful equity
+
+Benefits are tailored to your location. Your recruiter can share the details for where you’ll be based.
+
+
+
+Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you.
+
+
+
+At Baseten, we are committed to fostering a diverse and inclusive workplace. We welcome applications from everyone and do not discriminate on the basis of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex, or sexual orientation. If you need any adjustments during the application or interview process, please let us know.
+
+---
+
+## 7. [MAYBE] UCSF | Data Analyst
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
 - Location: San Francisco, CA, United States US
 - Posted: Dec 29 (board gives the date only)
