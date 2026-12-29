@@ -6,15 +6,17 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of New York | Strategic Performance Analyst | 75 | none found (check myvisajobs) | Dec 29 06:06 ET |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 29 06:35 ET |
-| 3 | Goosehead Insurance | Financial Analyst | 67 | 3 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
-| 4 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
-| 5 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
-| 6 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
-| 7 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
-| 8 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
-| 9 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
-| 10 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
-| 11 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 3 | NielsenIQ | Research Analyst, Customer Success | 68 | none found (check myvisajobs) | Dec 29 17:01 ET |
+| 4 | Goosehead Insurance | Financial Analyst | 67 | 3 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 5 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
+| 6 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
+| 7 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 8 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 9 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
+| 10 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 11 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 12 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 13 | Broadridge | Product Analyst (Hybrid - Newark, NJ) | 40 | 4 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
 
 ---
 
@@ -48,7 +50,22 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 3. [MAYBE] Goosehead Insurance | Financial Analyst
+## 3. [MAYBE] NielsenIQ | Research Analyst, Customer Success
+- Link: https://jobs.smartrecruiters.com/NielsenIQ/744000169290149
+- Location: Chicago IL us
+- Posted: Dec 29 17:01 ET
+- Scanner fit: ~68 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: aws, excel, forecast, r, statistic, portfolio, quantitative, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+As a Research Analyst on the SA&I team, you’ll use your analytical and consultative skills to help clients make better, faster, and smarter decisions. Client servicing duties Work on projects across a variety of large & small clients, in various industries or categories. Produce high-quality client deliverables in partnership with your Client Consulting team. Participate in client discussions/presentations and work through implications and recommendations based on the data. Support the development of your client(s) through training related to consumer demand principles, value-added projects and meta-analysis. Analytical duties Generates initial draft of forecast results, analyses, and reports, summarizing outcomes, conclusions and recommendations in a concise, client-friendly manner. Supports commercial teams in meeting revenue goals by developing strong forecast analysis, ensuring a high degree of forecast accuracy and supporting high profile and complex forecasting discussions with the client Personal development In your first year at Strategic Analytics & Insights, you will benefit from a lot of training in order to develop a strong understanding of successful innovation and what drives in-market sales for new products. You will benefit from the support of a well-connected network of expert teams from around the world. We are looking for curious, collaborative and forward-thinking people, who are natural learners and would like to develop in the research market in the future. Going into the details, you should have: Bachelor’s degree in Data Analytics, Data Science, Marketing/Market Research, or related fields (Economics, Engineering, Math, Statistics, Liberal Arts). Strong analytical skills with a desire to continuously improve. Excellent time management and prioritization skills with the ability to manage multiple projects and deadlines independently. High attention to detail with the ability to deliver high-quality results. Strong written and verbal communication skills. Ability to translate data into clear, compelling stories that will resonate with the client. Demonstrate ability to execute against projects for a variety of innovative products and develop a basic working knowledge of consumer and marketing drivers of sales volume. Interest in quantitative and qualitative market research. Familiarity with statistical tools (e.g., SPSS, R, Stata) and proficiency in Microsoft Office (Excel, PowerPoint). Minimum cumulative GPA: 3.0. This role has a market-competitive salary with an anticipated base compensation of the following range: $48,400.00-$64,000.00. Actual salaries will vary depending on a candidate’s experience, qualifications, skills, and location. This role might also be eligible for a sales-based incentive or performance-based bonus. Other benefits include a flexible working environment, comprehensive health insurance, industry-leading parental leave, life insurance, education support, and more. Our Benefits Flexible working environment Volunteer time off LinkedIn Learning Employee-Assistance-Program (EAP) NIQ may utilize artificial intelligence (AI) tools at various stages of the recruitment process, including résumé screening, candidate assessments, interview scheduling, job matching, communication support, and certain administrative tasks that help streamline workflows. These tools are intended to improve efficiency and support fair and consistent evaluation based on job-related criteria. All use of AI is governed by NIQ’s principles of fairness, transparency, human oversight, and inclusion. Final hiring decisions are made exclusively by humans. NIQ regularly reviews its AI tools to help mitigate bias and ensure compliance with applicable laws and regulations. If you have questions, require accommodations, or wish to request human review were permitted by law, please contact your local HR representative. For more information, please visit NIQ’s AI Safety Policies and Guiding Principles: https://nielseniq.com/global/en/info/niqs-ai-safety-policies/ About NIQ NIQ is the world’s leading consumer intelligence company, delivering the most complete understanding of consumer buying behavior and revealing new pathways to growth. In 2023, NIQ combined with GfK, bringing together the two industry leaders with unparalleled global reach. With a holistic retail read and the most comprehensive consumer insights—delivered with advanced analytics through state-of-the-art platforms—NIQ delivers the Full View™. NIQ is an Advent International portfolio company with operations in 100+ markets, covering more than 90% of the world’s population. For more information, visit NIQ.com Want to keep up with our latest updates? Follow us on: LinkedIn | Instagram | Twitter | Facebook Our commitment to Diversity, Equity, and Inclusion At NIQ, we are steadfast in our commitment to fostering an inclusive workplace that mirrors the rich diversity of the communities and markets we serve. We believe that embracing a wide range of perspectives drives innovation and excellence. All employment decisions at NIQ are made without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, marital status, veteran status, or any other characteristic protected by applicable laws. We invite individuals who share our dedication to inclusivity and equity to join us in making a meaningful impact. To learn more about our ongoing efforts in diversity and inclusion, please visit the https://nielseniq.com/global/en/news-center/diversity-inclusion
+
+---
+
+## 4. [MAYBE] Goosehead Insurance | Financial Analyst
 - Link: https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Financial-Analyst_JR105090
 - Location: Westlake ; Westlake (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -63,7 +80,7 @@ About Goosehead Goosehead Insurance has been disrupting the insurance industry b
 
 ---
 
-## 4. [MAYBE] Clera | Founding AI/ML Engineer
+## 5. [MAYBE] Clera | Founding AI/ML Engineer
 - Link: https://jobs.ashbyhq.com/Clera/43165f41-a5d7-4804-97f5-5206a4b1e019
 - Location: San Jose United States remote
 - Posted: Dec 29 12:06 ET
@@ -120,7 +137,7 @@ Hybrid in San Jose, California.
 
 ---
 
-## 5. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
+## 6. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
 - Link: https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/HYV-US-CO-0100-Colorado-Remote/HR-Information-Systems---Reporting-Analyst_R59480
 - Location: HYV-US-CO-0100-Colorado (Remote) ; HYV-US-CO-0100-Colorado (Remote) (United States of America)
 - Posted: Dec 28 (board gives the date only)
@@ -135,7 +152,7 @@ Hyve Company Overview Hyve Solutions transforms complex engineering challenges i
 
 ---
 
-## 6. [MAYBE] FedEx Freight | Intern-Data Scientist
+## 7. [MAYBE] FedEx Freight | Intern-Data Scientist
 - Link: https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660
 - Location: FXF-US/USA/FXFMHQ/Memphis Headquarters ; FXF-US/USA/FXFMHQ/Memphis Headquarters (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -150,7 +167,7 @@ Starting Rate of Pay: Bachelor's: $25.00/hour, Graduate: $30.00/hour. This posit
 
 ---
 
-## 7. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 8. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
@@ -165,7 +182,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 8. [MAYBE] Baseten | Base Labs Research Scientist
+## 9. [MAYBE] Baseten | Base Labs Research Scientist
 - Link: https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8
 - Location: San Francisco United States remote
 - Posted: Dec 29 12:10 ET
@@ -272,7 +289,7 @@ At Baseten, we are committed to fostering a diverse and inclusive workplace. We 
 
 ---
 
-## 9. [MAYBE] UCSF | Data Analyst
+## 10. [MAYBE] UCSF | Data Analyst
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
 - Location: San Francisco, CA, United States US
 - Posted: Dec 29 (board gives the date only)
@@ -287,7 +304,7 @@ Involves gathering, analyzing, and interpreting a wide variety of research data.
 
 ---
 
-## 10. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
+## 11. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
 - Link: https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/Vendor-Risk-Analyst_R4272
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -302,7 +319,7 @@ If you are ready to join a company that truly cares about its employees, our mem
 
 ---
 
-## 11. [MAYBE] Health Research | Assistant Research Scientist
+## 12. [MAYBE] Health Research | Assistant Research Scientist
 - Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002441
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -314,4 +331,19 @@ If you are ready to join a company that truly cares about its employees, our mem
 ### Job description
 
 Applications to be submitted by January 05, 2027 Compensation Grade: P14 Compensation Details: Minimum: $56,025.00 - Maximum: $56,025.00 Annually Positions with a designated work location in New York City, Nassau, Rockland, Suffolk, or Westchester Counties will receive a $4,000 annual downstate adjustment (pro-rated for part-time positions). Department (OC) WADS DEHS - Organic Analytical Chemistry Job Description: Responsibilities Health Research, Inc. is seeking an Assistant Research Scientist to work within the Wadsworth Center’s Division of Environmental Health Sciences (DEHS). In collaboration with the US Department of Agriculture, the incumbent in this position will be part of the DEHS team that participates in a national network in charge of monitoring toxic contaminants in food. The Assistant Research Scientist will support these food monitoring efforts by assisting in the processing and analysis of samples by various mass spectrometry, chromatographic and chemistry methods. The incumbent will also maintain appropriate laboratory documentation, process data, assist in the preparation of reports and standard operating procedures, support quality assurance efforts, along with other appropriate related duties. The incumbent in this position will contribute to ensuring the safety of the US food supply and will be part of a dynamic team in the Wadsworth Center that is an essential part of the New York State Department of Health’s mission to protect and promote the health of New York’s citizens. Come be a part of Science in the Pursuit of Health®! Minimum Qualifications A Bachelor’s degree in a related field and one year of research experience; OR a Master’s degree in a related field. Preferred Qualifications Bachelor of Science (BS) degree in Chemistry with undergraduate research and/or relevant work experience in instrumental sample analysis. Experience in gas chromatography, liquid chromatography and/or mass spectrometry. Experience in processing and analysis of scientific data. Conditions of Employment Grant funded position. Compliance with funding requirements such as time and effort reporting, grant deliverables, and contract deliverables, is required. Visa sponsorship may be available for this position, in accordance with applicable federal requirements. The selected candidate must reside within a reasonable commuting distance of the official work location specified in the job posting and must also be located in or willing to relocate to one of the following states: New York, New Jersey, Connecticut, Vermont, or Massachusetts, prior to hire. This position is fully onsite and does not allow telecommuting. The incumbent in this position will be required to wear personal protective equipment (PPE). HRI participates in the
+
+---
+
+## 13. [MAYBE] Broadridge | Product Analyst (Hybrid - Newark, NJ)
+- Link: https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/Product-Analyst--Hybrid---Newark--NJ-_JR1088619
+- Location: Newark, NJ ; Newark, NJ (United States of America)
+- Posted: Dec 29 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 4 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: aws, research, risk | Lacks: -
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+At Broadridge, we've built a culture where the highest goal is to empower others to accomplish more. If you’re passionate about developing your career, while helping others along the way, come join the Broadridge team. Broadridge is hiring! The Product Analyst supports the development, enhancement, and lifecycle management of products and services. This role analyzes customer needs, market conditions, competitive offerings, product requirements, and industry trends to inform product strategy and business decisions. The Product Analyst partners with Product, Marketing, Technology, Sales, and Service Delivery teams to support product launches, pricing, operational readiness, and ongoing product performance. Responsibilities Analyze, research, develop, and monitor new and existing products and services. Assess customer needs, market conditions, competitive offerings, and industry trends to identify product opportunities and support strategic initiatives. Gather, document, and organize business and technical requirements, product specifications, and operational needs to support product development and delivery. Evaluate proposed product enhancements, new product ideas, and product changes using established processes and available data. Support the development of business cases, return-on-investment analyses, product pricing assessments, and implementation timelines. Coordinate with Product Development, Technology, Marketing, Sales, Advertising, Production, and Service Delivery teams to support integrated product plans and launches. Assist in preparing and maintaining product documentation, reports, project materials, and other administrative deliverables. Monitor product performance and market intelligence to identify issues, trends, risks, and opportunities for improvement. Follow established procedures while exercising sound judgment to improve work practices, processes, and team efficiency. Provide informal guidance and support to less experienced colleagues as needed. Qualifications Experience supporting product analysis, product development, market research, business analysis, or a related discipline. Understanding of product lifecycle management, market and competitive analysis, product requirements, and operational readiness activities. Ability to gather, organize, and document business and technical requirements and product specifications. Strong analytical, research, data organization, coordination, and administrative skills. Ability to apply established procedures and concepts within the product discipline and exercise judgment in resolving atypical issues. Knowledge of how Product, Technology, Marketing, Sales, and Service Delivery teams work together to achieve business objectives. Ability to work with limited supervision, manage priorities, and support process improvements. Strong written and verbal communication skills, including the ability to explain product, market, and technical information to internal stakeholders. Ability to build collaborative working relationships and provide informal guidance to less experienced team members. Recruitment Process Throughout the application process, you will be required to attend interviews in person. Our recruiters will explain the interview process at each stage and answer any questions you may have. Compensation Range: The salary range for this position is between $30/hr - $35/hr. Bonus Eligibility: Bonus Eligible Broadridge considers various factors when evaluating a candidate's final salary including, but not limited to, relevant experience, skills, and education. Benefits Information: Please visit www.broadridgebenefits.com for more information on our comprehensive benefit offerings. All Colorado employees receive paid sick leave in compliance with the Colorado Healthy Families and Workplaces Act and other legally required benefits, as applicable. Apply by clicking the application link and submitting your information. The deadline to apply for this role is March 1, 2027 We are dedicated to fostering a collaborative, engaging, and inclusive environment and are committed to providing a workplace that empowers associates to be authentic and bring their best to work. We believe that associates do their best when they feel safe, understood, and valued, and we work diligently and collaboratively to ensure Broadridge is a company—and ultimately a community—that recognizes and celebrates everyone’s unique perspective. Use of AI in Hiring As part of the recruiting process, Broadridge may use technology, including artificial intelligence (AI)-based tools, to help review and evaluate applications. These tools are used only to support our recruiters and hiring managers, and all employment decisions include human review to ensure fairness, accuracy, and compliance with applicable laws. Please note that honesty and transparency are critical to our hiring process. Any attempt to falsify, misrepresent, or disguise information in an application, resume, assessment, or interview will result in disqualification from consideration. US applicants: Click here to view the EEOC "
 
