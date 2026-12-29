@@ -6,8 +6,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 |---|---|---|---|---|---|
 | 1 | City of New York | Strategic Performance Analyst | 75 | none found (check myvisajobs) | Dec 29 06:06 ET |
 | 2 | City of New York | Financial Reporting Analyst | 71 | none found (check myvisajobs) | Dec 29 06:35 ET |
-| 3 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
-| 4 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 3 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
+| 4 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
+| 5 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 6 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
 
 ---
 
@@ -41,7 +43,64 @@ The New York City Department of Correction (DOC) is an integral part of the City
 
 ---
 
-## 3. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
+## 3. [MAYBE] Clera | Founding AI/ML Engineer
+- Link: https://jobs.ashbyhq.com/Clera/43165f41-a5d7-4804-97f5-5206a4b1e019
+- Location: San Jose United States remote
+- Posted: Dec 29 12:06 ET
+- Scanner fit: ~62 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: llm, pytorch, regression, healthcare, pipeline, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: OK | Visa sponsorship is available, including O-1A, H-1B transfer, and TN.
+
+### Job description
+
+ABOUT THE ROLE
+
+Join an early-stage AI team building neuro-symbolic foundation models for high-stakes fields such as healthcare, finance, and law. You will lead major workstreams from research through enterprise deployment, helping create models designed for transparent reasoning and reliable outputs.
+
+
+WHAT YOU'LL DO
+
+ - Design and implement neural architectures from scratch in PyTorch, balancing accuracy, latency, capacity, and hardware constraints.
+
+ - Build models that extract information from unstructured data and support transparent reasoning through constrained decoding, inference-time search, and principled abstention.
+
+ - Develop pre-training, fine-tuning, and reinforcement learning pipelines on multi-node GPU clusters, including hyperparameter sweeps and domain-specific validation.
+
+ - Evaluate hallucinations with judge-model evaluations, blinded holdouts, and regression gates, and create synthetic data verified by model critics.
+
+ - Optimize low-latency inference and structured knowledge lookup at scale, integrating clinical terminologies and partner data.
+
+ - Contribute to roadmap decisions and help grow the engineering team.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - An MS, MTech, or PhD in computer science, electrical engineering, or a related field, or an equivalent research record.
+
+ - Research experience designing, training, and evaluating neural models, demonstrated through papers, a thesis, or notable open-source work.
+
+ - Hands-on experience building and serving models end to end, including foundation models and novel PyTorch architectures, as a technical individual contributor.
+
+ - Familiarity with reinforcement learning for large models, distributed training such as FSDP or DeepSpeed, inference engines such as vLLM or SGLang, constrained decoding, knowledge graphs, or information extraction.
+
+ - Experience with biomedical data standards such as UMLS, SNOMED CT, or RxNorm, or with partner-facing enterprise deployments.
+
+ - A track record of shipping models whose outputs are checked against formal schemas, verifiers, or graphs.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: $200,000 to $400,000, adjusted for location. Founding engineer equity: 0.5% to 2%. Visa sponsorship is available, including O-1A, H-1B transfer, and TN.
+
+
+LOCATION
+
+Hybrid in San Jose, California.
+
+---
+
+## 4. [MAYBE] Hyve Solutions | HR Information Systems & Reporting Analyst
 - Link: https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/HYV-US-CO-0100-Colorado-Remote/HR-Information-Systems---Reporting-Analyst_R59480
 - Location: HYV-US-CO-0100-Colorado (Remote) ; HYV-US-CO-0100-Colorado (Remote) (United States of America)
 - Posted: Dec 28 (board gives the date only)
@@ -56,7 +115,7 @@ Hyve Company Overview Hyve Solutions transforms complex engineering challenges i
 
 ---
 
-## 4. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 5. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
@@ -68,4 +127,19 @@ Hyve Company Overview Hyve Solutions transforms complex engineering challenges i
 ### Job description
 
 The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall morbidity and mortality related to alcohol and substance use among New Yorkers. BADU develops, implements, and evaluates interventions and prevention strategies through contracting of treatment, recovery and support services; policy analysis and development; epidemiology and surveillance; dissemination of treatment and management guidelines; harm reduction initiatives; public and provider outreach and education; and community involvement and interagency collaboration. The Bureau amplifies the voices of those most impacted and focuses on inequitable structural, social, service, and communication factors that drive disparities. The Office of Research, Surveillance, Policy, and Communications within BADU conducts alcohol- and drug-related surveillance, program evaluation and research, maintains databases, designs research protocols, produces reports, writes scientific articles for peer-reviewed journals, facilitates program and policy development, and develops messaging and other communication materials for provider and public audiences. The Qualitative Research Analyst will support the development and implementation of BADU’s qualitative research and evaluation activities, including project design, data collection, analysis, and dissemination of findings. DUTIES WILL INCLUDE BUT NOT BE LIMITED TO: Under the supervision of the Senior Qualitative Research Associate, the Qualitative Research Analyst will work collaboratively with program staff and analysts to coordinate qualitative research activities, including conducting literature reviews, designing and implementing study protocols, collecting and analyzing qualitative data, and supporting dissemination activities. 1. Draft qualitative research materials (e.g. protocols, interview guides, and surveys) and support IRB applications. 2. Conduct research literature reviews and desk research, including organizing citation and reference libraries. 3. Collect, clean, manipulate, organize, and analyze qualitative data using Dedoose, REDCap, Excel, and other platforms. 4. Support the Senior Qualitative Research Associate in developing training resources for qualitative methods/analysis and building partnerships with other analytic teams in the agency. 5. Support the creation and revision of study and data management systems related to qualitative research, including qualitative codebooks and analytic plans. 6. Support research administrative tasks including scheduling data collection activities, managing study materials, and gift card tracking and dissemination. 7. Assist with the reporting of qualitative research data, including, but not limited to, internal reporting (e.g., study reports, presentations), external reporting (e.g. conferences), and ad-hoc data requests 8. Contribute to the development of manuscripts for peer-reviewed journals 9. Contribute to the Bureau’s racial justice and health equity activities PREFERRED SKILLS: - Knowledge of and experience within the fields of substance use/harm reduction - Knowledge of qualitative research theory and methods - Experience (at least 1 year) conducting qualitative methods such as in-depth/semi-structured interviews, focus groups, and/or participant observation - Experience (at least 1 year) analyzing qualitative data in an applied setting - Familiarity with public health research, including the ability to read, interpret and synthesize public health and other scientific literature - Able to work independently and as part of a team - Exceptional interpersonal, research, written, and verbal communication skills - Excellent organizational skills and attention to detail - Proficiency in qualitative data analysis software (Dedoose, Nvivo, Atlas.ti), Excel, Word, and PowerPoint - Proficiency in reference management software or tools (EndNote, Zotero) - Able to multitask in a fast paced, high-volume environment - Passionate about implementing interventions and conducting analyses with the end goal of reducing drug-related morbidity and mortality in New York City - Oral and written Spanish language fluency highly preferred Why you should work for us: - Loan Forgiveness: As a prospective employee of the City of New York, you may be eligible for federal/state loan forgiveness and repayment assistance programs that lessen your payments or even fully forgive your full balance. For more information, please visit the U.S. Department of Education’s website (https://studentaid.gov/pslf/) - Benefits: City employees are entitled to unmatched benefits such as: o a premium-free health insurance plan that saves employees over $10K annually, per a 2024 assessment. o additional health, fitness, and financial benefits may be available based on the position’s associated union/benefit fund. o a public sector defined benefit pension plan with steady monthly payments in retirement. o a tax-deferred savings program and o a robust Worksite Wellness Program that offers resources and opportunities to keep you healthy while serving New Yorkers. - Work From Home Policy: Depending on your position, you may be able to work up to two days during the week from home. - Job Security - you could enjoy more job security compared to private sector employment and be able to contribute to making NYC a healthy place to live and work. Established in 1805, the New York City Department of Health and Mental Hygiene (NYC Health Department) is the oldest and largest health department in the U.S., dedicated to protecting and improving the health of NYC. Our mission is to safeguard the health of every resident and cultivate a city where everyone, regardless of age, background, or location, can achieve their optimal health. We provide a wide array of programs and services focused on food and nutrition, anti-tobacco support, chronic disease prevention, HIV/AIDS treatment, family and child health, environmental health, mental health, and social justice initiatives. As the primary population health strategist and policy authority for NYC, with a rich history of public health initiatives and scientific advancements, from addressing the 1822 yellow fever outbreak to the COVID-19 pandemic, we serve as a global leader in public health innovation and expertise. Come join us and help to continue our efforts in making a difference in the lives of all New Yorkers! Commitment to Equity: The City of New York is an inclusive
+
+---
+
+## 6. [MAYBE] UCSF | Data Analyst
+- Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
+- Location: San Francisco, CA, United States US
+- Posted: Dec 29 (board gives the date only)
+- Scanner fit: ~40 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: statistic, research, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Involves gathering, analyzing, and interpreting a wide variety of research data. Designs and conducts research including selecting data samples, developing research instruments, analyzing collected information according to established statistical methods, and developing recommendations based on research findings. Prepares reports, charts, tables, and other visual aids to interpret and communicate data and results. Uses skills as a seasoned, experienced research professional with a full understanding of in-depth statistical analyses and / or research software programming techniques. Demonstrates good judgment in selecting methods and techniques for obtaining solutions. Department Summary The Institute for Neurodegenerative Diseases (IND) at UCSF, founded by Nobel Laureate Stanley B. Prusiner, MD, is pursuing a cutting-edge blend of basic science and clinical medicine to provide outstanding care to those suffering from neurodegenerative diseases. Founded in 1999, the IND is committed to creating therapeutics that will halt diseases such as Alzheimer’s, Parkinson’s, Creutzfeldt-Jakob disease and dementia resulting from traumatic brain injuries. The IND is poised to make serious contributions to this struggle at the frontier of neuroscience and medicine. The mission of the Institute for Neurodegenerative Diseases is to discover causes and develop cures for these illnesses with an innovative program of basic research and clinical medicine. DUTIES & ESSENTIAL JOB FUNCTIONS Performs long-term computational data analysis for single particle cryo-electron microscopy, including the preparation and compilation of imaging data, design of computional piplines for data analysis and reconstruction. Gathers, analyzes, prepares and summarizes the collection of cryo-EM data; recommends computational and analysis approaches. Prepares data for presentation. Identifies multivariate strategies to characterize 2D and 3D heterogeneity in the data. Prepares reports of studies for internal validation and cross validation studies. Analyzes the interrelationships of data and defines logical aspects of data sets. Develops systems for organizing data to analyze, identify and report trends. Manages database of research data for projects. Reviews new software instruments and potential effects on statistical testing. May make programming modifications. Keeps abreast of technical advances in storage, documentation and dissemination of computerized data. May supervise data entry, database management and research analysis of students, support staff and / or lower level analysts. Required Qualifications Bachelor's degree or PhD in related area and / or equivalent experience / training. Thorough knowledge of cryo-EM data analysis procedures. Thorough skills associated with cryo-EM reconstruction and data validation processes and programming systems used in reconstruction procedures. Thorough skills in analysis and consultation. Skills to communicate complex information in a clear and concise manner both verbally and in writing. Preferred Qualifications Skills in project management. Research skills at a level to evaluate alternate solutions and develop recommendations.
 
