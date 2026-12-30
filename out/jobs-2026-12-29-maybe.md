@@ -11,12 +11,13 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 5 | Clera | Founding AI/ML Engineer | 62 | none found (check myvisajobs) | Dec 29 12:06 ET |
 | 6 | Hyve Solutions | HR Information Systems & Reporting Analyst | 55 | none found (check myvisajobs) | Dec 28 (board gives the date only) |
 | 7 | FedEx Freight | Intern-Data Scientist | 54 | 11 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
-| 8 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
-| 9 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
-| 10 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
-| 11 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
-| 12 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
-| 13 | Broadridge | Product Analyst (Hybrid - Newark, NJ) | 40 | 4 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 8 | Lyft | Data Scientist | 50 | 48 in data/analytics/finance occupations | Dec 29 19:25 ET |
+| 9 | City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use | 45 | none found (check myvisajobs) | Dec 29 06:13 ET |
+| 10 | Baseten | Base Labs Research Scientist | 45 | 3 in data/analytics/finance occupations | Dec 29 12:10 ET |
+| 11 | UCSF | Data Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 12 | Broadview Federal Credit Union | Vendor Risk Analyst | 40 | none found (check myvisajobs) | Dec 29 (board gives the date only) |
+| 13 | Health Research | Assistant Research Scientist | 40 | 1 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 14 | Broadridge | Product Analyst (Hybrid - Newark, NJ) | 40 | 4 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
 
 ---
 
@@ -167,7 +168,22 @@ Starting Rate of Pay: Bachelor's: $25.00/hour, Graduate: $30.00/hour. This posit
 
 ---
 
-## 8. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
+## 8. [MAYBE] Lyft | Data Scientist
+- Link: https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002
+- Location: Seattle, WA
+- Posted: Dec 29 19:25 ET
+- Scanner fit: ~50 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): 48 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: machine learning, python, r, statistic, research | Lacks: matlab
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Job ID: 111448 At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Responsibilities: Partner with Engineers, Product Managers, and Business Partners to frame problems, both mathematically and within the business context. &nbsp; Perform exploratory data analysis to gain a deeper understanding of the problem. Construct and fit statistical, machine learning, or optimization models. &nbsp; Write production modeling code; collaborate with Software Engineers to implement algorithms in production. &nbsp; Design and run both simulated and live traffic experiments. &nbsp; Analyze experimental and observational data; communicate findings; facilitate launch decisions. Experience: Master’s degree or foreign equivalent in Mathematics, Statistics, Economics, or related field. &nbsp; Two (2) years of experience in job offered, Operations Research, or related occupation. &nbsp; Experience with solving unstructured and non-standard mathematical problems. &nbsp; Experience with end-to-end data including querying, aggregation, analysis, and visualization. Experience with Python and other programming languages such as R and MATLAB. Benefits: Great medical, dental, and vision insurance options with additional programs available when enrolled Mental health benefits Family building benefits Child care and pet benefits 401(k) plan to help save for your future In addition to 12 observed holidays, salaried team members have discretionary paid time off, hourly team members have 15 days paid time off 18 weeks of paid parental leave. Biological, adoptive, and foster parents are all eligible Subsidized commuter benefits Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program Lyft
+
+---
+
+## 9. [MAYBE] City of New York | Qualitative Research Analyst, Bureau of Alcohol and Drug Use
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017643826
 - Location: Long Island City NY us
 - Posted: Dec 29 06:13 ET
@@ -182,7 +198,7 @@ The Bureau of Alcohol and Drug Use (BADU) works to close gaps and reduce overall
 
 ---
 
-## 9. [MAYBE] Baseten | Base Labs Research Scientist
+## 10. [MAYBE] Baseten | Base Labs Research Scientist
 - Link: https://jobs.ashbyhq.com/baseten/7c9d2bb0-ac03-4a3c-86c3-cf720cd314e8
 - Location: San Francisco United States remote
 - Posted: Dec 29 12:10 ET
@@ -289,7 +305,7 @@ At Baseten, we are committed to fostering a diverse and inclusive workplace. We 
 
 ---
 
-## 10. [MAYBE] UCSF | Data Analyst
+## 11. [MAYBE] UCSF | Data Analyst
 - Link: https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11920
 - Location: San Francisco, CA, United States US
 - Posted: Dec 29 (board gives the date only)
@@ -304,7 +320,7 @@ Involves gathering, analyzing, and interpreting a wide variety of research data.
 
 ---
 
-## 11. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
+## 12. [MAYBE] Broadview Federal Credit Union | Vendor Risk Analyst
 - Link: https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/Vendor-Risk-Analyst_R4272
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -319,7 +335,7 @@ If you are ready to join a company that truly cares about its employees, our mem
 
 ---
 
-## 12. [MAYBE] Health Research | Assistant Research Scientist
+## 13. [MAYBE] Health Research | Assistant Research Scientist
 - Link: https://healthresearch.wd1.myworkdayjobs.com/hri_careers/job/Albany-NY/Assistant-Research-Scientist_JR-0002441
 - Location: Albany, NY ; Albany, NY (United States of America)
 - Posted: Dec 29 (board gives the date only)
@@ -334,7 +350,7 @@ Applications to be submitted by January 05, 2027 Compensation Grade: P14 Compens
 
 ---
 
-## 13. [MAYBE] Broadridge | Product Analyst (Hybrid - Newark, NJ)
+## 14. [MAYBE] Broadridge | Product Analyst (Hybrid - Newark, NJ)
 - Link: https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/Product-Analyst--Hybrid---Newark--NJ-_JR1088619
 - Location: Newark, NJ ; Newark, NJ (United States of America)
 - Posted: Dec 29 (board gives the date only)
