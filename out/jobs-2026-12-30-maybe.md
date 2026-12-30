@@ -5,8 +5,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Brown University Health | Healthcare Contracting Analyst | 67 | cap-exempt employer | Dec 29 (board gives the date only) |
-| 2 | Harper Group | Forward Deployed Operations | 60 | none found (check myvisajobs) | Dec 30 02:12 ET |
-| 3 | Harper Group | Forward Deployed Operator, Customer Operations | 45 | none found (check myvisajobs) | Dec 30 02:16 ET |
+| 2 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 30 06:29 ET |
+| 3 | Harper Group | Forward Deployed Operations | 60 | none found (check myvisajobs) | Dec 30 02:12 ET |
+| 4 | Harper Group | Forward Deployed Operator, Customer Operations | 45 | none found (check myvisajobs) | Dec 30 02:16 ET |
+| 5 | City of New York | DATA RESEARCH ANALYST | 45 | none found (check myvisajobs) | Dec 30 06:29 ET |
 
 ---
 
@@ -25,7 +27,22 @@ SUMMARY: The Contracting Analyst reports to the Director, Contract Analytics and
 
 ---
 
-## 2. [MAYBE] Harper Group | Forward Deployed Operations
+## 2. [MAYBE] City of New York | Data Analyst
+- Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017662096
+- Location: East Elmhurst NY us
+- Posted: Dec 30 06:29 ET
+- Scanner fit: ~65 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: excel, power bi, sql, statistic, credit, reporting, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The New York City Department of Correction (DOC) is an integral part of the City’s evolving criminal justice system, participating in reform initiatives and strategies aimed at moving the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. The New York City Department of Correction (DOC) is an integral part of the City’s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts. DOC seeks to recruit a Data Analyst who will be reporting to the Director of Data Management. The Data Analyst is ultimately responsible for performing routine analysis using various techniques, e.g. statistical analysis, explanatory and predictive modeling, data mining. The ability to recognize and understand trends, collaborate with cross-functional teams, and solve complex problems are key to success within this role. The Data Analyst is ultimately responsible for processing data, developing reports, and extracting actionable intelligence. Research best practices and supports developing the solutions and recommendations for the current operations: - Assisting with managing programs’ performance measurement systems, data entry and data reconciliation processes for various data collection systems. - Preparing daily, weekly, and monthly reports on program attendance and completions. Reviewing source documentation and ensuring accuracy. - Data Management using SQL, Power BI, Excel, and Asana. - Consistently review internal and external programs staff data entry sheets. - Providing support in the development of reports and creation of PowerPoint presentations. - Evaluating the integrity of the Division of Programs and Community Partnerships through site visits and internal audits. - Assisting with the development of short- and long-term plans for programming. Carrying out special projects to support the Division. - Interpreting data and analyzing results using statistical techniques. - Proficient in using Microsoft Excel and its functionalities. For City employees: Go to Employee Self-Service (ESS) - www.nyc.gov/ess and search for Job ID# 815316 For all other applicants: Go to https://a127-jobs.nyc.gov and search for Job ID# 815316 Submission of a resume is not a guarantee that you will receive an interview. Only those candidates under consideration will be contacted. COMMUNITY COORDINATOR - 56058 1. A baccalaureate degree from an accredited college and two years of experience in community work or community centered activities in an area related to the duties described above; or 2. High school graduation or equivalent and six years of experience in community work or community centered activities in an area related to the duties as described above; or 3. Education and/or experience which is equivalent to "1" or "2" above. However, all candidates must have at least one year of experience as described in "1" above. The City of New York is an inclusive
+
+---
+
+## 3. [MAYBE] Harper Group | Forward Deployed Operations
 - Link: https://jobs.ashbyhq.com/harperinsure/ee057d2e-a2b8-4de0-84b9-ce991ada8455
 - Location: San Francisco United States
 - Posted: Dec 30 02:12 ET
@@ -93,7 +110,7 @@ Harper
 
 ---
 
-## 3. [MAYBE] Harper Group | Forward Deployed Operator, Customer Operations
+## 4. [MAYBE] Harper Group | Forward Deployed Operator, Customer Operations
 - Link: https://jobs.ashbyhq.com/harperinsure/b6b66e14-ff6d-4105-a6ba-57c2270e04c3
 - Location: San Francisco United States
 - Posted: Dec 30 02:16 ET
@@ -187,4 +204,19 @@ THE BASICS
 HOW TO APPLY
 
 Send your resume and a short note or two-minute video on one thing you automated: the problem, what you built, and the numbers before and after. Or build to apply: pick a problem in small-business insurance operations, build something with AI tools, and send us the link. Strong builds skip straight to the superday.
+
+---
+
+## 5. [MAYBE] City of New York | DATA RESEARCH ANALYST
+- Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017662106
+- Location: New York City NY us
+- Posted: Dec 30 06:29 ET
+- Scanner fit: ~45 | Min YOE: None | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: statistic, credit, quantitative, research | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+The New York City Department of Homeless Services (DHS) is the largest organization in the United States dedicated to preventing and addressing homelessness. In partnership with other City Agencies and nonprofit organizations, DHS works to prevent homelessness before it begins, reduce street homelessness, provide temporary shelter, and connect individuals and families to stable housing all with a focus on accountability, empathy, and equity. DHS is committed to continuous improvement and employs innovative strategies to deliver high-quality services that support a swift transition from shelter to self-sufficiency. The agency manages hundreds of facilities and operates with a large team as well as a several billion-dollar budget to meet the diverse needs of New Yorkers experiencing homelessness. The Division of Shelter Operations oversees the day-to-day operations of the agency’s Single Adult, Adult Families and Families with Children shelter systems, both directly run and contracted providers. The work done in this Division centers on the re-housing of all shelter populations and the implementation of programming/shelter initiatives. This Division is responsible for making sure that services to the City’s most vulnerable population are delivered 24 hours a day, seven days a week, 365 days a year and throughout the five boroughs. The Department of Homeless Services (DHS) is recruiting for one (1) City Research Scientist III to function as a Data Research Analyst who will: - Assists in the implementation of Enhanced Client Support Unit initiatives by conducting training sessions for staff and providers to ensure that necessary support activities are available to the effort so that anticipated outcomes are achieved and tracked. - Research and prepare reports using quantitative statistical analysis of trend data which form the basis of quality control functions and performance measurements that are critical to the department. - Direct unit activities centered on the development and implementation of program designs to address emergent client needs along the continuum of care. - Analyze long term trends in Next Step Shelters and Program Shelters, analyze number of clients that received ILP violation and sanction in Next Step Shelters and client’s that left system to independent living and assists in developing policy analysis projects. - Coordinate unit activities by providing directions to enhance communication between the Agency, Next Step Shelters and Program Shelters to ensure that agency guidelines and policies are met. - Oversee human resources issues for unit staff; ensures compliance with Agency’s Code of Conducts, Time and Leave Regulations and
 
