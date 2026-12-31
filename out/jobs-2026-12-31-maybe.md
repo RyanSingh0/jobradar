@@ -5,8 +5,9 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
 | 1 | Southern Company | Pricing Design Analyst | 71 | 7 in data/analytics/finance occupations | Dec 31 (board gives the date only) |
-| 2 | Cetera Financial Group | AI Engineer | 55 | none found (check myvisajobs) | Dec 31 (board gives the date only) |
-| 3 | Headlands Tech Holdings | Quantitative Researcher (Math PhD) | 54 | none found (check myvisajobs) | Dec 31 12:59 ET |
+| 2 | DaVita | Business Analyst, Revenue Operations | 71 | 9 in data/analytics/finance occupations | Dec 31 (board gives the date only) |
+| 3 | Cetera Financial Group | AI Engineer | 55 | none found (check myvisajobs) | Dec 31 (board gives the date only) |
+| 4 | Headlands Tech Holdings | Quantitative Researcher (Math PhD) | 54 | none found (check myvisajobs) | Dec 31 12:59 ET |
 
 ---
 
@@ -25,7 +26,22 @@ Pricing Design Analyst Alabama Power Company – Regulatory Pricing This positio
 
 ---
 
-## 2. [MAYBE] Cetera Financial Group | AI Engineer
+## 2. [MAYBE] DaVita | Business Analyst, Revenue Operations
+- Link: https://davita.wd1.myworkdayjobs.com/DKC_External/job/09596---Tennessee-Remote/Business-Analyst--Revenue-Operations_R0490300
+- Location: 09596 - Tennessee Remote ; 09596 - Tennessee Remote (United States of America)
+- Posted: Dec 31 (board gives the date only)
+- Scanner fit: ~71 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 9 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: broad | Has: excel, llm, python, sql, statistic, tableau, healthcare, quantitative, reporting | Lacks: -  | Note: broad title
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+Posting Date 12/31/2027&#xa;5200 Virginia Way, Brentwood, Tennessee, 37027-7569, United States of America&#xa; ROPS’ (Revenue Operations) supports the DaVita Village through arranging dialysis placements, verifying coverage, generating and submitting claims and coordinating with payors. This position will lead analyses, solve complex problems, improve processes and understand the intricacies of the Revenue Cycle in order to affect the bottom line of the organization and take ROPS to World Class. As an Analyst within ROPS you will join a team of highly motivated individuals and will be a key player in enhancing business outcomes for various operational teams that impact DaVita’s revenue cycle. Primary responsibilities of this role: Analysis & Technical Skills: Perform complex analysis including analytical modeling Assess and quantify business impact of various efforts Develop automated reporting around key business drivers Utilize analytical tools such as SQL, Excel, Tableau, VBA, Python, Access, etc. Problem Solving: Break down complex problems into digestible pieces; develop robust approach to solve Synthesize analytical findings to recommend, facilitate and drive strategic and/or process improvements within the revenue cycle Challenge status quo operations to identify transformative change Project & Stakeholder Management: Influence change and drive results through effective written and oral communication Interface and partner with leaders across multiple teams and/or external vendors and insurance companies Create and maintain project plans; prepare and lead project updates to key stakeholders Manage own resources and time in a way that aligns to priority & value of work What Skills Do You Bring to the Role? Bachelor's degree in related field of study (STEM, Mathematics, Statistics, Economics, Business) 1-2 years’ experience OR applicable work experience; Master’s degree preferred Strong Excel and PowerPoint skills required; experience using other analytical tools such as SQL, Tableau, VBA, Python, Access, etc. preferred Strong quantitative & problem solving skills including analytical modeling and insight generation Ability to communicate complex ideas in a simple, easily digestible manner to a range of audiences including senior leaders Commitment to DaVita's values of Service Excellence, Integrity, Team, Continuous Improvement, Accountability, Fulfillment and Fun Experience in healthcare and/or revenue cycle preferred Why wait? Explore a career with DaVita today. Go to http://careers.davita.com to learn more or apply. What We’ll Provide: More than just pay, our DaVita Rewards package connects teammates to what matters most. Teammates are eligible to begin receiving benefits on the first day of the month following or coinciding with one month of continuous employment. Below are some of our benefit offerings. Comprehensive benefits: Medical, dental, vision, 401(k) match, paid time off, PTO cash out Support for you and your family: Family resources, EAP counseling sessions, access Headspace®, backup child and elder care, maternity/paternity leave and more Professional development programs: DaVita offers a variety of programs to help strong performers grow within their career and also offers on-demand virtual leadership and development courses through DaVita’s online training platform StarLearning. #LI-JH4 &#xa; At DaVita, we strive to be a community first and a company second. We want all teammates to experience DaVita as "a place where I belong." Our goal is to embed belonging into everything we do in our Village, so that it becomes part of who we are. We are proud to be an equal opportunity workplace and comply with state and federal affirmative action requirements. Individuals are recruited, hired, assigned and promoted without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, protected veteran status, or any other protected characteristic. &#xa; This position will be open for a minimum of three days. &#xa;The Salary Range for the role is $57,784.00 - $85,000.00 per year.&#xa;&#xa; &#xa;&#xa;If a candidate is hired, they will be paid at least the minimum wage according to their geographical jurisdiction and the exemption status for the position.&#xa;&#xa;New York Exempt: New York City and Long Island: $66,300.00/year, Nassau, Suffolk, and Westchester counties: $66,300.00/year, Remainder of New York state: $62,353.20/year New York Non-exempt: New York City and Long Island: $17.00/hour, Nassau, Suffolk, and Westchester counties: $17.00/hour, Remainder of New York state: $16.00/hour&#xa;Washington Exempt: $80,168.40/year Washington Non-exempt: Bellingham: $19.13/hour, Burien: $21.78/hour, Everette: $20.77/hour, Unincorporated King County: $20.82/hour, Renton: $21.57/hour, Seattle: $21.30/hour, Tukwila: $21.65/hour, Remainder of Washington state: $17.13/hour For location-specific minimum wage details, see the following link: DaVita.jobs/WageRates &#xa; Compensation for the role will depend on a number of factors, including a candidate’s qualifications, skills, competencies and experience. DaVita offers a competitive total rewards package, which includes a 401k match, healthcare coverage and a broad range of other benefits. Learn more at https://careers.davita.com/benefits &#xa;&#xa;&#xa; Colorado Residents: Please do not respond to any questions in this initial application that may seek age-identifying information such as age, date of birth, or dates of school attendance or graduation. You may also redact this information from any materials you submit during the application process. You will not be penalized for redacting or removing this information.
+
+---
+
+## 3. [MAYBE] Cetera Financial Group | AI Engineer
 - Link: https://ebhu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7060
 - Location: Dallas, TX, United States US
 - Posted: Dec 31 (board gives the date only)
@@ -40,7 +56,7 @@ Cetera Financial Group is looking for a motivated, innovative AI engineer to hel
 
 ---
 
-## 3. [MAYBE] Headlands Tech Holdings | Quantitative Researcher (Math PhD)
+## 4. [MAYBE] Headlands Tech Holdings | Quantitative Researcher (Math PhD)
 - Link: https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4573515009
 - Location: Amsterdam; Chicago; London; New York; Singapore
 - Posted: Dec 31 12:59 ET
