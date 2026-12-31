@@ -7,10 +7,11 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 1 | Brown University Health | Healthcare Contracting Analyst | 67 | cap-exempt employer | Dec 29 (board gives the date only) |
 | 2 | City of New York | Data Analyst | 65 | none found (check myvisajobs) | Dec 30 06:29 ET |
 | 3 | Harper Group | Forward Deployed Operations | 60 | none found (check myvisajobs) | Dec 30 02:12 ET |
-| 4 | UW Health | Organ Transplant Data Analyst | 50 | none found (check myvisajobs) | Dec 30 (board gives the date only) |
-| 5 | Harper Group | Forward Deployed Operator, Customer Operations | 45 | none found (check myvisajobs) | Dec 30 02:16 ET |
-| 6 | City of New York | DATA RESEARCH ANALYST | 45 | none found (check myvisajobs) | Dec 30 06:29 ET |
-| 7 | Capital One | Senior Data Analyst -Commercial Bank | 67 | 458 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
+| 4 | WorldEngine AI | Data Quality Specialist, Robotics | 60 | none found (check myvisajobs) | Dec 30 17:30 ET |
+| 5 | UW Health | Organ Transplant Data Analyst | 50 | none found (check myvisajobs) | Dec 30 (board gives the date only) |
+| 6 | Harper Group | Forward Deployed Operator, Customer Operations | 45 | none found (check myvisajobs) | Dec 30 02:16 ET |
+| 7 | City of New York | DATA RESEARCH ANALYST | 45 | none found (check myvisajobs) | Dec 30 06:29 ET |
+| 8 | Capital One | Senior Data Analyst -Commercial Bank | 67 | 458 in data/analytics/finance occupations | Dec 29 (board gives the date only) |
 
 ---
 
@@ -112,7 +113,95 @@ Harper
 
 ---
 
-## 4. [MAYBE] UW Health | Organ Transplant Data Analyst
+## 4. [MAYBE] WorldEngine AI | Data Quality Specialist, Robotics
+- Link: https://jobs.ashbyhq.com/worldengine/f0e0827e-499a-4e05-a81c-9acd21c43bec
+- Location: Santa Clara United States
+- Posted: Dec 30 17:30 ET
+- Scanner fit: ~60 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: core | Has: python, sql, ai agent, data quality, research, risk, validation | Lacks: -  | Note: no H-1B filings found for this employer
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+ABOUT THE ROLE
+
+Silicon Valley’s leading AI companies partner with us to scale high-quality data operations. As a Data Quality Specialist on robotics, you will:
+
+ - Turn the data needs of robotics AI labs into clear task definitions, annotation guidelines, and quality standards.
+
+ - Own the quality of our datasets from raw capture through annotation, review, and delivery.
+
+ - Turn customer feedback into fixes that hold in the next batch.
+
+This is a hands-on role for people who like looking closely at data, finding out why something is wrong, and fixing the process behind it.
+
+
+WHAT YOU’LL DO
+
+
+DATA QUALITY
+
+ - Review robotics data directly, including video, motion, and sensor data, to catch errors, anomalies, and gaps before delivery.
+
+ - Define acceptance criteria and build validation checks that keep datasets accurate and consistent.
+
+ - Track quality metrics such as pass rate, annotation accuracy, and usable yield, and explain what is driving them.
+
+
+ANNOTATION GUIDELINES AND WORKFLOWS
+
+ - Write and maintain annotation guidelines, and clarify edge cases so they are applied consistently.
+
+ - Partner with annotation and QA teams to align on requirements, priorities, and timelines.
+
+ - Improve annotation and review workflows with AI agents, automation, and lightweight tools.
+
+
+CUSTOMER FEEDBACK AND COLLABORATION
+
+ - Investigate customer feedback, trace issues to their root cause, and see fixes through.
+
+ - Work with engineering, collection, and project leads to turn customer requirements into executable data projects.
+
+ - Report status, risks, and blockers clearly so the team can make decisions quickly.
+
+
+WHAT WE’RE LOOKING FOR
+
+ - Experience: Bachelor’s degree, or 2+ years of relevant experience in lieu of a degree.
+
+ - Analytical skills: Demonstrated ability to analyze datasets and identify trends, anomalies, and quality issues.
+
+ - Collaboration: Experience working across engineering, product, research, or annotation and operations teams.
+
+ - Mindset: Strong attention to detail, a preference for quality over volume, and comfort operating without a playbook.
+
+ - Experience designing or improving annotation workflows.
+
+
+NICE TO HAVE
+
+ - Degree in engineering, computer science, data analysis, or a related STEM field.
+
+ - Experience curating, evaluating, or improving training or evaluation datasets for AI/ML systems.
+
+ - Familiarity with 3D scanning, LiDAR, photogrammetry, point clouds, meshes, or Gaussian splatting.
+
+ - Familiarity with multimodal data such as video, motion, sensor, or language data.
+
+ - Working knowledge of SQL, Python, or AI agents for analysis and workflow automation.
+
+ - Experience in robotics or physical AI.
+
+
+ADDITIONAL REQUIREMENTS
+
+ - This role is on-site five days a week at our Santa Clara, CA office.
+
+---
+
+## 5. [MAYBE] UW Health | Organ Transplant Data Analyst
 - Link: https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/54922
 - Location: Madison, WI, United States US
 - Posted: Dec 30 (board gives the date only)
@@ -127,7 +216,7 @@ Join the largest Quality Transplant Team in the United States. 100 FTE%, 40 hour
 
 ---
 
-## 5. [MAYBE] Harper Group | Forward Deployed Operator, Customer Operations
+## 6. [MAYBE] Harper Group | Forward Deployed Operator, Customer Operations
 - Link: https://jobs.ashbyhq.com/harperinsure/b6b66e14-ff6d-4105-a6ba-57c2270e04c3
 - Location: San Francisco United States
 - Posted: Dec 30 02:16 ET
@@ -224,7 +313,7 @@ Send your resume and a short note or two-minute video on one thing you automated
 
 ---
 
-## 6. [MAYBE] City of New York | DATA RESEARCH ANALYST
+## 7. [MAYBE] City of New York | DATA RESEARCH ANALYST
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017662106
 - Location: New York City NY us
 - Posted: Dec 30 06:29 ET
@@ -239,7 +328,7 @@ The New York City Department of Homeless Services (DHS) is the largest organizat
 
 ---
 
-## 7. [MAYBE] Capital One | Senior Data Analyst -Commercial Bank
+## 8. [MAYBE] Capital One | Senior Data Analyst -Commercial Bank
 - Link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1
 - Location: McLean, VA ; McLean, VA (United States of America)
 - Posted: Dec 29 (board gives the date only)
