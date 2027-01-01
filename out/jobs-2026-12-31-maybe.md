@@ -9,9 +9,10 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 | 3 | Cetera Financial Group | AI Engineer | 55 | none found (check myvisajobs) | Dec 31 (board gives the date only) |
 | 4 | Headlands Tech Holdings | Quantitative Researcher (Math PhD) | 54 | none found (check myvisajobs) | Dec 31 12:59 ET |
 | 5 | Cushman & Wakefield | Research Analyst | 54 | 2 in data/analytics/finance occupations | Dec 31 (board gives the date only) |
-| 6 | Akuna Capital | Quantitative Strategist | 53 | 25 in data/analytics/finance occupations | Dec 31 17:29 ET |
-| 7 | Akuna Capital | Quantitative Researcher | 48 | 25 in data/analytics/finance occupations | Dec 31 17:28 ET |
-| 8 | Cushman & Wakefield | Senior Research Analyst | 68 | 2 in data/analytics/finance occupations | Dec 31 (board gives the date only) |
+| 6 | Rhoda AI | Forward Deployed Data Collection Specialist | 54 | none found (check myvisajobs) | Dec 31 19:32 ET |
+| 7 | Akuna Capital | Quantitative Strategist | 53 | 25 in data/analytics/finance occupations | Dec 31 17:29 ET |
+| 8 | Akuna Capital | Quantitative Researcher | 48 | 25 in data/analytics/finance occupations | Dec 31 17:28 ET |
+| 9 | Cushman & Wakefield | Senior Research Analyst | 68 | 2 in data/analytics/finance occupations | Dec 31 (board gives the date only) |
 
 ---
 
@@ -90,7 +91,118 @@ Job Title Research Analyst Job Description Summary The Analyst reports to the Lo
 
 ---
 
-## 6. [MAYBE] Akuna Capital | Quantitative Strategist
+## 6. [MAYBE] Rhoda AI | Forward Deployed Data Collection Specialist
+- Link: https://jobs.ashbyhq.com/rhoda-ai/461bf234-41d3-4d0c-b264-3651a1081fac
+- Location: Sunnyvale, CA United States of America
+- Posted: Dec 31 19:32 ET
+- Scanner fit: ~54 | Min YOE: 2 | H-1B (certified LCAs, Oct 2024-Dec 2025): none found (check myvisajobs)
+- Type: full-time
+- Title scope: builder | Has: dashboard, python, sql, research | Lacks: -  | Note: no H-1B filings found for this employer builder role: Python and SQL asked, 0-2 years
+- Eligibility: CHECK | - Authorized to work in the United States.
+
+### Job description
+
+At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capable of operating in complex, real-world environments and handling long-tail edge cases, made possible by our cutting edge research and end-to-end system design. We've raised over $450M and are investing aggressively in model research, infrastructure, hardware development, and manufacturing scale-up to make generalist robotics a reality.
+
+You lead data collection at customer sites, whether a site needs a new task taught or more data for one already running. You turn a request from Research or Applications Engineering into a site plan, lead pilots and contract operators through it, and own the quality of the data. You work closely with the AI team, know what the model and hardware can and can't do, and run the evaluations that show whether new data helped. You also troubleshoot hardware and software problems as they come up during a run.
+
+
+
+
+WHAT YOU'LL DO
+
+
+SET UP AND RUN COLLECTION
+
+ - Set up robots, teleop stations, cameras, network, and data uploads at customer sites.
+
+ - Plan each campaign's task setup, variants, episode targets, shifts, and acceptance criteria.
+
+ - Send a daily report on hours, episodes, yield, and blockers.
+
+
+KEEP THE DATA CLEAN
+
+ - Review episodes, reject bad ones, fix labels and metadata, and confirm uploads are complete.
+
+ - Track usable yield and rejection reasons, and share them with the requesting team.
+
+
+WORK WITH THE AI TEAM
+
+ - Learn what the current model and hardware can and can't do, and plan collection around it.
+
+ - Run model evaluations on site, score them against clear success criteria, and report results and failure modes.
+
+ - Separate data gaps from hardware or software problems, and send each to the right team with evidence.
+
+
+FIX HARDWARE AND SOFTWARE ISSUES
+
+ - Troubleshoot robots, rigs, cameras, teleop and upload software, and site networks.
+
+ - Fix what you can on site and send engineering logs and repro steps for the rest. Deployment engineers handle the robot install, and you handle the data.
+
+
+LEAD THE CREW
+
+ - Train local pilots and contract operators, and help recruiting choose them.
+
+ - Write collection SOPs, run shift schedules, and pick lead pilots who can run the site when you leave.
+
+ - Update collection protocols and Robot Data Operations training docs with what you learn on site.
+
+
+WHAT WE'RE LOOKING FOR
+
+
+MUST-HAVE
+
+ - 2+ years collecting and cleaning data for AI or ML training (robotics, autonomous vehicles, wearable rigs, or similar), including reviewing, rejecting, and fixing episodes and labels.
+
+ - Direct work with an AI or ML team. You can tell whether a failure comes from the data, the model's limits, or the hardware, and you've run structured model evaluations.
+
+ - Hands-on troubleshooting of robots or rigs, sensors, collection software, and networks. You fix problems instead of working around them.
+
+ - Experience supervising, training, and scheduling a shift or floor team.
+
+ - Able to travel at least 50% in multi-week blocks, including international trips. Valid US driver's license and passport (or able to get one).
+
+ - Comfortable with spreadsheets and dashboards. You write SOPs people can follow.
+
+ - Authorized to work in the United States.
+
+Physical demands: work on industrial floors in PPE, stand for long periods, and lift up to 50 lbs.
+
+
+NICE-TO-HAVE
+
+ - Teleoperation, imitation learning, or humanoid or robot arm data.
+
+ - Built a data QA or review process with an AI team.
+
+ - Opened a new collection site or shift.
+
+ - Basic Python or SQL.
+
+ - Factory or warehouse floor experience.
+
+You don't need every nice-to-have to apply.
+
+
+
+
+WHY THIS ROLE
+
+ - The data you collect shapes how our models perform at the next deployment.
+
+ - You'll work with production robots in the US, Europe, and Asia.
+
+ - There's room to grow into leading field data operations.
+
+---
+
+## 7. [MAYBE] Akuna Capital | Quantitative Strategist
 - Link: https://www.akunacapital.com/careers/job/8521702/?gh_jid=8521702
 - Location: Chicago, IL
 - Posted: Dec 31 17:29 ET
@@ -105,7 +217,7 @@ About Akuna: &nbsp; Akuna Capital is an innovative trading firm with a strong fo
 
 ---
 
-## 7. [MAYBE] Akuna Capital | Quantitative Researcher
+## 8. [MAYBE] Akuna Capital | Quantitative Researcher
 - Link: https://www.akunacapital.com/careers/job/8522364/?gh_jid=8522364
 - Location: Chicago, IL
 - Posted: Dec 31 17:28 ET
@@ -120,7 +232,7 @@ About Akuna: Akuna Capital is an innovative trading firm with a strong focus on 
 
 ---
 
-## 8. [MAYBE] Cushman & Wakefield | Senior Research Analyst
+## 9. [MAYBE] Cushman & Wakefield | Senior Research Analyst
 - Link: https://cw.wd1.myworkdayjobs.com/external/job/Chicago-Illinois-USA/Senior-Research-Analyst_R346642
 - Location: 8 Locations ; Chicago, Illinois, USA ; Phoenix, Arizona, USA ; Houston, Texas, USA ; Atlanta, Georgia, USA ; CW Site - USA - TX - Austin - 405 Colorado Street ; Dallas, Texas, USA ; Denver, Colorado, USA ; Washington, District of Columbia, USA (United States of America)
 - Posted: Dec 31 (board gives the date only)
