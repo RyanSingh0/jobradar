@@ -4,14 +4,166 @@ Scanner fit is a keyword prefilter, not the Step 1 assessment. Eligibility wordi
 
 | # | Company | Title | Fit | H-1B | Posted |
 |---|---|---|---|---|---|
-| 1 | EliseAI | Deployment Strategist, Future Platforms | Housing | 50 | 5 in data/analytics/finance occupations | Jan 01 12:39 ET |
-| 2 | City of New York | Exemptions Data Analyst | 47 | none found (check myvisajobs) | Jan 01 06:32 ET |
-| 3 | EliseAI | Deployment Strategist, Ecosystem Partnerships | 45 | 5 in data/analytics/finance occupations | Jan 01 13:36 ET |
-| 4 | EliseAI | Growth Strategy Analyst, Future Platforms | Housing | 40 | 5 in data/analytics/finance occupations | Jan 01 13:34 ET |
+| 1 | EliseAI | Associate Solutions Engineer | Housing | 53 | 5 in data/analytics/finance occupations | Jan 01 15:32 ET |
+| 2 | EliseAI | Deployment Strategist, Future Platforms | Housing | 50 | 5 in data/analytics/finance occupations | Jan 01 12:39 ET |
+| 3 | City of New York | Exemptions Data Analyst | 47 | none found (check myvisajobs) | Jan 01 06:32 ET |
+| 4 | EliseAI | Deployment Strategist, Ecosystem Partnerships | 45 | 5 in data/analytics/finance occupations | Jan 01 13:36 ET |
+| 5 | EliseAI | Growth Strategy Analyst, Future Platforms | Housing | 40 | 5 in data/analytics/finance occupations | Jan 01 13:34 ET |
 
 ---
 
-## 1. [MAYBE] EliseAI | Deployment Strategist, Future Platforms | Housing
+## 1. [MAYBE] EliseAI | Associate Solutions Engineer | Housing
+- Link: https://jobs.ashbyhq.com/EliseAI/dbeae549-c62d-4f97-88ba-f697143c9b2f
+- Location: New York City United States
+- Posted: Jan 01 15:32 ET
+- Scanner fit: ~53 | Min YOE: 1 | H-1B (certified LCAs, Oct 2024-Dec 2025): 5 in data/analytics/finance occupations
+- Type: full-time
+- Title scope: core | Has: excel, sql, tableau, ai agent, healthcare, reporting, research | Lacks: salesforce
+- Eligibility: NONE (no sponsorship or authorization sentence found: still read the employer page)
+
+### Job description
+
+About EliseAI
+
+At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. 
+
+By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.
+
+
+
+ - Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team—bringing everything they need for their home into one place.
+
+ - Healthcare: We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.
+   
+   
+
+With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.
+
+Learn more about our Engineering, Product, and Research teams and how we build at EliseAI here https://eliseai.com/engineering.
+
+
+
+About The Role 
+
+EliseAI’s Technical Solutions & Support team are subject matter experts responsible for solving issues and answering questions for our customers. Our Solutions & Support team members possess in-depth system knowledge on our individual client configurations and systems and configuration data access. The team works with other internal teams to troubleshoot customer issues and ensure the best possible customer experience.
+
+
+
+Key Responsibilities
+
+Deeply understand our systems, customers, and how they work best together:
+
+ - How we onboard clients and translate their preferences into our system’s settings
+
+ - How our integrations work with client email, calendar, CRM, and property management systems
+
+ - How our clients’ businesses work and how issues they report impact their operations
+
+Provide excellent, customer-obsessed support to our clients:
+
+ - Quickly, clearly, and professionally communicate with clients to understand their issues, reproduction steps, and the business impact they’re causing
+
+ - Resolve issues by providing empathetic, over-the-top, extra-mile customer service
+
+ - Prioritize your time according to the issue's impact on our clients’ businesses
+
+ - Advise clients on best practices for configuring and interacting with their AI Assistant
+
+Investigate and document bugs:
+
+ - Investigate issues' root cause and impact using SQL queries, logs, and other data sources
+
+ - Write highly effective ticket summaries that provide clear descriptions of the issue, how to reproduce it, its business impact, and relevant documents that will help prioritize the issue and quickly solve it
+
+ - Communicate bug fixes to our clients, confirm the issue is solved, and share these updates with your team members
+   
+   
+
+Requirements
+
+ - Bachelor's degree in Computer Science or equivalent field 
+
+ - 1-3 years of experience in similar role or field 
+
+ - Experience with support software and CRMs (e.g., Zendesk, Salesforce) is a plus 
+
+ - Demonstrated technical proficiency such as a computer science degree, bootcamp certificate, or previous work experience
+
+ - Bias towards data-driven decision-making and analytical skills
+
+ - Strong written and verbal communication skills 
+
+ - Experience in a customer-facing role is a plus 
+
+ - Willingness to work in person at our office 5 days a week
+
+
+
+Nice to haves include
+
+ - Computer Science degree, bootcamp certificate, or equivalent
+
+ - Experience building projects using low code / no code tools such as Retool
+
+ - Advanced knowledge of Google Sheets or Excel
+
+ - Familiarity with DataDog or other similar event-logging software
+
+ - Familiarity with Postman or other API testing tools
+
+ - Familiarity with Reporting tools such as Tableau
+
+ - Experience writing SQL queries
+   
+   
+
+Why Join
+
+Growth and impact. It’s not often that you can get in on the ground floor of a funded startup that’s scaling so fast. That means that instead of following a playbook, you’ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You’ll learn what works when you succeed and what doesn’t when you fail. Either way, the rest of the team will be here to support you.
+
+
+
+Benefits
+
+In addition to the growth and impact you’ll have at EliseAI, we offer competitive salaries along with the following benefits:
+
+ - Equity in the company
+
+ - Medical, Dental and Vision premiums covered at 100%
+
+ - Fully paid parental leave
+
+ - Commuter benefits
+
+ - 401k benefits
+
+ - Fitness & home services stipend to cover part of your expenses so you can focus on what matters
+
+ - A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office
+
+ - Unlimited vacation and paid holidays
+
+ - We'll cover relocation packages and make the move exciting, not painful!
+
+
+
+Job Compensation Range
+
+The salary range for this role is $100,000 - $135,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors, including experience, skill level, location, and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.
+
+
+
+EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.
+
+Employment with EliseAI is on an “at-will” basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.
+
+If you need assistance or a
+
+---
+
+## 2. [MAYBE] EliseAI | Deployment Strategist, Future Platforms | Housing
 - Link: https://jobs.ashbyhq.com/EliseAI/cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2
 - Location: New York City United States Boston Toronto
 - Posted: Jan 01 12:39 ET
@@ -134,7 +286,7 @@ In addition to the growth and impact you’ll have at EliseAI, we offer competit
 
 ---
 
-## 2. [MAYBE] City of New York | Exemptions Data Analyst
+## 3. [MAYBE] City of New York | Exemptions Data Analyst
 - Link: https://jobs.smartrecruiters.com/cityofnewyork/3743990017682976
 - Location: New York City NY us
 - Posted: Jan 01 06:32 ET
@@ -149,7 +301,7 @@ NYC Department of Finance (DOF) is responsible for administering the tax revenue
 
 ---
 
-## 3. [MAYBE] EliseAI | Deployment Strategist, Ecosystem Partnerships
+## 4. [MAYBE] EliseAI | Deployment Strategist, Ecosystem Partnerships
 - Link: https://jobs.ashbyhq.com/EliseAI/81595c91-8a0f-4d12-b986-785c81cffd0a
 - Location: New York City United States
 - Posted: Jan 01 13:36 ET
@@ -286,7 +438,7 @@ Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employ
 
 ---
 
-## 4. [MAYBE] EliseAI | Growth Strategy Analyst, Future Platforms | Housing
+## 5. [MAYBE] EliseAI | Growth Strategy Analyst, Future Platforms | Housing
 - Link: https://jobs.ashbyhq.com/EliseAI/f7a11e7e-689b-441b-8b7d-7130d51f296a
 - Location: New York City United States
 - Posted: Jan 01 13:34 ET
